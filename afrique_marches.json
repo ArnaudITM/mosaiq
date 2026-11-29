@@ -1,5 +1,5 @@
 {
- "maj": "Derniers cours disponibles au samedi 28 novembre 2026 vers 5 h 30 (Paris) : rand (Trading Economics), franc CFA (cours de référence BCE), or, Brent, cacao et cuivre au vendredi 27/11 (Brent : cotations divergentes selon les contrats ; cacao : chiffres contradictoires sur la page source) ; cedi, shilling kényan, livre égyptienne et café arabica au jeudi 26/11 ; naira et dirham au mercredi 25/11 ; cobalt au mardi 24/11 (non actualisé) ; birr et shilling tanzanien au 10/11 et au 6/11 (non actualisés). Taux directeurs inchangés depuis la dernière édition : la CBN du Nigeria a maintenu son taux à 23 % le 24/11 ; la SARB l'a maintenu à 7,25 % le 19/11 ; la Banque du Ghana l'a abaissé à 11 % le 18/11 ; prochaine réunion de la CBK (Kenya) le 9/12, de la Banque centrale d'Égypte le 17/12.",
+ "maj": "Derniers cours disponibles au dimanche 29 novembre 2026 vers 5 h 30 (Paris), sans séance depuis vendredi : rand (Trading Economics), franc CFA (cours de référence BCE), or, Brent, cacao et cuivre au vendredi 27/11 (Brent : cotations divergentes selon les contrats ; cacao : chiffres contradictoires sur la page source) ; cedi, shilling kényan, livre égyptienne et café arabica au jeudi 26/11 ; naira et dirham au mercredi 25/11 ; cobalt au mardi 24/11 (suspension des exportations congolaises à partir du 30/11) ; birr et shilling tanzanien au 10/11 et au 6/11 (non actualisés). Taux directeurs : la CBN du Nigeria a maintenu son taux à 23 % le 24/11 ; la SARB l'a maintenu à 7,25 % le 19/11 ; la Banque du Ghana l'a abaissé à 11 % le 18/11 ; prochaine réunion de la CBK (Kenya) le 9/12, de la Banque centrale d'Égypte le 17/12. Réunion de l'OPEP+ le 29/11.",
  "convention": "Cours en unités de monnaie locale pour 1 dollar. La variation sur un mois est négative quand la monnaie locale s'est affaiblie face au dollar.",
  "devises": [
   {
@@ -107,7 +107,7 @@
    "valeur": 93.92,
    "date": "2026-11-27",
    "var_1m": null,
-   "enjeu": "Concerne directement le Nigeria, l'Angola, l'Algérie et la Libye. Le Brent a reculé de 2,74 %, à 93,92 dollars le baril, le vendredi 27/11 en fin de séance européenne selon Boursorama ; BFM Bourse donnait 89,95 dollars (−1,9 %) sur le contrat de janvier : cotations divergentes selon les contrats, règlement non confirmé. Réunion en ligne de l'OPEP+ le 29/11. Variation sur un mois non actualisée."
+   "enjeu": "Concerne directement le Nigeria, l'Angola, l'Algérie et la Libye. Le Brent a reculé de 2,74 %, à 93,92 dollars le baril, le vendredi 27/11 en fin de séance européenne selon Boursorama ; BFM Bourse donnait 89,95 dollars (−1,9 %) sur le contrat de janvier : cotations divergentes selon les contrats, règlement non confirmé. Réunion en ligne de l'OPEP+ le dimanche 29/11 sur les quotas et les capacités de référence de 2027 ; une reconduction des quotas pour janvier est évoquée (Bloomberg, repris par l'AFP). Variation sur un mois non actualisée."
   },
   {
    "nom": "Cuivre (COMEX)",
@@ -123,7 +123,7 @@
    "valeur": 33525,
    "date": "2026-11-24",
    "var_1m": "-3,2 %",
-   "enjeu": "La RD Congo assure environ trois quarts de l'offre mondiale. Le cours CFD est inchangé à 33 525 dollars la tonne le 24/11, environ 31 % sous son niveau d'il y a un an (Trading Economics) ; Africanews cite un cours de 33 000 dollars au LME le même jour. Le ministre congolais des Mines, Louis Watum, a annoncé le 24/11 une nouvelle suspension des exportations de cobalt à partir du 30 novembre, jusqu'à nouvel ordre, pour soutenir les prix. Variation sur un mois calculée par Trading Economics. Cours non actualisé le 27/11."
+   "enjeu": "La RD Congo assure environ trois quarts de l'offre mondiale. Le cours CFD est inchangé à 33 525 dollars la tonne le 24/11, environ 31 % sous son niveau d'il y a un an (Trading Economics) ; Africanews cite un cours de 33 000 dollars au LME le même jour. La suspension de toutes les exportations congolaises de cobalt, annoncée le 24/11 par le ministre des Mines Louis Watum, entre en vigueur le lundi 30 novembre, sans date de fin ; l'Arecoms la réévaluera après quatre mois (Mining South East Europe). Variation sur un mois calculée par Trading Economics. Cours non actualisé depuis le 24/11."
   },
   {
    "nom": "Café arabica",
@@ -217,6 +217,13 @@
    "banque": "Banque d'Ouganda",
    "taux": "12 %",
    "derniere": "2026-11-09 (maintien ; taux d'escompte relevé à 17 %)",
+   "prochaine": null
+  },
+  {
+   "pays": "Tunisie",
+   "banque": "Banque centrale de Tunisie",
+   "taux": "7 %",
+   "derniere": "2026-10-07 (maintien ; un nouveau maintien fin novembre n'a pas pu être confirmé par les sources consultées)",
    "prochaine": null
   }
  ],
@@ -668,6 +675,18 @@
   {
    "nom": "Ad-hoc-news – Dax steigt am Black Friday (or, 27/11/2026)",
    "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-steigt-am-black-friday-auf-rund-25-400-punkte/70561470"
+  },
+  {
+   "nom": "Mining South East Europe – suspension des exportations de cobalt à partir du 30/11 (25/11/2026)",
+   "url": "https://www.miningsee.eu/congo-to-halt-all-cobalt-exports-again-from-30-november-as-prices-slump/"
+  },
+  {
+   "nom": "Mosaïque FM – la BCT maintient son taux directeur à 7 % (7/10/2026)",
+   "url": "https://www.mosaiquefm.net/mobile/fr/national-tunisie/1532753/la-bct-maintient-son-taux-directeur-inchange"
+  },
+  {
+   "nom": "Free Malaysia Today (AFP) – réunion de l'OPEP+ du 29/11/2026",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/11/29/opec-braces-for-difficult-2027-oil-output-talks"
   }
  ]
 }

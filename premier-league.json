@@ -3,7 +3,7 @@
  "nom": "Premier League",
  "pays": "Angleterre",
  "saison": "2026-27",
- "maj": "après la 11e journée (matchs des 21, 22 et 23 novembre)",
+ "maj": "12e journée en cours (matchs des 27 et 28 novembre)",
  "classement": [
   {
    "pos": 1,
@@ -55,6 +55,30 @@
   },
   {
    "pos": 5,
+   "club": "Brentford",
+   "j": 12,
+   "g": 5,
+   "n": 5,
+   "p": 2,
+   "bp": 24,
+   "bc": 11,
+   "pts": 20,
+   "forme": "NVDVV"
+  },
+  {
+   "pos": 6,
+   "club": "Leeds",
+   "j": 12,
+   "g": 5,
+   "n": 5,
+   "p": 2,
+   "bp": 17,
+   "bc": 9,
+   "pts": 20,
+   "forme": "NDVVV"
+  },
+  {
+   "pos": 7,
    "club": "Bournemouth",
    "j": 11,
    "g": 5,
@@ -66,40 +90,16 @@
    "forme": "VVVVV"
   },
   {
-   "pos": 6,
-   "club": "Brentford",
-   "j": 11,
-   "g": 4,
-   "n": 5,
-   "p": 2,
-   "bp": 20,
-   "bc": 11,
-   "pts": 17,
-   "forme": "DNVDV"
-  },
-  {
-   "pos": 7,
-   "club": "Leeds",
-   "j": 11,
-   "g": 4,
-   "n": 5,
-   "p": 2,
-   "bp": 14,
-   "bc": 9,
-   "pts": 17,
-   "forme": "NNDVV"
-  },
-  {
    "pos": 8,
    "club": "Chelsea",
-   "j": 11,
+   "j": 12,
    "g": 5,
    "n": 1,
-   "p": 5,
-   "bp": 20,
-   "bc": 20,
+   "p": 6,
+   "bp": 22,
+   "bc": 23,
    "pts": 16,
-   "forme": "VDVDD"
+   "forme": "DVDDD"
   },
   {
    "pos": 9,
@@ -127,6 +127,18 @@
   },
   {
    "pos": 11,
+   "club": "Aston Villa",
+   "j": 12,
+   "g": 3,
+   "n": 6,
+   "p": 3,
+   "bp": 16,
+   "bc": 19,
+   "pts": 15,
+   "forme": "VNNNN"
+  },
+  {
+   "pos": 12,
    "club": "Hull",
    "j": 11,
    "g": 3,
@@ -136,18 +148,6 @@
    "bc": 11,
    "pts": 14,
    "forme": "DNNDV"
-  },
-  {
-   "pos": 12,
-   "club": "Aston Villa",
-   "j": 11,
-   "g": 3,
-   "n": 5,
-   "p": 3,
-   "bp": 14,
-   "bc": 17,
-   "pts": 14,
-   "forme": "VVNNN"
   },
   {
    "pos": 13,
@@ -163,18 +163,42 @@
   },
   {
    "pos": 14,
-   "club": "Coventry",
-   "j": 11,
-   "g": 4,
-   "n": 0,
-   "p": 7,
-   "bp": 13,
-   "bc": 21,
+   "club": "Nottingham Forest",
+   "j": 12,
+   "g": 3,
+   "n": 3,
+   "p": 6,
+   "bp": 12,
+   "bc": 17,
    "pts": 12,
-   "forme": "DDVDV"
+   "forme": "NDVDV"
   },
   {
    "pos": 15,
+   "club": "Ipswich",
+   "j": 12,
+   "g": 3,
+   "n": 3,
+   "p": 6,
+   "bp": 17,
+   "bc": 24,
+   "pts": 12,
+   "forme": "NNDDN"
+  },
+  {
+   "pos": 16,
+   "club": "Coventry",
+   "j": 12,
+   "g": 4,
+   "n": 0,
+   "p": 8,
+   "bp": 13,
+   "bc": 24,
+   "pts": 12,
+   "forme": "DVDVD"
+  },
+  {
+   "pos": 17,
    "club": "Fulham",
    "j": 11,
    "g": 2,
@@ -184,30 +208,6 @@
    "bc": 13,
    "pts": 11,
    "forme": "VVNNN"
-  },
-  {
-   "pos": 16,
-   "club": "Ipswich",
-   "j": 11,
-   "g": 3,
-   "n": 2,
-   "p": 6,
-   "bp": 15,
-   "bc": 22,
-   "pts": 11,
-   "forme": "DNNDD"
-  },
-  {
-   "pos": 17,
-   "club": "Nottingham Forest",
-   "j": 11,
-   "g": 2,
-   "n": 3,
-   "p": 6,
-   "bp": 9,
-   "bc": 15,
-   "pts": 9,
-   "forme": "DNDVD"
   },
   {
    "pos": 18,
@@ -224,14 +224,14 @@
   {
    "pos": 19,
    "club": "Man United",
-   "j": 11,
+   "j": 12,
    "g": 1,
    "n": 5,
-   "p": 5,
+   "p": 6,
    "bp": 14,
-   "bc": 23,
+   "bc": 27,
    "pts": 8,
-   "forme": "NDDND"
+   "forme": "DDNDD"
   },
   {
    "pos": 20,
@@ -273,6 +273,11 @@
    "buts": 6
   },
   {
+   "joueur": "Dominic Calvert-Lewin",
+   "club": "Leeds",
+   "buts": 6
+  },
+  {
    "joueur": "João Pedro",
    "club": "Chelsea",
    "buts": 5
@@ -288,11 +293,6 @@
    "buts": 5
   },
   {
-   "joueur": "Dominic Calvert-Lewin",
-   "club": "Leeds",
-   "buts": 5
-  },
-  {
    "joueur": "Morgan Rogers",
    "club": "Chelsea",
    "buts": 5
@@ -303,6 +303,11 @@
    "joueur": "Declan Rice",
    "club": "Arsenal",
    "passes": 5
+  },
+  {
+   "joueur": "J. Anthony",
+   "club": "Brentford",
+   "passes": 4
   },
   {
    "joueur": "Bradley Barcola",
@@ -351,57 +356,27 @@
   }
  ],
  "derniere_journee": {
-  "label": "11e journée",
+  "label": "12e journée (en cours)",
   "matchs": [
    {
-    "dom": "Man City",
-    "ext": "Fulham",
-    "score": "1-1"
-   },
-   {
-    "dom": "Bournemouth",
-    "ext": "Nottingham Forest",
-    "score": "2-0"
-   },
-   {
-    "dom": "Aston Villa",
-    "ext": "Sunderland",
-    "score": "0-0"
-   },
-   {
-    "dom": "Chelsea",
-    "ext": "Leeds",
-    "score": "1-4"
-   },
-   {
-    "dom": "Coventry",
-    "ext": "Crystal Palace",
+    "dom": "Nottingham Forest",
+    "ext": "Chelsea",
     "score": "3-2"
    },
    {
-    "dom": "Tottenham",
-    "ext": "Ipswich",
-    "score": "2-0"
-   },
-   {
-    "dom": "Newcastle",
-    "ext": "Arsenal",
+    "dom": "Ipswich",
+    "ext": "Aston Villa",
     "score": "2-2"
    },
    {
-    "dom": "Hull",
-    "ext": "Brighton",
-    "score": "2-0"
+    "dom": "Man United",
+    "ext": "Brentford",
+    "score": "0-4"
    },
    {
-    "dom": "Liverpool",
-    "ext": "Man United",
-    "score": "4-0"
-   },
-   {
-    "dom": "Brentford",
-    "ext": "Everton",
-    "score": "4-0"
+    "dom": "Leeds",
+    "ext": "Coventry",
+    "score": "3-0"
    }
   ]
  },
@@ -503,19 +478,11 @@
  },
  "sources": [
   {
-   "nom": "Sports Mole – résultats Premier League (22 nov. 2026)",
-   "url": "https://www.sportsmole.co.uk/football/premier-league/results.html"
-  },
-  {
-   "nom": "Maxifoot – résultats Premier League 2026-2027",
+   "nom": "Maxifoot – résultats et classement Premier League 2026-2027 (12e journée, maj 28 nov. 2026)",
    "url": "https://www.maxifoot.fr/resultat-premier-league-angleterre.htm"
   },
   {
-   "nom": "Foot Mercato – classement Premier League 2026/2027",
-   "url": "https://www.footmercato.net/angleterre/premier-league/classement"
-  },
-  {
-   "nom": "Foot Mercato – buteurs Premier League 2026/2027",
+   "nom": "Foot Mercato – buteurs Premier League 2026/2027 (complété avec les buteurs relevés par Maxifoot)",
    "url": "https://www.footmercato.net/angleterre/premier-league/buteur"
   },
   {
@@ -523,16 +490,8 @@
    "url": "https://www.footmercato.net/angleterre/premier-league/passeur"
   },
   {
-   "nom": "Citizen Digital – Man City accroché par Fulham, Arsenal par Newcastle (21 nov. 2026)",
-   "url": "https://citizen.digital/article/man-city-stumble-again-in-fulham-draw-arsenal-held-by-newcastle-n394333"
-  },
-  {
-   "nom": "101 Great Goals – résultats de Premier League du 21 nov. 2026",
-   "url": "https://www.101greatgoals.com/football/premier-league/premier-league-results-today-reports-scores-highlights-tottenham-vs-ipswich-bournemouth-forest-coventry-palace-villa-sunderland/"
-  },
-  {
-   "nom": "ESPN – Brentford 4-0 Everton (23 nov. 2026)",
-   "url": "https://www.espn.co.uk/football/report/_/gameId/401879237"
+   "nom": "Sky Sports – Nottingham Forest 3-2 Chelsea (27 nov. 2026)",
+   "url": "https://skysports.com/football/nottingham-forest-vs-chelsea/report/559562"
   }
  ]
 }

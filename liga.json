@@ -3,7 +3,7 @@
  "nom": "Liga",
  "pays": "Espagne",
  "saison": "2026-27",
- "maj": "après la 13e journée (matchs des 20, 21, 22 et 23 novembre)",
+ "maj": "14e journée en cours (matchs des 27 et 28 novembre)",
  "classement": [
   {
    "pos": 1,
@@ -19,39 +19,39 @@
   },
   {
    "pos": 2,
-   "club": "Real Madrid",
-   "j": 13,
+   "club": "Atlético",
+   "j": 14,
    "g": 11,
-   "n": 0,
+   "n": 1,
    "p": 2,
-   "bp": 33,
-   "bc": 11,
-   "pts": 33,
-   "forme": "VVVVV"
+   "bp": 29,
+   "bc": 12,
+   "pts": 34,
+   "forme": "VVDVV"
   },
   {
    "pos": 3,
-   "club": "Atlético",
-   "j": 13,
-   "g": 10,
-   "n": 1,
-   "p": 2,
-   "bp": 26,
-   "bc": 10,
-   "pts": 31,
-   "forme": "VVVDV"
+   "club": "Real Madrid",
+   "j": 14,
+   "g": 11,
+   "n": 0,
+   "p": 3,
+   "bp": 34,
+   "bc": 13,
+   "pts": 33,
+   "forme": "VVVVD"
   },
   {
    "pos": 4,
    "club": "Betis",
-   "j": 13,
+   "j": 14,
    "g": 8,
    "n": 3,
-   "p": 2,
+   "p": 3,
    "bp": 21,
-   "bc": 16,
+   "bc": 17,
    "pts": 27,
-   "forme": "DNVVN"
+   "forme": "NVVND"
   },
   {
    "pos": 5,
@@ -67,6 +67,18 @@
   },
   {
    "pos": 6,
+   "club": "Racing Santander",
+   "j": 14,
+   "g": 6,
+   "n": 2,
+   "p": 6,
+   "bp": 23,
+   "bc": 33,
+   "pts": 20,
+   "forme": "VDVVV"
+  },
+  {
+   "pos": 7,
    "club": "Séville",
    "j": 13,
    "g": 5,
@@ -78,43 +90,42 @@
    "forme": "DVDNN"
   },
   {
-   "pos": 7,
-   "club": "Racing Santander",
-   "j": 13,
-   "g": 5,
-   "n": 2,
-   "p": 6,
-   "bp": 20,
-   "bc": 32,
-   "pts": 17,
-   "forme": "DVDVV"
-  },
-  {
    "pos": 8,
    "club": "Alavés",
-   "j": 13,
-   "g": 4,
+   "j": 14,
+   "g": 5,
    "n": 4,
    "p": 5,
-   "bp": 18,
-   "bc": 18,
-   "pts": 16,
-   "forme": "DNDNV"
+   "bp": 20,
+   "bc": 19,
+   "pts": 19,
+   "forme": "NDNVV"
   },
   {
    "pos": 9,
    "club": "Athletic Bilbao",
-   "j": 12,
-   "g": 4,
+   "j": 13,
+   "g": 5,
    "n": 4,
    "p": 4,
-   "bp": 15,
-   "bc": 12,
-   "pts": 16,
-   "forme": "DVVND"
+   "bp": 19,
+   "bc": 15,
+   "pts": 19,
+   "forme": "VVNDV"
   },
   {
    "pos": 10,
+   "club": "Espanyol",
+   "j": 13,
+   "g": 4,
+   "n": 3,
+   "p": 6,
+   "bp": 14,
+   "bc": 14,
+   "pts": 15
+  },
+  {
+   "pos": 11,
    "club": "La Corogne",
    "j": 13,
    "g": 3,
@@ -124,17 +135,6 @@
    "bc": 17,
    "pts": 15,
    "forme": "NDVND"
-  },
-  {
-   "pos": 11,
-   "club": "Espanyol",
-   "j": 13,
-   "g": 4,
-   "n": 3,
-   "p": 6,
-   "bp": 14,
-   "bc": 14,
-   "pts": 15
   },
   {
    "pos": 12,
@@ -150,6 +150,17 @@
   },
   {
    "pos": 13,
+   "club": "Rayo Vallecano",
+   "j": 13,
+   "g": 4,
+   "n": 3,
+   "p": 6,
+   "bp": 16,
+   "bc": 22,
+   "pts": 15
+  },
+  {
+   "pos": 14,
    "club": "Osasuna",
    "j": 13,
    "g": 4,
@@ -161,7 +172,7 @@
    "forme": "VDDNV"
   },
   {
-   "pos": 14,
+   "pos": 15,
    "club": "Celta Vigo",
    "j": 13,
    "g": 2,
@@ -171,18 +182,6 @@
    "bc": 12,
    "pts": 13,
    "forme": "VNDND"
-  },
-  {
-   "pos": 15,
-   "club": "Levante",
-   "j": 13,
-   "g": 2,
-   "n": 6,
-   "p": 5,
-   "bp": 17,
-   "bc": 22,
-   "pts": 12,
-   "forme": "VDDNN"
   },
   {
    "pos": 16,
@@ -198,14 +197,15 @@
   },
   {
    "pos": 17,
-   "club": "Rayo Vallecano",
-   "j": 12,
-   "g": 3,
-   "n": 3,
+   "club": "Levante",
+   "j": 14,
+   "g": 2,
+   "n": 6,
    "p": 6,
-   "bp": 15,
-   "bc": 22,
-   "pts": 12
+   "bp": 18,
+   "bc": 25,
+   "pts": 12,
+   "forme": "DDNND"
   },
   {
    "pos": 18,
@@ -222,24 +222,24 @@
   {
    "pos": 19,
    "club": "Elche",
-   "j": 13,
+   "j": 14,
    "g": 2,
    "n": 5,
-   "p": 6,
-   "bp": 15,
-   "bc": 21,
+   "p": 7,
+   "bp": 17,
+   "bc": 24,
    "pts": 11,
-   "forme": "NVDDN"
+   "forme": "VDDND"
   },
   {
    "pos": 20,
    "club": "Malaga",
-   "j": 13,
+   "j": 14,
    "g": 0,
    "n": 5,
-   "p": 8,
-   "bp": 9,
-   "bc": 24,
+   "p": 9,
+   "bp": 12,
+   "bc": 28,
    "pts": 5
   }
  ],
@@ -252,12 +252,12 @@
   {
    "joueur": "Kylian Mbappé",
    "club": "Real Madrid",
-   "buts": 13
+   "buts": 14
   },
   {
    "joueur": "Yassir Zabiri",
    "club": "Racing Santander",
-   "buts": 11
+   "buts": 12
   },
   {
    "joueur": "Lamine Yamal",
@@ -285,6 +285,11 @@
    "buts": 7
   },
   {
+   "joueur": "Álex Baena",
+   "club": "Atlético",
+   "buts": 6
+  },
+  {
    "joueur": "Fer Niño",
    "club": "Elche",
    "buts": 6
@@ -299,7 +304,7 @@
   {
    "joueur": "Lamine Yamal",
    "club": "Barça",
-   "passes": 8
+   "passes": 9
   },
   {
    "joueur": "Javi Hernández",
@@ -307,8 +312,23 @@
    "passes": 6
   },
   {
+   "joueur": "Mariano Díaz",
+   "club": "Alavés",
+   "passes": 5
+  },
+  {
+   "joueur": "Alberto Moleiro",
+   "club": "Villarreal",
+   "passes": 5
+  },
+  {
    "joueur": "Fermín López",
    "club": "Barça",
+   "passes": 5
+  },
+  {
+   "joueur": "Jude Bellingham",
+   "club": "Real Madrid",
    "passes": 5
   },
   {
@@ -317,8 +337,8 @@
    "passes": 5
   },
   {
-   "joueur": "Mariano Díaz",
-   "club": "Alavés",
+   "joueur": "Julián Álvarez",
+   "club": "Atlético",
    "passes": 4
   },
   {
@@ -327,8 +347,8 @@
    "passes": 4
   },
   {
-   "joueur": "Alberto Moleiro",
-   "club": "Villarreal",
+   "joueur": "Álex Baena",
+   "club": "Atlético",
    "passes": 4
   },
   {
@@ -342,63 +362,38 @@
    "passes": 4
   },
   {
-   "joueur": "Jude Bellingham",
-   "club": "Real Madrid",
+   "joueur": "Iñigo Vicente",
+   "club": "Racing Santander",
    "passes": 4
   }
  ],
  "derniere_journee": {
-  "label": "13e journée",
+  "label": "14e journée (en cours)",
   "matchs": [
    {
-    "dom": "Athletic Bilbao",
-    "ext": "Espanyol",
+    "dom": "Levante",
+    "ext": "Racing Santander",
+    "score": "1-3"
+   },
+   {
+    "dom": "Betis",
+    "ext": "Rayo Vallecano",
     "score": "0-1"
    },
    {
-    "dom": "Alavés",
-    "ext": "La Corogne",
-    "score": "3-1"
+    "dom": "Malaga",
+    "ext": "Athletic Bilbao",
+    "score": "3-4"
    },
    {
-    "dom": "Rayo Vallecano",
-    "ext": "Valence",
-    "score": "0-1"
-   },
-   {
-    "dom": "Séville",
-    "ext": "Betis",
-    "score": "1-1"
+    "dom": "Elche",
+    "ext": "Atlético",
+    "score": "2-3"
    },
    {
     "dom": "Real Madrid",
-    "ext": "Celta Vigo",
-    "score": "2-1"
-   },
-   {
-    "dom": "Getafe",
-    "ext": "Atlético",
-    "score": "0-3"
-   },
-   {
-    "dom": "Osasuna",
-    "ext": "Malaga",
-    "score": "1-0"
-   },
-   {
-    "dom": "Racing Santander",
-    "ext": "Real Sociedad",
-    "score": "3-2"
-   },
-   {
-    "dom": "Barça",
-    "ext": "Villarreal",
-    "score": "3-2"
-   },
-   {
-    "dom": "Levante",
-    "ext": "Elche",
-    "score": "1-1"
+    "ext": "Alavés",
+    "score": "1-2"
    }
   ]
  },
@@ -472,23 +467,11 @@
  },
  "sources": [
   {
-   "nom": "Maxifoot – résultats et classement Liga 2026-2027 (13e journée)",
+   "nom": "Maxifoot – résultats et classement Liga 2026-2027 (14e journée, maj 28 nov. 2026)",
    "url": "https://www.maxifoot.fr/resultat-liga-espagne.htm"
   },
   {
-   "nom": "Futbol24 – Résultats Primera División 2026/27",
-   "url": "https://www.futbol24.com/national/Spain/Primera-Division/2026-2027/results"
-  },
-  {
-   "nom": "Futbol24 – Classement Primera División 2026/27",
-   "url": "https://www.futbol24.com/national/Spain/Primera-Division/2026-2027/table"
-  },
-  {
-   "nom": "La Grada – Athletic 0-1 Espanyol (20 nov. 2026)",
-   "url": "https://lagrada.org/athletic-espanyol-cronica-jornada-13-laliga-26-27/"
-  },
-  {
-   "nom": "Foot Mercato – buteurs Liga 2026/2027",
+   "nom": "Foot Mercato – buteurs Liga 2026/2027 (Mbappé complété avec Maxifoot)",
    "url": "https://www.footmercato.net/espagne/liga/buteur"
   },
   {
@@ -496,16 +479,8 @@
    "url": "https://www.footmercato.net/espagne/liga/passeur"
   },
   {
-   "nom": "ESPN – Real Madrid 2-1 Celta Vigo (21 nov. 2026)",
-   "url": "https://www.espn.com/soccer/report/_/gameId/401882798"
-  },
-  {
-   "nom": "ESPN – Levante 1-1 Elche (23 nov. 2026)",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401882802"
-  },
-  {
-   "nom": "La Nación – Levante 1-1 Elche, 13e journée (23 nov. 2026)",
-   "url": "https://www.lanacion.com.ar/deportes/canchallena/levante-empato-1-1-con-elche-por-la-liga-de-espana-2026-nid23112026/"
+   "nom": "VAVEL – Levante 1-3 Racing Santander (27 nov. 2026)",
+   "url": "https://www.vavel.com/es/futbol/2026/11/27/1281009-levante-vs-racing-santander-en-vivo-resultado-goles-y-minuto-a-minuto-en-la-liga.html"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "maj": "28 novembre 2026",
+ "maj": "29 novembre 2026",
  "fenetre": "Mercato d'hiver : ouverture le 1er janvier 2027 (dates selon les pays)",
  "dates_fenetre": [
   {
@@ -32,6 +32,48 @@
   }
  ],
  "items": [
+  {
+   "joueur": "Jamie Vardy",
+   "de": "Burnley",
+   "vers": "",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Selon le Daily Telegraph, cité par la revue de presse de Sky Sports samedi 28 novembre, l'avenir de l'attaquant à Burnley est incertain après sa mise à l'écart du groupe pour le dernier match ; aucune destination n'est évoquée de manière confirmée.",
+   "source": {
+    "nom": "Sky Sports (d'après le Daily Telegraph)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk"
+   },
+   "date": "2026-11-28"
+  },
+  {
+   "joueur": "Camilo Duran",
+   "de": "Celtic",
+   "vers": "Leeds",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Associé à Leeds United, l'attaquant du Celtic a écarté ces rumeurs et assure être concentré sur la course au titre en Écosse, selon le Daily Record, cité par la revue de presse de Sky Sports samedi 28 novembre.",
+   "source": {
+    "nom": "Sky Sports (d'après le Daily Record)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk"
+   },
+   "date": "2026-11-28"
+  },
+  {
+   "joueur": "Endrick",
+   "de": "Real Madrid",
+   "vers": "Milan",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Selon La Gazzetta dello Sport, citée par la revue de presse de Sky Sports samedi 28 novembre, l'AC Milan reste confiant de conclure un accord pour l'attaquant brésilien du Real Madrid, en janvier ou l'été prochain. Cadena SER, citée par Foot Mercato le 23 novembre, avait évoqué une offre de 70 millions d'euros. Aucune décision du Real Madrid n'est connue.",
+   "source": {
+    "nom": "Sky Sports (d'après La Gazzetta dello Sport)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk"
+   },
+   "date": "2026-11-28"
+  },
   {
    "joueur": "Nico Paz",
    "de": "Côme",
@@ -143,20 +185,6 @@
     "url": "https://www.footmercato.net/a8396506292923497317-le-fc-barcelone-a-totalement-change-davis-pour-le-mercato-dhiver"
    },
    "date": "2026-11-24"
-  },
-  {
-   "joueur": "Endrick",
-   "de": "Real Madrid",
-   "vers": "Milan",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Selon la radio espagnole Cadena SER, citée par Foot Mercato lundi 23 novembre, l'AC Milan aurait formulé une offre de 70 millions d'euros pour l'attaquant brésilien, en vue du mercato d'hiver ; la nature exacte de l'opération n'est pas précisée. Aucune décision du Real Madrid n'est connue.",
-   "source": {
-    "nom": "Foot Mercato (d'après Cadena SER)",
-    "url": "https://www.footmercato.net/a6512798716200884980-le-real-madrid-vient-de-recevoir-une-offre-dingue-pour-endrick"
-   },
-   "date": "2026-11-23"
   },
   {
    "joueur": "Nicolò Tresoldi",

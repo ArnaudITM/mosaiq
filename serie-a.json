@@ -3,22 +3,34 @@
  "nom": "Serie A",
  "pays": "Italie",
  "saison": "2026-27",
- "maj": "après la 12e journée (matchs des 21, 22 et 23 novembre)",
+ "maj": "13e journée en cours (matchs des 27 et 28 novembre)",
  "classement": [
   {
    "pos": 1,
    "club": "Lazio",
-   "j": 12,
-   "g": 10,
+   "j": 13,
+   "g": 11,
    "n": 2,
    "p": 0,
-   "bp": 28,
-   "bc": 9,
-   "pts": 32,
-   "forme": "VVVNV"
+   "bp": 30,
+   "bc": 10,
+   "pts": 35,
+   "forme": "VVNVV"
   },
   {
    "pos": 2,
+   "club": "Inter",
+   "j": 13,
+   "g": 10,
+   "n": 2,
+   "p": 1,
+   "bp": 36,
+   "bc": 17,
+   "pts": 32,
+   "forme": "VDVNV"
+  },
+  {
+   "pos": 3,
    "club": "Roma",
    "j": 12,
    "g": 9,
@@ -28,18 +40,6 @@
    "bc": 11,
    "pts": 30,
    "forme": "NVVVV"
-  },
-  {
-   "pos": 3,
-   "club": "Inter",
-   "j": 12,
-   "g": 9,
-   "n": 2,
-   "p": 1,
-   "bp": 32,
-   "bc": 17,
-   "pts": 29,
-   "forme": "VVDVN"
   },
   {
    "pos": 4,
@@ -67,6 +67,18 @@
   },
   {
    "pos": 6,
+   "club": "Frosinone",
+   "j": 13,
+   "g": 7,
+   "n": 2,
+   "p": 4,
+   "bp": 28,
+   "bc": 20,
+   "pts": 23,
+   "forme": "VVDDV"
+  },
+  {
+   "pos": 7,
    "club": "Juventus",
    "j": 12,
    "g": 6,
@@ -78,19 +90,19 @@
    "forme": "VDVNV"
   },
   {
-   "pos": 7,
-   "club": "Frosinone",
-   "j": 12,
-   "g": 6,
-   "n": 2,
+   "pos": 8,
+   "club": "Bologne",
+   "j": 13,
+   "g": 5,
+   "n": 4,
    "p": 4,
-   "bp": 25,
-   "bc": 20,
-   "pts": 20,
-   "forme": "NVVDD"
+   "bp": 17,
+   "bc": 15,
+   "pts": 19,
+   "forme": "VVVNN"
   },
   {
-   "pos": 8,
+   "pos": 9,
    "club": "Naples",
    "j": 12,
    "g": 5,
@@ -102,28 +114,16 @@
    "forme": "NVDNV"
   },
   {
-   "pos": 9,
-   "club": "Bologne",
-   "j": 12,
-   "g": 5,
-   "n": 3,
-   "p": 4,
-   "bp": 17,
-   "bc": 15,
-   "pts": 18,
-   "forme": "VVVVN"
-  },
-  {
    "pos": 10,
    "club": "Genoa",
-   "j": 12,
+   "j": 13,
    "g": 5,
    "n": 1,
-   "p": 6,
+   "p": 7,
    "bp": 13,
-   "bc": 16,
+   "bc": 20,
    "pts": 16,
-   "forme": "VVVDV"
+   "forme": "VVDVD"
   },
   {
    "pos": 11,
@@ -152,14 +152,14 @@
   {
    "pos": 13,
    "club": "Torino",
-   "j": 12,
+   "j": 13,
    "g": 4,
    "n": 2,
-   "p": 6,
-   "bp": 15,
-   "bc": 18,
+   "p": 7,
+   "bp": 16,
+   "bc": 20,
    "pts": 14,
-   "forme": "VDDND"
+   "forme": "DDNDD"
   },
   {
    "pos": 14,
@@ -200,14 +200,14 @@
   {
    "pos": 17,
    "club": "Parme",
-   "j": 12,
+   "j": 13,
    "g": 2,
    "n": 2,
-   "p": 8,
+   "p": 9,
    "bp": 10,
-   "bc": 22,
+   "bc": 25,
    "pts": 8,
-   "forme": "DNVDD"
+   "forme": "NVDDD"
   },
   {
    "pos": 18,
@@ -223,6 +223,18 @@
   },
   {
    "pos": 19,
+   "club": "Venise",
+   "j": 13,
+   "g": 2,
+   "n": 1,
+   "p": 10,
+   "bp": 8,
+   "bc": 25,
+   "pts": 7,
+   "forme": "DDVDN"
+  },
+  {
+   "pos": 20,
    "club": "Udinese",
    "j": 12,
    "g": 1,
@@ -232,18 +244,6 @@
    "bc": 26,
    "pts": 6,
    "forme": "DNDDN"
-  },
-  {
-   "pos": 20,
-   "club": "Venise",
-   "j": 12,
-   "g": 2,
-   "n": 0,
-   "p": 10,
-   "bp": 8,
-   "bc": 25,
-   "pts": 6,
-   "forme": "DDDVD"
   }
  ],
  "buteurs": [
@@ -263,12 +263,22 @@
    "buts": 8
   },
   {
+   "joueur": "Marcus Thuram",
+   "club": "Inter",
+   "buts": 8
+  },
+  {
    "joueur": "Nikola Krstović",
    "club": "Atalanta",
    "buts": 7
   },
   {
-   "joueur": "Marcus Thuram",
+   "joueur": "Alphadjo Cissé",
+   "club": "Milan",
+   "buts": 6
+  },
+  {
+   "joueur": "Francesco Pio Esposito",
    "club": "Inter",
    "buts": 6
   },
@@ -278,8 +288,13 @@
    "buts": 6
   },
   {
-   "joueur": "Alphadjo Cissé",
-   "club": "Milan",
+   "joueur": "Mirko Osmajić",
+   "club": "Genoa",
+   "buts": 6
+  },
+  {
+   "joueur": "Lautaro Martínez",
+   "club": "Inter",
    "buts": 5
   },
   {
@@ -288,32 +303,37 @@
    "buts": 5
   },
   {
+   "joueur": "Christian Pulisic",
+   "club": "Milan",
+   "buts": 5
+  },
+  {
    "joueur": "Adrien Rabiot",
    "club": "Milan",
+   "buts": 5
+  },
+  {
+   "joueur": "Ché Adams",
+   "club": "Torino",
    "buts": 5
   },
   {
    "joueur": "Daniel Maldini",
    "club": "Cagliari",
    "buts": 5
-  },
-  {
-   "joueur": "Davide Frattesi",
-   "club": "Lazio",
-   "buts": 5
-  },
-  {
-   "joueur": "Giacomo Calò",
-   "club": "Frosinone",
-   "buts": 5
-  },
-  {
-   "joueur": "Anastasios Douvikas",
-   "club": "Côme",
-   "buts": 5
   }
  ],
  "passeurs": [
+  {
+   "joueur": "Adrien Rabiot",
+   "club": "Milan",
+   "passes": 6
+  },
+  {
+   "joueur": "Nicola Zalewski",
+   "club": "Atalanta",
+   "passes": 5
+  },
   {
    "joueur": "Juan Miranda",
    "club": "Bologne",
@@ -335,13 +355,8 @@
    "passes": 4
   },
   {
-   "joueur": "Adrien Rabiot",
+   "joueur": "D. Moreira",
    "club": "Milan",
-   "passes": 4
-  },
-  {
-   "joueur": "Fares Ghedjemis",
-   "club": "Frosinone",
    "passes": 4
   },
   {
@@ -355,6 +370,16 @@
    "passes": 4
   },
   {
+   "joueur": "Fares Ghedjemis",
+   "club": "Frosinone",
+   "passes": 4
+  },
+  {
+   "joueur": "Yan Couto",
+   "club": "Côme",
+   "passes": 4
+  },
+  {
    "joueur": "Romano Schmid",
    "club": "Frosinone",
    "passes": 4
@@ -363,65 +388,30 @@
    "joueur": "Giorgi Kvernadze",
    "club": "Frosinone",
    "passes": 4
-  },
-  {
-   "joueur": "Yan Couto",
-   "club": "Côme",
-   "passes": 4
   }
  ],
  "derniere_journee": {
-  "label": "12e journée",
+  "label": "13e journée (en cours)",
   "matchs": [
    {
-    "dom": "Côme",
-    "ext": "Cagliari",
-    "score": "2-0"
+    "dom": "Venise",
+    "ext": "Bologne",
+    "score": "0-0"
    },
    {
-    "dom": "Lazio",
-    "ext": "Lecce",
+    "dom": "Frosinone",
+    "ext": "Parme",
     "score": "3-0"
    },
    {
-    "dom": "Parme",
-    "ext": "Roma",
-    "score": "1-5"
+    "dom": "Torino",
+    "ext": "Lazio",
+    "score": "1-2"
    },
    {
-    "dom": "Naples",
-    "ext": "Torino",
-    "score": "1-0"
-   },
-   {
-    "dom": "Juventus",
-    "ext": "Venise",
-    "score": "4-0"
-   },
-   {
-    "dom": "Bologne",
-    "ext": "Udinese",
-    "score": "1-1"
-   },
-   {
-    "dom": "Sassuolo",
+    "dom": "Inter",
     "ext": "Genoa",
-    "score": "0-2"
-   },
-   {
-    "dom": "Milan",
-    "ext": "Frosinone",
-    "score": "5-1"
-   },
-   {
-    "dom": "Atalanta",
-    "ext": "Inter",
-    "score": "4-4"
-   },
-   {
-    "dom": "Monza",
-    "ext": "Fiorentina",
-    "score": "3-0"
+    "score": "4-0"
    }
   ]
  },
@@ -495,12 +485,8 @@
  },
  "sources": [
   {
-   "nom": "Foot Mercato – Classement Serie A 2026/2027",
-   "url": "https://www.footmercato.net/italie/serie-a/classement"
-  },
-  {
-   "nom": "Futbol24 – Résultats Serie A 2026/27",
-   "url": "https://www.futbol24.com/national/Italy/Serie-A/2026-2027/results"
+   "nom": "Maxifoot – résultats et classement Serie A 2026-2027 (13e journée, maj 28 nov. 2026)",
+   "url": "https://www.maxifoot.fr/resultat-serie-a-italie.htm"
   },
   {
    "nom": "Foot Mercato – buteurs Serie A 2026/2027",
@@ -511,12 +497,8 @@
    "url": "https://www.footmercato.net/italie/serie-a/passeur"
   },
   {
-   "nom": "ESPN – Monza 3-0 Fiorentina (23 nov. 2026)",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401875009"
-  },
-  {
-   "nom": "ANSA Latina – Monza 3-0 Fiorentina (23 nov. 2026)",
-   "url": "https://www.ansalatina.com/americalatina/noticia/deportes/2026/11/23/monza-goleo-a-fiorentina-y-salio-de-la-zona-de-descenso_fa84358d-9ae9-4900-8f92-2ff1926746f8.html"
+   "nom": "Corriere dello Sport – Venise 0-0 Bologne (27 nov. 2026)",
+   "url": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/11/27-152885902/il_venezia_frena_il_bologna_di_palladino_0-0_al_penzo_primo_pari_per_nicola"
   }
  ]
 }

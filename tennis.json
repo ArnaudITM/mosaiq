@@ -1,5 +1,5 @@
 {
-  "maj": "28 novembre 2026 – Coupe Davis : demi-finale Italie 2-1 Tchéquie du 27 novembre selon Tennis Majors et The Sports Encounter ; Grande-Bretagne-Espagne ce samedi 28 à 12h, finale dimanche 29 à 15h, selon Tennis Majors. Classement ATP officiel du 23 novembre 2026 (atptour.com), inchangé : pas de nouvelle publication pendant la Coupe Davis. Top 20 WTA et Françaises : classement du 16 novembre (classement de fin d'année, pas de mise à jour trouvée depuis). Programme de la Final 8 selon Tennis Tour Talk et Tennis Majors (heures de Paris).",
+  "maj": "29 novembre 2026 – Coupe Davis : demi-finale Espagne 2-0 Grande-Bretagne du 28 novembre selon L'Avenir ; finale Italie-Espagne dimanche 29 à 15h selon Tennis World Italia. Classement ATP officiel du 23 novembre 2026 (atptour.com), inchangé : pas de nouvelle publication pendant la Coupe Davis. Top 20 WTA et Françaises : classement du 16 novembre (classement de fin d'année, pas de mise à jour trouvée depuis). Programme de la Final 8 selon Tennis Tour Talk et Tennis Majors (heures de Paris).",
   "atp": {
     "date": "23 novembre 2026 (classement officiel ATP)",
     "top": [
@@ -350,7 +350,7 @@
         ]
       }
     ],
-    "groupes_note": "Phase finale à élimination directe entre huit nations ; demi-finale 1 : Italie 2-1 Tchéquie (vendredi 27 novembre) selon Tennis Majors et The Sports Encounter ; demi-finale 2 : Grande-Bretagne-Espagne (samedi 28 novembre, 12h) selon Tennis Majors ; finale dimanche 29 novembre à 15h. Le Canada, la Corée du Sud, l'Allemagne, l'Autriche et la Tchéquie sont éliminés. La France n'est pas qualifiée.",
+    "groupes_note": "Phase finale à élimination directe entre huit nations ; demi-finale 1 : Italie 2-1 Tchéquie (vendredi 27 novembre) selon Tennis Majors et The Sports Encounter ; demi-finale 2 : Espagne 2-0 Grande-Bretagne (samedi 28 novembre) selon L'Avenir ; finale Italie-Espagne dimanche 29 novembre à 15h, selon Tennis World Italia. Le Canada, la Corée du Sud, l'Allemagne, l'Autriche, la Tchéquie et la Grande-Bretagne sont éliminés. La France n'est pas qualifiée.",
     "qualifies": [
       "Tchéquie",
       "Canada",
@@ -391,29 +391,30 @@
       {
         "date": "28 novembre",
         "matchs": [
-          "Demi-finale 2 : Grande-Bretagne-Espagne (12h)"
+          "Demi-finale 2 : Espagne 2-0 Grande-Bretagne"
         ]
       },
       {
         "date": "29 novembre",
         "matchs": [
-          "Finale : Italie – vainqueur de Grande-Bretagne-Espagne (15h)"
+          "Finale : Italie – Espagne (15h)"
         ]
       }
     ],
     "resultats": [
+      "28 novembre – Demi-finale : Espagne 2-0 Grande-Bretagne (Jódar bat Norrie 6-2, 7-5 ; Alcaraz bat Fery 6-2, 6-1 ; double non joué)",
       "27 novembre – Demi-finale : Italie 2-1 Tchéquie (Musetti bat Menšík 6-3, 6-4 ; Lehečka bat Cobolli 6-2, 1-6, 6-3 ; Musetti/Vavassori battent Lehečka/Macháč 3-6, 6-1, 7-6 (4))",
       "26 novembre – Quart de finale : Espagne 2-0 Autriche (Mérida bat Schwärzler 6-4, 6-4 ; Jódar bat Rodionov 2-6, 6-0, 6-1 ; double non joué)",
       "26 novembre – Quart de finale : Grande-Bretagne 2-1 Allemagne (Norrie bat Struff 6-3, 3-6, 6-2 ; Zverev bat Fery 6-3, 6-2 ; Patten/Skupski battent Krawietz/Pütz 6-2, 7-6 (6))",
       "25 novembre – Quart de finale : Italie 2-1 Corée du Sud (Musetti bat Hong Seong-chan 6-0, 7-6 (5) ; Kwon Soon-woo bat Cobolli 3-6, 7-6 (3), 7-6 (5) ; Berrettini/Vavassori battent Chung Hyeon/Kwon Soon-woo 7-6 (2), 7-6 (11))",
       "24 novembre – Quart de finale : Tchéquie 2-0 Canada (Macháč bat Draxl 6-2, 3-6, 6-2 ; Lehečka bat Auger-Aliassime 7-6 (4), 6-2 ; double non joué)"
     ],
-    "texte": "L'Italie, double tenante du titre, s'est qualifiée vendredi pour sa quatrième finale consécutive de Coupe Davis en battant la Tchéquie 2-1 à Bologne, selon Tennis Majors et The Sports Encounter. Lorenzo Musetti a battu Jakub Menšík 6-3, 6-4, Jiří Lehečka a égalisé face à Flavio Cobolli (6-2, 1-6, 6-3), puis Musetti et Andrea Vavassori ont remporté le double décisif contre Lehečka et Tomáš Macháč 3-6, 6-1, 7-6 (4). L'Italie affrontera dimanche à 15h le vainqueur de Grande-Bretagne-Espagne, programmé ce samedi à 12h ; le capitaine espagnol David Ferrer n'exclut pas d'aligner Carlos Alcaraz en simple, selon Tennis Majors."
+    "texte": "L'Espagne a rejoint l'Italie en finale de la Coupe Davis en battant la Grande-Bretagne 2-0 samedi à Bologne, selon L'Avenir : Rafael Jódar (10e mondial) a battu Cameron Norrie 6-2, 7-5, puis Carlos Alcaraz (3e), pour son entrée dans la compétition, a dominé Arthur Fery 6-2, 6-1 en 1 h 12. La finale Italie-Espagne se joue dimanche à partir de 15h : simple des numéros 2, simple des numéros 1, puis double décisif si nécessaire, selon Tennis World Italia. L'Italie, tenante du titre et privée de Jannik Sinner, dispute sa quatrième finale consécutive ; l'Espagne vise un septième titre, le premier depuis 2019, selon L'Avenir."
   },
   "calendrier": [
     {
       "dates": "24-29 novembre 2026",
-      "nom": "Coupe Davis – Final 8 (demi-finales : Italie 2-1 Tchéquie le 27, Grande-Bretagne-Espagne le 28 ; finale le 29 novembre)",
+      "nom": "Coupe Davis – Final 8 (demi-finales : Italie 2-1 Tchéquie le 27, Espagne 2-0 Grande-Bretagne le 28 ; finale Italie-Espagne le 29 novembre à 15h)",
       "lieu": "Bologne (Italie)",
       "type": "Coupe Davis"
     },
@@ -432,19 +433,19 @@
   ],
   "infos": [
     {
+      "titre": "Coupe Davis : Alcaraz et Jódar qualifient l'Espagne pour la finale",
+      "texte": "L'Espagne a battu la Grande-Bretagne 2-0 samedi en demi-finale à Bologne, selon L'Avenir : Rafael Jódar s'est imposé 6-2, 7-5 face à Cameron Norrie en 1 h 32, puis Carlos Alcaraz a battu Arthur Fery 6-2, 6-1. Les Espagnols, sans set perdu, affrontent l'Italie dimanche à 15h, selon Tennis World Italia.",
+      "source": {
+        "nom": "L'Avenir – l'Espagne élimine la Grande-Bretagne (28 nov. 2026)",
+        "url": "https://www.lavenir.net/sports/tennis/2026/11/28/coupe-davis-carlos-alcaraz-et-lespagne-eliminent-la-grande-bretagne-et-defieront-litalie-en-finale-pour-mettre-fin-a-son-regne-UVIV3UE2JBGAFP5KM3GPK7LNHE/"
+      }
+    },
+    {
       "titre": "Coupe Davis : l'Italie en finale pour la quatrième fois de suite",
       "texte": "L'Italie a battu la Tchéquie 2-1 vendredi en demi-finale à Bologne, selon The Sports Encounter : après la victoire de Lorenzo Musetti sur Jakub Menšík (6-3, 6-4) et celle de Jiří Lehečka sur Flavio Cobolli (6-2, 1-6, 6-3), Musetti et Andrea Vavassori ont gagné le double 3-6, 6-1, 7-6 (4) face à Lehečka et Tomáš Macháč. Il s'agit de la quatrième finale consécutive des Italiens, selon la même source.",
       "source": {
         "nom": "The Sports Encounter – Musetti et Vavassori qualifient l'Italie (27 nov. 2026)",
         "url": "https://thesportsencounter.com/2026/11/27/davis-cup-final-musetti-vavassori-italy-czechia/"
-      }
-    },
-    {
-      "titre": "Alcaraz possible en simple face aux Britanniques",
-      "texte": "Le capitaine de l'Espagne, David Ferrer, n'exclut pas de faire jouer Carlos Alcaraz en simple lors de la demi-finale contre la Grande-Bretagne ce samedi à 12h, rapporte Tennis Majors. Troisième du classement ATP, il n'a pas joué contre l'Autriche en quart de finale.",
-      "source": {
-        "nom": "Tennis Majors – Ferrer n'exclut pas Alcaraz en simple face à la Grande-Bretagne (27 nov. 2026)",
-        "url": "https://www.tennismajors.com/others-news/davis-cup-news/alcaraz-could-play-singles-against-great-britain-says-ferrer-867910.html"
       }
     },
     {
@@ -513,6 +514,14 @@
     }
   ],
   "sources": [
+    {
+      "nom": "L'Avenir – l'Espagne élimine la Grande-Bretagne (28 nov. 2026)",
+      "url": "https://www.lavenir.net/sports/tennis/2026/11/28/coupe-davis-carlos-alcaraz-et-lespagne-eliminent-la-grande-bretagne-et-defieront-litalie-en-finale-pour-mettre-fin-a-son-regne-UVIV3UE2JBGAFP5KM3GPK7LNHE/"
+    },
+    {
+      "nom": "Tennis World Italia – horaire et format de la finale (28 nov. 2026)",
+      "url": "https://www.tennisworlditalia.com/fr/tennis/news/Davis_Cup_Fed_Cup/108726/quand-litalie-joueratelle-la-finale-de-la-coupe-davis-2026-et-ou-la-regarder-a-la-television-/"
+    },
     {
       "nom": "Tennis Majors – Italie 2-1 Tchéquie, demi-finale (27 nov. 2026)",
       "url": "https://www.tennismajors.com/others-news/davis-cup-news/musetti-beats-mensik-to-give-italy-the-lead-against-czechia-in-davis-cup-semi-finals-867918.html"

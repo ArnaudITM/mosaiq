@@ -3,7 +3,7 @@
  "nom": "Bundesliga",
  "pays": "Allemagne",
  "saison": "2026-27",
- "maj": "après la 10e journée (matchs des 20, 21 et 22 novembre)",
+ "maj": "11e journée en cours (matchs des 27 et 28 novembre)",
  "classement": [
   {
    "pos": 1,
@@ -20,14 +20,14 @@
   {
    "pos": 2,
    "club": "Bayern",
-   "j": 10,
+   "j": 11,
    "g": 6,
-   "n": 4,
+   "n": 5,
    "p": 0,
    "bp": 30,
    "bc": 10,
-   "pts": 22,
-   "forme": "VVNVN"
+   "pts": 23,
+   "forme": "VNVNN"
   },
   {
    "pos": 3,
@@ -68,53 +68,101 @@
   {
    "pos": 6,
    "club": "Brême",
-   "j": 10,
+   "j": 11,
    "g": 5,
-   "n": 3,
+   "n": 4,
    "p": 2,
-   "bp": 21,
-   "bc": 15,
-   "pts": 18,
-   "forme": "NVVDV"
+   "bp": 24,
+   "bc": 18,
+   "pts": 19,
+   "forme": "VVDVN"
   },
   {
    "pos": 7,
    "club": "Francfort",
-   "j": 10,
+   "j": 11,
    "g": 4,
-   "n": 3,
+   "n": 4,
    "p": 3,
-   "bp": 16,
-   "bc": 20,
-   "pts": 15,
-   "forme": "VDVNV"
+   "bp": 18,
+   "bc": 22,
+   "pts": 16,
+   "forme": "DVNVN"
   },
   {
    "pos": 8,
    "club": "Stuttgart",
-   "j": 10,
+   "j": 11,
    "g": 4,
-   "n": 1,
+   "n": 2,
    "p": 5,
-   "bp": 15,
-   "bc": 15,
-   "pts": 13,
-   "forme": "DDVVN"
+   "bp": 17,
+   "bc": 17,
+   "pts": 14,
+   "forme": "DVVNN"
   },
   {
    "pos": 9,
-   "club": "Elversberg",
-   "j": 10,
-   "g": 4,
-   "n": 1,
-   "p": 5,
-   "bp": 17,
-   "bc": 19,
+   "club": "Cologne",
+   "j": 11,
+   "g": 3,
+   "n": 4,
+   "p": 4,
+   "bp": 16,
+   "bc": 15,
    "pts": 13,
-   "forme": "VDVDD"
+   "forme": "NNDNV"
   },
   {
    "pos": 10,
+   "club": "Paderborn",
+   "j": 11,
+   "g": 3,
+   "n": 4,
+   "p": 4,
+   "bp": 16,
+   "bc": 16,
+   "pts": 13,
+   "forme": "VNNDV"
+  },
+  {
+   "pos": 11,
+   "club": "Mayence",
+   "j": 11,
+   "g": 4,
+   "n": 1,
+   "p": 6,
+   "bp": 21,
+   "bc": 23,
+   "pts": 13,
+   "forme": "DDDDV"
+  },
+  {
+   "pos": 12,
+   "club": "Elversberg",
+   "j": 11,
+   "g": 4,
+   "n": 1,
+   "p": 6,
+   "bp": 17,
+   "bc": 24,
+   "pts": 13,
+   "forme": "DVDDD"
+  },
+  {
+   "pos": 13,
+   "club": "Hambourg",
+   "j": 11,
+   "g": 4,
+   "n": 1,
+   "p": 6,
+   "bp": 10,
+   "bc": 24,
+   "pts": 13,
+   "forme": "DDVDN"
+  },
+  {
+   "pos": 14,
    "club": "Augsbourg",
    "j": 10,
    "g": 3,
@@ -126,7 +174,7 @@
    "forme": "DNDDV"
   },
   {
-   "pos": 11,
+   "pos": 15,
    "club": "Hoffenheim",
    "j": 10,
    "g": 4,
@@ -138,95 +186,47 @@
    "forme": "VVDVD"
   },
   {
-   "pos": 12,
-   "club": "Hambourg",
-   "j": 10,
-   "g": 4,
-   "n": 0,
-   "p": 6,
-   "bp": 10,
-   "bc": 24,
-   "pts": 12,
-   "forme": "VDDVD"
-  },
-  {
-   "pos": 13,
-   "club": "Mayence",
-   "j": 10,
-   "g": 3,
-   "n": 1,
-   "p": 6,
-   "bp": 19,
-   "bc": 22,
-   "pts": 10,
-   "forme": "VDDDD"
-  },
-  {
-   "pos": 14,
-   "club": "Cologne",
-   "j": 10,
-   "g": 2,
-   "n": 4,
-   "p": 4,
-   "bp": 11,
-   "bc": 15,
-   "pts": 10,
-   "forme": "DNNDN"
-  },
-  {
-   "pos": 15,
-   "club": "Paderborn",
-   "j": 10,
-   "g": 2,
-   "n": 4,
-   "p": 4,
-   "bp": 8,
-   "bc": 15,
-   "pts": 10,
-   "forme": "NVNND"
-  },
-  {
    "pos": 16,
    "club": "Schalke",
-   "j": 10,
+   "j": 11,
    "g": 1,
    "n": 4,
-   "p": 5,
-   "bp": 5,
-   "bc": 11,
+   "p": 6,
+   "bp": 6,
+   "bc": 19,
    "pts": 7,
-   "forme": "DNDDN"
+   "forme": "NDDND"
   },
   {
    "pos": 17,
    "club": "Union Berlin",
-   "j": 10,
+   "j": 11,
    "g": 1,
    "n": 4,
-   "p": 5,
-   "bp": 8,
-   "bc": 26,
+   "p": 6,
+   "bp": 9,
+   "bc": 28,
    "pts": 7,
-   "forme": "NNNDD"
+   "forme": "NNDDD"
   },
   {
    "pos": 18,
    "club": "Gladbach",
-   "j": 10,
+   "j": 11,
    "g": 1,
-   "n": 1,
+   "n": 2,
    "p": 8,
-   "bp": 12,
-   "bc": 26,
-   "pts": 4,
-   "forme": "DVNDD"
+   "bp": 15,
+   "bc": 29,
+   "pts": 5,
+   "forme": "VNDDN"
   }
  ],
  "buteurs": [
   {
    "joueur": "Niclas Füllkrug",
    "club": "Brême",
-   "buts": 10
+   "buts": 11
   },
   {
    "joueur": "Patrik Schick",
@@ -239,18 +239,18 @@
    "buts": 7
   },
   {
-   "joueur": "Rômulo",
-   "club": "Leipzig",
-   "buts": 6
-  },
-  {
    "joueur": "Younes Ebnoutalib",
    "club": "Francfort",
-   "buts": 6
+   "buts": 7
   },
   {
-   "joueur": "Jonathan Burkardt",
-   "club": "Francfort",
+   "joueur": "Phillip Tietz",
+   "club": "Mayence",
+   "buts": 7
+  },
+  {
+   "joueur": "Rômulo",
+   "club": "Leipzig",
    "buts": 6
   },
   {
@@ -259,8 +259,8 @@
    "buts": 6
   },
   {
-   "joueur": "Phillip Tietz",
-   "club": "Mayence",
+   "joueur": "Jonathan Burkardt",
+   "club": "Francfort",
    "buts": 6
   },
   {
@@ -269,18 +269,23 @@
    "buts": 5
   },
   {
-   "joueur": "Ermedin Demirović",
-   "club": "Stuttgart",
-   "buts": 5
-  },
-  {
    "joueur": "Yuito Suzuki",
    "club": "Fribourg",
    "buts": 5
   },
   {
+   "joueur": "Ermedin Demirović",
+   "club": "Stuttgart",
+   "buts": 5
+  },
+  {
    "joueur": "Igor Matanović",
    "club": "Fribourg",
+   "buts": 5
+  },
+  {
+   "joueur": "Stefano Marino",
+   "club": "Paderborn",
    "buts": 5
   },
   {
@@ -337,52 +342,37 @@
   }
  ],
  "derniere_journee": {
-  "label": "10e journée",
+  "label": "11e journée (en cours)",
   "matchs": [
    {
-    "dom": "Bayern",
-    "ext": "Cologne",
-    "score": "1-1"
+    "dom": "Brême",
+    "ext": "Gladbach",
+    "score": "3-3"
    },
    {
-    "dom": "Leverkusen",
-    "ext": "Paderborn",
-    "score": "4-0"
+    "dom": "Paderborn",
+    "ext": "Schalke",
+    "score": "8-1"
    },
    {
-    "dom": "Francfort",
-    "ext": "Hoffenheim",
-    "score": "1-0"
+    "dom": "Mayence",
+    "ext": "Union Berlin",
+    "score": "2-1"
    },
    {
-    "dom": "Union Berlin",
-    "ext": "Leipzig",
-    "score": "1-5"
-   },
-   {
-    "dom": "Gladbach",
-    "ext": "Dortmund",
-    "score": "0-1"
-   },
-   {
-    "dom": "Elversberg",
-    "ext": "Fribourg",
-    "score": "0-1"
-   },
-   {
-    "dom": "Schalke",
-    "ext": "Stuttgart",
+    "dom": "Hambourg",
+    "ext": "Bayern",
     "score": "0-0"
    },
    {
-    "dom": "Brême",
-    "ext": "Hambourg",
-    "score": "4-0"
+    "dom": "Cologne",
+    "ext": "Elversberg",
+    "score": "5-0"
    },
    {
-    "dom": "Augsbourg",
-    "ext": "Mayence",
-    "score": "3-1"
+    "dom": "Stuttgart",
+    "ext": "Francfort",
+    "score": "2-2"
    }
   ]
  },
@@ -456,16 +446,12 @@
  },
  "sources": [
   {
-   "nom": "Foot Mercato – Classement Bundesliga 2026/2027",
-   "url": "https://www.footmercato.net/allemagne/bundesliga/classement"
+   "nom": "Maxifoot – résultats et classement Bundesliga 2026-2027 (11e journée, maj 28 nov. 2026)",
+   "url": "https://www.maxifoot.fr/resultat-bundesliga-allemagne.htm"
   },
   {
-   "nom": "Futbol24 – Résultats Bundesliga 2026/27",
-   "url": "https://www.futbol24.com/national/Germany/Bundesliga/2026-2027/results"
-  },
-  {
-   "nom": "AP via KSL – Bayern 1-1 Cologne (20 nov. 2026)",
-   "url": "https://www.ksl.com/article/51647249/kompany-returns-but-kane-limps-off-as-bayern-munich-held-by-cologne-in-bundesliga"
+   "nom": "Bundesliga – statistiques buteurs 2026-2027",
+   "url": "https://www.bundesliga.com/en/bundesliga/stats/players/goals/2026-2027"
   },
   {
    "nom": "Foot Mercato – buteurs Bundesliga 2026/2027",
@@ -476,8 +462,8 @@
    "url": "https://www.footmercato.net/allemagne/bundesliga/passeur"
   },
   {
-   "nom": "ESPN – Schalke 0-0 Stuttgart (21 nov. 2026)",
-   "url": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401884729"
+   "nom": "buten un binnen – Werder Brême 3-3 Mönchengladbach (27 nov. 2026)",
+   "url": "https://www.butenunbinnen.de/sport/werder-borussia-moenchengladbach-bundesliga-spielbericht-102.html"
   }
  ]
 }

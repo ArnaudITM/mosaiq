@@ -1,139 +1,109 @@
 {
   "top14": {
-    "maj": "après la 9e journée (7-8 novembre, saison 2026-2027) – aucune journée de Top 14 les week-ends des 14-15 et 21-22 novembre (Championnat des nations) ; classement vérifié le 27 novembre sur RugbyPass (points) ; reprise avec la 10e journée les 28-29 novembre, programme et horaires confirmés par AllRugby (arbitres désignés)",
+    "maj": "après six des sept matchs de la 10e journée (samedi 28 novembre, saison 2026-2027) – classement calculé par Mosaiq à partir du classement après la 9e journée (RugbyPass) et des résultats du samedi selon Sud Radio, Rugbyscope et RugbyPass : bonus offensifs de Bordeaux-Bègles et Bayonne, bonus défensif de Pau, pas de bonus pour Lyon (28 points, 4e selon Le Singulier), pas de bonus pour Perpignan. Classement officiel LNR non consulté ; égalité à 32 points entre Bordeaux-Bègles, Pau et Toulouse non départagée officiellement (ordre à la différence de points). Clermont-Toulon (dimanche 29, 21h05) restant à jouer.",
     "classement": [
       {
         "pos": 1,
-        "club": "Toulouse",
-        "j": 9,
+        "club": "Bordeaux-Bègles",
+        "j": 10,
         "pts": 32,
-        "diff": 68
+        "diff": 96
       },
       {
         "pos": 2,
         "club": "Pau",
-        "j": 9,
-        "pts": 31,
-        "diff": 94
+        "j": 10,
+        "pts": 32,
+        "diff": 92
       },
       {
         "pos": 3,
-        "club": "Montpellier",
-        "j": 9,
-        "pts": 27,
-        "diff": 105
+        "club": "Toulouse",
+        "j": 10,
+        "pts": 32,
+        "diff": 55
       },
       {
         "pos": 4,
-        "club": "Bordeaux-Bègles",
-        "j": 9,
-        "pts": 27,
-        "diff": 66
+        "club": "Lyon",
+        "j": 10,
+        "pts": 28,
+        "diff": 29
       },
       {
         "pos": 5,
+        "club": "Montpellier",
+        "j": 10,
+        "pts": 27,
+        "diff": 75
+      },
+      {
+        "pos": 6,
         "club": "Toulon",
         "j": 9,
         "pts": 26,
         "diff": 42
       },
       {
-        "pos": 6,
-        "club": "Lyon",
-        "j": 9,
-        "pts": 24,
-        "diff": 16
-      },
-      {
         "pos": 7,
         "club": "La Rochelle",
-        "j": 9,
-        "pts": 22,
-        "diff": -12
+        "j": 10,
+        "pts": 26,
+        "diff": -1
       },
       {
         "pos": 8,
         "club": "Bayonne",
-        "j": 9,
-        "pts": 20,
-        "diff": -37
+        "j": 10,
+        "pts": 25,
+        "diff": -8
       },
       {
         "pos": 9,
         "club": "Stade Français",
-        "j": 9,
-        "pts": 19,
+        "j": 10,
+        "pts": 21,
         "diff": -20
       },
       {
         "pos": 10,
+        "club": "Racing 92",
+        "j": 10,
+        "pts": 19,
+        "diff": -59
+      },
+      {
+        "pos": 11,
         "club": "Clermont",
         "j": 9,
         "pts": 16,
         "diff": -33
       },
       {
-        "pos": 11,
-        "club": "Racing 92",
-        "j": 9,
-        "pts": 15,
-        "diff": -61
-      },
-      {
         "pos": 12,
         "club": "Perpignan",
-        "j": 9,
+        "j": 10,
         "pts": 15,
-        "diff": -76
+        "diff": -87
       },
       {
         "pos": 13,
         "club": "Castres",
-        "j": 9,
+        "j": 10,
         "pts": 14,
-        "diff": -80
+        "diff": -109
       },
       {
         "pos": 14,
         "club": "Vannes",
-        "j": 9,
-        "pts": 9,
+        "j": 10,
+        "pts": 11,
         "diff": -72
       }
     ],
     "prochaine": {
-      "journee": "10e journée (reprise après le Championnat des nations, 28-29 novembre)",
+      "journee": "10e journée (fin) – samedi : Bordeaux-Bègles 40-10 Montpellier, Bayonne 41-12 Castres, La Rochelle 34-23 Perpignan, Stade Français 28-28 Vannes, Racing 92 29-27 Pau, Lyon 35-22 Toulouse",
       "matchs": [
-        {
-          "date": "samedi 28 novembre, 14h30",
-          "dom": "Bordeaux-Bègles",
-          "ext": "Montpellier"
-        },
-        {
-          "date": "samedi 28 novembre, 16h35",
-          "dom": "Bayonne",
-          "ext": "Castres"
-        },
-        {
-          "date": "samedi 28 novembre, 16h35",
-          "dom": "La Rochelle",
-          "ext": "Perpignan"
-        },
-        {
-          "date": "samedi 28 novembre, 16h35",
-          "dom": "Stade Français",
-          "ext": "Vannes"
-        },
-        {
-          "date": "samedi 28 novembre, 16h35",
-          "dom": "Racing 92",
-          "ext": "Pau"
-        },
-        {
-          "date": "samedi 28 novembre, 21h00",
-          "dom": "Lyon",
-          "ext": "Toulouse"
-        },
         {
           "date": "dimanche 29 novembre, 21h05",
           "dom": "Clermont",
@@ -191,23 +161,31 @@
         "lieu": "Allianz Stadium, Twickenham (Londres) – finale du Championnat des nations (TF1)"
       }
     ],
-    "texte": "La tournée d'automne n'est pas terminée : le XV de France dispute dimanche 29 novembre à Twickenham (17h40, heure de Paris, sur TF1) la finale du premier Championnat des nations face à l'Afrique du Sud, selon Presse 83, après avoir battu les Springboks 21-19 le 13 novembre au Stade de France. Les Bleus se sont qualifiés en battant l'Argentine 45-17 le 21 novembre, avec sept essais dont un doublé de Kalvin Gourgues et le bonus offensif, selon Vibrez Rugby. Grégory Alldritt est forfait (mollet) tandis que Thomas Ramos et Oscar Jegou font leur retour, selon Presse 83 ; la composition officielle n'était pas annoncée jeudi soir. Le Finals Weekend s'ouvre vendredi avec Italie-Fidji et Irlande-Australie, selon Sky Sports."
+    "texte": "Le XV de France dispute ce dimanche 29 novembre à Twickenham (17h40, heure de Paris, sur TF1) la finale du premier Championnat des nations face à l'Afrique du Sud, selon Presse 83, après avoir battu les Springboks 21-19 le 13 novembre au Stade de France. Les Bleus se sont qualifiés en battant l'Argentine 45-17 le 21 novembre, avec sept essais dont un doublé de Kalvin Gourgues, selon Vibrez Rugby. Grégory Alldritt est forfait (mollet) tandis que Thomas Ramos et Oscar Jegou font leur retour, selon Presse 83. Écosse-Argentine précède la finale à Twickenham, selon Sky Sports."
   },
   "infos": [
+    {
+      "titre": "Top 14 : Lyon fait tomber Toulouse, trio de tête à 32 points",
+      "texte": "Lyon a battu Toulouse, privé de ses internationaux, 35-22 samedi à Gerland lors de la 10e journée, malgré l'exclusion de Beka Saghinadze (49e) ; le Géorgien Beka Shvangiradze a inscrit un doublé, selon RugbyPass. Toulouse, qui a fini à 13, est rejoint à 32 points par Pau, battu 29-27 au Racing 92 avec le bonus défensif, et par Bordeaux-Bègles, vainqueur de Montpellier 40-10 avec le bonus offensif, selon Sud Radio.",
+      "source": {
+        "nom": "RugbyPass – Lyon s'offre le leader toulousain (28 nov. 2026)",
+        "url": "https://www.rugbypass.com/fr/news/lyon-soffre-le-leader-toulousain-toujours-decime-malgre-un-carton-rouge/"
+      }
+    },
+    {
+      "titre": "Bayonne se relance, Vannes arrache le nul à Paris",
+      "texte": "Bayonne a battu Castres 41-12 avec le bonus offensif (doublé de Madosh Tambwe), La Rochelle s'est imposée 34-23 face à Perpignan grâce à un triplé de Semi Lagivala et Vannes a obtenu le nul 28-28 au Stade Français sur un essai de Matias Alemanno transformé à une minute de la fin, selon Rugbyscope et Orange Sports. Clermont-Toulon clôt la journée dimanche à 21h05.",
+      "source": {
+        "nom": "Rugbyscope – les faits marquants du multiplex de la 10e journée (28 nov. 2026)",
+        "url": "https://www.rugbyscope.fr/bayonne-deroule-vannes-surprend-le-stade-francais-pau-tombe-au-racing-les-faits-marquants-du-multiplex-de-top-14/"
+      }
+    },
     {
       "titre": "Finale : Alldritt forfait, Ramos et Jegou de retour",
       "texte": "Grégory Alldritt, blessé au mollet, manquera la finale du Championnat des nations face à l'Afrique du Sud dimanche à Twickenham, tandis que Thomas Ramos, éloigné environ deux mois par une blessure aux ischio-jambiers, et Oscar Jegou font leur retour, selon Presse 83. La composition officielle n'était pas connue jeudi soir ; le match compte aussi pour le Challenge des hémisphères.",
       "source": {
         "nom": "Presse 83 – France-Afrique du Sud, une finale pour un premier titre (27 nov. 2026)",
         "url": "https://presse83.fr/2026/11/27/france-afrique-du-sud-une-finale-pour-un-premier-titre/france-monde/nicolas-dupre/"
-      }
-    },
-    {
-      "titre": "Top 14 : reprise samedi avec Lyon-Toulouse",
-      "texte": "Le Top 14 reprend samedi 28 novembre avec la 10e journée, ouverte par Bordeaux-Bègles-Montpellier à 14h30 ; le leader toulousain se déplace à Lyon à 21h (arbitre : Thibault Santamaria) et Clermont-Toulon clôt la journée dimanche à 21h05, selon AllRugby.",
-      "source": {
-        "nom": "AllRugby – arbitres de la 10e journée du Top 14 (28-29 nov. 2026)",
-        "url": "https://www.allrugby.com/news/top-14-2027-j10-arbitres-3914.html"
       }
     },
     {
@@ -241,17 +219,29 @@
         "nom": "rugby365",
         "url": "https://rugby365.com/live/france-vs-south-africa/"
       }
-    },
-    {
-      "titre": "Vannes fait tomber Bordeaux-Bègles",
-      "texte": "Lanterne rouge, Vannes s'est offert l'UBB (23-14) lors de la 9e journée, tandis que Pau a écrasé Perpignan 63-26 pour se rapprocher à un point du leader toulousain.",
-      "source": {
-        "nom": "itsrugby.fr",
-        "url": "https://itsrugby.fr/top-14-j9-2026-2027-vannes-bat-ubb-pau-perpignan-resultats-classement/"
-      }
     }
   ],
   "sources": [
+    {
+      "nom": "Sud Radio – Bordeaux-Bègles balaye Montpellier, Toulouse et Pau battus (28 nov. 2026)",
+      "url": "https://www.sudradio.fr/sport-rugby/rugby/top-14-bordeaux-begles-balaye-montpellier-et-revient-sur-toulouse-et-pau-battus"
+    },
+    {
+      "nom": "Rugbyscope – les faits marquants du multiplex de la 10e journée (28 nov. 2026)",
+      "url": "https://www.rugbyscope.fr/bayonne-deroule-vannes-surprend-le-stade-francais-pau-tombe-au-racing-les-faits-marquants-du-multiplex-de-top-14/"
+    },
+    {
+      "nom": "RugbyPass – Lyon s'offre le leader toulousain (28 nov. 2026)",
+      "url": "https://www.rugbypass.com/fr/news/lyon-soffre-le-leader-toulousain-toujours-decime-malgre-un-carton-rouge/"
+    },
+    {
+      "nom": "Orange Sports – Top 14 (J10) : Bayonne se reprend, Pau s'incline (28 nov. 2026)",
+      "url": "https://sports.orange.fr/rugby/top-14/article/top-14-j10-bayonne-se-reprend-pau-s-incline-paris-et-vanne-dos-a-dos-exclu-CNT000002u6fDZ.html"
+    },
+    {
+      "nom": "Le Singulier – Lyon s'impose 35-22 face à Toulouse (29 nov. 2026)",
+      "url": "https://lesinguliersete.fr/lyon-simpose-35-22-face-a-toulouse-malgre-deux-cartons/"
+    },
     {
       "nom": "Presse 83 – France-Afrique du Sud, une finale pour un premier titre (27 nov. 2026)",
       "url": "https://presse83.fr/2026/11/27/france-afrique-du-sud-une-finale-pour-un-premier-titre/france-monde/nicolas-dupre/"

@@ -1,5 +1,5 @@
 {
-  "maj": "28 novembre 2026 – aucun Grand Prix depuis Las Vegas (manche 21/23, 22 novembre) : classements inchangés, calculés par Mosaiq à partir du résultat publié par Sky Sports et concordants avec ESPN. Russell et Norris à égalité (264), départage non vérifié sur formula1.com. GP du Qatar : programme vérifié sur Formula1.com (EL1 vendredi 27 à 14h30, EL2 à 18h, EL3 samedi 28 à 15h30, qualifications à 19h, course dimanche 29 à 17h, heures de Paris, sans sprint) ; conférence de presse du jeudi selon la transcription de la FIA. Puis Abu Dhabi (6 décembre).",
+  "maj": "29 novembre 2026 – aucun Grand Prix depuis Las Vegas (manche 21/23, 22 novembre) : classements inchangés, calculés par Mosaiq à partir du résultat publié par Sky Sports et concordants avec ESPN. Russell et Norris à égalité (264), départage non vérifié sur formula1.com. GP du Qatar : qualifications du samedi 28 selon Formula1.com ; course dimanche 29 à 17h (heure de Paris, 19h locale), sans sprint. Puis Abu Dhabi (6 décembre).",
   "pilotes": [
     {
       "pos": 1,
@@ -245,7 +245,7 @@
       "fait": true
     },
     {
-      "date": "29 novembre 2026 (course 17h, heure de Paris ; essais libres vendredi 27 à 14h30 et 18h, samedi 28 à 15h30 ; qualifications samedi 28 à 19h)",
+      "date": "29 novembre 2026 (course 17h, heure de Paris ; pole de George Russell samedi 28)",
       "gp": "Grand Prix du Qatar",
       "circuit": "Lusail International Circuit",
       "fait": false
@@ -257,8 +257,8 @@
       "fait": false
     }
   ],
-  "titre": "Prochaine manche : le Grand Prix du Qatar à Lusail, sans sprint, selon Formula1.com : troisième séance d'essais libres ce samedi 28 novembre à 15h30, qualifications à 19h (heure de Paris) et course dimanche 29 à 17h (57 tours). Kimi Antonelli et Mercedes étant déjà titrés, l'enjeu porte sur la 2e place : Max Verstappen (304 points) compte 37 points d'avance sur Lewis Hamilton (267), George Russell et Lando Norris étant à égalité (264), selon Speedweek. En conférence de presse jeudi, Russell a assumé son accident de Las Vegas : « C'était simplement une erreur de point de freinage », selon la transcription de la FIA.",
-  "francais": "Isack Hadjar (Red Bull), contraint à un arrêt au 26e tour à Las Vegas par une rupture d'aileron avant alors qu'il était 3e, selon Racer (14e à l'arrivée), a expliqué jeudi au Qatar que l'équipe renforçait la pièce : « Je crois vraiment que si j'avais fermé le système deux dixièmes plus tôt, ce ne serait pas arrivé », selon la transcription de la conférence de presse de la FIA ; il est 8e du championnat (122 pts). Pierre Gasly (Alpine), 5e à Las Vegas selon Sky Sports, est 10e avec 52 points. Esteban Ocon (Haas) ne court plus cette saison.",
+  "titre": "Grand Prix du Qatar ce dimanche à 17h (heure de Paris) : George Russell (Mercedes) partira en pole position à Lusail en 1'21\"695, devant Kimi Antonelli à 0\"128 et Lando Norris, selon Formula1.com. Suivent Oscar Piastri, Isack Hadjar, Max Verstappen, Charles Leclerc, Arvid Lindblad, Lewis Hamilton et Liam Lawson. Antonelli et Mercedes étant déjà titrés, l'enjeu porte sur la 2e place du championnat : Verstappen (304 points) compte 37 points d'avance sur Hamilton (267), Russell et Norris étant à égalité (264), selon Speedweek.",
+  "francais": "Isack Hadjar (Red Bull) s'élancera 5e du Grand Prix du Qatar, à 0\"596 de la pole, devant son coéquipier Max Verstappen (6e), selon Formula1.com ; il est 8e du championnat (122 pts). Pierre Gasly (Alpine), éliminé en Q2, partira 12e ; il est 10e avec 52 points. Esteban Ocon (Haas) ne court plus cette saison.",
   "evolution": {
     "gps": [
       "AUS",
@@ -380,6 +380,10 @@
     "note": "Cumul calculé à partir des résultats course et sprint du tableau Wikipedia (barème 25-18-15-12-10-8-6-4-2-1, sprint 8 à 1) ; les totaux finaux concordent avec le classement officiel."
   },
   "sources": [
+    {
+      "nom": "Formula1.com – Russell en pole au Qatar devant Antonelli et Norris (28 nov. 2026)",
+      "url": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi"
+    },
     {
       "nom": "FIA – conférence de presse du jeudi, GP du Qatar 2026 (26 nov. 2026)",
       "url": "https://www.fia.com/news/f1-2026-qatar-grand-prix-thursday-press-conference-transcript"
