@@ -1,59 +1,59 @@
 {
-  "maj": "29 novembre 2026 – aucun Grand Prix depuis Las Vegas (manche 21/23, 22 novembre) : classements inchangés, calculés par Mosaiq à partir du résultat publié par Sky Sports et concordants avec ESPN. Russell et Norris à égalité (264), départage non vérifié sur formula1.com. GP du Qatar : qualifications du samedi 28 selon Formula1.com ; course dimanche 29 à 17h (heure de Paris, 19h locale), sans sprint. Puis Abu Dhabi (6 décembre).",
+  "maj": "30 novembre 2026 – classements après le Grand Prix du Qatar (manche 22/23, 29 novembre), calculés par Mosaiq à partir du classement du 29 novembre (après Las Vegas) et du résultat officiel publié par Formula1.com (barème 25-18-15-12-10-8-6-4-2-1, pas de sprint au Qatar). Red Bull et McLaren à égalité (456 points) chez les constructeurs, départage non vérifié ; Hamilton (275) devance Norris (274) d'un point. Dernière manche : Abu Dhabi, 6 décembre.",
   "pilotes": [
     {
       "pos": 1,
       "pilote": "Kimi Antonelli",
       "ecurie": "Mercedes",
-      "points": 402
+      "points": 427
     },
     {
       "pos": 2,
       "pilote": "Max Verstappen",
       "ecurie": "Red Bull",
-      "points": 304
+      "points": 316
     },
     {
       "pos": 3,
-      "pilote": "Lewis Hamilton",
-      "ecurie": "Ferrari",
-      "points": 267
+      "pilote": "George Russell",
+      "ecurie": "Mercedes",
+      "points": 282
     },
     {
       "pos": 4,
-      "pilote": "George Russell",
-      "ecurie": "Mercedes",
-      "points": 264
+      "pilote": "Lewis Hamilton",
+      "ecurie": "Ferrari",
+      "points": 275
     },
     {
       "pos": 5,
       "pilote": "Lando Norris",
       "ecurie": "McLaren",
-      "points": 264
+      "points": 274
     },
     {
       "pos": 6,
       "pilote": "Charles Leclerc",
       "ecurie": "Ferrari",
-      "points": 250
+      "points": 256
     },
     {
       "pos": 7,
       "pilote": "Oscar Piastri",
       "ecurie": "McLaren",
-      "points": 167
+      "points": 182
     },
     {
       "pos": 8,
       "pilote": "Isack Hadjar",
       "ecurie": "Red Bull",
-      "points": 122
+      "points": 126
     },
     {
       "pos": 9,
       "pilote": "Liam Lawson",
       "ecurie": "Racing Bulls",
-      "points": 89
+      "points": 91
     },
     {
       "pos": 10,
@@ -83,7 +83,7 @@
       "pos": 14,
       "pilote": "Gabriel Bortoleto",
       "ecurie": "Audi",
-      "points": 14
+      "points": 15
     },
     {
       "pos": 15,
@@ -156,27 +156,27 @@
     {
       "pos": 1,
       "ecurie": "Mercedes",
-      "points": 666
+      "points": 709
     },
     {
       "pos": 2,
       "ecurie": "Ferrari",
-      "points": 517
+      "points": 531
     },
     {
       "pos": 3,
       "ecurie": "Red Bull",
-      "points": 440
+      "points": 456
     },
     {
       "pos": 4,
       "ecurie": "McLaren",
-      "points": 431
+      "points": 456
     },
     {
       "pos": 5,
       "ecurie": "Racing Bulls",
-      "points": 114
+      "points": 116
     },
     {
       "pos": 6,
@@ -191,7 +191,7 @@
     {
       "pos": 8,
       "ecurie": "Audi",
-      "points": 28
+      "points": 29
     },
     {
       "pos": 9,
@@ -210,14 +210,14 @@
     }
   ],
   "dernier_gp": {
-    "nom": "Grand Prix de Las Vegas",
-    "date": "22 novembre 2026",
+    "nom": "Grand Prix du Qatar",
+    "date": "29 novembre 2026",
     "podium": [
-      "Max Verstappen (Red Bull)",
-      "Lando Norris (McLaren)",
+      "Kimi Antonelli (Mercedes)",
+      "George Russell (Mercedes)",
       "Oscar Piastri (McLaren)"
     ],
-    "texte": "Parti de la pole, Max Verstappen s'est imposé avec 0\"639 d'avance sur Lando Norris et 1\"529 sur Oscar Piastri, au terme d'une course marquée par plus de 30 changements de leader, selon Sky Sports et Racer. Kimi Antonelli, qui a perdu deux places dans le dernier tour, termine 4e devant Pierre Gasly. George Russell, longtemps en lutte pour la victoire, a heurté le mur au virage 5 au 48e tour et finit 9e ; Leclerc a été pénalisé de 10 secondes pour un accrochage avec Hamilton (7e)."
+    "texte": "Kimi Antonelli, déjà champion du monde, s'est imposé à Lusail en 1 h 23 min 58 s 209, avec 31\"476 d'avance sur son coéquipier George Russell, parti de la pole, selon le classement officiel de Formula1.com. Oscar Piastri complète le podium (+33\"017) devant Max Verstappen (+34\"254) et Lando Norris (+39\"131) ; Lewis Hamilton et Charles Leclerc terminent 6e et 7e, Isack Hadjar 8e, Liam Lawson et Gabriel Bortoleto, à un tour, prennent les derniers points. Fernando Alonso, Lance Stroll (Aston Martin) et Arvid Lindblad (Racing Bulls) ont abandonné."
   },
   "calendrier": [
     {
@@ -245,10 +245,10 @@
       "fait": true
     },
     {
-      "date": "29 novembre 2026 (course 17h, heure de Paris ; pole de George Russell samedi 28)",
+      "date": "29 novembre 2026 (victoire de Kimi Antonelli)",
       "gp": "Grand Prix du Qatar",
       "circuit": "Lusail International Circuit",
-      "fait": false
+      "fait": true
     },
     {
       "date": "6 décembre 2026",
@@ -257,8 +257,8 @@
       "fait": false
     }
   ],
-  "titre": "Grand Prix du Qatar ce dimanche à 17h (heure de Paris) : George Russell (Mercedes) partira en pole position à Lusail en 1'21\"695, devant Kimi Antonelli à 0\"128 et Lando Norris, selon Formula1.com. Suivent Oscar Piastri, Isack Hadjar, Max Verstappen, Charles Leclerc, Arvid Lindblad, Lewis Hamilton et Liam Lawson. Antonelli et Mercedes étant déjà titrés, l'enjeu porte sur la 2e place du championnat : Verstappen (304 points) compte 37 points d'avance sur Hamilton (267), Russell et Norris étant à égalité (264), selon Speedweek.",
-  "francais": "Isack Hadjar (Red Bull) s'élancera 5e du Grand Prix du Qatar, à 0\"596 de la pole, devant son coéquipier Max Verstappen (6e), selon Formula1.com ; il est 8e du championnat (122 pts). Pierre Gasly (Alpine), éliminé en Q2, partira 12e ; il est 10e avec 52 points. Esteban Ocon (Haas) ne court plus cette saison.",
+  "titre": "Antonelli s'impose au Qatar, doublé Mercedes : Kimi Antonelli (Mercedes), déjà titré, a remporté dimanche le Grand Prix du Qatar devant George Russell et Oscar Piastri, selon Formula1.com. Avant la dernière manche à Abu Dhabi le 6 décembre, Max Verstappen (316 points) reste 2e du championnat avec 34 points d'avance sur Russell (282), devant Lewis Hamilton (275) et Lando Norris (274), selon le calcul de Mosaiq.",
+  "francais": "Isack Hadjar (Red Bull), parti 5e, a terminé 8e du Grand Prix du Qatar (4 points), selon Formula1.com ; il reste 8e du championnat avec 126 points. Pierre Gasly (Alpine), parti 12e, a fini 14e à un tour et reste 10e avec 52 points. Esteban Ocon (Haas) ne court plus cette saison.",
   "evolution": {
     "gps": [
       "AUS",
@@ -281,7 +281,8 @@
       "USA",
       "MXC",
       "SAP",
-      "LVG"
+      "LVG",
+      "QAT"
     ],
     "pilotes": {
       "Kimi Antonelli": [
@@ -305,7 +306,8 @@
         365,
         380,
         390,
-        402
+        402,
+        427
       ],
       "Max Verstappen": [
         8,
@@ -328,7 +330,8 @@
         236,
         261,
         279,
-        304
+        304,
+        316
       ],
       "George Russell": [
         25,
@@ -351,7 +354,8 @@
         242,
         250,
         262,
-        264
+        264,
+        282
       ],
       "Lewis Hamilton": [
         12,
@@ -374,12 +378,17 @@
         241,
         259,
         261,
-        267
+        267,
+        275
       ]
     },
-    "note": "Cumul calculé à partir des résultats course et sprint du tableau Wikipedia (barème 25-18-15-12-10-8-6-4-2-1, sprint 8 à 1) ; les totaux finaux concordent avec le classement officiel."
+    "note": "Cumul calculé à partir des résultats course et sprint du tableau Wikipedia (barème 25-18-15-12-10-8-6-4-2-1, sprint 8 à 1) jusqu'à Las Vegas, puis du résultat officiel du GP du Qatar (Formula1.com) ; les totaux concordent avec le classement officiel avant le Qatar."
   },
   "sources": [
+    {
+      "nom": "Formula1.com – résultat officiel du GP du Qatar 2026 (29 nov. 2026)",
+      "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
+    },
     {
       "nom": "Formula1.com – Russell en pole au Qatar devant Antonelli et Norris (28 nov. 2026)",
       "url": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi"

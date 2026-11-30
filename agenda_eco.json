@@ -1,20 +1,7 @@
 {
- "semaine": "29 novembre – 12 décembre 2026",
+ "semaine": "30 novembre – 13 décembre 2026",
  "fuseau": "Heures de Paris (UTC+1). null = heure non confirmée par les sources consultées.",
  "evenements": [
-  {
-   "date": "2026-11-29",
-   "heure": null,
-   "pays": "Monde",
-   "type": "matières premières",
-   "titre": "Réunion en ligne de l'OPEP+ (production de janvier et objectifs 2027)",
-   "attendu": "Une reconduction des quotas actuels pour janvier est évoquée, selon Bloomberg citant deux délégués (repris par l'AFP) ; les quotas de 2027 doivent s'appuyer sur un audit des capacités de DeGolyer & MacNaughton",
-   "enjeu": "L'Irak conteste son évaluation (moins de 5 millions de barils par jour, contre 5,2 millions revendiqués, selon Bloomberg) ; « l'une des réunions de l'OPEP+ les plus compliquées depuis des années », selon Rystad Energy. Concerne directement l'Algérie, le Nigeria et la Libye.",
-   "source": {
-    "nom": "Free Malaysia Today (AFP, 29/11/2026) ; Wisevoter (26/11/2026)",
-    "url": "https://www.freemalaysiatoday.com/category/business/2026/11/29/opec-braces-for-difficult-2027-oil-output-talks"
-   }
-  },
   {
    "date": "2026-11-30",
    "heure": "02:30",
@@ -387,5 +374,5 @@
    }
   }
  ],
- "non_trouve": "Aucun rendez-vous économique sourcé pour les dimanche 6, lundi 7 et samedi 12 décembre (FinanceCalendar n'affiche aucun indicateur les 5, 6 et 12/12 ; le PIB japonais listé au 7/12 heure de New York tombe le 8/12 à 0 h 50, heure de Paris). Pour respecter la limite de trois rendez-vous par jour, ont été écartés notamment : PMI manufacturier Caixin/RatingDog chinois (1er/12), PMI manufacturiers définitifs mondiaux (1er/12), indice préliminaire de confiance des consommateurs de l'université du Michigan (4/12, 16 h, heure de Paris), inscriptions au chômage américaines (3/12 et 10/12), balance commerciale américaine (8/12), décision de la Banque de réserve de Nouvelle-Zélande et inflation chinoise (9/12 vers 2 h, heure de Paris), résultats d'Adobe (date à confirmer). Aucune réunion de la BCE dans la fenêtre (prochaine décision le 17/12). Heure de l'inflation allemande du 30/11 non confirmée (FinanceCalendar affiche 8 h sans fuseau). Calendrier du 11/12 incomplet."
+ "non_trouve": "Aucun rendez-vous économique sourcé pour les dimanche 6, lundi 7, samedi 12 et dimanche 13 décembre (FinanceCalendar n'affiche aucun indicateur les 5, 6 et 12/12 ; le PIB japonais listé au 7/12 heure de New York tombe le 8/12 à 0 h 50, heure de Paris). Pour respecter la limite de trois rendez-vous par jour, ont été écartés notamment : PMI manufacturier Caixin/RatingDog chinois (1er/12), PMI manufacturiers définitifs mondiaux (1er/12), indice préliminaire de confiance des consommateurs de l'université du Michigan (4/12, 16 h, heure de Paris), inscriptions au chômage américaines (3/12 et 10/12), balance commerciale américaine (8/12), décision de la Banque de réserve de Nouvelle-Zélande et inflation chinoise (9/12 vers 2 h, heure de Paris), résultats d'Adobe (date à confirmer). Aucune réunion de la BCE dans la fenêtre (prochaine décision le 17/12). Heure de l'inflation allemande du 30/11 non confirmée (FinanceCalendar affiche 8 h sans fuseau). Calendrier du 11/12 incomplet. La réunion de l'OPEP+ du 29/11 (passée) a reconduit les objectifs de production pour le premier trimestre 2027, sans accord sur les quotas de 2027 ; prochaine réunion en juin 2027, selon FXEmpire citant Reuters."
 }

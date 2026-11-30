@@ -1,5 +1,5 @@
 {
- "maj": "29 novembre 2026",
+ "maj": "30 novembre 2026",
  "fenetre": "Mercato d'hiver : ouverture le 1er janvier 2027 (dates selon les pays)",
  "dates_fenetre": [
   {
@@ -33,16 +33,88 @@
  ],
  "items": [
   {
-   "joueur": "Jamie Vardy",
-   "de": "Burnley",
+   "joueur": "Nico Paz",
+   "de": "Côme",
    "vers": "",
-   "championnat": "premier-league",
+   "championnat": "serie-a",
    "type": "transfert",
    "statut": "rumeur",
-   "texte": "Selon le Daily Telegraph, cité par la revue de presse de Sky Sports samedi 28 novembre, l'avenir de l'attaquant à Burnley est incertain après sa mise à l'écart du groupe pour le dernier match ; aucune destination n'est évoquée de manière confirmée.",
+   "texte": "Selon The Athletic et AS, cités par Foot Mercato dimanche 29 novembre, Manchester United a placé le milieu argentin sur sa liste en cas de départ de Bruno Fernandes, tandis que l'Inter et Arsenal s'y intéressent également, selon AS. Le Real Madrid, son club formateur, dispose d'une option de rachat de 80 millions d'euros et devrait avoir le dernier mot.",
    "source": {
-    "nom": "Sky Sports (d'après le Daily Telegraph)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk"
+    "nom": "Foot Mercato (d'après The Athletic et AS)",
+    "url": "https://www.footmercato.net/a8148369611249490997-mercato-3-cadors-europeens-viennent-de-se-positionner-sur-nico-paz"
+   },
+   "date": "2026-11-29",
+   "montant": "option de rachat : 80 M€"
+  },
+  {
+   "joueur": "Nico Williams",
+   "de": "Athletic Bilbao",
+   "vers": "PSG",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Interrogé sur l'intérêt prêté au PSG après la victoire de l'Athletic à Malaga (4-3), l'ailier espagnol, sous contrat jusqu'en 2035, est resté évasif : « Je ne sais pas trop ce qui se passe autour de moi. Je suis concentré sur mon équipe », rapporte Foot Mercato dimanche 29 novembre.",
+   "source": {
+    "nom": "Foot Mercato",
+    "url": "https://www.footmercato.net/a885260278381791897-mercato-nico-williams-repond-a-linteret-du-psg"
+   },
+   "date": "2026-11-29"
+  },
+  {
+   "joueur": "Eric-Maxim Choupo-Moting",
+   "de": "New York Red Bulls",
+   "vers": "Bayern",
+   "championnat": "bundesliga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Libre en janvier à la fin de son contrat en MLS, l'attaquant de 37 ans serait intéressé par un retour au Bayern (2020-2024) pour pallier l'absence de Harry Kane, blessé jusqu'en mars au moins, selon Sky Germany. Son agent, Roger Wittmann, a déclaré à Bild : « Bien sûr qu'il pourrait, parce qu'il connaît le Bayern, non ? Mais c'est au Bayern d'en décider », rapporte Foot Mercato dimanche 29 novembre.",
+   "source": {
+    "nom": "Foot Mercato (d'après Sky Germany et Bild)",
+    "url": "https://www.footmercato.net/a5386920889959474646-bayern-munich-le-veteran-eric-maxim-choupo-moting-candidate-pour-remplacer-harry-kane"
+   },
+   "date": "2026-11-29"
+  },
+  {
+   "joueur": "Ilyas Hidaoui",
+   "de": "Académie Mohammed VI",
+   "vers": "Barcelone",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Selon le quotidien SPORT, cité par Foot Mercato dimanche 29 novembre, le FC Barcelone aurait formulé une offre pour ce défenseur marocain de 18 ans formé à l'Académie Mohammed VI, sans confirmation ; Everton, où il est actuellement à l'essai, figure parmi les clubs concurrents.",
+   "source": {
+    "nom": "Foot Mercato (d'après SPORT)",
+    "url": "https://www.footmercato.net/a5962060713601398529-maroc-le-fc-barcelone-veut-piocher-a-lacademie-mohammed-vi"
+   },
+   "date": "2026-11-29"
+  },
+  {
+   "joueur": "Joane Gadou",
+   "de": "Dortmund",
+   "vers": "Arsenal",
+   "championnat": "bundesliga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Selon Bild, cité par Foot Mercato samedi 28 novembre, Arsenal ferait du défenseur central français de 19 ans, arrivé de Salzbourg l'été dernier pour un peu moins de 20 millions d'euros et sous contrat jusqu'en 2031, l'une de ses priorités ; Dortmund n'envisagerait pas une vente sous 80 millions d'euros. Le FC Barcelone et le Real Madrid le suivent aussi, selon SPORT (Foot Mercato, 29 novembre).",
+   "source": {
+    "nom": "Foot Mercato (d'après Bild)",
+    "url": "https://www.footmercato.net/a9114250388432291827-arsenal-pret-a-casser-sa-tirelire-pour-un-ancien-titi-du-psg"
+   },
+   "date": "2026-11-28",
+   "montant": "80 M€ demandés (selon Bild)"
+  },
+  {
+   "joueur": "Endrick",
+   "de": "Real Madrid",
+   "vers": "Milan",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Selon La Gazzetta dello Sport, citée par la revue de presse de Sky Sports samedi 28 novembre, l'AC Milan reste confiant de conclure un accord pour l'attaquant brésilien du Real Madrid, en janvier ou l'été prochain. Cadena SER, citée par Foot Mercato le 23 novembre, avait évoqué une offre de 70 millions d'euros. Aucune décision du Real Madrid n'est connue.",
+   "source": {
+    "nom": "Sky Sports (d'après La Gazzetta dello Sport)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk/13617847/arsenal-women-nick-cushing-among-candidates-to-replace-renee-slegers-at-the-emirates"
    },
    "date": "2026-11-28"
   },
@@ -56,37 +128,23 @@
    "texte": "Associé à Leeds United, l'attaquant du Celtic a écarté ces rumeurs et assure être concentré sur la course au titre en Écosse, selon le Daily Record, cité par la revue de presse de Sky Sports samedi 28 novembre.",
    "source": {
     "nom": "Sky Sports (d'après le Daily Record)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk"
+    "url": "https://www.skysports.com/football/transfer-paper-talk/13617847/arsenal-women-nick-cushing-among-candidates-to-replace-renee-slegers-at-the-emirates"
    },
    "date": "2026-11-28"
   },
   {
-   "joueur": "Endrick",
-   "de": "Real Madrid",
-   "vers": "Milan",
-   "championnat": "liga",
+   "joueur": "Jamie Vardy",
+   "de": "Burnley",
+   "vers": "",
+   "championnat": "autre",
    "type": "transfert",
    "statut": "rumeur",
-   "texte": "Selon La Gazzetta dello Sport, citée par la revue de presse de Sky Sports samedi 28 novembre, l'AC Milan reste confiant de conclure un accord pour l'attaquant brésilien du Real Madrid, en janvier ou l'été prochain. Cadena SER, citée par Foot Mercato le 23 novembre, avait évoqué une offre de 70 millions d'euros. Aucune décision du Real Madrid n'est connue.",
+   "texte": "Selon le Daily Telegraph, cité par la revue de presse de Sky Sports samedi 28 novembre, l'avenir de l'attaquant à Burnley est incertain après sa mise à l'écart du groupe pour le match contre son ancien club, Leicester ; aucune destination n'est évoquée.",
    "source": {
-    "nom": "Sky Sports (d'après La Gazzetta dello Sport)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk"
+    "nom": "Sky Sports (d'après le Daily Telegraph)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk/13617847/arsenal-women-nick-cushing-among-candidates-to-replace-renee-slegers-at-the-emirates"
    },
    "date": "2026-11-28"
-  },
-  {
-   "joueur": "Nico Paz",
-   "de": "Côme",
-   "vers": "Man United",
-   "championnat": "serie-a",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Selon The Athletic, cité par la revue de presse de Sky Sports vendredi 27 novembre, Manchester United reste parmi les favoris pour le milieu argentin de Côme, qui ne souhaiterait pas revenir au Real Madrid ; une qualification en Ligue des champions pourrait peser dans sa décision.",
-   "source": {
-    "nom": "Sky Sports (d'après The Athletic)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk"
-   },
-   "date": "2026-11-27"
   },
   {
    "joueur": "Alejandro Garnacho",
@@ -99,20 +157,6 @@
    "source": {
     "nom": "Sky Sports (d'après le Daily Express)",
     "url": "https://www.skysports.com/football/transfer-paper-talk"
-   },
-   "date": "2026-11-27"
-  },
-  {
-   "joueur": "Sidy Barhama Ndiaye",
-   "de": "",
-   "vers": "Liverpool",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "avancé",
-   "texte": "Liverpool aurait trouvé un accord pour recruter l'attaquant sénégalais, international des moins de 17 ans, rapporte Foot Mercato vendredi 27 novembre ; aucune annonce officielle n'a été consultée.",
-   "source": {
-    "nom": "Foot Mercato",
-    "url": "https://www.footmercato.net/a8368987214884636811-benfica-va-recruter-un-jeune-crack-malien-de-16-ans"
    },
    "date": "2026-11-27"
   },
@@ -145,62 +189,6 @@
    "date": "2026-11-24"
   },
   {
-   "joueur": "Vinícius Júnior",
-   "de": "Real Madrid",
-   "vers": "PSG",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Selon Fabrizio Romano, s'exprimant sur DAZN et cité par Foot Mercato mardi 24 novembre, le PSG ne poursuivra pas l'ailier du Real Madrid cet hiver, le club préférant cibler un profil plus jeune : « Il n'y aura rien entre Vini et le PSG cet hiver », a-t-il déclaré.",
-   "source": {
-    "nom": "Foot Mercato (d'après Fabrizio Romano / DAZN)",
-    "url": "https://www.footmercato.net/a7712844520408435597-le-psg-a-pris-sa-decision-avec-vinicius-jr"
-   },
-   "date": "2026-11-24"
-  },
-  {
-   "joueur": "Nico Williams",
-   "de": "Athletic Bilbao",
-   "vers": "PSG",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Associé au PSG dans la presse avec Ibrahim Maza, l'ailier espagnol ne fait pas l'objet d'une démarche confirmée : Luis Enrique a relativisé mardi 24 novembre le besoin de recruter en janvier, déclarant selon Foot Mercato : « On n'a pas l'obligation d'aller au mercato. On ne va pas signer un joueur pour 6 mois, ce n'est pas notre style. »",
-   "source": {
-    "nom": "Foot Mercato",
-    "url": "https://www.footmercato.net/a679448654980328046-psg-luis-enrique-leve-le-voile-sur-le-plan-prevu-au-mercato-dhiver"
-   },
-   "date": "2026-11-24"
-  },
-  {
-   "joueur": "Alejandro Balde",
-   "de": "Barcelone",
-   "vers": "",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Selon le quotidien SPORT, cité par Foot Mercato mardi 24 novembre, le latéral gauche envisagerait un départ ; Deco a indiqué que le Barça ne le vendrait que s'il le demandait. Une vente pourrait financer l'arrivée d'un défenseur central, piste sur laquelle aucune décision n'a été prise, le club pouvant connaître un mercato d'hiver plus calme que prévu.",
-   "source": {
-    "nom": "Foot Mercato (d'après SPORT)",
-    "url": "https://www.footmercato.net/a8396506292923497317-le-fc-barcelone-a-totalement-change-davis-pour-le-mercato-dhiver"
-   },
-   "date": "2026-11-24"
-  },
-  {
-   "joueur": "Nicolò Tresoldi",
-   "de": "Club Bruges",
-   "vers": "Bayern",
-   "championnat": "bundesliga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Après la blessure de Harry Kane (syndesmose de la cheville gauche, absent « les prochains mois » selon le Bayern), le club bavarois étudierait sept noms pour le remplacer, dont Nicolò Tresoldi, Ricardo Pepi (PSV), Igor Thiago (Brentford) et Folarin Balogun (Monaco), selon Bild, La Gazzetta dello Sport et Sky Sport Germany, cités par Foot Mercato le 23 novembre.",
-   "source": {
-    "nom": "Foot Mercato (d'après Bild, La Gazzetta dello Sport, Sky Sport Germany)",
-    "url": "https://www.footmercato.net/a8576578705269758783-le-bayern-munich-a-une-shortlist-de-7-noms-pour-remplacer-harry-kane"
-   },
-   "date": "2026-11-23"
-  },
-  {
    "joueur": "Nathan Collins",
    "de": "Brentford",
    "vers": "Man United",
@@ -210,20 +198,6 @@
    "texte": "Selon le Daily Mail, repris par la revue de presse de Sky Sports lundi 23 novembre, le défenseur de Brentford est le candidat prioritaire de Manchester United pour janvier, devant Calvin Bassey (Fulham) et Jarrad Branthwaite (Everton). Le quotidien ajoute que Mauricio Pochettino disposerait de moins de 50 millions de livres et que deux recrues seulement sont attendues, dont une possiblement en prêt.",
    "source": {
     "nom": "Sky Sports (d'après le Daily Mail)",
-    "url": "https://www.skysports.com/football/news/13615837/man-utd-transfer-news-brentford-defender-nathan-collins-emerges-as-january-target-paper-talk"
-   },
-   "date": "2026-11-23"
-  },
-  {
-   "joueur": "Luca Williams-Barnett",
-   "de": "Tottenham",
-   "vers": "Tottenham",
-   "championnat": "premier-league",
-   "type": "prolongation",
-   "statut": "avancé",
-   "texte": "Selon The Telegraph, cité par Sky Sports lundi 23 novembre, le jeune joueur de Tottenham est proche de signer un nouveau contrat de longue durée, ce qui mettrait fin à l'intérêt de Chelsea et du Borussia Dortmund. Aucune annonce officielle à ce stade.",
-   "source": {
-    "nom": "Sky Sports (d'après The Telegraph)",
     "url": "https://www.skysports.com/football/news/13615837/man-utd-transfer-news-brentford-defender-nathan-collins-emerges-as-january-target-paper-talk"
    },
    "date": "2026-11-23"

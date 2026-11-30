@@ -1,5 +1,5 @@
 {
-  "maj": "29 novembre 2026 – Coupe Davis : demi-finale Espagne 2-0 Grande-Bretagne du 28 novembre selon L'Avenir ; finale Italie-Espagne dimanche 29 à 15h selon Tennis World Italia. Classement ATP officiel du 23 novembre 2026 (atptour.com), inchangé : pas de nouvelle publication pendant la Coupe Davis. Top 20 WTA et Françaises : classement du 16 novembre (classement de fin d'année, pas de mise à jour trouvée depuis). Programme de la Final 8 selon Tennis Tour Talk et Tennis Majors (heures de Paris).",
+  "maj": "30 novembre 2026 – Coupe Davis : finale Italie 2-1 Espagne du 29 novembre selon Univers Tennis et RTS. Classement ATP officiel du 23 novembre 2026 (atptour.com), aucune publication plus récente vérifiée. Top 20 WTA et Françaises : classement du 16 novembre (classement de fin d'année). Calendrier : United Cup puis Open d'Australie.",
   "atp": {
     "date": "23 novembre 2026 (classement officiel ATP)",
     "top": [
@@ -350,7 +350,7 @@
         ]
       }
     ],
-    "groupes_note": "Phase finale à élimination directe entre huit nations ; demi-finale 1 : Italie 2-1 Tchéquie (vendredi 27 novembre) selon Tennis Majors et The Sports Encounter ; demi-finale 2 : Espagne 2-0 Grande-Bretagne (samedi 28 novembre) selon L'Avenir ; finale Italie-Espagne dimanche 29 novembre à 15h, selon Tennis World Italia. Le Canada, la Corée du Sud, l'Allemagne, l'Autriche, la Tchéquie et la Grande-Bretagne sont éliminés. La France n'est pas qualifiée.",
+    "groupes_note": "Phase finale à élimination directe entre huit nations ; demi-finales : Italie 2-1 Tchéquie (27 novembre) et Espagne 2-0 Grande-Bretagne (28 novembre) ; finale : Italie 2-1 Espagne (29 novembre), selon Univers Tennis. L'Italie conserve son titre. La France n'était pas qualifiée.",
     "qualifies": [
       "Tchéquie",
       "Canada",
@@ -397,11 +397,12 @@
       {
         "date": "29 novembre",
         "matchs": [
-          "Finale : Italie – Espagne (15h)"
+          "Finale : Italie 2-1 Espagne"
         ]
       }
     ],
     "resultats": [
+      "29 novembre – Finale : Italie 2-1 Espagne (Musetti bat Jódar 6-7, 6-2, 6-1 ; Alcaraz bat Cobolli 6-2, 7-6 ; Musetti/Vavassori battent Alcaraz/Granollers 6-2, 7-5)",
       "28 novembre – Demi-finale : Espagne 2-0 Grande-Bretagne (Jódar bat Norrie 6-2, 7-5 ; Alcaraz bat Fery 6-2, 6-1 ; double non joué)",
       "27 novembre – Demi-finale : Italie 2-1 Tchéquie (Musetti bat Menšík 6-3, 6-4 ; Lehečka bat Cobolli 6-2, 1-6, 6-3 ; Musetti/Vavassori battent Lehečka/Macháč 3-6, 6-1, 7-6 (4))",
       "26 novembre – Quart de finale : Espagne 2-0 Autriche (Mérida bat Schwärzler 6-4, 6-4 ; Jódar bat Rodionov 2-6, 6-0, 6-1 ; double non joué)",
@@ -409,12 +410,12 @@
       "25 novembre – Quart de finale : Italie 2-1 Corée du Sud (Musetti bat Hong Seong-chan 6-0, 7-6 (5) ; Kwon Soon-woo bat Cobolli 3-6, 7-6 (3), 7-6 (5) ; Berrettini/Vavassori battent Chung Hyeon/Kwon Soon-woo 7-6 (2), 7-6 (11))",
       "24 novembre – Quart de finale : Tchéquie 2-0 Canada (Macháč bat Draxl 6-2, 3-6, 6-2 ; Lehečka bat Auger-Aliassime 7-6 (4), 6-2 ; double non joué)"
     ],
-    "texte": "L'Espagne a rejoint l'Italie en finale de la Coupe Davis en battant la Grande-Bretagne 2-0 samedi à Bologne, selon L'Avenir : Rafael Jódar (10e mondial) a battu Cameron Norrie 6-2, 7-5, puis Carlos Alcaraz (3e), pour son entrée dans la compétition, a dominé Arthur Fery 6-2, 6-1 en 1 h 12. La finale Italie-Espagne se joue dimanche à partir de 15h : simple des numéros 2, simple des numéros 1, puis double décisif si nécessaire, selon Tennis World Italia. L'Italie, tenante du titre et privée de Jannik Sinner, dispute sa quatrième finale consécutive ; l'Espagne vise un septième titre, le premier depuis 2019, selon L'Avenir."
+    "texte": "L'Italie a remporté la Coupe Davis pour la quatrième année consécutive en battant l'Espagne 2-1 dimanche en finale à Bologne, selon Univers Tennis : Lorenzo Musetti a battu Rafael Jódar 6-7, 6-2, 6-1, Carlos Alcaraz a égalisé face à Flavio Cobolli (6-2, 7-6), puis Musetti et Andrea Vavassori ont gagné le double décisif 6-2, 7-5 contre Alcaraz et Marcel Granollers. Privée de Jannik Sinner, l'Italie devient la première nation depuis les États-Unis (1968-1972) à s'imposer quatre fois de suite, selon la même source ; Musetti termine la semaine invaincu en cinq matchs."
   },
   "calendrier": [
     {
       "dates": "24-29 novembre 2026",
-      "nom": "Coupe Davis – Final 8 (demi-finales : Italie 2-1 Tchéquie le 27, Espagne 2-0 Grande-Bretagne le 28 ; finale Italie-Espagne le 29 novembre à 15h)",
+      "nom": "Coupe Davis – Final 8 (finale le 29 novembre : Italie 2-1 Espagne, quatrième titre consécutif de l'Italie)",
       "lieu": "Bologne (Italie)",
       "type": "Coupe Davis"
     },
@@ -432,6 +433,14 @@
     }
   ],
   "infos": [
+    {
+      "titre": "Coupe Davis : l'Italie s'impose pour la quatrième fois de suite",
+      "texte": "L'Italie a battu l'Espagne 2-1 dimanche en finale de la Coupe Davis à Bologne, selon Univers Tennis et RTS. Lorenzo Musetti (27e mondial) a renversé Rafael Jódar (10e) 6-7, 6-2, 6-1, Carlos Alcaraz a battu Flavio Cobolli 6-2, 7-6, avant la victoire de Musetti et Andrea Vavassori en double face à Alcaraz et Marcel Granollers (6-2, 7-5). Les Italiens restent sur 17 rencontres sans défaite et accueilleront le Final 8 en 2027, selon Univers Tennis.",
+      "source": {
+        "nom": "Univers Tennis – l'Italie bat l'Espagne et remporte un quatrième titre consécutif (29 nov. 2026)",
+        "url": "https://www.universtennis.com/2026/11/29/coupe-davis-litalie-bat-lespagne-et-remporte-un-quatrieme-titre-consecutif-historique/"
+      }
+    },
     {
       "titre": "Coupe Davis : Alcaraz et Jódar qualifient l'Espagne pour la finale",
       "texte": "L'Espagne a battu la Grande-Bretagne 2-0 samedi en demi-finale à Bologne, selon L'Avenir : Rafael Jódar s'est imposé 6-2, 7-5 face à Cameron Norrie en 1 h 32, puis Carlos Alcaraz a battu Arthur Fery 6-2, 6-1. Les Espagnols, sans set perdu, affrontent l'Italie dimanche à 15h, selon Tennis World Italia.",
@@ -503,17 +512,17 @@
         "nom": "Tennis Majors – finale des ATP Finals",
         "url": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/breaking-news-alcaraz-beats-zverev-to-win-the-atp-finals-for-the-first-time-867706.html"
       }
-    },
-    {
-      "titre": "BJK Cup : la France battue 4-0 par l'Australie",
-      "texte": "Au Portel, l'équipe de France a perdu son barrage face à l'Australie : Clara Burel (battue 6-2, 6-1 par Talia Gibson) et Diane Parry (6-3, 6-4 par Storm Hunter) ont perdu samedi, puis la paire Mladenovic-Parry s'est inclinée 6-2, 6-4 face à Joint-Hunter dimanche, selon Tennis Actu. Les Bleues restent en deuxième division au moins une année de plus.",
-      "source": {
-        "nom": "Tennis Actu – France-Australie 0-4",
-        "url": "https://www.tennisactu.net/news-bjk-cup-mladenovic-et-parry-battues-la-france-eliminee-par-l-australie-0-4-128453.html"
-      }
     }
   ],
   "sources": [
+    {
+      "nom": "Univers Tennis – l'Italie bat l'Espagne et remporte un quatrième titre consécutif (29 nov. 2026)",
+      "url": "https://www.universtennis.com/2026/11/29/coupe-davis-litalie-bat-lespagne-et-remporte-un-quatrieme-titre-consecutif-historique/"
+    },
+    {
+      "nom": "RTS – Coupe Davis 2026 : l'Italie sacrée pour la 4e fois d'affilée (29 nov. 2026)",
+      "url": "https://www.rts.ch/sport/tennis/2026/article/coupe-davis-2026-l-italie-sacree-pour-la-4e-fois-d-affilee-29432402.html"
+    },
     {
       "nom": "L'Avenir – l'Espagne élimine la Grande-Bretagne (28 nov. 2026)",
       "url": "https://www.lavenir.net/sports/tennis/2026/11/28/coupe-davis-carlos-alcaraz-et-lespagne-eliminent-la-grande-bretagne-et-defieront-litalie-en-finale-pour-mettre-fin-a-son-regne-UVIV3UE2JBGAFP5KM3GPK7LNHE/"

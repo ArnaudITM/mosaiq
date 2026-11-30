@@ -400,7 +400,7 @@
    ]
   }
  ],
- "absent": "Séance du 27/11 : CAC 40 +0,58 % à 8 156,09 points (+2,88 % sur la semaine, BFM Bourse ; Boursorama) ; S&P 500 +1,60 % à 7 297,49, Nasdaq Composite +2,31 % à 24 129,50, Dow Jones +1,18 % à 50 774,94 (Yahoo Finance) ; EUR/USD BCE 1,0957 (contre 1,0975 le 26/11). Points les plus anciens retirés pour conserver une fenêtre glissante de 23 séances (CAC 40 et EUR/USD depuis le 28/10, S&P 500 et Nasdaq depuis le 27/10, faute de séance le 26/11). Brent non fourni en série quotidienne : cotations divergentes le 27/11 (93,92 dollars, −2,74 %, sur le contrat le plus proche selon Boursorama ; 89,95 dollars, −1,9 %, sur le contrat de janvier selon BFM Bourse) ; règlement non confirmé.",
+ "absent": "Séance du 27/11 : CAC 40 +0,58 % à 8 156,09 points (+2,88 % sur la semaine, BFM Bourse ; Boursorama) ; S&P 500 +1,60 % à 7 297,49, Nasdaq Composite +2,31 % à 24 129,50, Dow Jones +1,18 % à 50 774,94 (Yahoo Finance) ; EUR/USD BCE 1,0957 (contre 1,0975 le 26/11). Points les plus anciens retirés pour conserver une fenêtre glissante de 23 séances (CAC 40 et EUR/USD depuis le 28/10, S&P 500 et Nasdaq depuis le 27/10, faute de séance le 26/11). Brent non fourni en série quotidienne : le contrat de janvier a été réglé à 95,44 dollars le 27/11 (−1,2 % sur la séance, environ +3 % sur la semaine), selon Unbiased News (Oil Monitor), les cotations relevées en séance divergeant selon les contrats (93,92 dollars selon Boursorama). Séance du 27/11 revérifiée le 30/11 (Yahoo Finance, cours de référence BCE).",
  "sources": [
   {
    "nom": "Boursorama – historique CAC 40",
@@ -565,6 +565,10 @@
   {
    "nom": "Yahoo Finance – Stock market today, Friday November 27",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"
+  },
+  {
+   "nom": "Unbiased News – Oil Monitor, semaine du 22 au 28 novembre 2026 (règlement du Brent)",
+   "url": "https://unbiasednews.substack.com/p/oil-monitor-weekly-summary-week-of"
   }
  ]
 }

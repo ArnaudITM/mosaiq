@@ -1,13 +1,13 @@
 {
   "top14": {
-    "maj": "après six des sept matchs de la 10e journée (samedi 28 novembre, saison 2026-2027) – classement calculé par Mosaiq à partir du classement après la 9e journée (RugbyPass) et des résultats du samedi selon Sud Radio, Rugbyscope et RugbyPass : bonus offensifs de Bordeaux-Bègles et Bayonne, bonus défensif de Pau, pas de bonus pour Lyon (28 points, 4e selon Le Singulier), pas de bonus pour Perpignan. Classement officiel LNR non consulté ; égalité à 32 points entre Bordeaux-Bègles, Pau et Toulouse non départagée officiellement (ordre à la différence de points). Clermont-Toulon (dimanche 29, 21h05) restant à jouer.",
+    "maj": "après la 10e journée (dimanche 29 novembre, saison 2026-2027) – classement publié par itsrugby.fr, recoupé avec Planète Rugby (trio de tête à 32 points, La Rochelle 6e) ; Clermont 40-14 Toulon dimanche selon AllRugby et Rugbyscope (quatre essais à deux, pas de bonus offensif). Ordre des égalités selon itsrugby.fr ; classement officiel LNR non consulté.",
     "classement": [
       {
         "pos": 1,
-        "club": "Bordeaux-Bègles",
+        "club": "Toulouse",
         "j": 10,
         "pts": 32,
-        "diff": 96
+        "diff": 55
       },
       {
         "pos": 2,
@@ -18,10 +18,10 @@
       },
       {
         "pos": 3,
-        "club": "Toulouse",
+        "club": "Bordeaux-Bègles",
         "j": 10,
         "pts": 32,
-        "diff": 55
+        "diff": 96
       },
       {
         "pos": 4,
@@ -39,17 +39,17 @@
       },
       {
         "pos": 6,
-        "club": "Toulon",
-        "j": 9,
-        "pts": 26,
-        "diff": 42
-      },
-      {
-        "pos": 7,
         "club": "La Rochelle",
         "j": 10,
         "pts": 26,
         "diff": -1
+      },
+      {
+        "pos": 7,
+        "club": "Toulon",
+        "j": 10,
+        "pts": 26,
+        "diff": 16
       },
       {
         "pos": 8,
@@ -67,17 +67,17 @@
       },
       {
         "pos": 10,
+        "club": "Clermont",
+        "j": 10,
+        "pts": 20,
+        "diff": -7
+      },
+      {
+        "pos": 11,
         "club": "Racing 92",
         "j": 10,
         "pts": 19,
         "diff": -59
-      },
-      {
-        "pos": 11,
-        "club": "Clermont",
-        "j": 9,
-        "pts": 16,
-        "diff": -33
       },
       {
         "pos": 12,
@@ -102,12 +102,22 @@
       }
     ],
     "prochaine": {
-      "journee": "10e journée (fin) – samedi : Bordeaux-Bègles 40-10 Montpellier, Bayonne 41-12 Castres, La Rochelle 34-23 Perpignan, Stade Français 28-28 Vannes, Racing 92 29-27 Pau, Lyon 35-22 Toulouse",
+      "journee": "11e journée (5 et 6 décembre), programme partiel selon itsrugby.fr – 10e journée : Bordeaux-Bègles 40-10 Montpellier, Bayonne 41-12 Castres, La Rochelle 34-23 Perpignan, Stade Français 28-28 Vannes, Racing 92 29-27 Pau, Lyon 35-22 Toulouse, Clermont 40-14 Toulon",
       "matchs": [
         {
-          "date": "dimanche 29 novembre, 21h05",
-          "dom": "Clermont",
-          "ext": "Toulon"
+          "date": "5 ou 6 décembre (horaire non relevé)",
+          "dom": "Toulouse",
+          "ext": "Racing 92"
+        },
+        {
+          "date": "5 ou 6 décembre (horaire non relevé)",
+          "dom": "Vannes",
+          "ext": "Bayonne"
+        },
+        {
+          "date": "dimanche 6 décembre (soirée)",
+          "dom": "Toulon",
+          "ext": "Bordeaux-Bègles"
         }
       ]
     }
@@ -150,20 +160,42 @@
         "dom": "France",
         "ext": "Argentine",
         "score": "45-17"
-      }
-    ],
-    "a_venir": [
+      },
       {
-        "date": "dimanche 29 novembre 2026",
-        "heure_paris": "17h40",
+        "date": "29 novembre 2026",
         "dom": "France",
         "ext": "Afrique du Sud",
-        "lieu": "Allianz Stadium, Twickenham (Londres) – finale du Championnat des nations (TF1)"
+        "score": "40-34"
       }
     ],
-    "texte": "Le XV de France dispute ce dimanche 29 novembre à Twickenham (17h40, heure de Paris, sur TF1) la finale du premier Championnat des nations face à l'Afrique du Sud, selon Presse 83, après avoir battu les Springboks 21-19 le 13 novembre au Stade de France. Les Bleus se sont qualifiés en battant l'Argentine 45-17 le 21 novembre, avec sept essais dont un doublé de Kalvin Gourgues, selon Vibrez Rugby. Grégory Alldritt est forfait (mollet) tandis que Thomas Ramos et Oscar Jegou font leur retour, selon Presse 83. Écosse-Argentine précède la finale à Twickenham, selon Sky Sports."
+    "a_venir": [],
+    "texte": "Le XV de France a remporté le premier Championnat des nations en battant l'Afrique du Sud 40-34 dimanche 29 novembre à Twickenham, selon Sky Sports et ABC News : menés après un retour sud-africain en seconde période, les Bleus l'ont emporté sur un essai de Théo Attissogbe dans le temps additionnel. Thomas Ramos a réussi quatre transformations et quatre pénalités, selon Sky Sports. Bilan des Bleus dans la compétition : six victoires et une défaite (34-32 en Nouvelle-Zélande en juillet)."
   },
   "infos": [
+    {
+      "titre": "Le XV de France remporte le Championnat des nations",
+      "texte": "La France a battu l'Afrique du Sud 40-34 dimanche à Twickenham en finale du premier Championnat des nations, selon Sky Sports. Les Bleus menaient 20-3 à la pause (essais de Théo Attissogbe et Emilien Gailleton) avant que les Springboks n'inscrivent quatre essais en seconde période et ne reprennent l'avantage sur une pénalité de Manie Libbok (79e). Charles Ollivon avait marqué à la 72e ; Attissogbe a signé son doublé sur la dernière action, alors que les Bleus jouaient à treize. Thomas Ramos a inscrit 20 points au pied.",
+      "source": {
+        "nom": "Sky Sports – France 40-34 Afrique du Sud, finale du Championnat des nations (29 nov. 2026)",
+        "url": "https://www.skysports.com/rugby-union/news/13617577/nations-championship-france-40-34-south-africa-theo-attissogbe-try-in-final-play-beats-springboks-in-epic-final-at-allianz-stadium-twickenham"
+      }
+    },
+    {
+      "titre": "Bielle-Biarrey blessé, carton rouge pour Arendse",
+      "texte": "L'ailier sud-africain Kurt-Lee Arendse a reçu un carton rouge de 20 minutes pour un plaquage qui a gravement blessé Louis Bielle-Biarrey à la jambe, rapporte Sky Sports. Antoine Dupont et Jefferson Poirot côté français, Ox Nche et Sacha Feinberg-Mngomezulu côté sud-africain ont été exclus temporairement. « La seconde période a été complètement folle », a déclaré Dupont, cité par Sky Sports ; Fabien Galthié a salué une victoire « incroyable ».",
+      "source": {
+        "nom": "Sky Sports – France 40-34 Afrique du Sud, finale du Championnat des nations (29 nov. 2026)",
+        "url": "https://www.skysports.com/rugby-union/news/13617577/nations-championship-france-40-34-south-africa-theo-attissogbe-try-in-final-play-beats-springboks-in-epic-final-at-allianz-stadium-twickenham"
+      }
+    },
+    {
+      "titre": "Top 14 : Clermont corrige Toulon",
+      "texte": "Clermont a battu Toulon 40-14 dimanche au stade Marcel-Michelin en clôture de la 10e journée, selon Rugbyscope : essais de Belaubre, Ceyte, Fall et Loaloa, contre deux pour les Varois (Jaminet, Damond). Toulon, qui restait sur cinq victoires toutes compétitions confondues, reste 7e ; Clermont remonte à la 10e place (20 points), selon itsrugby.fr. Toulouse, Pau et Bordeaux-Bègles sont à égalité en tête avec 32 points.",
+      "source": {
+        "nom": "Rugbyscope – Clermont corrige Toulon (29 nov. 2026)",
+        "url": "https://www.rugbyscope.fr/top-14-clermont-corrige-toulon-et-met-fin-a-la-belle-serie-varoise/"
+      }
+    },
     {
       "titre": "Top 14 : Lyon fait tomber Toulouse, trio de tête à 32 points",
       "texte": "Lyon a battu Toulouse, privé de ses internationaux, 35-22 samedi à Gerland lors de la 10e journée, malgré l'exclusion de Beka Saghinadze (49e) ; le Géorgien Beka Shvangiradze a inscrit un doublé, selon RugbyPass. Toulouse, qui a fini à 13, est rejoint à 32 points par Pau, battu 29-27 au Racing 92 avec le bonus défensif, et par Bordeaux-Bègles, vainqueur de Montpellier 40-10 avec le bonus offensif, selon Sud Radio.",
@@ -181,47 +213,43 @@
       }
     },
     {
-      "titre": "Finale : Alldritt forfait, Ramos et Jegou de retour",
-      "texte": "Grégory Alldritt, blessé au mollet, manquera la finale du Championnat des nations face à l'Afrique du Sud dimanche à Twickenham, tandis que Thomas Ramos, éloigné environ deux mois par une blessure aux ischio-jambiers, et Oscar Jegou font leur retour, selon Presse 83. La composition officielle n'était pas connue jeudi soir ; le match compte aussi pour le Challenge des hémisphères.",
-      "source": {
-        "nom": "Presse 83 – France-Afrique du Sud, une finale pour un premier titre (27 nov. 2026)",
-        "url": "https://presse83.fr/2026/11/27/france-afrique-du-sud-une-finale-pour-un-premier-titre/france-monde/nicolas-dupre/"
-      }
-    },
-    {
-      "titre": "42 joueurs pour préparer la finale",
-      "texte": "Fabien Galthié a retenu un groupe de 42 joueurs pour préparer la finale du Championnat des nations face à l'Afrique du Sud, dimanche à Twickenham, selon Rugby-Transferts : Thomas Ramos, revenu de blessure, et Oscar Jegou (côtes) réintègrent le groupe, Grégory Alldritt est absent en raison d'une gêne physique et Jean-Baptiste Gros, forfait contre l'Argentine, est conservé dans l'espoir d'un rétablissement.",
-      "source": {
-        "nom": "Rugby-Transferts – groupe du XV de France pour la finale (23 nov. 2026)",
-        "url": "https://www.rugby-transferts.com/championnat-des-nations-xv-de-france-le-groupe-pour-la-finale-face-aux-springboks-217548/"
-      }
-    },
-    {
       "titre": "Sept essais contre l'Argentine",
       "texte": "Les Bleus se sont imposés 45-17 face aux Pumas, menés 10-7 en première période : essais de Guillard (7e), Mauvaka (34e), Gourgues (48e et 71e), Gailleton (65e), Duguid (69e) et Bielle-Biarrey (78e) ; Gourgues a réussi 5 transformations sur 6, selon Vibrez Rugby. Piccardo et Matera ont marqué pour l'Argentine.",
       "source": {
         "nom": "Vibrez Rugby – France-Argentine",
         "url": "https://vibrez-rugby.com/nations-championship-la-france-deroule-face-a-largentine-au-stade-de-france/"
       }
-    },
-    {
-      "titre": "Finale France-Afrique du Sud à Twickenham",
-      "texte": "Le programme du Finals Weekend a été confirmé, selon Sky Sports : Italie-Fidji et Irlande-Australie le vendredi 27 novembre, Galles-Japon et Angleterre-Nouvelle-Zélande le samedi 28, Écosse-Argentine puis la finale France-Afrique du Sud le dimanche 29 (16h40 heure britannique), tous à Twickenham.",
-      "source": {
-        "nom": "Sky Sports – programme du Finals Weekend",
-        "url": "https://www.skysports.com/rugby-union/news/13615041/nations-championship-fixtures-france-to-play-south-africa-in-final-as-england-face-new-zealand-rematch-plus-ireland-vs-australia"
-      }
-    },
-    {
-      "titre": "Les Bleus battent les Springboks",
-      "texte": "Le XV de France s'est imposé 21-19 face à l'Afrique du Sud au Stade de France, lors de la 5e journée du Championnat des nations, selon rugby365. Malcolm Marx a inscrit le dernier essai sud-africain à la 71e minute ; Maxime Lucu est crédité de 6 points, selon RugbyPass. L'arbitre était l'Italien Andrea Piardi.",
-      "source": {
-        "nom": "rugby365",
-        "url": "https://rugby365.com/live/france-vs-south-africa/"
-      }
     }
   ],
   "sources": [
+    {
+      "nom": "Sky Sports – France 40-34 Afrique du Sud, finale du Championnat des nations (29 nov. 2026)",
+      "url": "https://www.skysports.com/rugby-union/news/13617577/nations-championship-france-40-34-south-africa-theo-attissogbe-try-in-final-play-beats-springboks-in-epic-final-at-allianz-stadium-twickenham"
+    },
+    {
+      "nom": "ABC News – la France bat l'Afrique du Sud 40-34 en finale (30 nov. 2026)",
+      "url": "https://www.abc.net.au/news/2026-11-30/france-defeat-south-africa-springboks-nations-championship-final/107439860"
+    },
+    {
+      "nom": "VAVEL – France 40-34 Afrique du Sud (29 nov. 2026)",
+      "url": "https://www.vavel.com/en/rugby/2026/11/29/1281353-france-vs-south-africa-live-rugby-score-updates-tries-and-live-result-in-nations-championship.html"
+    },
+    {
+      "nom": "Rugbyscope – Clermont corrige Toulon (29 nov. 2026)",
+      "url": "https://www.rugbyscope.fr/top-14-clermont-corrige-toulon-et-met-fin-a-la-belle-serie-varoise/"
+    },
+    {
+      "nom": "AllRugby – Clermont 40-14 Toulon (29 nov. 2026)",
+      "url": "https://www.allrugby.com/saison-2026-2027/matchs/clermont-toulon-26073.html"
+    },
+    {
+      "nom": "itsrugby.fr – Top 14, 10e journée : résumé et classement (nov. 2026)",
+      "url": "https://itsrugby.fr/top-14-j10-2026-2027-resume-lyon-toulouse-ubb-vannes-urdapilleta/"
+    },
+    {
+      "nom": "Planète Rugby – classement après la 10e journée du Top 14 2026-27",
+      "url": "https://www.planete-rugby.com/9459-classement-mise-a-jour-10e-journee-top-14-2026-27/"
+    },
     {
       "nom": "Sud Radio – Bordeaux-Bègles balaye Montpellier, Toulouse et Pau battus (28 nov. 2026)",
       "url": "https://www.sudradio.fr/sport-rugby/rugby/top-14-bordeaux-begles-balaye-montpellier-et-revient-sur-toulouse-et-pau-battus"

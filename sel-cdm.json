@@ -11,8 +11,8 @@
   },
   "statut": "terminee",
   "tenant": "Espagne (2026)",
-  "maj": "23 novembre 2026",
-  "resume": "Première Coupe du monde à 48 équipes (104 matchs, 308 buts), elle s'est achevée le 19 juillet 2026 au MetLife Stadium par la victoire de l'Espagne sur l'Argentine (1-0 après prolongation, but de Ferran Torres à la 106e minute), deuxième titre mondial de la Roja après 2010. L'Angleterre a pris la 3e place en battant la France (6-4). Récompenses : Ballon d'or adidas pour Rodri (Espagne), Soulier d'or pour Kylian Mbappé (France, 10 buts), Gant d'or pour Unai Simón (Espagne), meilleur jeune joueur Pau Cubarsí (Espagne), prix du fair-play pour les Pays-Bas. La prochaine édition aura lieu en 2030 en Espagne, au Portugal et au Maroc.",
+  "maj": "30 novembre 2026",
+  "resume": "Première Coupe du monde à 48 équipes (104 matchs, 308 buts), elle s'est achevée le 19 juillet 2026 au MetLife Stadium par la victoire de l'Espagne sur l'Argentine (1-0 après prolongation, but de Ferran Torres à la 106e minute), deuxième titre mondial de la Roja après 2010. L'Angleterre a pris la 3e place en battant la France (6-4). Récompenses : Ballon d'or adidas pour Rodri (Espagne), Soulier d'or pour Kylian Mbappé (France, 10 buts), Gant d'or pour Unai Simón (Espagne), meilleur jeune joueur Pau Cubarsí (Espagne), prix du fair-play pour les Pays-Bas. La prochaine édition aura lieu en 2030 en Espagne, au Portugal et au Maroc. Dans le cadre de l'évaluation des villes et stades candidats en Espagne, au Portugal et au Maroc (novembre-décembre 2026), la FIFA a entamé le 28 novembre ses visites d'inspection dans six villes marocaines, selon Africa Soccer et Le Matin ; le Maroc propose le Grand Stade Hassan II (Benslimane) pour la finale, sur laquelle la FIFA n'a pas encore statué.",
   "etapes": [
     {
       "date": "2025-12-05",
@@ -47,6 +47,11 @@
     {
       "date": "2026-07-19",
       "titre": "Finale Espagne - Argentine (1-0 a.p.) à East Rutherford",
+      "fait": true
+    },
+    {
+      "date": "2026-11-28",
+      "titre": "Coupe du monde 2030 : début des visites d'inspection de la FIFA dans les six villes candidates marocaines (Rabat, Casablanca, Tanger, Marrakech, Agadir, Fès)",
       "fait": true
     },
     {
@@ -1550,6 +1555,14 @@
     {
       "nom": "Foot Mercato – finale du Mondial 2030",
       "url": "https://www.footmercato.net/a4461330614769201573-coupe-du-monde-2030-le-message-fort-de-lespagne-au-maroc-pour-la-finale"
+    },
+    {
+      "nom": "Africa Soccer – Inspection FIFA de six villes marocaines (Mondial 2030)",
+      "url": "https://africasoccer.com/?p=662268"
+    },
+    {
+      "nom": "Le Matin – Mondial 2030 : visites d'inspection de la FIFA en novembre et décembre",
+      "url": "https://lematin.ma/sports/mondial-2030-des-visites-dinspection-de-la-fifa-en-novembre-et-decembre/372785"
     }
   ]
 }

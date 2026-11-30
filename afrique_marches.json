@@ -1,5 +1,5 @@
 {
- "maj": "Derniers cours disponibles au dimanche 29 novembre 2026 vers 5 h 30 (Paris), sans séance depuis vendredi : rand (Trading Economics), franc CFA (cours de référence BCE), or, Brent, cacao et cuivre au vendredi 27/11 (Brent : cotations divergentes selon les contrats ; cacao : chiffres contradictoires sur la page source) ; cedi, shilling kényan, livre égyptienne et café arabica au jeudi 26/11 ; naira et dirham au mercredi 25/11 ; cobalt au mardi 24/11 (suspension des exportations congolaises à partir du 30/11) ; birr et shilling tanzanien au 10/11 et au 6/11 (non actualisés). Taux directeurs : la CBN du Nigeria a maintenu son taux à 23 % le 24/11 ; la SARB l'a maintenu à 7,25 % le 19/11 ; la Banque du Ghana l'a abaissé à 11 % le 18/11 ; prochaine réunion de la CBK (Kenya) le 9/12, de la Banque centrale d'Égypte le 17/12. Réunion de l'OPEP+ le 29/11.",
+ "maj": "Derniers cours disponibles au lundi 30 novembre 2026 vers 5 h 30 (Paris) : rand, shilling kényan et livre égyptienne (Trading Economics), dirham (Bank Al-Maghrib), franc CFA (cours de référence BCE), or, Brent (règlement du contrat de janvier), cacao et cuivre au vendredi 27/11 ; cedi au 30/11 (cotation matinale de Trading Economics) ; café arabica au 26/11 ; naira (marché officiel NFEM) au 25/11 ; cobalt au 24/11 (suspension des exportations congolaises à partir du 30/11) ; birr et shilling tanzanien au 10/11 et au 6/11 (non actualisés). Taux directeurs : la CBN du Nigeria a maintenu son taux à 23 % le 24/11 ; la SARB l'a maintenu à 7,25 % le 19/11 ; la Banque du Ghana l'a abaissé à 11 % le 18/11 ; prochaine réunion de la CBK (Kenya) le 9/12, de la Banque centrale d'Égypte le 17/12. L'OPEP+ a reconduit ses objectifs pour le premier trimestre 2027 le 29/11.",
  "convention": "Cours en unités de monnaie locale pour 1 dollar. La variation sur un mois est négative quand la monnaie locale s'est affaiblie face au dollar.",
  "devises": [
   {
@@ -9,52 +9,52 @@
    "usd": 1397.0,
    "date": "2026-11-25",
    "var_1m": "-4,6 %",
-   "note": "Clôture du marché officiel (NFEM) du mercredi 25/11 selon Arbiterz (1 397 nairas, contre 1 396,50 le 24/11). Marché parallèle à 1 437 nairas le 26/11 selon les bureaux de change cités par Arbiterz (1 422 la veille). La CBN a maintenu son taux directeur à 23 % le 24/11. Variation calculée par rapport à la clôture du 9 octobre (1 332,49), seule référence disponible, soit sur sept semaines."
+   "note": "Clôture du marché officiel (NFEM) du mercredi 25/11 selon Arbiterz (1 397 nairas, contre 1 396,50 le 24/11). Marché parallèle à 1 437 nairas le 26/11 selon les bureaux de change cités par Arbiterz (1 422 la veille). La CBN a maintenu son taux directeur à 23 % le 24/11. Variation calculée par rapport à la clôture du 9 octobre (1 332,49), seule référence disponible, soit sur sept semaines. Trading Economics affiche un cours nettement différent (1 356,03 nairas le 27/11, −0,21 %), non retenu faute de concordance avec le marché officiel NFEM ; cours NFEM du 27/11 non trouvé."
   },
   {
    "code": "ZAR",
    "nom": "rand sud-africain",
    "pays": "Afrique du Sud",
-   "usd": 17.38,
+   "usd": 17.37,
    "date": "2026-11-27",
-   "var_1m": "-4,7 %",
-   "note": "Cours indiqué par Trading Economics le vendredi 27/11 (environ 17,38 rands pour 1 dollar, en hausse de 0,83 % pour le rand sur la séance, contre environ 17,55 le 26/11 selon le cours croisé BCE). Le rand s'est affaibli d'environ 4,7 % sur un mois et reste près de son plus bas depuis novembre 2025, selon le même site, qui cite l'incertitude politique locale (coalitions municipales de l'ANC dans le Gauteng) et la vigueur du dollar."
+   "var_1m": "-4,6 %",
+   "note": "Cours indiqué par Trading Economics le vendredi 27/11 (17,3695 rands pour 1 dollar, en baisse de 0,87 % sur la séance, soit un raffermissement du rand ; environ 17,55 le 26/11 selon le cours croisé BCE). Le rand s'est affaibli d'environ 4,6 % sur un mois et reste près de son plus bas depuis novembre 2025, selon le même site."
   },
   {
    "code": "GHS",
    "nom": "cedi ghanéen",
    "pays": "Ghana",
-   "usd": 11.84,
-   "date": "2026-11-26",
-   "var_1m": "-1,8 %",
-   "note": "Cours de marché indiqué par Trading Economics pour le jeudi 26/11 (11,8431 cedis pour 1 dollar, −0,18 % sur la séance précédente), en baisse de 1,77 % sur un mois selon le même site. Cours de clôture non distinct obtenu."
+   "usd": 11.94,
+   "date": "2026-11-30",
+   "var_1m": "-2,6 %",
+   "note": "Cours indiqué par Trading Economics à la date du lundi 30/11 (11,9405 cedis pour 1 dollar, +1,00 % par rapport à la séance précédente), soit un affaiblissement du cedi de 2,58 % sur un mois selon le même site. Cotation très matinale, à confirmer en clôture ; 11,84 le 26/11."
   },
   {
    "code": "KES",
    "nom": "shilling kényan",
    "pays": "Kenya",
-   "usd": 130.25,
-   "date": "2026-11-26",
-   "var_1m": "-0,3 %",
-   "note": "Cours de marché indiqué par Trading Economics le jeudi 26/11 (130,25 shillings pour 1 dollar, +0,08 % sur la séance), soit un affaiblissement d'environ 0,27 % sur un mois selon le même site. Le bulletin hebdomadaire de la CBK donnait 129,96 le 12/11."
+   "usd": 130.2,
+   "date": "2026-11-27",
+   "var_1m": "-0,2 %",
+   "note": "Cours de marché indiqué par Trading Economics le vendredi 27/11 (130,20 shillings pour 1 dollar, en baisse de 0,12 % sur la séance, soit un léger raffermissement du shilling), qui donne un affaiblissement d'environ 0,15 % sur un mois. Le bulletin hebdomadaire de la CBK donnait 129,96 le 12/11."
   },
   {
    "code": "EGP",
    "nom": "livre égyptienne",
    "pays": "Égypte",
-   "usd": 54.69,
-   "date": "2026-11-26",
-   "var_1m": "-4,2 %",
-   "note": "Moyenne achat/vente (54,62/54,76) à la Banque centrale d'Égypte le jeudi 26/11, selon Youm7 (contre 53,75/53,85 le 20/11). Variation calculée par rapport à la clôture Yahoo Finance du 12/10 (52,39), soit sur six semaines. La livre avait touché environ 56 fin octobre."
+   "usd": 54.82,
+   "date": "2026-11-27",
+   "var_1m": "+2,1 %",
+   "note": "Cours indiqué par Trading Economics le vendredi 27/11 (54,82 livres pour 1 dollar, inchangé sur la séance) ; la livre s'est raffermie d'environ 2,14 % sur un mois selon le même site, après être tombée vers 56 fin octobre. Youm7 donnait 54,62/54,76 (achat/vente) à la Banque centrale d'Égypte le 26/11."
   },
   {
    "code": "MAD",
    "nom": "dirham marocain",
    "pays": "Maroc",
-   "usd": 10.016,
-   "date": "2026-11-25",
+   "usd": 10.031,
+   "date": "2026-11-27",
    "var_1m": null,
-   "note": "Cours de virement moyen de Bank Al-Maghrib du mercredi 25/11 (10,0160, contre 10,0100 le 24/11), dernier publié lors de la consultation du 27/11. L'euro s'échangeait à 10,9614 dirhams. Le dirham est rattaché à un panier euro/dollar."
+   "note": "Cours de virement moyen de Bank Al-Maghrib du vendredi 27/11 (10,0310, contre 10,0160 le 25/11). L'euro s'échangeait à 10,9949 dirhams. Le dirham est rattaché à un panier euro/dollar."
   },
   {
    "code": "XOF",
@@ -104,10 +104,10 @@
   {
    "nom": "Pétrole Brent",
    "unite": "USD/baril",
-   "valeur": 93.92,
+   "valeur": 95.44,
    "date": "2026-11-27",
    "var_1m": null,
-   "enjeu": "Concerne directement le Nigeria, l'Angola, l'Algérie et la Libye. Le Brent a reculé de 2,74 %, à 93,92 dollars le baril, le vendredi 27/11 en fin de séance européenne selon Boursorama ; BFM Bourse donnait 89,95 dollars (−1,9 %) sur le contrat de janvier : cotations divergentes selon les contrats, règlement non confirmé. Réunion en ligne de l'OPEP+ le dimanche 29/11 sur les quotas et les capacités de référence de 2027 ; une reconduction des quotas pour janvier est évoquée (Bloomberg, repris par l'AFP). Variation sur un mois non actualisée."
+   "enjeu": "Concerne directement le Nigeria, l'Angola, l'Algérie et la Libye. Le contrat de janvier a été réglé à 95,44 dollars le baril le vendredi 27/11 (−1,2 % sur la séance, environ +3 % sur la semaine), selon Unbiased News (Oil Monitor) ; Boursorama relevait 93,92 dollars en fin de séance européenne (cotations divergentes selon les contrats). Le Brent reste environ 20 % sous son pic de 118 dollars de fin octobre, selon la même source. Réunie le dimanche 29/11, l'OPEP+ a reconduit ses objectifs de production pour le premier trimestre 2027 sans s'accorder sur les quotas de 2027, l'Irak contestant l'évaluation de sa capacité (4,9 millions de barils par jour) ; prochaine réunion en juin 2027, selon FXEmpire citant Reuters."
   },
   {
    "nom": "Cuivre (COMEX)",
@@ -687,6 +687,38 @@
   {
    "nom": "Free Malaysia Today (AFP) – réunion de l'OPEP+ du 29/11/2026",
    "url": "https://www.freemalaysiatoday.com/category/business/2026/11/29/opec-braces-for-difficult-2027-oil-output-talks"
+  },
+  {
+   "nom": "Trading Economics – shilling kényan (27/11/2026)",
+   "url": "https://tradingeconomics.com/kenya/currency"
+  },
+  {
+   "nom": "Trading Economics – cedi ghanéen (30/11/2026)",
+   "url": "https://tradingeconomics.com/ghana/currency"
+  },
+  {
+   "nom": "Trading Economics – livre égyptienne (27/11/2026)",
+   "url": "https://tradingeconomics.com/egypt/currency"
+  },
+  {
+   "nom": "Trading Economics – naira nigérian (27/11/2026)",
+   "url": "https://tradingeconomics.com/nigeria/currency"
+  },
+  {
+   "nom": "Bank Al-Maghrib – cours de virement du 27/11/2026",
+   "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate"
+  },
+  {
+   "nom": "BCE – cours de référence du 27/11/2026 (USD, ZAR)",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "Unbiased News – Oil Monitor, semaine du 22 au 28 novembre 2026 (règlement du Brent)",
+   "url": "https://unbiasednews.substack.com/p/oil-monitor-weekly-summary-week-of"
+  },
+  {
+   "nom": "FXEmpire – l'OPEP+ maintient sa production, différend avec l'Irak (29/11/2026)",
+   "url": "https://www.fxempire.com/forecasts/article/oil-news-opec-holds-output-steady-as-iraq-dispute-clouds-2027-outlook-1648355"
   }
  ]
 }

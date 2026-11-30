@@ -3,7 +3,7 @@
  "nom": "Serie A",
  "pays": "Italie",
  "saison": "2026-27",
- "maj": "13e journée en cours (matchs des 27 et 28 novembre)",
+ "maj": "13e journée en cours (matchs du 27 au 29 novembre ; Lecce-Atalanta et Cagliari-Milan lundi 30 novembre)",
  "classement": [
   {
    "pos": 1,
@@ -19,6 +19,18 @@
   },
   {
    "pos": 2,
+   "club": "Roma",
+   "j": 13,
+   "g": 10,
+   "n": 3,
+   "p": 0,
+   "bp": 40,
+   "bc": 11,
+   "pts": 33,
+   "forme": "VVVVV"
+  },
+  {
+   "pos": 3,
    "club": "Inter",
    "j": 13,
    "g": 10,
@@ -30,19 +42,19 @@
    "forme": "VDVNV"
   },
   {
-   "pos": 3,
-   "club": "Roma",
-   "j": 12,
+   "pos": 4,
+   "club": "Côme",
+   "j": 13,
    "g": 9,
-   "n": 3,
-   "p": 0,
-   "bp": 36,
-   "bc": 11,
-   "pts": 30,
-   "forme": "NVVVV"
+   "n": 2,
+   "p": 2,
+   "bp": 23,
+   "bc": 10,
+   "pts": 29,
+   "forme": "VVDVV"
   },
   {
-   "pos": 4,
+   "pos": 5,
    "club": "Milan",
    "j": 12,
    "g": 8,
@@ -52,18 +64,6 @@
    "bc": 14,
    "pts": 27,
    "forme": "VDVVV"
-  },
-  {
-   "pos": 5,
-   "club": "Côme",
-   "j": 12,
-   "g": 8,
-   "n": 2,
-   "p": 2,
-   "bp": 20,
-   "bc": 10,
-   "pts": 26,
-   "forme": "VVVDV"
   },
   {
    "pos": 6,
@@ -80,17 +80,29 @@
   {
    "pos": 7,
    "club": "Juventus",
-   "j": 12,
+   "j": 13,
    "g": 6,
    "n": 3,
-   "p": 3,
+   "p": 4,
    "bp": 19,
-   "bc": 12,
+   "bc": 15,
    "pts": 21,
-   "forme": "VDVNV"
+   "forme": "DVNVD"
   },
   {
    "pos": 8,
+   "club": "Naples",
+   "j": 13,
+   "g": 5,
+   "n": 4,
+   "p": 4,
+   "bp": 19,
+   "bc": 14,
+   "pts": 19,
+   "forme": "VDNVN"
+  },
+  {
+   "pos": 9,
    "club": "Bologne",
    "j": 13,
    "g": 5,
@@ -102,31 +114,7 @@
    "forme": "VVVNN"
   },
   {
-   "pos": 9,
-   "club": "Naples",
-   "j": 12,
-   "g": 5,
-   "n": 3,
-   "p": 4,
-   "bp": 19,
-   "bc": 14,
-   "pts": 18,
-   "forme": "NVDNV"
-  },
-  {
    "pos": 10,
-   "club": "Genoa",
-   "j": 13,
-   "g": 5,
-   "n": 1,
-   "p": 7,
-   "bp": 13,
-   "bc": 20,
-   "pts": 16,
-   "forme": "VVDVD"
-  },
-  {
-   "pos": 11,
    "club": "Cagliari",
    "j": 12,
    "g": 5,
@@ -136,6 +124,18 @@
    "bc": 17,
    "pts": 16,
    "forme": "DDDVD"
+  },
+  {
+   "pos": 11,
+   "club": "Genoa",
+   "j": 13,
+   "g": 5,
+   "n": 1,
+   "p": 7,
+   "bp": 13,
+   "bc": 20,
+   "pts": 16,
+   "forme": "VVDVD"
   },
   {
    "pos": 12,
@@ -163,18 +163,6 @@
   },
   {
    "pos": 14,
-   "club": "Monza",
-   "j": 12,
-   "g": 3,
-   "n": 1,
-   "p": 8,
-   "bp": 20,
-   "bc": 25,
-   "pts": 10,
-   "forme": "DDDDV"
-  },
-  {
-   "pos": 15,
    "club": "Lecce",
    "j": 12,
    "g": 3,
@@ -186,19 +174,55 @@
    "forme": "DDDND"
   },
   {
+   "pos": 15,
+   "club": "Monza",
+   "j": 13,
+   "g": 3,
+   "n": 1,
+   "p": 9,
+   "bp": 20,
+   "bc": 29,
+   "pts": 10,
+   "forme": "DDDVD"
+  },
+  {
    "pos": 16,
    "club": "Fiorentina",
-   "j": 12,
+   "j": 13,
    "g": 2,
    "n": 3,
-   "p": 7,
+   "p": 8,
    "bp": 17,
-   "bc": 28,
+   "bc": 29,
    "pts": 9,
-   "forme": "DNVND"
+   "forme": "NVNDD"
   },
   {
    "pos": 17,
+   "club": "Udinese",
+   "j": 13,
+   "g": 2,
+   "n": 3,
+   "p": 8,
+   "bp": 14,
+   "bc": 26,
+   "pts": 9,
+   "forme": "NDDNV"
+  },
+  {
+   "pos": 18,
+   "club": "Sassuolo",
+   "j": 13,
+   "g": 2,
+   "n": 3,
+   "p": 8,
+   "bp": 16,
+   "bc": 31,
+   "pts": 9,
+   "forme": "DDDDN"
+  },
+  {
+   "pos": 19,
    "club": "Parme",
    "j": 13,
    "g": 2,
@@ -210,19 +234,7 @@
    "forme": "NVDDD"
   },
   {
-   "pos": 18,
-   "club": "Sassuolo",
-   "j": 12,
-   "g": 2,
-   "n": 2,
-   "p": 8,
-   "bp": 16,
-   "bc": 31,
-   "pts": 8,
-   "forme": "DDDDD"
-  },
-  {
-   "pos": 19,
+   "pos": 20,
    "club": "Venise",
    "j": 13,
    "g": 2,
@@ -232,25 +244,13 @@
    "bc": 25,
    "pts": 7,
    "forme": "DDVDN"
-  },
-  {
-   "pos": 20,
-   "club": "Udinese",
-   "j": 12,
-   "g": 1,
-   "n": 3,
-   "p": 8,
-   "bp": 13,
-   "bc": 26,
-   "pts": 6,
-   "forme": "DNDDN"
   }
  ],
  "buteurs": [
   {
    "joueur": "Donyell Malen",
    "club": "Roma",
-   "buts": 12
+   "buts": 13
   },
   {
    "joueur": "Gustavo Varela",
@@ -270,6 +270,11 @@
   {
    "joueur": "Nikola Krstović",
    "club": "Atalanta",
+   "buts": 7
+  },
+  {
+   "joueur": "Anastasios Douvikas",
+   "club": "Côme",
    "buts": 7
   },
   {
@@ -321,9 +326,34 @@
    "joueur": "Daniel Maldini",
    "club": "Cagliari",
    "buts": 5
+  },
+  {
+   "joueur": "Gustav Isaksen",
+   "club": "Lazio",
+   "buts": 5
+  },
+  {
+   "joueur": "Matías Soulé",
+   "club": "Roma",
+   "buts": 5
+  },
+  {
+   "joueur": "Davide Frattesi",
+   "club": "Lazio",
+   "buts": 5
+  },
+  {
+   "joueur": "Guglielmo Calò",
+   "club": "Frosinone",
+   "buts": 5
   }
  ],
  "passeurs": [
+  {
+   "joueur": "Mattia Zaccagni",
+   "club": "Lazio",
+   "passes": 7
+  },
   {
    "joueur": "Adrien Rabiot",
    "club": "Milan",
@@ -342,11 +372,6 @@
   {
    "joueur": "Wesley",
    "club": "Roma",
-   "passes": 5
-  },
-  {
-   "joueur": "Mattia Zaccagni",
-   "club": "Lazio",
    "passes": 5
   },
   {
@@ -391,7 +416,7 @@
   }
  ],
  "derniere_journee": {
-  "label": "13e journée (en cours)",
+  "label": "13e journée (Lecce-Atalanta et Cagliari-Milan à jouer le 30 novembre)",
   "matchs": [
    {
     "dom": "Venise",
@@ -412,6 +437,26 @@
     "dom": "Inter",
     "ext": "Genoa",
     "score": "4-0"
+   },
+   {
+    "dom": "Udinese",
+    "ext": "Fiorentina",
+    "score": "1-0"
+   },
+   {
+    "dom": "Sassuolo",
+    "ext": "Naples",
+    "score": "0-0"
+   },
+   {
+    "dom": "Roma",
+    "ext": "Monza",
+    "score": "4-0"
+   },
+   {
+    "dom": "Côme",
+    "ext": "Juventus",
+    "score": "3-0"
    }
   ]
  },
@@ -485,8 +530,16 @@
  },
  "sources": [
   {
-   "nom": "Maxifoot – résultats et classement Serie A 2026-2027 (13e journée, maj 28 nov. 2026)",
+   "nom": "Tuttosport – classement Serie A 2026-2027 (maj 29 nov. 2026)",
+   "url": "https://www.tuttosport.com/live/classifica-serie-a"
+  },
+  {
+   "nom": "Maxifoot – résultats Serie A 2026-2027 (13e journée, programme du 30 nov.)",
    "url": "https://www.maxifoot.fr/resultat-serie-a-italie.htm"
+  },
+  {
+   "nom": "Spettacolo Musica Sport – Serie A, 13e journée : Roma 4-0 Monza, Udinese 1-0 Fiorentina, Sassuolo 0-0 Napoli, Côme 3-0 Juventus (29 nov. 2026)",
+   "url": "https://spettacolomusicasport.com/2026/11/29/serie-a-13giornata-la-roma-risponde-a-lazio-e-inter-con-il-4-0-sul-monza-nel-pomeriggio-vittoria-delludinese-1-0-sulla-fiorentina-e-pareggio-0-0-fra-sassuolo-e-napoli/"
   },
   {
    "nom": "Foot Mercato – buteurs Serie A 2026/2027",
@@ -495,10 +548,6 @@
   {
    "nom": "Foot Mercato – passeurs Serie A 2026/2027",
    "url": "https://www.footmercato.net/italie/serie-a/passeur"
-  },
-  {
-   "nom": "Corriere dello Sport – Venise 0-0 Bologne (27 nov. 2026)",
-   "url": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/11/27-152885902/il_venezia_frena_il_bologna_di_palladino_0-0_al_penzo_primo_pari_per_nicola"
   }
  ]
 }

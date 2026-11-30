@@ -3,58 +3,70 @@
  "nom": "Premier League",
  "pays": "Angleterre",
  "saison": "2026-27",
- "maj": "12e journée en cours (matchs des 27 et 28 novembre)",
+ "maj": "12e journée terminée (matchs du 27 au 29 novembre)",
  "classement": [
   {
    "pos": 1,
    "club": "Arsenal",
-   "j": 11,
+   "j": 12,
    "g": 9,
-   "n": 1,
+   "n": 2,
    "p": 1,
-   "bp": 17,
-   "bc": 7,
-   "pts": 28,
-   "forme": "VVVVN"
+   "bp": 19,
+   "bc": 9,
+   "pts": 29,
+   "forme": "VVVNN"
   },
   {
    "pos": 2,
-   "club": "Brighton",
-   "j": 11,
+   "club": "Man City",
+   "j": 12,
    "g": 7,
-   "n": 1,
+   "n": 2,
    "p": 3,
-   "bp": 26,
-   "bc": 9,
-   "pts": 22,
-   "forme": "VDVVD"
+   "bp": 24,
+   "bc": 16,
+   "pts": 23,
+   "forme": "DDDNN"
   },
   {
    "pos": 3,
-   "club": "Man City",
-   "j": 11,
+   "club": "Brighton",
+   "j": 12,
    "g": 7,
    "n": 1,
-   "p": 3,
-   "bp": 22,
-   "bc": 14,
+   "p": 4,
+   "bp": 26,
+   "bc": 10,
    "pts": 22,
-   "forme": "VDDDN"
+   "forme": "DVVDD"
   },
   {
    "pos": 4,
    "club": "Liverpool",
-   "j": 11,
+   "j": 12,
    "g": 6,
-   "n": 3,
+   "n": 4,
    "p": 2,
-   "bp": 18,
-   "bc": 10,
-   "pts": 21,
-   "forme": "VVDVV"
+   "bp": 19,
+   "bc": 11,
+   "pts": 22,
+   "forme": "VDVVN"
   },
   {
    "pos": 5,
+   "club": "Bournemouth",
+   "j": 12,
+   "g": 6,
+   "n": 3,
+   "p": 3,
+   "bp": 20,
+   "bc": 15,
+   "pts": 21,
+   "forme": "VVVVV"
+  },
+  {
+   "pos": 6,
    "club": "Brentford",
    "j": 12,
    "g": 5,
@@ -66,7 +78,7 @@
    "forme": "NVDVV"
   },
   {
-   "pos": 6,
+   "pos": 7,
    "club": "Leeds",
    "j": 12,
    "g": 5,
@@ -78,19 +90,43 @@
    "forme": "NDVVV"
   },
   {
-   "pos": 7,
-   "club": "Bournemouth",
-   "j": 11,
+   "pos": 8,
+   "club": "Tottenham",
+   "j": 12,
    "g": 5,
    "n": 3,
-   "p": 3,
-   "bp": 18,
-   "bc": 14,
+   "p": 4,
+   "bp": 14,
+   "bc": 11,
    "pts": 18,
-   "forme": "VVVVV"
+   "forme": "VVDVV"
   },
   {
-   "pos": 8,
+   "pos": 9,
+   "club": "Hull",
+   "j": 12,
+   "g": 4,
+   "n": 5,
+   "p": 3,
+   "bp": 16,
+   "bc": 13,
+   "pts": 17,
+   "forme": "NNDVV"
+  },
+  {
+   "pos": 10,
+   "club": "Everton",
+   "j": 12,
+   "g": 4,
+   "n": 5,
+   "p": 3,
+   "bp": 13,
+   "bc": 15,
+   "pts": 17,
+   "forme": "DVVDN"
+  },
+  {
+   "pos": 11,
    "club": "Chelsea",
    "j": 12,
    "g": 5,
@@ -102,31 +138,19 @@
    "forme": "DVDDD"
   },
   {
-   "pos": 9,
-   "club": "Everton",
-   "j": 11,
+   "pos": 12,
+   "club": "Newcastle",
+   "j": 12,
    "g": 4,
    "n": 4,
-   "p": 3,
-   "bp": 12,
-   "bc": 14,
-   "pts": 16,
-   "forme": "DDVVD"
-  },
-  {
-   "pos": 10,
-   "club": "Tottenham",
-   "j": 11,
-   "g": 4,
-   "n": 3,
    "p": 4,
-   "bp": 12,
-   "bc": 11,
-   "pts": 15,
-   "forme": "VVVDV"
+   "bp": 16,
+   "bc": 18,
+   "pts": 16,
+   "forme": "VDNNV"
   },
   {
-   "pos": 11,
+   "pos": 13,
    "club": "Aston Villa",
    "j": 12,
    "g": 3,
@@ -136,30 +160,6 @@
    "bc": 19,
    "pts": 15,
    "forme": "VNNNN"
-  },
-  {
-   "pos": 12,
-   "club": "Hull",
-   "j": 11,
-   "g": 3,
-   "n": 5,
-   "p": 3,
-   "bp": 13,
-   "bc": 11,
-   "pts": 14,
-   "forme": "DNNDV"
-  },
-  {
-   "pos": 13,
-   "club": "Newcastle",
-   "j": 11,
-   "g": 3,
-   "n": 4,
-   "p": 4,
-   "bp": 15,
-   "bc": 18,
-   "pts": 13,
-   "forme": "DVDNN"
   },
   {
    "pos": 14,
@@ -200,26 +200,26 @@
   {
    "pos": 17,
    "club": "Fulham",
-   "j": 11,
+   "j": 12,
    "g": 2,
    "n": 5,
-   "p": 4,
-   "bp": 11,
-   "bc": 13,
+   "p": 5,
+   "bp": 12,
+   "bc": 15,
    "pts": 11,
-   "forme": "VVNNN"
+   "forme": "VNNND"
   },
   {
    "pos": 18,
    "club": "Sunderland",
-   "j": 11,
+   "j": 12,
    "g": 2,
    "n": 3,
-   "p": 6,
+   "p": 7,
    "bp": 8,
-   "bc": 17,
+   "bc": 19,
    "pts": 9,
-   "forme": "DNDVN"
+   "forme": "NDVND"
   },
   {
    "pos": 19,
@@ -236,12 +236,12 @@
   {
    "pos": 20,
    "club": "Crystal Palace",
-   "j": 11,
+   "j": 12,
    "g": 2,
    "n": 1,
-   "p": 8,
-   "bp": 12,
-   "bc": 27,
+   "p": 9,
+   "bp": 14,
+   "bc": 30,
    "pts": 7,
    "forme": "DDDDD"
   }
@@ -250,7 +250,7 @@
   {
    "joueur": "Erling Haaland",
    "club": "Man City",
-   "buts": 9
+   "buts": 10
   },
   {
    "joueur": "Alexander Isak",
@@ -278,6 +278,11 @@
    "buts": 6
   },
   {
+   "joueur": "Marcus Tavernier",
+   "club": "Bournemouth",
+   "buts": 6
+  },
+  {
    "joueur": "João Pedro",
    "club": "Chelsea",
    "buts": 5
@@ -288,13 +293,13 @@
    "buts": 5
   },
   {
-   "joueur": "Marcus Tavernier",
-   "club": "Bournemouth",
+   "joueur": "Morgan Rogers",
+   "club": "Chelsea",
    "buts": 5
   },
   {
-   "joueur": "Morgan Rogers",
-   "club": "Chelsea",
+   "joueur": "Oli McBurnie",
+   "club": "Hull",
    "buts": 5
   }
  ],
@@ -303,6 +308,21 @@
    "joueur": "Declan Rice",
    "club": "Arsenal",
    "passes": 5
+  },
+  {
+   "joueur": "Florian Wirtz",
+   "club": "Liverpool",
+   "passes": 5
+  },
+  {
+   "joueur": "Evanilson",
+   "club": "Bournemouth",
+   "passes": 5
+  },
+  {
+   "joueur": "J. Manzambi",
+   "club": "Aston Villa",
+   "passes": 4
   },
   {
    "joueur": "J. Anthony",
@@ -315,18 +335,13 @@
    "passes": 4
   },
   {
+   "joueur": "Joško Gvardiol",
+   "club": "Man City",
+   "passes": 4
+  },
+  {
    "joueur": "John McGinn",
    "club": "Aston Villa",
-   "passes": 4
-  },
-  {
-   "joueur": "Florian Wirtz",
-   "club": "Liverpool",
-   "passes": 4
-  },
-  {
-   "joueur": "Evanilson",
-   "club": "Bournemouth",
    "passes": 4
   },
   {
@@ -337,11 +352,6 @@
   {
    "joueur": "João Pedro",
    "club": "Chelsea",
-   "passes": 3
-  },
-  {
-   "joueur": "J. Manzambi",
-   "club": "Aston Villa",
    "passes": 3
   },
   {
@@ -356,7 +366,7 @@
   }
  ],
  "derniere_journee": {
-  "label": "12e journée (en cours)",
+  "label": "12e journée",
   "matchs": [
    {
     "dom": "Nottingham Forest",
@@ -377,13 +387,42 @@
     "dom": "Leeds",
     "ext": "Coventry",
     "score": "3-0"
+   },
+   {
+    "dom": "Everton",
+    "ext": "Liverpool",
+    "score": "1-1"
+   },
+   {
+    "dom": "Fulham",
+    "ext": "Bournemouth",
+    "score": "1-2"
+   },
+   {
+    "dom": "Crystal Palace",
+    "ext": "Hull",
+    "score": "2-3"
+   },
+   {
+    "dom": "Sunderland",
+    "ext": "Tottenham",
+    "score": "0-2"
+   },
+   {
+    "dom": "Brighton",
+    "ext": "Newcastle",
+    "score": "0-1"
+   },
+   {
+    "dom": "Arsenal",
+    "ext": "Man City",
+    "score": "2-2"
    }
   ]
  },
  "evolution": {
   "type": "points",
   "journees": [
-   1,
    2,
    3,
    4,
@@ -393,11 +432,11 @@
    8,
    9,
    10,
-   11
+   11,
+   12
   ],
   "clubs": {
    "Arsenal": [
-    3,
     6,
     9,
     12,
@@ -407,10 +446,10 @@
     21,
     24,
     27,
-    28
+    28,
+    29
    ],
    "Brighton": [
-    3,
     3,
     4,
     7,
@@ -420,10 +459,10 @@
     16,
     19,
     22,
+    22,
     22
    ],
    "Man City": [
-    3,
     6,
     9,
     12,
@@ -433,10 +472,10 @@
     21,
     21,
     21,
-    22
+    22,
+    23
    ],
    "Liverpool": [
-    1,
     2,
     5,
     6,
@@ -446,10 +485,10 @@
     15,
     15,
     18,
-    21
+    21,
+    22
    ],
    "Chelsea": [
-    3,
     6,
     6,
     7,
@@ -459,10 +498,10 @@
     13,
     16,
     16,
+    16,
     16
    ],
    "Everton": [
-    3,
     4,
     5,
     6,
@@ -472,17 +511,18 @@
     10,
     13,
     16,
-    16
+    16,
+    17
    ]
   }
  },
  "sources": [
   {
-   "nom": "Maxifoot – résultats et classement Premier League 2026-2027 (12e journée, maj 28 nov. 2026)",
+   "nom": "Maxifoot – résultats et classement Premier League 2026-2027 (12e journée, maj 29 nov. 2026)",
    "url": "https://www.maxifoot.fr/resultat-premier-league-angleterre.htm"
   },
   {
-   "nom": "Foot Mercato – buteurs Premier League 2026/2027 (complété avec les buteurs relevés par Maxifoot)",
+   "nom": "Foot Mercato – buteurs Premier League 2026/2027 (complété avec les buts du 29 nov. relevés par Maxifoot)",
    "url": "https://www.footmercato.net/angleterre/premier-league/buteur"
   },
   {

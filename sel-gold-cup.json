@@ -11,8 +11,8 @@
   },
   "statut": "qualifications",
   "tenant": "Mexique (2025)",
-  "maj": "23 novembre 2026",
-  "resume": "La Gold Cup 2027 (17 juin - 11 juillet 2027) étrennera une nouvelle formule à 16 équipes réparties en deux groupes de huit ; le ou les pays hôtes et les stades n'ont pas encore été annoncés par la CONCACAF. À l'issue de la fenêtre de novembre de la Ligue des nations 2026-27, huit sélections sont qualifiées (États-Unis, Mexique, Canada, Panama, Guyana, Sainte-Lucie, Cuba, Saint-Vincent-et-les-Grenadines), auxquelles s'ajoute l'Arabie saoudite, invitée. Les sept dernières places se joueront lors du tour préliminaire de mars 2027 entre 14 équipes ; la Guyane et Porto Rico y figurent comme deux meilleurs deuxièmes de Ligue B d'après le classement, sans confirmation officielle trouvée à ce jour.",
+  "maj": "30 novembre 2026",
+  "resume": "La Gold Cup 2027 (17 juin - 11 juillet 2027) étrennera une nouvelle formule à 16 équipes réparties en deux groupes de huit ; le ou les pays hôtes et les stades n'ont pas encore été annoncés par la CONCACAF. Huit sélections sont qualifiées (États-Unis, Mexique, Canada, Panama, Guyana, Sainte-Lucie, Cuba, Saint-Vincent-et-les-Grenadines), auxquelles s'ajoute l'Arabie saoudite, invitée. Les sept dernières places se joueront en mars 2027 lors d'un tour préliminaire aller-retour dont la CONCACAF a publié les affiches le 18 novembre : Jamaïque - Aruba, Costa Rica - Porto Rico, Haïti - Nicaragua, Honduras - Guyane, Guatemala - République dominicaine, Curaçao - Salvador et Suriname - Trinité-et-Tobago. Le Final Four de la Ligue des nations se jouera les 25 et 28 mars 2027 au SoFi Stadium de Los Angeles.",
   "etapes": [
     {
       "date": "2026-08-24",
@@ -40,8 +40,18 @@
       "fait": true
     },
     {
+      "date": "2026-11-18",
+      "titre": "La CONCACAF publie les sept affiches du tour préliminaire de mars 2027 et le programme du Final Four",
+      "fait": true
+    },
+    {
       "date": "2027-03-25",
-      "titre": "Final Four de la Ligue des nations (25-28 mars) : États-Unis - Mexique et Canada - Panama",
+      "titre": "Final Four de la Ligue des nations au SoFi Stadium (Los Angeles) : demi-finales Canada - Panama et États-Unis - Mexique le 25 mars, finale et match pour la 3e place le 28 mars",
+      "fait": false
+    },
+    {
+      "date": "2027-03-28",
+      "titre": "Finale de la Ligue des nations au SoFi Stadium",
       "fait": false
     },
     {
@@ -835,25 +845,74 @@
     ],
     "prochains": [
       {
-        "date": null,
-        "phase": "Ligue des nations · Demi-finale (25-28 mars 2027)",
-        "dom": "États-Unis",
-        "ext": "Mexique",
-        "lieu": null
-      },
-      {
-        "date": null,
-        "phase": "Ligue des nations · Demi-finale (25-28 mars 2027)",
+        "date": "2027-03-25",
+        "phase": "Ligue des nations · Demi-finale (16h00 locales)",
         "dom": "Canada",
         "ext": "Panama",
+        "lieu": "Los Angeles (SoFi Stadium)"
+      },
+      {
+        "date": "2027-03-25",
+        "phase": "Ligue des nations · Demi-finale (19h15 locales)",
+        "dom": "États-Unis",
+        "ext": "Mexique",
+        "lieu": "Los Angeles (SoFi Stadium)"
+      },
+      {
+        "date": null,
+        "phase": "Tour préliminaire de la Gold Cup · aller-retour (mars 2027, calendrier non publié ; retour chez Jamaïque)",
+        "dom": "Aruba",
+        "ext": "Jamaïque",
         "lieu": null
       },
       {
         "date": null,
-        "phase": "Tour préliminaire de la Gold Cup (mars 2027), affiches non publiées",
+        "phase": "Tour préliminaire de la Gold Cup · aller-retour (mars 2027, calendrier non publié ; retour chez Costa Rica)",
+        "dom": "Porto Rico",
+        "ext": "Costa Rica",
+        "lieu": null
+      },
+      {
+        "date": null,
+        "phase": "Tour préliminaire de la Gold Cup · aller-retour (mars 2027, calendrier non publié ; retour chez Haïti)",
+        "dom": "Nicaragua",
+        "ext": "Haïti",
+        "lieu": null
+      },
+      {
+        "date": null,
+        "phase": "Tour préliminaire de la Gold Cup · aller-retour (mars 2027, calendrier non publié ; retour chez Honduras)",
+        "dom": "Guyane",
+        "ext": "Honduras",
+        "lieu": null
+      },
+      {
+        "date": null,
+        "phase": "Tour préliminaire de la Gold Cup · aller-retour (mars 2027, calendrier non publié ; retour chez Guatemala)",
+        "dom": "République dominicaine",
+        "ext": "Guatemala",
+        "lieu": null
+      },
+      {
+        "date": null,
+        "phase": "Tour préliminaire de la Gold Cup · aller-retour (mars 2027, calendrier non publié ; retour chez Curaçao)",
+        "dom": "Salvador",
+        "ext": "Curaçao",
+        "lieu": null
+      },
+      {
+        "date": null,
+        "phase": "Tour préliminaire de la Gold Cup · aller-retour (mars 2027, calendrier non publié ; retour chez Suriname)",
+        "dom": "Trinité-et-Tobago",
+        "ext": "Suriname",
+        "lieu": null
+      },
+      {
+        "date": "2027-03-28",
+        "phase": "Ligue des nations · Match pour la 3e place puis finale",
         "dom": null,
         "ext": null,
-        "lieu": null
+        "lieu": "Los Angeles (SoFi Stadium)"
       }
     ]
   },
@@ -1050,6 +1109,14 @@
     {
       "nom": "Wikipédia (EN) – List of CONCACAF Gold Cup finals",
       "url": "https://en.wikipedia.org/wiki/List_of_CONCACAF_Gold_Cup_finals"
+    },
+    {
+      "nom": "CONCACAF – Affiches du tour préliminaire de la Gold Cup 2027",
+      "url": "https://www.concacaf.com/competitions/gold-cup/news/2027-concacaf-gold-cup-prelims-matchups-confirmed"
+    },
+    {
+      "nom": "CONCACAF – Demi-finales et programme du Final Four de la Ligue des nations 2027",
+      "url": "https://www.concacaf.com/competitions/nations-league/news/2027-concacaf-nations-league-semifinal-matchups-and-schedule-confirmed"
     }
   ]
 }

@@ -3,19 +3,19 @@
  "nom": "Bundesliga",
  "pays": "Allemagne",
  "saison": "2026-27",
- "maj": "11e journée en cours (matchs des 27 et 28 novembre)",
+ "maj": "11e journée terminée (matchs du 27 au 29 novembre)",
  "classement": [
   {
    "pos": 1,
    "club": "Dortmund",
-   "j": 10,
+   "j": 11,
    "g": 7,
    "n": 3,
-   "p": 0,
-   "bp": 17,
-   "bc": 7,
+   "p": 1,
+   "bp": 18,
+   "bc": 9,
    "pts": 24,
-   "forme": "NVNVV"
+   "forme": "VNVVD"
   },
   {
    "pos": 2,
@@ -32,38 +32,38 @@
   {
    "pos": 3,
    "club": "Fribourg",
-   "j": 10,
+   "j": 11,
    "g": 7,
-   "n": 1,
+   "n": 2,
    "p": 2,
-   "bp": 21,
-   "bc": 10,
-   "pts": 22,
-   "forme": "DDVVV"
+   "bp": 23,
+   "bc": 12,
+   "pts": 23,
+   "forme": "DVVVN"
   },
   {
    "pos": 4,
    "club": "Leipzig",
-   "j": 10,
+   "j": 11,
    "g": 7,
-   "n": 0,
+   "n": 1,
    "p": 3,
-   "bp": 32,
-   "bc": 14,
-   "pts": 21,
-   "forme": "DVVVV"
+   "bp": 34,
+   "bc": 16,
+   "pts": 22,
+   "forme": "VVVVN"
   },
   {
    "pos": 5,
    "club": "Leverkusen",
-   "j": 10,
-   "g": 6,
+   "j": 11,
+   "g": 7,
    "n": 1,
    "p": 3,
-   "bp": 24,
-   "bc": 17,
-   "pts": 19,
-   "forme": "VDDVV"
+   "bp": 26,
+   "bc": 18,
+   "pts": 22,
+   "forme": "DDVVV"
   },
   {
    "pos": 6,
@@ -91,6 +91,18 @@
   },
   {
    "pos": 8,
+   "club": "Augsbourg",
+   "j": 11,
+   "g": 4,
+   "n": 3,
+   "p": 4,
+   "bp": 27,
+   "bc": 21,
+   "pts": 15,
+   "forme": "NDDVV"
+  },
+  {
+   "pos": 9,
    "club": "Stuttgart",
    "j": 11,
    "g": 4,
@@ -102,7 +114,7 @@
    "forme": "DVVNN"
   },
   {
-   "pos": 9,
+   "pos": 10,
    "club": "Cologne",
    "j": 11,
    "g": 3,
@@ -114,7 +126,7 @@
    "forme": "NNDNV"
   },
   {
-   "pos": 10,
+   "pos": 11,
    "club": "Paderborn",
    "j": 11,
    "g": 3,
@@ -126,7 +138,7 @@
    "forme": "VNNDV"
   },
   {
-   "pos": 11,
+   "pos": 12,
    "club": "Mayence",
    "j": 11,
    "g": 4,
@@ -138,7 +150,7 @@
    "forme": "DDDDV"
   },
   {
-   "pos": 12,
+   "pos": 13,
    "club": "Elversberg",
    "j": 11,
    "g": 4,
@@ -150,7 +162,7 @@
    "forme": "DVDDD"
   },
   {
-   "pos": 13,
+   "pos": 14,
    "club": "Hambourg",
    "j": 11,
    "g": 4,
@@ -162,28 +174,16 @@
    "forme": "DDVDN"
   },
   {
-   "pos": 14,
-   "club": "Augsbourg",
-   "j": 10,
-   "g": 3,
-   "n": 3,
-   "p": 4,
-   "bp": 23,
-   "bc": 21,
-   "pts": 12,
-   "forme": "DNDDV"
-  },
-  {
    "pos": 15,
    "club": "Hoffenheim",
-   "j": 10,
+   "j": 11,
    "g": 4,
    "n": 0,
-   "p": 6,
+   "p": 7,
    "bp": 16,
-   "bc": 18,
+   "bc": 22,
    "pts": 12,
-   "forme": "VVDVD"
+   "forme": "VDVDD"
   },
   {
    "pos": 16,
@@ -231,7 +231,7 @@
   {
    "joueur": "Patrik Schick",
    "club": "Leverkusen",
-   "buts": 9
+   "buts": 10
   },
   {
    "joueur": "Michael Gregoritsch",
@@ -249,8 +249,18 @@
    "buts": 7
   },
   {
+   "joueur": "Christopher Nkunku",
+   "club": "Leipzig",
+   "buts": 6
+  },
+  {
    "joueur": "Rômulo",
    "club": "Leipzig",
+   "buts": 6
+  },
+  {
+   "joueur": "Igor Matanović",
+   "club": "Fribourg",
    "buts": 6
   },
   {
@@ -259,19 +269,14 @@
    "buts": 6
   },
   {
-   "joueur": "Jonathan Burkardt",
-   "club": "Francfort",
+   "joueur": "Felix Nmecha",
+   "club": "Dortmund",
    "buts": 6
   },
   {
-   "joueur": "Christopher Nkunku",
-   "club": "Leipzig",
-   "buts": 5
-  },
-  {
-   "joueur": "Yuito Suzuki",
-   "club": "Fribourg",
-   "buts": 5
+   "joueur": "Jonathan Burkardt",
+   "club": "Francfort",
+   "buts": 6
   },
   {
    "joueur": "Ermedin Demirović",
@@ -279,7 +284,7 @@
    "buts": 5
   },
   {
-   "joueur": "Igor Matanović",
+   "joueur": "Yuito Suzuki",
    "club": "Fribourg",
    "buts": 5
   },
@@ -289,13 +294,13 @@
    "buts": 5
   },
   {
-   "joueur": "Antonio Nusa",
-   "club": "Leipzig",
+   "joueur": "Said El Mala",
+   "club": "Cologne",
    "buts": 5
   },
   {
-   "joueur": "Felix Nmecha",
-   "club": "Dortmund",
+   "joueur": "Antonio Nusa",
+   "club": "Leipzig",
    "buts": 5
   }
  ],
@@ -342,7 +347,7 @@
   }
  ],
  "derniere_journee": {
-  "label": "11e journée (en cours)",
+  "label": "11e journée",
   "matchs": [
    {
     "dom": "Brême",
@@ -373,40 +378,73 @@
     "dom": "Stuttgart",
     "ext": "Francfort",
     "score": "2-2"
+   },
+   {
+    "dom": "Fribourg",
+    "ext": "Leipzig",
+    "score": "2-2"
+   },
+   {
+    "dom": "Hoffenheim",
+    "ext": "Augsbourg",
+    "score": "0-4"
+   },
+   {
+    "dom": "Dortmund",
+    "ext": "Leverkusen",
+    "score": "1-2"
    }
   ]
  },
  "evolution": {
   "type": "points",
   "journees": [
-   4,
    5,
    6,
    7,
    8,
    9,
-   10
+   10,
+   11
   ],
   "clubs": {
    "Bayern": [
-    10,
     11,
     14,
     17,
     18,
     21,
-    22
+    22,
+    23
    ],
    "Dortmund": [
-    12,
     13,
     14,
     17,
     18,
     21,
+    24,
     24
    ],
    "Fribourg": [
+    13,
+    13,
+    13,
+    16,
+    19,
+    22,
+    23
+   ],
+   "Leipzig": [
+    9,
+    9,
+    12,
+    15,
+    18,
+    21,
+    22
+   ],
+   "Leverkusen": [
     10,
     13,
     13,
@@ -415,39 +453,29 @@
     19,
     22
    ],
-   "Leipzig": [
-    6,
-    9,
-    9,
-    12,
-    15,
-    18,
-    21
-   ],
-   "Leverkusen": [
-    7,
-    10,
-    13,
-    13,
-    13,
-    16,
-    19
-   ],
    "Brême": [
-    7,
     8,
     9,
     12,
     15,
     15,
-    18
+    18,
+    19
    ]
   }
  },
  "sources": [
   {
-   "nom": "Maxifoot – résultats et classement Bundesliga 2026-2027 (11e journée, maj 28 nov. 2026)",
+   "nom": "t-online – Bundesliga 2026/27, 11e journée : résultats et classement (29 nov. 2026)",
+   "url": "https://www.t-online.de/sport/ergebnisse-tabelle/fussball/bundesliga/ergebnisse/sdc_fmdo-22/bundesliga-aktueller-spieltag.html"
+  },
+  {
+   "nom": "Maxifoot – résultats et classement Bundesliga 2026-2027 (11e journée, matchs des 27 et 28 nov.)",
    "url": "https://www.maxifoot.fr/resultat-bundesliga-allemagne.htm"
+  },
+  {
+   "nom": "hessenschau – Bundesliga 2026/27 (Fribourg 2-2 Leipzig, 29 nov. 2026)",
+   "url": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100.html"
   },
   {
    "nom": "Bundesliga – statistiques buteurs 2026-2027",
@@ -460,10 +488,6 @@
   {
    "nom": "Foot Mercato – passeurs Bundesliga 2026/2027",
    "url": "https://www.footmercato.net/allemagne/bundesliga/passeur"
-  },
-  {
-   "nom": "buten un binnen – Werder Brême 3-3 Mönchengladbach (27 nov. 2026)",
-   "url": "https://www.butenunbinnen.de/sport/werder-borussia-moenchengladbach-bundesliga-spielbericht-102.html"
   }
  ]
 }
