@@ -1,5 +1,5 @@
 {
-  "maj": "30 novembre 2026, 5h30 – classements établis par Mosaiq après les matchs du dimanche 29 novembre et le Sunday Night Football (Raiders 16-13 à Cleveland), à partir des scores et bilans du fil de données Sportradar (consultés le 30 novembre) ; ces matchs relèvent de la semaine 12 de la saison 2026, qui s'achève avec Buccaneers-Panthers lundi soir (mardi 2h15, heure de Paris). Égalités (Broncos-Chiefs à 8-3, Lions-Vikings à 8-3, Saints-Falcons à 3-8) non départagées. Leaders statistiques selon ESPN (consultés le 30 novembre) : les matchs de dimanche ne semblent pas encore intégrés. Programme de la semaine 13 selon Sportradar ; heure de Paris = heure de l'Est + 6 h.",
+  "maj": "1er décembre 2026, 5h45 – classements établis par Mosaiq après la fin de la semaine 12 (Monday Night Football : Panthers 38-20 à Tampa Bay), à partir des scores et bilans du fil de données Sportradar (consultés le 1er décembre). Égalités (Broncos-Chiefs à 8-3, Lions-Vikings à 8-3, Buccaneers-Falcons-Saints à 3-8) non départagées, ordre selon Sportradar. Leaders statistiques selon ESPN (consultés le 30 novembre) : les matchs de dimanche et lundi ne semblent pas encore intégrés. Programme de la semaine 13 selon Sportradar ; heure de Paris = heure de l'Est + 6 h.",
   "divisions": [
     {
       "nom": "AFC Est",
@@ -180,24 +180,24 @@
       "equipes": [
         {
           "equipe": "Panthers",
-          "v": 5,
+          "v": 6,
           "d": 5,
           "n": 0
         },
         {
           "equipe": "Buccaneers",
           "v": 3,
-          "d": 7,
-          "n": 0
-        },
-        {
-          "equipe": "Saints",
-          "v": 3,
           "d": 8,
           "n": 0
         },
         {
           "equipe": "Falcons",
+          "v": 3,
+          "d": 8,
+          "n": 0
+        },
+        {
+          "equipe": "Saints",
           "v": 3,
           "d": 8,
           "n": 0
@@ -346,6 +346,13 @@
   },
   "derniers": [
     {
+      "date": "2026-11-30",
+      "dom": "Buccaneers",
+      "ext": "Panthers",
+      "score_dom": 20,
+      "score_ext": 38
+    },
+    {
       "date": "2026-11-29",
       "dom": "Browns",
       "ext": "Raiders",
@@ -452,15 +459,8 @@
     }
   ],
   "a_venir": {
-    "semaine": "Fin de la semaine 12 (lundi 30 novembre) et semaine 13 (3 au 7 décembre) – dates et heures de Paris",
+    "semaine": "Semaine 13 (3 au 8 décembre) – dates et heures de Paris",
     "matchs": [
-      {
-        "date": "2026-12-01",
-        "heure_paris": "02:15",
-        "dom": "Buccaneers",
-        "ext": "Panthers",
-        "tv_us": "MNF (semaine 12)"
-      },
       {
         "date": "2026-12-04",
         "heure_paris": "02:15",
@@ -569,6 +569,14 @@
   },
   "infos": [
     {
+      "titre": "Carolina s'impose à Tampa Bay et prend le large en NFC Sud",
+      "texte": "Les Panthers ont battu les Buccaneers 38-20 lundi soir à Tampa, selon les données Sportradar : Chuba Hubbard a couru 198 yards en 25 portées avec trois touchdowns, et Bryce Young a complété 22 passes sur 29 pour 304 yards et deux touchdowns, dont un de 15 yards pour Jalen Coker (162 yards en réception). La défense de Carolina a réussi six sacks et deux interceptions face à Baker Mayfield ; Bucky Irving a couru 144 yards et marqué deux touchdowns pour Tampa Bay, dont le kicker a manqué deux field goals. Carolina (6-5) compte trois victoires d'avance sur ses trois rivaux de division (3-8).",
+      "source": {
+        "nom": "FOX Sports – Panthers 38-20 Buccaneers, feuille de match (30 nov. 2026 ; statistiques selon Sportradar)",
+        "url": "https://www.foxsports.com/nfl/week-12-carolina-panthers-vs-tampa-bay-buccaneers-nov-30-2026-game-boxscore-11296"
+      }
+    },
+    {
       "titre": "Las Vegas s'impose à Cleveland au pied",
       "texte": "Les Raiders ont battu les Browns 16-13 dimanche soir à Cleveland, selon les données Sportradar : Matt Gay a réussi trois field goals (54, 38 et 43 yards), dont celui de la victoire à 6 min 44 de la fin, et Fernando Mendoza a lancé une passe de touchdown de 22 yards pour Michael Mayer. Le seul touchdown de Cleveland est venu d'une passe de 4 yards pour Jerry Jeudy à la fin de la première période. Las Vegas passe à 5-7, Cleveland recule à 6-5.",
       "source": {
@@ -623,23 +631,19 @@
         "nom": "CBS Texas – Eagles 39-38 Cowboys (26 nov. 2026)",
         "url": "https://www.cbsnews.com/texas/news/cowboys-blow-21-point-lead-eagles-thanksgiving-november-2026/"
       }
-    },
-    {
-      "titre": "Blake Corum porte les Rams face à Green Bay",
-      "texte": "Los Angeles a battu Green Bay 26-13 mercredi au SoFi Stadium, selon Packers.com : Blake Corum a couru 184 yards en 32 portées avec un touchdown, Kyren Williams a aussi marqué et Brandon McManus a réussi quatre field goals. Jordan Love (198 yards, 1 touchdown pour Christian Watson) a été intercepté deux fois. Les Rams passent à 7-4, les Packers (6-5) concèdent une deuxième défaite de suite.",
-      "source": {
-        "nom": "Packers.com – Rams 26-13 Packers (25 nov. 2026)",
-        "url": "https://www.packers.com/news/in-game-updates-week-12-rams-2026"
-      }
     }
   ],
   "sources": [
+    {
+      "nom": "FOX Sports – Panthers 38-20 Buccaneers, feuille de match (30 nov. 2026 ; statistiques selon Sportradar)",
+      "url": "https://www.foxsports.com/nfl/week-12-carolina-panthers-vs-tampa-bay-buccaneers-nov-30-2026-game-boxscore-11296"
+    },
     {
       "nom": "ESPN – Programme et résultats semaine 12 2026 (scores selon Sportradar)",
       "url": "https://www.espn.com/nfl/schedule/_/week/12"
     },
     {
-      "nom": "Sportradar – fil de données NFL (scores, bilans et programme, consultés le 30 nov. 2026)",
+      "nom": "Sportradar – fil de données NFL (scores, bilans et programme, consultés le 1er déc. 2026)",
       "url": "https://www.nfl.com/standings/league/2026/reg"
     },
     {

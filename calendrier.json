@@ -1,5 +1,5 @@
 {
- "maj": "30 novembre 2026",
+ "maj": "1er décembre 2026",
  "competitions": [
   {
    "id": "ligue-1",
@@ -70,7 +70,7 @@
      "tv": "Ligue 1+"
     }
    ],
-   "note": "Programmation et diffusion (tous les matchs sur Ligue 1+) selon la LFP (article du 20 octobre 2026), horaires concordants avec Maxifoot. Les résultats des trois derniers matchs de la 12e journée (Auxerre-OM, Toulouse-Rennes, OL-Monaco, dimanche 29) n'ont pas pu être consultés."
+   "note": "Programmation et diffusion (tous les matchs sur Ligue 1+) selon la LFP (article du 20 octobre 2026), horaires concordants avec Maxifoot. Derniers matchs de la 12e journée (dimanche 29) : Auxerre 0-2 OM, Toulouse 3-2 Rennes, OL 1-3 Monaco, selon l'AFP."
   },
   {
    "id": "premier-league",
@@ -143,7 +143,7 @@
   {
    "id": "liga",
    "nom": "Liga",
-   "journee": "15e journée (4-7 décembre) et match en retard (9 décembre)",
+   "journee": "15e journée (4-7 décembre) et match interrompu à terminer (9 décembre)",
    "matchs": [
     {
      "date": "2026-12-04",
@@ -212,7 +212,7 @@
      "ext": "Athletic Bilbao"
     }
    ],
-   "note": "Horaires (heure de Paris) relevés sur Futbol24 et Maxifoot ; Athletic-Real Madrid le dimanche 6 à 16 h 15 selon le Real Madrid. La 14e journée s'achève ce lundi 30 novembre avec Espanyol-Getafe (21 h). Rayo-Athletic (8e journée), interrompu à 0-0 à la 25e minute, reprendra le 9 décembre à huis clos à Vallecas pour les 65 minutes restantes, selon Bilbao Hiria."
+   "note": "Horaires (heure de Paris) relevés sur Futbol24 et Maxifoot ; Athletic-Real Madrid le dimanche 6 à 16 h 15 selon le Real Madrid. La 14e journée s'est achevée lundi 30 novembre sur Espanyol 0-0 Getafe. Rayo-Athletic (8e journée), interrompu à 0-0 à la 25e minute, reprendra le 9 décembre à huis clos à Vallecas pour les 65 minutes restantes, selon Bilbao Hiria."
   },
   {
    "id": "serie-a",
@@ -290,7 +290,7 @@
      "tv": "DAZN / Sky (Italie)"
     }
    ],
-   "note": "Programme, horaires et diffuseurs italiens selon le calendrier des anticipi e posticipi publié par la Lega Serie A, repris par Calcio d'Angolo (26 sept. 2026) ; premiers matchs concordants avec Maxifoot, Juventus-Udinese confirmé par la Juventus. La 13e journée s'achève ce lundi 30 novembre : Lecce-Atalanta (18 h 30) et Cagliari-Milan (20 h 45)."
+   "note": "Programme, horaires et diffuseurs italiens selon le calendrier des anticipi e posticipi publié par la Lega Serie A, repris par Calcio d'Angolo (26 sept. 2026) ; premiers matchs concordants avec Maxifoot, Juventus-Udinese confirmé par la Juventus. La 13e journée s'est achevée lundi 30 novembre : Lecce 1-2 Atalanta et Cagliari 0-1 Milan."
   },
   {
    "id": "bundesliga",

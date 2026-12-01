@@ -1,43 +1,7 @@
 {
- "semaine": "30 novembre – 13 décembre 2026",
+ "semaine": "1er – 14 décembre 2026",
  "fuseau": "Heures de Paris (UTC+1). null = heure non confirmée par les sources consultées.",
  "evenements": [
-  {
-   "date": "2026-11-30",
-   "heure": "02:30",
-   "pays": "Chine",
-   "type": "indicateur",
-   "titre": "PMI officiels de novembre (Bureau national des statistiques)",
-   "enjeu": "Mesure de l'activité chinoise, dont la faiblesse pèse sur le cuivre et les métaux exportés par la Zambie et la RD Congo.",
-   "source": {
-    "nom": "FinanceCalendar – calendrier des indicateurs économiques",
-    "url": "https://www.financecalendar.com/events/category/economic-indicators/day/2026-11-28/"
-   }
-  },
-  {
-   "date": "2026-11-30",
-   "heure": null,
-   "pays": "Allemagne",
-   "type": "indicateur",
-   "titre": "Inflation de novembre (estimations régionales et nationale)",
-   "enjeu": "Premier signal sur l'inflation de novembre en zone euro, avant la réunion de la BCE du 17 décembre.",
-   "source": {
-    "nom": "Lamera Capital – calendrier économique de novembre 2026",
-    "url": "https://lameracapital.com/market-insights/november-2026-economic-calendar-pound-euro-dollar"
-   }
-  },
-  {
-   "date": "2026-11-30",
-   "heure": null,
-   "pays": "RD Congo",
-   "type": "matières premières",
-   "titre": "Entrée en vigueur de la suspension des exportations de cobalt",
-   "enjeu": "Mesure sans date de fin, réévaluée après quatre mois par l'Arecoms ; la RDC fournit environ trois quarts du cobalt mondial.",
-   "source": {
-    "nom": "Africanews (24/11/2026)",
-    "url": "https://www.africanews.com/2026/11/24/dr-congo-halts-cobalt-exports-again-amid-drop-in-prices/"
-   }
-  },
   {
    "date": "2026-12-01",
    "heure": "11:00",
@@ -330,17 +294,33 @@
     "nom": "Insee – prix à la consommation, novembre 2026 (estimation provisoire)",
     "url": "https://www.insee.fr/fr/statistiques/9161375"
    }
-  }
- ],
- "hors_fenetre": [
+  },
   {
-   "date": "2026-12-14/15",
-   "titre": "Sommet du G20 à Miami (Doral, Floride)",
+   "date": "2026-12-14",
+   "heure": "14:30",
+   "pays": "Canada",
+   "type": "indicateur",
+   "titre": "Indice des prix à la consommation de novembre (Statistique Canada)",
+   "enjeu": "Premier indicateur d'inflation publié après la décision de la Banque du Canada du 9 décembre.",
+   "source": {
+    "nom": "FinanceCalendar – décembre 2026",
+    "url": "https://www.financecalendar.com/events/month/2026-12/"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "heure": null,
+   "pays": "États-Unis",
+   "type": "politique",
+   "titre": "Ouverture du sommet du G20 à Miami (Doral, Floride), les 14 et 15 décembre",
+   "enjeu": "Sommet annuel des principales économies, sous présidence américaine.",
    "source": {
     "nom": "Wikipédia – sommet du G20 de 2026",
     "url": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"
    }
-  },
+  }
+ ],
+ "hors_fenetre": [
   {
    "date": "2026-12-17",
    "titre": "Décisions de la BCE (14 h 15) et de la Banque d'Angleterre (13 h) ; Banque du Japon le 18 décembre",
@@ -374,5 +354,5 @@
    }
   }
  ],
- "non_trouve": "Aucun rendez-vous économique sourcé pour les dimanche 6, lundi 7, samedi 12 et dimanche 13 décembre (FinanceCalendar n'affiche aucun indicateur les 5, 6 et 12/12 ; le PIB japonais listé au 7/12 heure de New York tombe le 8/12 à 0 h 50, heure de Paris). Pour respecter la limite de trois rendez-vous par jour, ont été écartés notamment : PMI manufacturier Caixin/RatingDog chinois (1er/12), PMI manufacturiers définitifs mondiaux (1er/12), indice préliminaire de confiance des consommateurs de l'université du Michigan (4/12, 16 h, heure de Paris), inscriptions au chômage américaines (3/12 et 10/12), balance commerciale américaine (8/12), décision de la Banque de réserve de Nouvelle-Zélande et inflation chinoise (9/12 vers 2 h, heure de Paris), résultats d'Adobe (date à confirmer). Aucune réunion de la BCE dans la fenêtre (prochaine décision le 17/12). Heure de l'inflation allemande du 30/11 non confirmée (FinanceCalendar affiche 8 h sans fuseau). Calendrier du 11/12 incomplet. La réunion de l'OPEP+ du 29/11 (passée) a reconduit les objectifs de production pour le premier trimestre 2027, sans accord sur les quotas de 2027 ; prochaine réunion en juin 2027, selon FXEmpire citant Reuters."
+ "non_trouve": "Aucun rendez-vous économique sourcé pour les dimanche 6, lundi 7, samedi 12 et dimanche 13 décembre (FinanceCalendar n'affiche aucun indicateur les 6, 12 et 13/12 ; le PIB japonais listé au 7/12 heure de New York tombe le 8/12 à 0 h 50, heure de Paris). Pour respecter la limite de trois rendez-vous par jour, ont été écartés notamment : PMI manufacturier Caixin/RatingDog chinois et PMI manufacturiers définitifs mondiaux (1er/12), audition de l'ex-PDG de Nvidia Jensen Huang devant trois commissions de la Chambre des représentants (1er/12, selon FourWeekMBA, non recoupé), indice préliminaire de confiance des consommateurs de l'université du Michigan (4/12), inscriptions au chômage américaines (3/12 et 10/12), balance commerciale américaine (8/12), décision de la Banque de réserve de Nouvelle-Zélande et inflation chinoise (9/12 vers 2 h, heure de Paris), fin des débats sur la partie dépenses du budget 2027 au Sénat (9/12, selon Idéal Investisseur), résultats d'Adobe (date à confirmer). Aucune réunion de la BCE dans la fenêtre (prochaine décision le 17/12). Calendrier du 11/12 incomplet. Rendez-vous du 30/11 retirés (passés). Recherches complémentaires limitées ce 1er décembre (quota de recherche atteint) : banques centrales africaines et émergentes non revérifiées."
 }

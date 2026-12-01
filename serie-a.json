@@ -3,7 +3,7 @@
  "nom": "Serie A",
  "pays": "Italie",
  "saison": "2026-27",
- "maj": "13e journée en cours (matchs du 27 au 29 novembre ; Lecce-Atalanta et Cagliari-Milan lundi 30 novembre)",
+ "maj": "13e journée terminée (matchs du 27 au 30 novembre)",
  "classement": [
   {
    "pos": 1,
@@ -43,6 +43,18 @@
   },
   {
    "pos": 4,
+   "club": "Milan",
+   "j": 13,
+   "g": 9,
+   "n": 3,
+   "p": 1,
+   "bp": 29,
+   "bc": 14,
+   "pts": 30,
+   "forme": "DVVVV"
+  },
+  {
+   "pos": 5,
    "club": "Côme",
    "j": 13,
    "g": 9,
@@ -52,18 +64,6 @@
    "bc": 10,
    "pts": 29,
    "forme": "VVDVV"
-  },
-  {
-   "pos": 5,
-   "club": "Milan",
-   "j": 12,
-   "g": 8,
-   "n": 3,
-   "p": 1,
-   "bp": 28,
-   "bc": 14,
-   "pts": 27,
-   "forme": "VDVVV"
   },
   {
    "pos": 6,
@@ -115,15 +115,15 @@
   },
   {
    "pos": 10,
-   "club": "Cagliari",
-   "j": 12,
+   "club": "Atalanta",
+   "j": 13,
    "g": 5,
-   "n": 1,
-   "p": 6,
-   "bp": 10,
-   "bc": 17,
-   "pts": 16,
-   "forme": "DDDVD"
+   "n": 3,
+   "p": 5,
+   "bp": 23,
+   "bc": 25,
+   "pts": 18,
+   "forme": "NDVNV"
   },
   {
    "pos": 11,
@@ -139,15 +139,15 @@
   },
   {
    "pos": 12,
-   "club": "Atalanta",
-   "j": 12,
-   "g": 4,
-   "n": 3,
-   "p": 5,
-   "bp": 21,
-   "bc": 24,
-   "pts": 15,
-   "forme": "NNDVN"
+   "club": "Cagliari",
+   "j": 13,
+   "g": 5,
+   "n": 1,
+   "p": 7,
+   "bp": 10,
+   "bc": 18,
+   "pts": 16,
+   "forme": "DDVDD"
   },
   {
    "pos": 13,
@@ -163,18 +163,6 @@
   },
   {
    "pos": 14,
-   "club": "Lecce",
-   "j": 12,
-   "g": 3,
-   "n": 1,
-   "p": 8,
-   "bp": 12,
-   "bc": 25,
-   "pts": 10,
-   "forme": "DDDND"
-  },
-  {
-   "pos": 15,
    "club": "Monza",
    "j": 13,
    "g": 3,
@@ -186,19 +174,19 @@
    "forme": "DDDVD"
   },
   {
-   "pos": 16,
-   "club": "Fiorentina",
+   "pos": 15,
+   "club": "Lecce",
    "j": 13,
-   "g": 2,
-   "n": 3,
-   "p": 8,
-   "bp": 17,
-   "bc": 29,
-   "pts": 9,
-   "forme": "NVNDD"
+   "g": 3,
+   "n": 1,
+   "p": 9,
+   "bp": 13,
+   "bc": 27,
+   "pts": 10,
+   "forme": "DDNDD"
   },
   {
-   "pos": 17,
+   "pos": 16,
    "club": "Udinese",
    "j": 13,
    "g": 2,
@@ -208,6 +196,18 @@
    "bc": 26,
    "pts": 9,
    "forme": "NDDNV"
+  },
+  {
+   "pos": 17,
+   "club": "Fiorentina",
+   "j": 13,
+   "g": 2,
+   "n": 3,
+   "p": 8,
+   "bp": 17,
+   "bc": 29,
+   "pts": 9,
+   "forme": "NVNDD"
   },
   {
    "pos": 18,
@@ -270,7 +270,7 @@
   {
    "joueur": "Nikola Krstović",
    "club": "Atalanta",
-   "buts": 7
+   "buts": 8
   },
   {
    "joueur": "Anastasios Douvikas",
@@ -298,6 +298,11 @@
    "buts": 6
   },
   {
+   "joueur": "Adrien Rabiot",
+   "club": "Milan",
+   "buts": 6
+  },
+  {
    "joueur": "Lautaro Martínez",
    "club": "Inter",
    "buts": 5
@@ -309,11 +314,6 @@
   },
   {
    "joueur": "Christian Pulisic",
-   "club": "Milan",
-   "buts": 5
-  },
-  {
-   "joueur": "Adrien Rabiot",
    "club": "Milan",
    "buts": 5
   },
@@ -416,7 +416,7 @@
   }
  ],
  "derniere_journee": {
-  "label": "13e journée (Lecce-Atalanta et Cagliari-Milan à jouer le 30 novembre)",
+  "label": "13e journée",
   "matchs": [
    {
     "dom": "Venise",
@@ -457,6 +457,16 @@
     "dom": "Côme",
     "ext": "Juventus",
     "score": "3-0"
+   },
+   {
+    "dom": "Lecce",
+    "ext": "Atalanta",
+    "score": "1-2"
+   },
+   {
+    "dom": "Cagliari",
+    "ext": "Milan",
+    "score": "0-1"
    }
   ]
  },
@@ -469,7 +479,8 @@
    9,
    10,
    11,
-   12
+   12,
+   13
   ],
   "clubs": {
    "Lazio": [
@@ -479,7 +490,8 @@
     25,
     28,
     29,
-    32
+    32,
+    35
    ],
    "Inter": [
     16,
@@ -488,7 +500,8 @@
     25,
     25,
     28,
-    29
+    29,
+    32
    ],
    "Roma": [
     14,
@@ -497,7 +510,8 @@
     21,
     24,
     27,
-    30
+    30,
+    33
    ],
    "Milan": [
     12,
@@ -506,7 +520,8 @@
     18,
     21,
     24,
-    27
+    27,
+    30
    ],
    "Côme": [
     11,
@@ -515,7 +530,8 @@
     20,
     23,
     23,
-    26
+    26,
+    29
    ],
    "Frosinone": [
     10,
@@ -524,18 +540,27 @@
     17,
     20,
     20,
-    20
+    20,
+    23
    ]
   }
  },
  "sources": [
   {
-   "nom": "Tuttosport – classement Serie A 2026-2027 (maj 29 nov. 2026)",
-   "url": "https://www.tuttosport.com/live/classifica-serie-a"
+   "nom": "Maxifoot – classement Serie A 2026-2027 (maj 29 nov. 2026, complété avec les matchs du 30 nov.)",
+   "url": "https://www.maxifoot.fr/resultat-serie-a-italie.htm"
   },
   {
-   "nom": "Maxifoot – résultats Serie A 2026-2027 (13e journée, programme du 30 nov.)",
-   "url": "https://www.maxifoot.fr/resultat-serie-a-italie.htm"
+   "nom": "TMW – 13e journée de Serie A conclue : résultats et buteurs, dont Lecce 1-2 Atalanta et Cagliari 0-1 Milan (30 nov. 2026)",
+   "url": "https://www.tuttomercatoweb.com/serie-a/conclusa-13a-giornata-serie-a-risultati-tabellini-pagelle-tmw-2299275"
+  },
+  {
+   "nom": "Eurosport Italia – Lecce-Atalanta 1-2 : Elmas, Krstović, puis Berisha ; penalty manqué par Kessié (30 nov. 2026)",
+   "url": "https://www.eurosport.it/calcio/serie-a/2026-2027/lecce-atalanta-1-2-al-via-del-mare-succede-tutto-nei-primi-8.-uno-due-elmas-krstovic-poi-berisha.-kessie-fallisce-il-rigore-del-tris-al-78_sto23360382/story.shtml"
+  },
+  {
+   "nom": "Sky Sport – Cagliari-Milan 0-1, but de Rabiot sur une erreur de Caprile (30 nov. 2026)",
+   "url": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-13/cagliari-milan/risultato-gol"
   },
   {
    "nom": "Spettacolo Musica Sport – Serie A, 13e journée : Roma 4-0 Monza, Udinese 1-0 Fiorentina, Sassuolo 0-0 Napoli, Côme 3-0 Juventus (29 nov. 2026)",
