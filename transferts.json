@@ -1,5 +1,5 @@
 {
- "maj": "1er décembre 2026",
+ "maj": "2 décembre 2026",
  "fenetre": "Mercato d'hiver : ouverture le 1er janvier 2027 (dates selon les pays)",
  "dates_fenetre": [
   {
@@ -33,6 +33,93 @@
  ],
  "items": [
   {
+   "joueur": "Facundo Herrera",
+   "de": "Boca Juniors",
+   "vers": "PSG",
+   "championnat": "ligue-1",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Selon le journaliste Daniel Baretto (Radio La Red), le PSG devait envoyer mardi 1er décembre une première offre pour le défenseur central argentin de 20 ans. D'après El Intransigente, cité par Foot Mercato, Boca Juniors n'accepterait de le laisser partir cet hiver que si le PSG le lui prête jusqu'à l'été 2027. Dortmund et Manchester United sont aussi cités.",
+   "source": {
+    "nom": "Foot Mercato (d'après Radio La Red et El Intransigente)",
+    "url": "https://www.footmercato.net/a450073158749096877-mercato-boca-juniors-impose-une-condition-pour-vendre-son-mike-jagger-au-psg"
+   },
+   "date": "2026-12-01",
+   "montant": "clause : 20 M$ (environ 18 M€)"
+  },
+  {
+   "joueur": "Nico Williams",
+   "de": "Athletic Bilbao",
+   "vers": "PSG",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Selon la radio espagnole Cadena SER, citée par Foot Mercato mardi 1er décembre, l'Athletic Bilbao n'entend pas faciliter le départ de l'ailier espagnol de 24 ans, convoité par le PSG : il faudrait payer sa clause libératoire. Le même jour, Foot Mercato rapporte que le PSG ne recrutera pas cet hiver « sauf véritable opportunité de marché ».",
+   "source": {
+    "nom": "Foot Mercato (d'après Cadena SER)",
+    "url": "https://www.footmercato.net/a3865464574631826825-mercato-le-psg-connait-le-prix-a-payer-pour-arracher-nico-williams"
+   },
+   "date": "2026-12-01",
+   "montant": "clause : 95 M€"
+  },
+  {
+   "joueur": "Yassir Zabiri",
+   "de": "Rennes",
+   "vers": "Barcelone",
+   "championnat": "ligue-1",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le FC Barcelone a contacté le Stade Rennais au sujet de l'attaquant international marocain, prêté cette saison au Racing Santander et sous contrat avec Rennes jusqu'en juin 2029, selon le journaliste Albert Fernández (Radio Marca), cité par Foot Mercato mardi 1er décembre. Rennes l'avait recruté l'hiver dernier à Famalicão pour environ 10 millions d'euros.",
+   "source": {
+    "nom": "Foot Mercato (d'après Radio Marca)",
+    "url": "https://www.footmercato.net/a907576714784233683-le-fc-barcelone-a-contacte-rennes-pour-la-sensation-yassir-zabiri"
+   },
+   "date": "2026-12-01"
+  },
+  {
+   "joueur": "William Clem",
+   "de": "FC Copenhague",
+   "vers": "OM",
+   "championnat": "ligue-1",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le directeur sportif de l'OM, Grégory Lorenzi, s'intéresse au milieu défensif danois de 22 ans, dont le contrat avec Copenhague expire en juin 2027 et qui n'a pas prolongé, rapporte Foot Mercato (information exclusive) mardi 1er décembre ; Schalke 04 et Villarreal le suivent aussi.",
+   "source": {
+    "nom": "Foot Mercato",
+    "url": "https://www.footmercato.net/a4570241973106511840-une-premiere-piste-a-cout-zero-se-degage-pour-lom"
+   },
+   "date": "2026-12-01"
+  },
+  {
+   "joueur": "Alejandro Garnacho",
+   "de": "Aston Villa",
+   "vers": "Getafe",
+   "championnat": "premier-league",
+   "type": "prêt",
+   "statut": "rumeur",
+   "texte": "Prêté à Aston Villa par Chelsea, l'ailier argentin pourrait rebondir à Getafe, prêt à lui offrir une porte de sortie cet hiver, selon le Daily Mirror, cité par la revue de presse de Sky Sports mardi 1er décembre. Le type exact d'opération n'est pas précisé.",
+   "source": {
+    "nom": "Sky Sports (d'après le Daily Mirror)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk/13618823/aston-villa-transfer-news-alejandro-garnacho-offered-way-out-of-villa-park-by-spanish-side-getafe-paper-talk"
+   },
+   "date": "2026-12-01",
+   "a_verifier": "type d'opération (prêt ou autre) non précisé par la source"
+  },
+  {
+   "joueur": "Richarlison",
+   "de": "Tottenham",
+   "vers": "Man United",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Selon Fabrizio Romano, cité par Football365 mardi 1er décembre, l'attaquant brésilien quittera Tottenham en janvier, sa relation avec le club étant « complètement rompue » ; ses agents l'ont proposé à Manchester United, ainsi qu'à d'autres clubs anglais, italiens et turcs. Il s'agit à ce stade de simples propositions.",
+   "source": {
+    "nom": "Football365 (d'après Fabrizio Romano)",
+    "url": "https://www.football365.com/news/man-utd-richarlison-offered-latest-transfer-plan"
+   },
+   "date": "2026-12-01"
+  },
+  {
    "joueur": "Ibrahim Maza",
    "de": "Leverkusen",
    "vers": "",
@@ -47,21 +134,6 @@
    "date": "2026-11-30"
   },
   {
-   "joueur": "Facundo Herrera",
-   "de": "Boca Juniors",
-   "vers": "PSG",
-   "championnat": "ligue-1",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Selon le journaliste Daniel Baretto (Radio La Red), cité par Foot Mercato lundi 30 novembre, le PSG prévoyait d'envoyer mardi une première offre pour le défenseur central argentin de 20 ans ; Boca Juniors, qui n'avait encore rien reçu, exige le paiement de sa clause libératoire. Dortmund et Manchester United sont aussi cités par la presse argentine.",
-   "source": {
-    "nom": "Foot Mercato (d'après Radio La Red)",
-    "url": "https://www.footmercato.net/a7317974125947095514-le-psg-va-faire-une-offre-pour-facundo-herrera"
-   },
-   "date": "2026-11-30",
-   "montant": "clause : 20 M$ (environ 18 M€)"
-  },
-  {
    "joueur": "Amine Gouiri",
    "de": "OM",
    "vers": "Bayern",
@@ -72,34 +144,6 @@
    "source": {
     "nom": "Foot Mercato (d'après TZ)",
     "url": "https://www.footmercato.net/a1064574533138776797-bayern-munich-la-piste-amine-gouiri-est-confirmee"
-   },
-   "date": "2026-11-30"
-  },
-  {
-   "joueur": "Nicolò Tresoldi",
-   "de": "Club Bruges",
-   "vers": "Bayern",
-   "championnat": "bundesliga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le Bayern veut renforcer son attaque en janvier et l'attaquant de Club Bruges fait partie des pistes étudiées, selon Sky Germany, cité par Foot Mercato ; « aucune décision définitive n'a encore été prise », précise le site.",
-   "source": {
-    "nom": "Foot Mercato (d'après Sky Germany)",
-    "url": "https://www.footmercato.net/a751880366742208250-le-bayern-munich-chamboule-ses-plans-sur-le-mercato"
-   },
-   "date": "2026-11-30"
-  },
-  {
-   "joueur": "Ethan Nwaneri",
-   "de": "Dortmund",
-   "vers": "",
-   "championnat": "bundesliga",
-   "type": "prêt",
-   "statut": "rumeur",
-   "texte": "Prêté par Arsenal, le milieu offensif anglais de 20 ans n'a pas marqué en 14 matchs avec Dortmund ; selon Sky Sports Germany, cité par Foot Mercato, son avenir au club est incertain et une évaluation est prévue en janvier, Arsenal disposant d'une clause de rappel l'hiver.",
-   "source": {
-    "nom": "Foot Mercato (d'après Sky Sports Germany)",
-    "url": "https://www.footmercato.net/a6254291350026948743-dortmund-veut-deja-se-debarrasser-de-lancien-flop-de-lom-ethan-nwaneri"
    },
    "date": "2026-11-30"
   },
@@ -117,48 +161,6 @@
    },
    "date": "2026-11-29",
    "montant": "option de rachat : 80 M€"
-  },
-  {
-   "joueur": "Nico Williams",
-   "de": "Athletic Bilbao",
-   "vers": "PSG",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Interrogé sur l'intérêt prêté au PSG après la victoire de l'Athletic à Malaga (4-3), l'ailier espagnol, sous contrat jusqu'en 2035, est resté évasif : « Je ne sais pas trop ce qui se passe autour de moi. Je suis concentré sur mon équipe », rapporte Foot Mercato dimanche 29 novembre.",
-   "source": {
-    "nom": "Foot Mercato",
-    "url": "https://www.footmercato.net/a885260278381791897-mercato-nico-williams-repond-a-linteret-du-psg"
-   },
-   "date": "2026-11-29"
-  },
-  {
-   "joueur": "Eric-Maxim Choupo-Moting",
-   "de": "New York Red Bulls",
-   "vers": "Bayern",
-   "championnat": "bundesliga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Libre en janvier à la fin de son contrat en MLS, l'attaquant de 37 ans serait intéressé par un retour au Bayern (2020-2024) pour pallier l'absence de Harry Kane, blessé jusqu'en mars au moins, selon Sky Germany. Son agent, Roger Wittmann, a déclaré à Bild : « Bien sûr qu'il pourrait, parce qu'il connaît le Bayern, non ? Mais c'est au Bayern d'en décider », rapporte Foot Mercato dimanche 29 novembre.",
-   "source": {
-    "nom": "Foot Mercato (d'après Sky Germany et Bild)",
-    "url": "https://www.footmercato.net/a5386920889959474646-bayern-munich-le-veteran-eric-maxim-choupo-moting-candidate-pour-remplacer-harry-kane"
-   },
-   "date": "2026-11-29"
-  },
-  {
-   "joueur": "Ilyas Hidaoui",
-   "de": "Académie Mohammed VI",
-   "vers": "Barcelone",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Selon le quotidien SPORT, cité par Foot Mercato dimanche 29 novembre, le FC Barcelone aurait formulé une offre pour ce défenseur marocain de 18 ans formé à l'Académie Mohammed VI, sans confirmation ; Everton, où il est actuellement à l'essai, figure parmi les clubs concurrents.",
-   "source": {
-    "nom": "Foot Mercato (d'après SPORT)",
-    "url": "https://www.footmercato.net/a5962060713601398529-maroc-le-fc-barcelone-veut-piocher-a-lacademie-mohammed-vi"
-   },
-   "date": "2026-11-29"
   },
   {
    "joueur": "Joane Gadou",
@@ -190,18 +192,18 @@
    "date": "2026-11-28"
   },
   {
-   "joueur": "Camilo Duran",
-   "de": "Celtic",
-   "vers": "Leeds",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Associé à Leeds United, l'attaquant du Celtic a écarté ces rumeurs et assure être concentré sur la course au titre en Écosse, selon le Daily Record, cité par la revue de presse de Sky Sports samedi 28 novembre.",
+   "joueur": "Brahim Díaz",
+   "de": "Real Madrid",
+   "vers": "",
+   "championnat": "liga",
+   "type": "prolongation",
+   "statut": "officiel",
+   "texte": "Le Real Madrid a annoncé vendredi 27 novembre la prolongation du contrat du milieu offensif international marocain jusqu'au 30 juin 2031, selon le communiqué officiel du club.",
    "source": {
-    "nom": "Sky Sports (d'après le Daily Record)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk/13617847/arsenal-women-nick-cushing-among-candidates-to-replace-renee-slegers-at-the-emirates"
+    "nom": "Real Madrid (communiqué officiel)",
+    "url": "https://www.realmadrid.com/fr-FR/actualites/club/announcements/comunicado-oficial-renovacion-de-brahim-27-11-2026"
    },
-   "date": "2026-11-28"
+   "date": "2026-11-27"
   }
  ]
 }

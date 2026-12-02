@@ -1,5 +1,5 @@
 {
- "maj": "1er décembre 2026",
+ "maj": "2 décembre 2026",
  "competitions": [
   {
    "id": "ligue-1",
@@ -75,14 +75,8 @@
   {
    "id": "premier-league",
    "nom": "Premier League",
-   "journee": "13e journée (1er-3 décembre, en semaine)",
+   "journee": "Fin de la 13e journée (2-3 décembre) et 14e journée (5-6 décembre)",
    "matchs": [
-    {
-     "date": "2026-12-01",
-     "heure": "21:00",
-     "dom": "Coventry",
-     "ext": "Ipswich"
-    },
     {
      "date": "2026-12-02",
      "heure": "20:30",
@@ -136,9 +130,69 @@
      "heure": "21:00",
      "dom": "Tottenham",
      "ext": "Fulham"
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "13:30",
+     "dom": "Chelsea",
+     "ext": "Liverpool"
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "16:00",
+     "dom": "Leeds",
+     "ext": "Ipswich"
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "16:00",
+     "dom": "Aston Villa",
+     "ext": "Crystal Palace"
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "16:00",
+     "dom": "Bournemouth",
+     "ext": "Hull City"
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "16:00",
+     "dom": "Man United",
+     "ext": "Coventry"
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "18:30",
+     "dom": "Nottingham Forest",
+     "ext": "Brighton"
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "21:00",
+     "dom": "Brentford",
+     "ext": "Man City"
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "15:00",
+     "dom": "Newcastle",
+     "ext": "Sunderland"
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "15:00",
+     "dom": "Everton",
+     "ext": "Fulham"
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "17:30",
+     "dom": "Tottenham",
+     "ext": "Arsenal"
     }
    ],
-   "note": "Programme et horaires (heure de Paris) relevés sur Maxifoot, non recoupés avec le site de la Premier League. Résultats de la 12e journée (dimanche 29) selon Maxifoot : Everton 1-1 Liverpool, Sunderland 0-2 Tottenham (doublé de James Maddison), Brighton 0-1 Newcastle, Crystal Palace 2-3 Hull City, Fulham 1-2 Bournemouth, Arsenal 2-2 Man City. Arsenal reste en tête avec 29 points, devant Man City (23)."
+   "note": "13e journée : programme et horaires (heure de Paris) relevés sur Maxifoot. Mardi 1er décembre, Coventry a battu Ipswich 2-0 (doublé de Brandon Thomas-Asante), selon Sky Sports et ESPN. 14e journée : horaires de Forest-Brighton, Brentford-Man City, Newcastle-Sunderland, Everton-Fulham et Tottenham-Arsenal (derby du nord de Londres, dimanche 6 à 17 h 30) confirmés par Sky Sports, diffuseur ; les autres horaires proviennent de Legz, non recoupés avec le site de la Premier League."
   },
   {
    "id": "liga",
@@ -794,6 +848,22 @@
   {
    "nom": "Maxifoot – Bundesliga 2026-2027, 11e et 12e journées",
    "url": "https://www.maxifoot.fr/resultat-bundesliga-allemagne.htm"
+  },
+  {
+   "nom": "Sky Sports – Coventry 2-0 Ipswich (1er déc. 2026)",
+   "url": "https://www.skysports.com/football/coventry-city-vs-ipswich-town/559568"
+  },
+  {
+   "nom": "ESPN – Coventry 2-0 Ipswich (1er déc. 2026)",
+   "url": "https://www.espn.co.uk/football/match/_/gameId/401879221"
+  },
+  {
+   "nom": "Sky Sports – Matchs de Premier League diffusés en décembre 2026",
+   "url": "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december"
+  },
+  {
+   "nom": "Legz – Premier League 2026-27, 14e journée",
+   "url": "https://www.legz.com.au/epl/fixtures/2026-27/round-14"
   }
  ]
 }

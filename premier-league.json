@@ -3,7 +3,7 @@
  "nom": "Premier League",
  "pays": "Angleterre",
  "saison": "2026-27",
- "maj": "12e journée terminée (matchs du 27 au 29 novembre)",
+ "maj": "13e journée en cours : 1 match joué (Coventry-Ipswich, mardi 1er décembre) ; les 9 autres rencontres ont lieu les 2 et 3 décembre",
  "classement": [
   {
    "pos": 1,
@@ -163,6 +163,18 @@
   },
   {
    "pos": 14,
+   "club": "Coventry",
+   "j": 13,
+   "g": 5,
+   "n": 0,
+   "p": 8,
+   "bp": 15,
+   "bc": 24,
+   "pts": 15,
+   "forme": "VDVDV"
+  },
+  {
+   "pos": 15,
    "club": "Nottingham Forest",
    "j": 12,
    "g": 3,
@@ -174,28 +186,16 @@
    "forme": "NDVDV"
   },
   {
-   "pos": 15,
+   "pos": 16,
    "club": "Ipswich",
-   "j": 12,
+   "j": 13,
    "g": 3,
    "n": 3,
-   "p": 6,
+   "p": 7,
    "bp": 17,
-   "bc": 24,
+   "bc": 26,
    "pts": 12,
-   "forme": "NNDDN"
-  },
-  {
-   "pos": 16,
-   "club": "Coventry",
-   "j": 12,
-   "g": 4,
-   "n": 0,
-   "p": 8,
-   "bp": 13,
-   "bc": 24,
-   "pts": 12,
-   "forme": "DVDVD"
+   "forme": "NDDND"
   },
   {
    "pos": 17,
@@ -366,57 +366,12 @@
   }
  ],
  "derniere_journee": {
-  "label": "12e journée",
+  "label": "13e journée (en cours, 1 match sur 10 joué)",
   "matchs": [
    {
-    "dom": "Nottingham Forest",
-    "ext": "Chelsea",
-    "score": "3-2"
-   },
-   {
-    "dom": "Ipswich",
-    "ext": "Aston Villa",
-    "score": "2-2"
-   },
-   {
-    "dom": "Man United",
-    "ext": "Brentford",
-    "score": "0-4"
-   },
-   {
-    "dom": "Leeds",
-    "ext": "Coventry",
-    "score": "3-0"
-   },
-   {
-    "dom": "Everton",
-    "ext": "Liverpool",
-    "score": "1-1"
-   },
-   {
-    "dom": "Fulham",
-    "ext": "Bournemouth",
-    "score": "1-2"
-   },
-   {
-    "dom": "Crystal Palace",
-    "ext": "Hull",
-    "score": "2-3"
-   },
-   {
-    "dom": "Sunderland",
-    "ext": "Tottenham",
-    "score": "0-2"
-   },
-   {
-    "dom": "Brighton",
-    "ext": "Newcastle",
-    "score": "0-1"
-   },
-   {
-    "dom": "Arsenal",
-    "ext": "Man City",
-    "score": "2-2"
+    "dom": "Coventry",
+    "ext": "Ipswich",
+    "score": "2-0"
    }
   ]
  },
@@ -520,6 +475,14 @@
   {
    "nom": "Maxifoot – résultats et classement Premier League 2026-2027 (12e journée, maj 29 nov. 2026)",
    "url": "https://www.maxifoot.fr/resultat-premier-league-angleterre.htm"
+  },
+  {
+   "nom": "Sky Sports – Coventry 2-0 Ipswich, doublé de Brandon Thomas-Asante (1er déc. 2026)",
+   "url": "https://www.skysports.com/football/coventry-city-vs-ipswich-town/559568"
+  },
+  {
+   "nom": "VAVEL – Coventry 2-0 Ipswich (1er déc. 2026)",
+   "url": "https://www.vavel.com/en/football/2026/12/01/premier-league/1281711-coventry-2-0-ipswich-brandon-thomas-asante-match-winner.html"
   },
   {
    "nom": "Foot Mercato – buteurs Premier League 2026/2027 (complété avec les buts du 29 nov. relevés par Maxifoot)",

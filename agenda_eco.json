@@ -1,43 +1,18 @@
 {
- "semaine": "1er – 14 décembre 2026",
+ "semaine": "2 – 15 décembre 2026",
  "fuseau": "Heures de Paris (UTC+1). null = heure non confirmée par les sources consultées.",
  "evenements": [
   {
-   "date": "2026-12-01",
-   "heure": "11:00",
-   "pays": "Zone euro",
-   "type": "indicateur",
-   "titre": "Inflation de novembre, estimation rapide (Eurostat)",
-   "attendu": "Octobre : 4,0 % sur un an (estimation flash)",
-   "enjeu": "Dernier chiffre avant la réunion de la BCE des 16-17 décembre, où une hausse de taux est anticipée.",
-   "source": {
-    "nom": "FinanceCalendar – décembre 2026 ; Lamera Capital",
-    "url": "https://www.financecalendar.com/events/month/2026-12/"
-   }
-  },
-  {
-   "date": "2026-12-01",
-   "heure": "16:00",
-   "pays": "États-Unis",
-   "type": "indicateur",
-   "titre": "Indice ISM manufacturier de novembre et offres d'emploi JOLTS d'octobre",
-   "enjeu": "Premiers indicateurs de décembre sur l'industrie et le marché du travail américains, avant la réunion de la Fed du 9 décembre.",
-   "source": {
-    "nom": "FinanceCalendar – décembre 2026 ; Bureau of Labor Statistics – calendrier de décembre 2026",
-    "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
-   }
-  },
-  {
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "heure": null,
-   "pays": "France",
-   "type": "politique",
-   "titre": "Revalorisation du Smic de 1,6 %",
-   "attendu": "12,51 euros brut de l'heure (contre 12,31), soit environ 1 897 euros brut mensuels",
-   "enjeu": "Hausse anticipée décidée face à l'inflation ; elle rattrape le salaire de base de nombreux agents publics.",
+   "pays": "UEMOA",
+   "type": "banque centrale",
+   "titre": "Réunion du Comité de politique monétaire de la BCEAO à Dakar",
+   "attendu": "Taux directeur actuel : 3 % (taux marginal : 5 %), inchangé depuis la baisse de 25 pb de mars",
+   "enjeu": "Quatrième et dernière réunion de l'année de la banque centrale des huit pays de l'Union économique et monétaire ouest-africaine.",
    "source": {
-    "nom": "UNCCAS",
-    "url": "https://www.unccas.org/plf-et-plfss-2027-le-senat-la-manoeuvre-les-ordonnances-se-profilent"
+    "nom": "Direction générale du Trésor de Côte d'Ivoire – « BCEAO : le Comité de politique monétaire se réunit le 2 décembre » (19/11/2026)",
+    "url": "https://tresor.gouv.ci/tres/bceao-le-comite-de-politique-monetaire-se-reunit-le-2-decembre/"
    }
   },
   {
@@ -48,9 +23,10 @@
    "titre": "Taux de chômage d'octobre (Eurostat)",
    "enjeu": "État du marché du travail européen avant la réunion de la BCE.",
    "source": {
-    "nom": "FinanceCalendar – décembre 2026",
+    "nom": "FinanceCalendar – décembre 2026 ; Bytes Europe",
     "url": "https://www.financecalendar.com/events/month/2026-12/"
-   }
+   },
+   "attendu": "6,5 % (consensus), comme en septembre, selon Bytes Europe"
   },
   {
    "date": "2026-12-02",
@@ -60,21 +36,10 @@
    "titre": "Rapport ADP sur l'emploi privé (novembre)",
    "enjeu": "Avant-goût du rapport officiel sur l'emploi du vendredi 4 décembre.",
    "source": {
-    "nom": "FinanceCalendar – décembre 2026",
+    "nom": "FinanceCalendar – décembre 2026 ; Bytes Europe",
     "url": "https://www.financecalendar.com/events/month/2026-12/"
-   }
-  },
-  {
-   "date": "2026-12-02",
-   "heure": null,
-   "pays": "États-Unis",
-   "type": "entreprises",
-   "titre": "Résultats de Salesforce et de Synopsys (dates estimées)",
-   "enjeu": "Logiciels d'entreprise et IA, après les doutes qui ont fait chuter les valeurs technologiques en novembre.",
-   "source": {
-    "nom": "TheStreet – calendrier des résultats, semaine du 30 nov. 2026 (dates estimées)",
-    "url": "https://pro.thestreet.com/earnings/week/2026-11-30"
-   }
+   },
+   "attendu": "80 000 créations de postes (consensus), après 86 000, selon Bytes Europe"
   },
   {
    "date": "2026-12-03",
@@ -86,7 +51,8 @@
    "source": {
     "nom": "FinanceCalendar – décembre 2026",
     "url": "https://www.financecalendar.com/events/month/2026-12/"
-   }
+   },
+   "attendu": "54,5 (consensus, inchangé), selon Bytes Europe"
   },
   {
    "date": "2026-12-03",
@@ -103,13 +69,14 @@
   {
    "date": "2026-12-03",
    "heure": null,
-   "pays": "États-Unis",
-   "type": "entreprises",
-   "titre": "Résultats de Dollar General, Lululemon et Ulta Beauty (dates estimées)",
-   "enjeu": "Premiers retours de la distribution sur la saison des fêtes.",
+   "pays": "Zone euro",
+   "type": "indicateur",
+   "titre": "Indices PMI des services et composite de novembre (S&P Global, définitifs)",
+   "attendu": "PMI composite : 51,7 (consensus, comme l'estimation précédente), selon Bytes Europe",
+   "enjeu": "Mesure finale de l'activité du secteur privé européen avant la réunion de la BCE du 17 décembre ; publications équivalentes au Royaume-Uni et aux États-Unis le même jour.",
    "source": {
-    "nom": "TheStreet – calendrier des résultats, semaine du 30 nov. 2026 (dates estimées)",
-    "url": "https://pro.thestreet.com/earnings/week/2026-11-30"
+    "nom": "Bytes Europe – calendrier économique du 30 nov. au 4 déc. 2026",
+    "url": "https://www.byteseu.com/2556873/"
    }
   },
   {
@@ -120,9 +87,10 @@
    "titre": "Rapport officiel sur l'emploi de novembre (Employment Situation)",
    "enjeu": "Dernier rapport sur l'emploi avant la réunion de la Fed du 9 décembre, pour laquelle les marchés anticipent largement une hausse de taux.",
    "source": {
-    "nom": "Bureau of Labor Statistics – calendrier de décembre 2026",
+    "nom": "Bureau of Labor Statistics – calendrier de décembre 2026 ; Bytes Europe",
     "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
-   }
+   },
+   "attendu": "90 000 créations de postes (consensus), après 165 000 ; taux de chômage attendu stable à 4,1 %, selon Bytes Europe"
   },
   {
    "date": "2026-12-04",
@@ -162,6 +130,18 @@
    }
   },
   {
+   "date": "2026-12-07",
+   "heure": "21:00",
+   "pays": "États-Unis",
+   "type": "indicateur",
+   "titre": "Crédit à la consommation d'octobre (statistique G.19 de la Fed)",
+   "enjeu": "Indicateur de l'endettement des ménages américains, publié à la veille de l'ouverture de la réunion de la Fed.",
+   "source": {
+    "nom": "Réserve fédérale – calendrier de décembre 2026",
+    "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+   }
+  },
+  {
    "date": "2026-12-08",
    "heure": "00:50",
    "pays": "Japon",
@@ -169,9 +149,10 @@
    "titre": "PIB du 3e trimestre (estimation révisée)",
    "enjeu": "Mesure révisée de la croissance japonaise, avant la réunion de la Banque du Japon de décembre.",
    "source": {
-    "nom": "FinanceCalendar – décembre 2026",
+    "nom": "FinanceCalendar – décembre 2026 ; LiteFinance",
     "url": "https://www.financecalendar.com/events/month/2026-12/"
-   }
+   },
+   "attendu": "Estimation préliminaire : 0 % sur un trimestre (−0,1 % sur un an), selon LiteFinance"
   },
   {
    "date": "2026-12-08",
@@ -181,20 +162,21 @@
    "titre": "Décision de politique monétaire de la Banque de réserve d'Australie",
    "enjeu": "Dernière décision de l'année de la banque centrale australienne.",
    "source": {
-    "nom": "FinanceCalendar – décembre 2026",
-    "url": "https://www.financecalendar.com/events/month/2026-12/"
-   }
+    "nom": "LiteFinance – calendrier de la semaine du 7 au 13 décembre 2026 ; FinanceCalendar",
+    "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-07122026-13122026/"
+   },
+   "attendu": "Taux actuel : 4,85 % après la hausse de novembre, selon LiteFinance"
   },
   {
    "date": "2026-12-08",
    "heure": "14:30",
    "pays": "États-Unis",
    "type": "indicateur",
-   "titre": "Productivité et coûts unitaires du travail du 3e trimestre (BLS)",
-   "enjeu": "Éclaire la dynamique des salaires, scrutée par la Fed à la veille de sa réunion du 9 décembre.",
+   "titre": "Balance commerciale d'octobre et productivité du 3e trimestre (révisée)",
+   "enjeu": "Commerce extérieur et dynamique des coûts salariaux, scrutés par la Fed au premier jour de sa réunion des 8 et 9 décembre.",
    "source": {
-    "nom": "Bureau of Labor Statistics – calendrier de décembre 2026",
-    "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    "nom": "Jorgai – calendrier de la semaine du 7 décembre 2026 ; Bureau of Labor Statistics",
+    "url": "https://jorgai.com/blog/stock-market-week-december-7-2026"
    }
   },
   {
@@ -214,12 +196,13 @@
    "heure": "20:00",
    "pays": "États-Unis",
    "type": "banque centrale",
-   "titre": "Décision de politique monétaire de la Réserve fédérale (FOMC)",
-   "enjeu": "Une hausse des taux est largement anticipée, selon Lamera Capital ; dernière réunion de l'année de la Fed.",
+   "titre": "Décision de politique monétaire de la Réserve fédérale (FOMC des 8 et 9 décembre)",
+   "enjeu": "Dernière réunion de l'année de la Fed, avec de nouvelles projections économiques ; une hausse des taux est largement anticipée, selon Lamera Capital.",
    "source": {
-    "nom": "FinanceCalendar – décembre 2026 ; Lamera Capital",
-    "url": "https://www.financecalendar.com/events/month/2026-12/"
-   }
+    "nom": "Réserve fédérale – calendrier de décembre 2026 ; LiteFinance ; Lamera Capital",
+    "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+   },
+   "attendu": "Hausse de 25 pb attendue, à 4,25 %, selon LiteFinance ; conférence de presse du président Kevin Warsh à 20 h 30"
   },
   {
    "date": "2026-12-09",
@@ -244,7 +227,8 @@
    "source": {
     "nom": "Admiral Markets – décisions des banques centrales en décembre 2026",
     "url": "https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times"
-   }
+   },
+   "attendu": "Taux actuel : 0 % ; statu quo largement attendu, selon LiteFinance"
   },
   {
    "date": "2026-12-10",
@@ -254,7 +238,7 @@
    "titre": "Indice des prix à la consommation de novembre (BLS)",
    "enjeu": "Publié au lendemain de la décision de la Fed du 9 décembre.",
    "source": {
-    "nom": "Bureau of Labor Statistics – calendrier de décembre 2026",
+    "nom": "Bureau of Labor Statistics – calendrier de décembre 2026 ; Jorgai",
     "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
    }
   },
@@ -263,7 +247,7 @@
    "heure": null,
    "pays": "États-Unis",
    "type": "entreprises",
-   "titre": "Résultats d'Oracle, Broadcom et Costco (dates estimées)",
+   "titre": "Résultats d'Oracle, Broadcom et Costco (dates à confirmer)",
    "enjeu": "Oracle et Broadcom, très exposés aux investissements dans l'IA, après les doutes qui ont fait chuter les valeurs technologiques en novembre.",
    "source": {
     "nom": "FinanceCalendar – décembre 2026",
@@ -297,6 +281,19 @@
   },
   {
    "date": "2026-12-14",
+   "heure": "00:50",
+   "pays": "Japon",
+   "type": "indicateur",
+   "titre": "Enquête Tankan de la Banque du Japon (4e trimestre)",
+   "attendu": "Indice des grands industriels : 24 au 3e trimestre, selon LiteFinance",
+   "enjeu": "Baromètre du moral des entreprises japonaises, quatre jours avant la décision de la Banque du Japon du 18 décembre.",
+   "source": {
+    "nom": "LiteFinance – calendrier de la semaine du 7 au 13 décembre 2026",
+    "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-07122026-13122026/"
+   }
+  },
+  {
+   "date": "2026-12-14",
    "heure": "14:30",
    "pays": "Canada",
    "type": "indicateur",
@@ -318,9 +315,53 @@
     "nom": "Wikipédia – sommet du G20 de 2026",
     "url": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"
    }
+  },
+  {
+   "date": "2026-12-15",
+   "heure": "08:00",
+   "pays": "Royaume-Uni",
+   "type": "indicateur",
+   "titre": "Rapport sur le marché du travail (Office for National Statistics)",
+   "enjeu": "Emploi et salaires britanniques, deux jours avant la décision de la Banque d'Angleterre du 17 décembre.",
+   "source": {
+    "nom": "FinanceCalendar – décembre 2026",
+    "url": "https://www.financecalendar.com/events/month/2026-12/"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "heure": "14:30",
+   "pays": "États-Unis",
+   "type": "indicateur",
+   "titre": "Indice des prix à la production de novembre (BLS)",
+   "enjeu": "Pression sur les prix en amont, après la décision de la Fed et l'indice des prix à la consommation du 10 décembre.",
+   "source": {
+    "nom": "FinanceCalendar – décembre 2026",
+    "url": "https://www.financecalendar.com/events/month/2026-12/"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "heure": "22:05",
+   "pays": "États-Unis",
+   "type": "entreprises",
+   "titre": "Résultats trimestriels de Micron Technology (date à confirmer)",
+   "enjeu": "Fabricant de mémoires très exposé à la demande liée à l'IA, après les turbulences des valeurs de semi-conducteurs en novembre.",
+   "source": {
+    "nom": "FinanceCalendar – décembre 2026",
+    "url": "https://www.financecalendar.com/events/month/2026-12/"
+   }
   }
  ],
  "hors_fenetre": [
+  {
+   "date": "2026-12-16",
+   "titre": "Décision de la Riksbank (9 h 30) ; ventes au détail américaines de novembre",
+   "source": {
+    "nom": "Admiral Markets – décisions des banques centrales en décembre 2026 ; FinanceCalendar",
+    "url": "https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times"
+   }
+  },
   {
    "date": "2026-12-17",
    "titre": "Décisions de la BCE (14 h 15) et de la Banque d'Angleterre (13 h) ; Banque du Japon le 18 décembre",
@@ -352,7 +393,15 @@
     "nom": "SARB – déclaration de politique monétaire de novembre 2026",
     "url": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/november"
    }
+  },
+  {
+   "date": "2027-06-06",
+   "titre": "Prochaine réunion ministérielle confirmée de l'OPEP+ (43e), qui doit fixer les niveaux de production de 2027 ; aucune réunion de l'OPEP+ annoncée dans la fenêtre, le comité de suivi (JMMC) pouvant en convoquer une à tout moment",
+   "source": {
+    "nom": "World Oil Monitor – calendrier des réunions de l'OPEP+",
+    "url": "https://worldoilmonitor.com/opec-meeting-schedule"
+   }
   }
  ],
- "non_trouve": "Aucun rendez-vous économique sourcé pour les dimanche 6, lundi 7, samedi 12 et dimanche 13 décembre (FinanceCalendar n'affiche aucun indicateur les 6, 12 et 13/12 ; le PIB japonais listé au 7/12 heure de New York tombe le 8/12 à 0 h 50, heure de Paris). Pour respecter la limite de trois rendez-vous par jour, ont été écartés notamment : PMI manufacturier Caixin/RatingDog chinois et PMI manufacturiers définitifs mondiaux (1er/12), audition de l'ex-PDG de Nvidia Jensen Huang devant trois commissions de la Chambre des représentants (1er/12, selon FourWeekMBA, non recoupé), indice préliminaire de confiance des consommateurs de l'université du Michigan (4/12), inscriptions au chômage américaines (3/12 et 10/12), balance commerciale américaine (8/12), décision de la Banque de réserve de Nouvelle-Zélande et inflation chinoise (9/12 vers 2 h, heure de Paris), fin des débats sur la partie dépenses du budget 2027 au Sénat (9/12, selon Idéal Investisseur), résultats d'Adobe (date à confirmer). Aucune réunion de la BCE dans la fenêtre (prochaine décision le 17/12). Calendrier du 11/12 incomplet. Rendez-vous du 30/11 retirés (passés). Recherches complémentaires limitées ce 1er décembre (quota de recherche atteint) : banques centrales africaines et émergentes non revérifiées."
+ "non_trouve": "Aucun rendez-vous économique sourcé pour les dimanche 6, samedi 12 et dimanche 13 décembre (le Tankan japonais, publié le 13/12 à 23 h 50 GMT, tombe le 14/12 à 0 h 50, heure de Paris). Aucune réunion de la BCE dans la fenêtre : la décision de décembre est attendue le jeudi 17/12 (14 h 15) ; la Fed se réunit les 8 et 9 décembre (et non les 15-16), selon le calendrier officiel de la Réserve fédérale. Pour respecter la limite de trois rendez-vous par jour, ont été écartés notamment : résultats de Salesforce (2/12, date à confirmer), PMI définitifs britanniques et américains et inscriptions au chômage américaines (3/12 et 10/12), ventes au détail de la zone euro et confiance des consommateurs de l'université du Michigan (4/12), résultats de Lululemon (8/12, selon Jorgai, et non le 3/12 comme estimé précédemment), décision de la Banque de réserve de Nouvelle-Zélande et inflation chinoise (9/12 vers 2 h, heure de Paris), résultats d'Adobe (9/12 selon FinanceCalendar), inflation allemande définitive (10/12). Ventes au détail américaines : LiteFinance les place au 11/12, FinanceCalendar au 16/12 (discordance, non retenues dans la fenêtre). Résultats de Dollar General et Ulta Beauty (estimés au 3/12) non reconfirmés et retirés. PMI flash de décembre de la zone euro et commerce extérieur chinois de novembre : dates non vérifiées (quota de recherche atteint le 2/12). Rendez-vous du 1er/12 retirés (passés)."
 }

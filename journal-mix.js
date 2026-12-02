@@ -3,6 +3,7 @@
 // Le dossier des voix contient un MP3 par section, nommé d'après l'ordre ci-dessous (les absents sont sautés) :
 //   ouverture, monde, france, afrique, outremer, eco, culture, sport, fin
 // Le kit contient : generique.mp3, tapis.mp3, fin.mp3, j-<rubrique>.mp3 (monde, france, afrique, outremer, eco, culture, sport).
+// Écrit aussi les chapitres (début/fin de chaque rubrique) dans <tmp>/mosaiq-chapitres.json, repris par tools/audio.js.
 // Nécessite ffmpeg et ffprobe.
 const fs = require('fs'), path = require('path'), os = require('os');
 const { execFileSync } = require('child_process');
@@ -80,5 +81,19 @@ ff([...place.flatMap(([f]) => ['-i', f]), '-filter_complex',
   place.map((_, i) => `[p${i}]`).join('') + `amix=inputs=${place.length}:normalize=0:duration=longest[o]`,
   '-map', '[o]', '-ac', '1', cur]);
 ff(['-i', cur, '-af', 'loudnorm=I=-16:TP=-1.5:LRA=9', '-ar', SR, '-ac', '1', '-c:a', 'libmp3lame', '-b:a', '96k', out]);
+// 6. chapitres : chaque rubrique commence à son jingle et se termine juste après la dernière syllabe de sa voix
+//    (+0,45 s de respiration), avant la conclusion ou le jingle suivant : pas de son coupé en plein milieu.
+const marks = place.map(([f, s]) => [path.basename(f, '.wav'), s]);
+const chapitres = [];
+marks.forEach(([n, s], i) => {
+  if (!n.startsWith('j-')) return;
+  const id = n.slice(2), sec = marks.slice(i + 1).find(([m]) => m === 's-' + id);
+  const next = marks.slice(i + 1).find(([m]) => m.startsWith('j-') || m === 's-fin2' || m === 's-fin');
+  let fin = sec ? sec[1] + 0.35 + dur(W('v-' + id)) + 0.45 : (next ? next[1] : dur(out));
+  if (next) fin = Math.min(fin, next[1] - 0.25);
+  chapitres.push({ id, debut: +Math.max(0, s - 0.2).toFixed(2), fin: +fin.toFixed(2) });
+});
+const duree_s = dur(out);
+fs.writeFileSync(path.join(os.tmpdir(), 'mosaiq-chapitres.json'), JSON.stringify({ duree_s, chapitres }));
 fs.rmSync(tmp, { recursive: true, force: true });
-console.log(JSON.stringify({ fichier: out, duree_s: Math.round(dur(out)), sections: secs }));
+console.log(JSON.stringify({ fichier: out, duree_s: Math.round(duree_s), sections: secs, chapitres }));

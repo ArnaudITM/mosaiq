@@ -1,40 +1,269 @@
 {
  "editions": {
+  "2026-12-02": {
+   "fichier": "2026-12-02.mp3",
+   "duree": "4 min 42",
+   "secondes": 282,
+   "voix": "Romain (ElevenLabs)",
+   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le mercredi 2 décembre.\nAu sommaire ce matin… Kim Jong Un reçu en visite d'État par Xi Jinping à Pékin, sans aucune mention de la dénucléarisation. Donald Trump annonce l'abandon des S-400 russes par la Turquie, en échange de F-35. Et dans le Golfe, Riyad et Doha signent un pacte de défense.\n\nOn commence par la Turquie. Donald Trump affirme qu'Ankara a accepté de se défaire de ses systèmes antiaériens russes S-400. Cela ouvrirait la voie à la vente de chasseurs américains F-35. La Turquie, exclue du programme depuis 2019, n'a pas confirmé officiellement l'accord.\nEt les lectures divergent. À Washington, Donald Trump résume : « nous ne pouvons pas le faire s'ils ont les 400 ». À Ankara, le ministre de la Défense, Yaşar Güler, se dit prêt à renoncer à la propriété des S-400 : « je crois que nous allons régler cela bientôt ». Et en Grèce, qui a commandé 20 F-35, la perspective d'un achat turc inquiète de longue date.\nAilleurs dans le monde… à Pékin, Kim Jong Un effectue la première visite d'État d'un dirigeant nord-coréen en Chine depuis 1982. Le programme nucléaire nord-coréen n'a pas été évoqué.\nEt dans le Golfe, l'Arabie saoudite et le Qatar ont signé un pacte de défense. Donald Trump, lui, assure ne chercher « aucun accord » avec l'Iran.\n\nEn France, le Sénat a voté mardi, contre l'avis du gouvernement, le non-remplacement d'un fonctionnaire sur deux partant à la retraite, dans le budget 2027. Les sénateurs ont aussi voté 3 jours de carence pour les agents publics.\nPrésidentielle : la droite reste sans accord. Un dîner chez Gérard Larcher n'a pas permis aux 4 candidats de la droite et du centre de s'entendre sur une méthode de départage. À gauche, les Écologistes ont publié un accord pour soutenir Jean-Luc Mélenchon.\n\nEn Afrique… en Mauritanie, une pirogue de migrants partie de Bargny, près de Dakar, a fait naufrage au large de Nouadhibou. Au moins 100 morts selon Reuters, 224 selon un responsable municipal cité par la BBC. Le bilan n'est pas officiel.\nEn République démocratique du Congo, les rebelles du Front pour la refondation de la nation, dirigé par Joseph Kabila, avancent vers Uvira. Des milliers de civils ont fui vers le Burundi.\nEt en Afrique du Sud, la croissance repart : plus 0,4 % au troisième trimestre, après une contraction de 0,1 %.\n\nDans les Outre-mer… l'Assemblée nationale a adopté définitivement l'indemnisation élargie des victimes des essais nucléaires en Polynésie, par 203 voix pour et aucune contre.\nEt en Nouvelle-Calédonie, 40 millions de francs de plus contre le scarabée rhinocéros. Le ravageur est présent dans 17 des 33 communes.\n\nCôté économie, les Bourses débutent décembre en hausse. Le Nasdaq a gagné 1,31 % mardi, et le CAC 40 0,83 %, à 8 217 points. Le pétrole s'envole : plus 4,81 % pour le Brent. Dans la zone euro, l'inflation ralentit à 3,7 % en novembre, contre 4 % en octobre.\nEn tech et sciences, la sonde Europa Clipper, de la NASA, frôle la Terre jeudi, à environ 3 200 kilomètres au-dessus de l'Atlantique, en route vers Jupiter.\n\nEn culture, « Fatherland », le film du Polonais Paweł Pawlikowski, sort en salles ce mercredi. Il suit Thomas Mann dans l'Allemagne de 1949. Le film a reçu, ex aequo, le prix de la mise en scène à Cannes.\nEt à Rennes, la 48e édition des Trans Musicales s'ouvre ce soir, avec 74 artistes, jusqu'au 6 décembre.\n\nPour finir, le sport. En Premier League, Coventry a battu Ipswich 2 à 0, grâce à un doublé de Brandon Thomas-Asante.\nEn NBA, Houston a battu Toronto 119 à 114 et partage la tête de l'Ouest avec San Antonio.\nEt Chicago a battu New York 123 à 117, avec 11 points du Français Noa Essengue.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
+   "chapitres": [
+    {
+     "id": "monde",
+     "debut": 28.33,
+     "fin": 90.21
+    },
+    {
+     "id": "france",
+     "debut": 90.31,
+     "fin": 123.31
+    },
+    {
+     "id": "afrique",
+     "debut": 123.41,
+     "fin": 161.77
+    },
+    {
+     "id": "outremer",
+     "debut": 161.87,
+     "fin": 184.63
+    },
+    {
+     "id": "eco",
+     "debut": 184.73,
+     "fin": 219.17
+    },
+    {
+     "id": "culture",
+     "debut": 219.27,
+     "fin": 241.95
+    },
+    {
+     "id": "sport",
+     "debut": 242.05,
+     "fin": 265.69
+    }
+   ]
+  },
   "2026-12-01": {
    "fichier": "2026-12-01.mp3",
    "duree": "4 min 34",
    "secondes": 274,
    "voix": "Romain (ElevenLabs)",
-   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le mardi 1er décembre.\nAu sommaire ce matin… L'Estonie ferme sa frontière terrestre avec la Russie, et Moscou dénonce un « rideau de fer ». À Gaza, la force internationale de stabilisation est « mobilisée », mais Israël n'en accepte qu'un pilote. Et Rodrigo Duterte plaide non coupable devant la Cour pénale internationale.\n\nOn commence par l'Estonie. Les passages routiers et piétons vers la Russie, dont celui de Narva, ont fermé lundi soir, pour au moins 6 mois. Tallinn attribue au renseignement militaire russe une tentative d'incendie contre un fabricant de drones militaires. Moscou dément.\nEt les lectures divergent. À Tallinn, le ministre des Affaires étrangères, Margus Tsahkna, prévient : « les actions hostiles de la Russie ont un prix ». À Moscou, l'agence d'État TASS cite la diplomate Maria Zakharova, qui y voit « un nouvel accès de russophobie débridée ». Et à Narva, ville russophone, l'ancienne maire Katri Raik résume : « Narva n'est plus une ville-pont, mais une impasse. »\nAilleurs dans le monde… à Gaza, le Conseil de la paix annonce la mobilisation de la force de stabilisation, avec le Maroc, le Kosovo et l'Albanie. Israël limite ce déploiement « pilote » au désarmement du Hamas.\nEt à La Haye, l'ancien président philippin Rodrigo Duterte, 81 ans, a plaidé non coupable de crimes contre l'humanité liés à la « guerre contre la drogue ».\n\nEn France, la cour d'appel de Paris a condamné lundi Nicolas Sarkozy à 5 ans de prison pour association de malfaiteurs, dans l'affaire du financement libyen. Mais sans mandat de dépôt : l'ancien président ne retourne pas en détention. Ses avocats annoncent un pourvoi en cassation, qui suspend la peine.\nAu Sénat, sur le budget 2027, les sénateurs ont supprimé 200 millions d'euros que l'État se réservait sur le Fonds vert, et ajouté 250 millions pour le vélo… contre l'avis du gouvernement.\n\nEn Afrique, au Sénégal, le président Bassirou Diomaye Faye juge sans valeur juridique le rejet de son budget rectificatif par les députés. Il évoque une possible dissolution de l'Assemblée.\nEn République démocratique du Congo, un centre de santé de Beni a été attaqué dimanche, en pleine épidémie d'Ebola, qui a fait 6 025 morts.\nEn Tanzanie, la Haute Cour juge inconstitutionnel le blocage du réseau social X, et ordonne sa réouverture.\nEt au Nigeria, la croissance accélère à 4,99 % au troisième trimestre.\n\nDans les Outre-mer… à La Réunion, le sans-plomb repasse sous les 2 euros : 1,82 euro le litre ce mardi, contre 2,11 en novembre.\nEt en Guyane, malgré les averses, l'intérieur reste ravitaillé par avion : 95 vols militaires ont acheminé 180 tonnes de marchandises.\n\nCôté économie, Wall Street rebondit avec l'intelligence artificielle : le Nasdaq a gagné 1,45 % lundi. Mais le S&P 500 et le Nasdaq sortent de leur plus mauvais mois de novembre depuis 2008. À Paris, le CAC 40 a cédé 0,07 %.\nEn tech et sciences, Anthropic repousse à janvier l'entraînement de son prochain modèle, pour renforcer sécurité et alignement. Son patron, Dario Amodei, appelle le Congrès américain à légiférer.\n\nEn culture, à Lagos, le chanteur congolais Fally Ipupa sera mercredi la tête d'affiche des CAF Awards, les trophées de la Confédération africaine de football.\nEt au Vietnam, l'auteur d'un livre sur Hô Chi Minh, Nguyen Thanh Nam, cofondateur du groupe FPT, est condamné à 6 ans de prison.\n\nPour finir, le sport. En Serie A, le Milan s'est imposé 1 à 0 à Cagliari, sur un but d'Adrien Rabiot, et remonte au 4e rang.\nEn NBA, Milwaukee a battu San Antonio 132 à 125, avec 17 points du Français Ousmane Dieng.\nEt en football américain, Carolina a battu Tampa Bay 38 à 20, porté par Chuba Hubbard et ses 3 touchdowns.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !"
+   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le mardi 1er décembre.\nAu sommaire ce matin… L'Estonie ferme sa frontière terrestre avec la Russie, et Moscou dénonce un « rideau de fer ». À Gaza, la force internationale de stabilisation est « mobilisée », mais Israël n'en accepte qu'un pilote. Et Rodrigo Duterte plaide non coupable devant la Cour pénale internationale.\n\nOn commence par l'Estonie. Les passages routiers et piétons vers la Russie, dont celui de Narva, ont fermé lundi soir, pour au moins 6 mois. Tallinn attribue au renseignement militaire russe une tentative d'incendie contre un fabricant de drones militaires. Moscou dément.\nEt les lectures divergent. À Tallinn, le ministre des Affaires étrangères, Margus Tsahkna, prévient : « les actions hostiles de la Russie ont un prix ». À Moscou, l'agence d'État TASS cite la diplomate Maria Zakharova, qui y voit « un nouvel accès de russophobie débridée ». Et à Narva, ville russophone, l'ancienne maire Katri Raik résume : « Narva n'est plus une ville-pont, mais une impasse. »\nAilleurs dans le monde… à Gaza, le Conseil de la paix annonce la mobilisation de la force de stabilisation, avec le Maroc, le Kosovo et l'Albanie. Israël limite ce déploiement « pilote » au désarmement du Hamas.\nEt à La Haye, l'ancien président philippin Rodrigo Duterte, 81 ans, a plaidé non coupable de crimes contre l'humanité liés à la « guerre contre la drogue ».\n\nEn France, la cour d'appel de Paris a condamné lundi Nicolas Sarkozy à 5 ans de prison pour association de malfaiteurs, dans l'affaire du financement libyen. Mais sans mandat de dépôt : l'ancien président ne retourne pas en détention. Ses avocats annoncent un pourvoi en cassation, qui suspend la peine.\nAu Sénat, sur le budget 2027, les sénateurs ont supprimé 200 millions d'euros que l'État se réservait sur le Fonds vert, et ajouté 250 millions pour le vélo… contre l'avis du gouvernement.\n\nEn Afrique, au Sénégal, le président Bassirou Diomaye Faye juge sans valeur juridique le rejet de son budget rectificatif par les députés. Il évoque une possible dissolution de l'Assemblée.\nEn République démocratique du Congo, un centre de santé de Beni a été attaqué dimanche, en pleine épidémie d'Ebola, qui a fait 6 025 morts.\nEn Tanzanie, la Haute Cour juge inconstitutionnel le blocage du réseau social X, et ordonne sa réouverture.\nEt au Nigeria, la croissance accélère à 4,99 % au troisième trimestre.\n\nDans les Outre-mer… à La Réunion, le sans-plomb repasse sous les 2 euros : 1,82 euro le litre ce mardi, contre 2,11 en novembre.\nEt en Guyane, malgré les averses, l'intérieur reste ravitaillé par avion : 95 vols militaires ont acheminé 180 tonnes de marchandises.\n\nCôté économie, Wall Street rebondit avec l'intelligence artificielle : le Nasdaq a gagné 1,45 % lundi. Mais le S&P 500 et le Nasdaq sortent de leur plus mauvais mois de novembre depuis 2008. À Paris, le CAC 40 a cédé 0,07 %.\nEn tech et sciences, Anthropic repousse à janvier l'entraînement de son prochain modèle, pour renforcer sécurité et alignement. Son patron, Dario Amodei, appelle le Congrès américain à légiférer.\n\nEn culture, à Lagos, le chanteur congolais Fally Ipupa sera mercredi la tête d'affiche des CAF Awards, les trophées de la Confédération africaine de football.\nEt au Vietnam, l'auteur d'un livre sur Hô Chi Minh, Nguyen Thanh Nam, cofondateur du groupe FPT, est condamné à 6 ans de prison.\n\nPour finir, le sport. En Serie A, le Milan s'est imposé 1 à 0 à Cagliari, sur un but d'Adrien Rabiot, et remonte au 4e rang.\nEn NBA, Milwaukee a battu San Antonio 132 à 125, avec 17 points du Français Ousmane Dieng.\nEt en football américain, Carolina a battu Tampa Bay 38 à 20, porté par Chuba Hubbard et ses 3 touchdowns.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
+   "chapitres": [
+    {
+     "id": "monde",
+     "debut": 29.6,
+     "fin": 92.45
+    },
+    {
+     "id": "france",
+     "debut": 92.5,
+     "fin": 123.85
+    },
+    {
+     "id": "afrique",
+     "debut": 123.9,
+     "fin": 159.75
+    },
+    {
+     "id": "outremer",
+     "debut": 159.8,
+     "fin": 181.35
+    },
+    {
+     "id": "eco",
+     "debut": 181.4,
+     "fin": 213.25
+    },
+    {
+     "id": "culture",
+     "debut": 213.3,
+     "fin": 232.95
+    },
+    {
+     "id": "sport",
+     "debut": 233,
+     "fin": 257.85
+    }
+   ]
   },
   "2026-11-30": {
    "fichier": "2026-11-30.mp3",
    "duree": "4 min 27",
    "secondes": 267,
    "voix": "Romain (ElevenLabs)",
-   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le lundi 30 novembre.\nAu sommaire ce matin… En Espagne, le Parti populaire et Vox obtiennent la majorité absolue, et Pedro Sánchez reconnaît sa défaite. Au Yémen, les Houthis disent avoir frappé le port saoudien de Djeddah. Et Kim Jong Un est annoncé en visite d'État en Chine.\n\nOn commence par l'Espagne. Au lendemain des législatives anticipées, le Parti populaire d'Alberto Núñez Feijóo arrive en tête. Selon un décompte à 99,8 %, le Parti populaire et Vox totalisent 184 sièges sur 350… au-delà des 176 nécessaires à la majorité absolue. Pedro Sánchez, au pouvoir depuis 8 ans, a reconnu sa défaite.\nEt les lectures divergent. À droite, le quotidien El Español retient la formule de Feijóo : le Parti populaire « a abattu le mur ». À gauche, Pedro Sánchez déclare : « Nous reconnaissons et acceptons le résultat ».À Washington, Rome et Budapest, Donald Trump, Giorgia Meloni et Viktor Orbán saluent le résultat. Et l'agence Associated Press souligne qu'une entrée de Vox au gouvernement serait une première pour l'extrême droite depuis la mort de Franco.\nAilleurs dans le monde… au Yémen, les Houthis ont menacé les ports saoudiens de la mer Rouge, puis revendiqué une frappe sur Djeddah. Riyad ne l'a pas confirmée.\nEt Pékin et Pyongyang annoncent une visite d'État de Kim Jong Un en Chine, à l'invitation de Xi Jinping, sans date.\n\nEn France, le Sénat a adopté dimanche la partie recettes du budget 2027, avec un déficit public prévu à 5,1 %. Les négociations entre l'exécutif et les groupes parlementaires s'ouvrent ce lundi.\nLe Sénat a aussi fait volte-face. Il rétablit la demi-part fiscale à vie pour les personnes ayant élevé seules un enfant. Et il renonce à fiscaliser les indemnités journalières des malades en affection de longue durée.\n\nEn Afrique, en Algérie, le Front de libération nationale arrive en tête des élections locales, avec une participation d'environ 35 %.\nAu Soudan du Sud, le président Salva Kiir a levé l'état d'urgence dans 4 régions, avant les élections générales du 11 février.\nEn Guinée équatoriale, à Malabo, le Tchadien Mahamat Idriss Déby Itno prend la présidence de la Communauté économique des États de l'Afrique centrale, qui acte le départ du Rwanda.\n\nDans les Outre-mer… en Nouvelle-Calédonie, Air Calédonie reprend ses vols vers Maré le 4 décembre, après 9 mois de blocage de l'aérodrome de La Roche.\nEt en Martinique, 238 séismes volcaniques ont été enregistrés sous la montagne Pelée en une semaine. La vigilance jaune est maintenue.\n\nCôté économie, l'OPEP+, l'Organisation des pays exportateurs de pétrole et leurs alliés, n'a pas fixé ses objectifs de production pour 2027. Les quotas actuels sont reconduits pour le premier trimestre.\nAux États-Unis, le Black Friday a battu un record : 13,1 milliards de dollars de ventes en ligne, selon Adobe Analytics.\nEn tech et sciences, OpenAI contre-attaque en justice et accuse Apple d'avoir fait pression sur des fournisseurs pour qu'ils ne travaillent pas avec lui. Apple dénonce une manœuvre de diversion.\n\nEn culture, à Nantes, le Festival des 3 Continents a doublement primé « Trop c'est trop », un documentaire d'Elisé Sawasawa sur les déplacés du Nord-Kivu.\nEt à Lyon, la Fête des Lumières annonce 27 œuvres sur 20 sites, du 5 au 8 décembre.\n\nPour finir, le sport. En rugby, le Quinze de France a battu l'Afrique du Sud 40 à 34 à Twickenham, et remporte le premier Championnat des nations.\nEn Coupe Davis, l'Italie a battu l'Espagne 2 à 1 à Bologne. Elle s'impose pour la quatrième année de suite.\nEt en Formule 1, doublé Mercedes au Grand Prix du Qatar : Kimi Antonelli devance George Russell.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !"
+   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le lundi 30 novembre.\nAu sommaire ce matin… En Espagne, le Parti populaire et Vox obtiennent la majorité absolue, et Pedro Sánchez reconnaît sa défaite. Au Yémen, les Houthis disent avoir frappé le port saoudien de Djeddah. Et Kim Jong Un est annoncé en visite d'État en Chine.\n\nOn commence par l'Espagne. Au lendemain des législatives anticipées, le Parti populaire d'Alberto Núñez Feijóo arrive en tête. Selon un décompte à 99,8 %, le Parti populaire et Vox totalisent 184 sièges sur 350… au-delà des 176 nécessaires à la majorité absolue. Pedro Sánchez, au pouvoir depuis 8 ans, a reconnu sa défaite.\nEt les lectures divergent. À droite, le quotidien El Español retient la formule de Feijóo : le Parti populaire « a abattu le mur ». À gauche, Pedro Sánchez déclare : « Nous reconnaissons et acceptons le résultat ».À Washington, Rome et Budapest, Donald Trump, Giorgia Meloni et Viktor Orbán saluent le résultat. Et l'agence Associated Press souligne qu'une entrée de Vox au gouvernement serait une première pour l'extrême droite depuis la mort de Franco.\nAilleurs dans le monde… au Yémen, les Houthis ont menacé les ports saoudiens de la mer Rouge, puis revendiqué une frappe sur Djeddah. Riyad ne l'a pas confirmée.\nEt Pékin et Pyongyang annoncent une visite d'État de Kim Jong Un en Chine, à l'invitation de Xi Jinping, sans date.\n\nEn France, le Sénat a adopté dimanche la partie recettes du budget 2027, avec un déficit public prévu à 5,1 %. Les négociations entre l'exécutif et les groupes parlementaires s'ouvrent ce lundi.\nLe Sénat a aussi fait volte-face. Il rétablit la demi-part fiscale à vie pour les personnes ayant élevé seules un enfant. Et il renonce à fiscaliser les indemnités journalières des malades en affection de longue durée.\n\nEn Afrique, en Algérie, le Front de libération nationale arrive en tête des élections locales, avec une participation d'environ 35 %.\nAu Soudan du Sud, le président Salva Kiir a levé l'état d'urgence dans 4 régions, avant les élections générales du 11 février.\nEn Guinée équatoriale, à Malabo, le Tchadien Mahamat Idriss Déby Itno prend la présidence de la Communauté économique des États de l'Afrique centrale, qui acte le départ du Rwanda.\n\nDans les Outre-mer… en Nouvelle-Calédonie, Air Calédonie reprend ses vols vers Maré le 4 décembre, après 9 mois de blocage de l'aérodrome de La Roche.\nEt en Martinique, 238 séismes volcaniques ont été enregistrés sous la montagne Pelée en une semaine. La vigilance jaune est maintenue.\n\nCôté économie, l'OPEP+, l'Organisation des pays exportateurs de pétrole et leurs alliés, n'a pas fixé ses objectifs de production pour 2027. Les quotas actuels sont reconduits pour le premier trimestre.\nAux États-Unis, le Black Friday a battu un record : 13,1 milliards de dollars de ventes en ligne, selon Adobe Analytics.\nEn tech et sciences, OpenAI contre-attaque en justice et accuse Apple d'avoir fait pression sur des fournisseurs pour qu'ils ne travaillent pas avec lui. Apple dénonce une manœuvre de diversion.\n\nEn culture, à Nantes, le Festival des 3 Continents a doublement primé « Trop c'est trop », un documentaire d'Elisé Sawasawa sur les déplacés du Nord-Kivu.\nEt à Lyon, la Fête des Lumières annonce 27 œuvres sur 20 sites, du 5 au 8 décembre.\n\nPour finir, le sport. En rugby, le Quinze de France a battu l'Afrique du Sud 40 à 34 à Twickenham, et remporte le premier Championnat des nations.\nEn Coupe Davis, l'Italie a battu l'Espagne 2 à 1 à Bologne. Elle s'impose pour la quatrième année de suite.\nEt en Formule 1, doublé Mercedes au Grand Prix du Qatar : Kimi Antonelli devance George Russell.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
+   "chapitres": [
+    {
+     "id": "monde",
+     "debut": 26.8,
+     "fin": 93.15
+    },
+    {
+     "id": "france",
+     "debut": 93.2,
+     "fin": 121.85
+    },
+    {
+     "id": "afrique",
+     "debut": 121.9,
+     "fin": 152.15
+    },
+    {
+     "id": "outremer",
+     "debut": 152.2,
+     "fin": 173.45
+    },
+    {
+     "id": "eco",
+     "debut": 173.5,
+     "fin": 207.65
+    },
+    {
+     "id": "culture",
+     "debut": 207.7,
+     "fin": 225.65
+    },
+    {
+     "id": "sport",
+     "debut": 225.7,
+     "fin": 250.85
+    }
+   ]
   },
   "2026-11-29": {
    "fichier": "2026-11-29.mp3",
    "duree": "4 min 08",
    "secondes": 248,
    "voix": "Romain (ElevenLabs)",
-   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le dimanche 29 novembre.\nAu sommaire ce matin… À Taïwan, le Kuomintang garde Taipei. L'Espagne vote pour des législatives anticipées. Et l'OPEP+ se réunit sur ses quotas de production de 2027.\n\nOn commence par l'Espagne. 38,6 millions d'électeurs sont appelés aux urnes ce dimanche pour des législatives anticipées, convoquées par Pedro Sánchez. Les sondages publiés avant l'interdiction donnaient l'avantage à une alliance du Parti populaire et de Vox… qui pourrait faire entrer l'extrême droite au gouvernement pour la première fois depuis la fin du franquisme. Les premiers résultats sont attendus après 22 h 30.\nEt les lectures divergent. À gauche, le site Público rapporte qu'Ada Colau revendique « l'esprit de la remontada ». Dans la presse conservatrice, Vozpópuli mettait en avant un sondage donnant 205 sièges au Parti populaire et à Vox. En Catalogne, le quotidien Ara rapporte que Junts exclut tout accord avec le Parti populaire allié à Vox.\nAilleurs dans le monde… à Taïwan, le maire sortant de Taipei, Chiang Wan-an, du Kuomintang, est réélu avec près de 54 % des voix. Mais le Parti démocrate progressiste, au pouvoir, gagne du terrain ailleurs, dont à Taichung.\nEt selon le maire de Moscou, 460 drones ukrainiens ont visé la région de la capitale russe dans la nuit de vendredi à samedi.\n\nEn France, le Sénat examine le budget 2027. Les sénateurs ont ramené à 2,4 milliards d'euros l'effort demandé aux collectivités locales, contre 5,5 milliards dans le texte du gouvernement.\nIls ont aussi adopté un amendement de Bruno Retailleau qui double le prix d'une première demande de titre de séjour, et porte à 1 000 euros le timbre de naturalisation.\n\nEn Afrique, au Burundi, la commission électorale a rejeté la candidature du principal opposant, Agathon Rwasa, pour la présidentielle de mai prochain.\nEn Ouganda, Moderna et l'Institut de recherche sur les virus ont lancé l'essai d'un vaccin à ARN messager contre Ebola… une première en Afrique.\nEt en Zambie, les autorités ont interdit un rassemblement contre la suppression de la limite des mandats présidentiels.\n\nDans les Outre-mer… en Guyane, face à la sécheresse, l'armée ravitaille par avion les communes isolées, dont Maripasoula : 180 tonnes livrées depuis le 22 octobre.\nEt en Guadeloupe, les cas évocateurs de dengue ont doublé en un mois.\n\nCôté économie, les 21 membres de l'OPEP+, l'Organisation des pays exportateurs de pétrole et leurs alliés, se réunissent en ligne ce dimanche pour fixer leurs quotas de production de 2027.\nEt la République démocratique du Congo, qui assure environ les trois quarts du cobalt mondial, suspend ses exportations à partir de lundi.\nEn tech et sciences, le cargo Cygnus doit décoller ce dimanche de Floride, avec environ 5 tonnes de fret pour la Station spatiale internationale.\n\nEn culture, l'Étoile d'or du Festival international du film de Marrakech revient au film camerounais « La Maison du vent », d'Auguste Bernard Kouemo Yanghu.\nEt à Tunis, l'Opéra a annulé le concert de Chimène Badi prévu le 5 décembre, après des appels au boycott.\n\nPour finir, le sport. En Coupe Davis, l'Espagne a battu la Grande-Bretagne 2 à 0 et affronte l'Italie en finale ce dimanche.\nEn Ligue 1, Abdallah Sima a marqué 5 buts lors de la victoire de Lens à Angers, 5 à 2.\nEt en rugby, Lyon a battu Toulouse 35 à 22 en Top 14.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !"
+   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le dimanche 29 novembre.\nAu sommaire ce matin… À Taïwan, le Kuomintang garde Taipei. L'Espagne vote pour des législatives anticipées. Et l'OPEP+ se réunit sur ses quotas de production de 2027.\n\nOn commence par l'Espagne. 38,6 millions d'électeurs sont appelés aux urnes ce dimanche pour des législatives anticipées, convoquées par Pedro Sánchez. Les sondages publiés avant l'interdiction donnaient l'avantage à une alliance du Parti populaire et de Vox… qui pourrait faire entrer l'extrême droite au gouvernement pour la première fois depuis la fin du franquisme. Les premiers résultats sont attendus après 22 h 30.\nEt les lectures divergent. À gauche, le site Público rapporte qu'Ada Colau revendique « l'esprit de la remontada ». Dans la presse conservatrice, Vozpópuli mettait en avant un sondage donnant 205 sièges au Parti populaire et à Vox. En Catalogne, le quotidien Ara rapporte que Junts exclut tout accord avec le Parti populaire allié à Vox.\nAilleurs dans le monde… à Taïwan, le maire sortant de Taipei, Chiang Wan-an, du Kuomintang, est réélu avec près de 54 % des voix. Mais le Parti démocrate progressiste, au pouvoir, gagne du terrain ailleurs, dont à Taichung.\nEt selon le maire de Moscou, 460 drones ukrainiens ont visé la région de la capitale russe dans la nuit de vendredi à samedi.\n\nEn France, le Sénat examine le budget 2027. Les sénateurs ont ramené à 2,4 milliards d'euros l'effort demandé aux collectivités locales, contre 5,5 milliards dans le texte du gouvernement.\nIls ont aussi adopté un amendement de Bruno Retailleau qui double le prix d'une première demande de titre de séjour, et porte à 1 000 euros le timbre de naturalisation.\n\nEn Afrique, au Burundi, la commission électorale a rejeté la candidature du principal opposant, Agathon Rwasa, pour la présidentielle de mai prochain.\nEn Ouganda, Moderna et l'Institut de recherche sur les virus ont lancé l'essai d'un vaccin à ARN messager contre Ebola… une première en Afrique.\nEt en Zambie, les autorités ont interdit un rassemblement contre la suppression de la limite des mandats présidentiels.\n\nDans les Outre-mer… en Guyane, face à la sécheresse, l'armée ravitaille par avion les communes isolées, dont Maripasoula : 180 tonnes livrées depuis le 22 octobre.\nEt en Guadeloupe, les cas évocateurs de dengue ont doublé en un mois.\n\nCôté économie, les 21 membres de l'OPEP+, l'Organisation des pays exportateurs de pétrole et leurs alliés, se réunissent en ligne ce dimanche pour fixer leurs quotas de production de 2027.\nEt la République démocratique du Congo, qui assure environ les trois quarts du cobalt mondial, suspend ses exportations à partir de lundi.\nEn tech et sciences, le cargo Cygnus doit décoller ce dimanche de Floride, avec environ 5 tonnes de fret pour la Station spatiale internationale.\n\nEn culture, l'Étoile d'or du Festival international du film de Marrakech revient au film camerounais « La Maison du vent », d'Auguste Bernard Kouemo Yanghu.\nEt à Tunis, l'Opéra a annulé le concert de Chimène Badi prévu le 5 décembre, après des appels au boycott.\n\nPour finir, le sport. En Coupe Davis, l'Espagne a battu la Grande-Bretagne 2 à 0 et affronte l'Italie en finale ce dimanche.\nEn Ligue 1, Abdallah Sima a marqué 5 buts lors de la victoire de Lens à Angers, 5 à 2.\nEt en rugby, Lyon a battu Toulouse 35 à 22 en Top 14.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
+   "chapitres": [
+    {
+     "id": "monde",
+     "debut": 23.5,
+     "fin": 91.95
+    },
+    {
+     "id": "france",
+     "debut": 92,
+     "fin": 116.65
+    },
+    {
+     "id": "afrique",
+     "debut": 116.7,
+     "fin": 143.95
+    },
+    {
+     "id": "outremer",
+     "debut": 144,
+     "fin": 162.05
+    },
+    {
+     "id": "eco",
+     "debut": 162.1,
+     "fin": 192.65
+    },
+    {
+     "id": "culture",
+     "debut": 192.7,
+     "fin": 210.85
+    },
+    {
+     "id": "sport",
+     "debut": 210.9,
+     "fin": 232.55
+    }
+   ]
   },
   "2026-11-28": {
    "fichier": "2026-11-28.mp3",
    "duree": "4 min 25",
    "secondes": 265,
    "voix": "Romain (ElevenLabs)",
-   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le samedi 28 novembre.\nAu sommaire ce matin… Taïwan aux urnes, sous pression militaire chinoise. L'agence S&P abaisse la perspective de la France. Et l'Espagne avant le vote de dimanche.\n\nOn commence par l'Irak. Le Premier ministre Ali al-Zaidi veut placer sous contrôle fédéral les postes-frontières et des champs pétroliers du Kurdistan autonome, au nom de la lutte contre la contrebande. Vendredi, Donald Trump lui a apporté un soutien public. Erbil dénonce une atteinte à ses droits constitutionnels… et des milliers de Kurdes ont manifesté.\nEt les lectures divergent. À Washington, CNN y voit la consécration de l'alignement américain sur Bagdad. Dans la presse du Golfe, la reprise en main est justifiée par la lutte contre la corruption et la contrebande. Au Kurdistan, les autorités nient toute exportation illicite, et les deux grands partis kurdes parlent d'une « ligne rouge ».\nAilleurs dans le monde… les Taïwanais élisent aujourd'hui quelque 11 000 responsables locaux. À Taipei, le maire sortant du Kuomintang affronte Puma Shen, recherché par la police chinoise pour « séparatisme ». Pékin a déployé avions et navires autour de l'île.\nEt en Espagne, c'est la journée de réflexion avant les législatives anticipées de dimanche. La quasi-totalité des sondages publiés donnaient une majorité au Parti populaire et à Vox. Pedro Sánchez se dit sûr de l'emporter.\n\nEn France, députés et sénateurs se sont accordés pour mettre fin au devoir conjugal. Le texte doit encore être voté par les deux chambres, à partir du 7 décembre à l'Assemblée nationale.\nAutre sujet : le reste à charge des seniors va augmenter. Un décret publié vendredi modifie le calcul de l'allocation personnalisée d'autonomie à domicile, à partir du 1er janvier 2027. Le gouvernement en attend 250 millions d'euros d'économies pour les départements.\n\nEn Afrique, au Kenya, le prédicateur Paul Nthenge Mackenzie a été reconnu coupable de l'ensemble des chefs d'accusation dans le dossier terroriste de Shakahola.\nEn Gambie, 8 candidats sont en lice pour la présidentielle du 5 décembre. Adama Barrow brigue un troisième mandat.\nEn Érythrée, Asmara accuse l'Éthiopie de masquer des visées « irrédentistes » derrière sa diplomatie maritime.\nEt en Tunisie, la banque centrale maintient son taux directeur à 7 %.\n\nDans les Outre-mer… à Mayotte, des riverains ont dressé jeudi des barrages contre l'insécurité, après la mort de 3 adolescents en une semaine dans des violences entre bandes.\nEt en Polynésie, une carte offrant au moins 10 % de remise sur des produits de première nécessité est soumise à l'assemblée.\n\nCôté économie, l'agence S&P a maintenu vendredi la note A+ de la France, mais a abaissé sa perspective de stable à négative. Les trois grandes agences assortissent désormais la note française d'une menace de dégradation.\nSelon l'estimation provisoire de l'Insee, l'inflation serait de 2,9 % sur un an en novembre, après 3,4 % en octobre.\nEn tech et sciences, la Commission européenne propose un règlement sur les technologies quantiques… assorti d'un fonds souverain de 50 milliards d'euros pour la tech européenne.\n\nEn culture, Simon Abkarian succédera à Ariane Mnouchkine à la direction du Théâtre du Soleil, à l'automne 2027. Elle le dirige depuis sa fondation, en 1964.\nEt au Sénégal, le festival de courts métrages Dakar Court crée un marché du film pour sa 9e édition, avec la Côte d'Ivoire comme invitée d'honneur.\n\nPour finir, le sport. En Ligue 1, Brest a battu le Paris FC 1 à 0 et occupe provisoirement la 3e place. En Coupe Davis, l'Italie a battu la Tchéquie 2 à 1 à Bologne : elle est en finale pour la quatrième année de suite. Et en football américain, Buffalo a battu Kansas City 13 à 10.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !"
+   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le samedi 28 novembre.\nAu sommaire ce matin… Taïwan aux urnes, sous pression militaire chinoise. L'agence S&P abaisse la perspective de la France. Et l'Espagne avant le vote de dimanche.\n\nOn commence par l'Irak. Le Premier ministre Ali al-Zaidi veut placer sous contrôle fédéral les postes-frontières et des champs pétroliers du Kurdistan autonome, au nom de la lutte contre la contrebande. Vendredi, Donald Trump lui a apporté un soutien public. Erbil dénonce une atteinte à ses droits constitutionnels… et des milliers de Kurdes ont manifesté.\nEt les lectures divergent. À Washington, CNN y voit la consécration de l'alignement américain sur Bagdad. Dans la presse du Golfe, la reprise en main est justifiée par la lutte contre la corruption et la contrebande. Au Kurdistan, les autorités nient toute exportation illicite, et les deux grands partis kurdes parlent d'une « ligne rouge ».\nAilleurs dans le monde… les Taïwanais élisent aujourd'hui quelque 11 000 responsables locaux. À Taipei, le maire sortant du Kuomintang affronte Puma Shen, recherché par la police chinoise pour « séparatisme ». Pékin a déployé avions et navires autour de l'île.\nEt en Espagne, c'est la journée de réflexion avant les législatives anticipées de dimanche. La quasi-totalité des sondages publiés donnaient une majorité au Parti populaire et à Vox. Pedro Sánchez se dit sûr de l'emporter.\n\nEn France, députés et sénateurs se sont accordés pour mettre fin au devoir conjugal. Le texte doit encore être voté par les deux chambres, à partir du 7 décembre à l'Assemblée nationale.\nAutre sujet : le reste à charge des seniors va augmenter. Un décret publié vendredi modifie le calcul de l'allocation personnalisée d'autonomie à domicile, à partir du 1er janvier 2027. Le gouvernement en attend 250 millions d'euros d'économies pour les départements.\n\nEn Afrique, au Kenya, le prédicateur Paul Nthenge Mackenzie a été reconnu coupable de l'ensemble des chefs d'accusation dans le dossier terroriste de Shakahola.\nEn Gambie, 8 candidats sont en lice pour la présidentielle du 5 décembre. Adama Barrow brigue un troisième mandat.\nEn Érythrée, Asmara accuse l'Éthiopie de masquer des visées « irrédentistes » derrière sa diplomatie maritime.\nEt en Tunisie, la banque centrale maintient son taux directeur à 7 %.\n\nDans les Outre-mer… à Mayotte, des riverains ont dressé jeudi des barrages contre l'insécurité, après la mort de 3 adolescents en une semaine dans des violences entre bandes.\nEt en Polynésie, une carte offrant au moins 10 % de remise sur des produits de première nécessité est soumise à l'assemblée.\n\nCôté économie, l'agence S&P a maintenu vendredi la note A+ de la France, mais a abaissé sa perspective de stable à négative. Les trois grandes agences assortissent désormais la note française d'une menace de dégradation.\nSelon l'estimation provisoire de l'Insee, l'inflation serait de 2,9 % sur un an en novembre, après 3,4 % en octobre.\nEn tech et sciences, la Commission européenne propose un règlement sur les technologies quantiques… assorti d'un fonds souverain de 50 milliards d'euros pour la tech européenne.\n\nEn culture, Simon Abkarian succédera à Ariane Mnouchkine à la direction du Théâtre du Soleil, à l'automne 2027. Elle le dirige depuis sa fondation, en 1964.\nEt au Sénégal, le festival de courts métrages Dakar Court crée un marché du film pour sa 9e édition, avec la Côte d'Ivoire comme invitée d'honneur.\n\nPour finir, le sport. En Ligue 1, Brest a battu le Paris FC 1 à 0 et occupe provisoirement la 3e place. En Coupe Davis, l'Italie a battu la Tchéquie 2 à 1 à Bologne : elle est en finale pour la quatrième année de suite. Et en football américain, Buffalo a battu Kansas City 13 à 10.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
+   "chapitres": [
+    {
+     "id": "monde",
+     "debut": 22.3,
+     "fin": 89.65
+    },
+    {
+     "id": "france",
+     "debut": 89.7,
+     "fin": 120.45
+    },
+    {
+     "id": "afrique",
+     "debut": 120.5,
+     "fin": 150.95
+    },
+    {
+     "id": "outremer",
+     "debut": 151,
+     "fin": 171.35
+    },
+    {
+     "id": "eco",
+     "debut": 171.4,
+     "fin": 205.25
+    },
+    {
+     "id": "culture",
+     "debut": 205.3,
+     "fin": 227.05
+    },
+    {
+     "id": "sport",
+     "debut": 227.1,
+     "fin": 248.9
+    }
+   ]
   },
   "2026-11-27": {
    "fichier": "2026-11-27.mp3",
    "duree": "4 min 07",
    "secondes": 247,
    "voix": "Romain (ElevenLabs)",
-   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le vendredi 27 novembre.\nAu sommaire ce matin… deux Italiens tués au Koweït, l'échec du compromis sur le budget de la Sécurité sociale, et un accident meurtrier au Caire.\n\nOn commence par le Golfe. Deux techniciens italiens du groupe Rheinmetall sont morts jeudi au Koweït, lors d'une attaque de drones que le Koweït, Rome et Riyad attribuent à l'Iran. Téhéran nie, parle d'un « scénario de guerre préparé à l'avance », et propose une enquête conjointe.\nEt les lectures divergent. À Bruxelles et à Rome, on traite l'attaque comme une agression iranienne qui touche directement des Européens : Ursula von der Leyen appelle à « accroître la pression » sur Téhéran. Les États du Golfe, eux, dénoncent une agression répétée — le Koweït est visé pour la deuxième fois ce mois-ci. À Téhéran, l'armée évoque des opérations « sous fausse bannière », américaines et israéliennes. Et la presse régionale relie l'attaque à l'offensive des Houthis contre l'Arabie saoudite, qui ont visé jeudi le complexe de Jazan.\nAilleurs dans le monde… en Ukraine, Volodymyr Zelensky attend que Washington fixe la date de pourparlers incluant l'Europe, mais le Kremlin assure qu'aucun accord n'existe sur ce format. Et à Gaza, des frappes israéliennes ont tué au moins 8 Palestiniens dans la nuit de mercredi à jeudi, malgré le cessez-le-feu.\n\nEn France, députés et sénateurs ne sont pas parvenus jeudi à un compromis sur le budget de la Sécurité sociale pour 2027. Le texte repart à l'Assemblée nationale, pour une nouvelle lecture à partir du 7 décembre.\nLes policiers, eux, se sont rassemblés devant les commissariats pour réclamer une prime de risque portée à 35 % ; le ministre de l'Intérieur, Laurent Nuñez, propose 33,5 %.\n\nEn Afrique, au Caire, le renversement d'un camion-citerne sur le périphérique a fait 31 morts et 26 blessés, selon le ministère égyptien de la Santé.\nEn Guinée-Bissau, un an jour pour jour après le coup d'État, la junte a fixé un nouveau calendrier électoral : la présidentielle prévue le 6 décembre est reportée, selon RFI.\nEn République démocratique du Congo, Kinshasa a convoqué le diplomate ougandais, après des messages du général Muhoozi Kainerugaba semblant cautionner une prise de Walikale par des rebelles.\nEt au Gabon, le gouvernement envisage de supprimer au 1er janvier la subvention des prix à la pompe.\n\nDans les Outre-mer… Saint-Laurent-du-Maroni, en Guyane, accueille à partir d'aujourd'hui les premiers Jeux des peuples du Maroni, qui réunissent Amérindiens, Bushinengués et Créoles du fleuve.\n\nCôté économie, les Bourses européennes ont nettement rebondi jeudi, en l'absence de Wall Street, fermée pour Thanksgiving : le CAC 40 a gagné 1,6 %. Et l'agence S&P rend ce soir son verdict sur la note de la France.\nEn tech et sciences, l'Agence du médicament alerte sur les conseils dangereux des intelligences artificielles : 8 cas d'effets indésirables ont été recensés en France, dont une hospitalisation.\n\nEn culture, le Goncourt des lycéens a été attribué à Lilia Hassaine pour son roman « Je », chez Gallimard. Et le festival Africolor ouvre ce soir sa 38e édition à Pantin.\n\nPour finir, le sport. En Ligue Europa, l'OM a battu le Levski Sofia 1 à 0. En NBA, les 44 points de Victor Wembanyama n'ont pas suffi face à Portland. Et en rugby, le XV de France affronte l'Afrique du Sud dimanche à Twickenham, en finale du Championnat des nations… sans Grégory Alldritt.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !"
+   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le vendredi 27 novembre.\nAu sommaire ce matin… deux Italiens tués au Koweït, l'échec du compromis sur le budget de la Sécurité sociale, et un accident meurtrier au Caire.\n\nOn commence par le Golfe. Deux techniciens italiens du groupe Rheinmetall sont morts jeudi au Koweït, lors d'une attaque de drones que le Koweït, Rome et Riyad attribuent à l'Iran. Téhéran nie, parle d'un « scénario de guerre préparé à l'avance », et propose une enquête conjointe.\nEt les lectures divergent. À Bruxelles et à Rome, on traite l'attaque comme une agression iranienne qui touche directement des Européens : Ursula von der Leyen appelle à « accroître la pression » sur Téhéran. Les États du Golfe, eux, dénoncent une agression répétée — le Koweït est visé pour la deuxième fois ce mois-ci. À Téhéran, l'armée évoque des opérations « sous fausse bannière », américaines et israéliennes. Et la presse régionale relie l'attaque à l'offensive des Houthis contre l'Arabie saoudite, qui ont visé jeudi le complexe de Jazan.\nAilleurs dans le monde… en Ukraine, Volodymyr Zelensky attend que Washington fixe la date de pourparlers incluant l'Europe, mais le Kremlin assure qu'aucun accord n'existe sur ce format. Et à Gaza, des frappes israéliennes ont tué au moins 8 Palestiniens dans la nuit de mercredi à jeudi, malgré le cessez-le-feu.\n\nEn France, députés et sénateurs ne sont pas parvenus jeudi à un compromis sur le budget de la Sécurité sociale pour 2027. Le texte repart à l'Assemblée nationale, pour une nouvelle lecture à partir du 7 décembre.\nLes policiers, eux, se sont rassemblés devant les commissariats pour réclamer une prime de risque portée à 35 % ; le ministre de l'Intérieur, Laurent Nuñez, propose 33,5 %.\n\nEn Afrique, au Caire, le renversement d'un camion-citerne sur le périphérique a fait 31 morts et 26 blessés, selon le ministère égyptien de la Santé.\nEn Guinée-Bissau, un an jour pour jour après le coup d'État, la junte a fixé un nouveau calendrier électoral : la présidentielle prévue le 6 décembre est reportée, selon RFI.\nEn République démocratique du Congo, Kinshasa a convoqué le diplomate ougandais, après des messages du général Muhoozi Kainerugaba semblant cautionner une prise de Walikale par des rebelles.\nEt au Gabon, le gouvernement envisage de supprimer au 1er janvier la subvention des prix à la pompe.\n\nDans les Outre-mer… Saint-Laurent-du-Maroni, en Guyane, accueille à partir d'aujourd'hui les premiers Jeux des peuples du Maroni, qui réunissent Amérindiens, Bushinengués et Créoles du fleuve.\n\nCôté économie, les Bourses européennes ont nettement rebondi jeudi, en l'absence de Wall Street, fermée pour Thanksgiving : le CAC 40 a gagné 1,6 %. Et l'agence S&P rend ce soir son verdict sur la note de la France.\nEn tech et sciences, l'Agence du médicament alerte sur les conseils dangereux des intelligences artificielles : 8 cas d'effets indésirables ont été recensés en France, dont une hospitalisation.\n\nEn culture, le Goncourt des lycéens a été attribué à Lilia Hassaine pour son roman « Je », chez Gallimard. Et le festival Africolor ouvre ce soir sa 38e édition à Pantin.\n\nPour finir, le sport. En Ligue Europa, l'OM a battu le Levski Sofia 1 à 0. En NBA, les 44 points de Victor Wembanyama n'ont pas suffi face à Portland. Et en rugby, le XV de France affronte l'Afrique du Sud dimanche à Twickenham, en finale du Championnat des nations… sans Grégory Alldritt.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
+   "chapitres": [
+    {
+     "id": "monde",
+     "debut": 21.5,
+     "fin": 86.45
+    },
+    {
+     "id": "france",
+     "debut": 86.5,
+     "fin": 113.65
+    },
+    {
+     "id": "afrique",
+     "debut": 113.7,
+     "fin": 153.65
+    },
+    {
+     "id": "outremer",
+     "debut": 153.7,
+     "fin": 167.85
+    },
+    {
+     "id": "eco",
+     "debut": 167.9,
+     "fin": 194.85
+    },
+    {
+     "id": "culture",
+     "debut": 194.9,
+     "fin": 208.85
+    },
+    {
+     "id": "sport",
+     "debut": 208.9,
+     "fin": 230.95
+    }
+   ]
   }
  },
- "maj": "2026-12-01"
+ "maj": "2026-12-02"
 }

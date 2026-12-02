@@ -102,20 +102,40 @@
       }
     ],
     "prochaine": {
-      "journee": "11e journée (5 et 6 décembre), programme partiel selon itsrugby.fr – 10e journée : Bordeaux-Bègles 40-10 Montpellier, Bayonne 41-12 Castres, La Rochelle 34-23 Perpignan, Stade Français 28-28 Vannes, Racing 92 29-27 Pau, Lyon 35-22 Toulouse, Clermont 40-14 Toulon",
+      "journee": "11e journée (5 et 6 décembre), horaires selon AllRugby (heure de Paris) – 10e journée : Bordeaux-Bègles 40-10 Montpellier, Bayonne 41-12 Castres, La Rochelle 34-23 Perpignan, Stade Français 28-28 Vannes, Racing 92 29-27 Pau, Lyon 35-22 Toulouse, Clermont 40-14 Toulon",
       "matchs": [
         {
-          "date": "5 ou 6 décembre (horaire non relevé)",
+          "date": "samedi 5 décembre, 14h30",
           "dom": "Toulouse",
           "ext": "Racing 92"
         },
         {
-          "date": "5 ou 6 décembre (horaire non relevé)",
+          "date": "samedi 5 décembre, 16h35",
+          "dom": "Castres",
+          "ext": "Lyon"
+        },
+        {
+          "date": "samedi 5 décembre, 16h35",
+          "dom": "Montpellier",
+          "ext": "La Rochelle"
+        },
+        {
+          "date": "samedi 5 décembre, 16h35",
+          "dom": "Perpignan",
+          "ext": "Clermont"
+        },
+        {
+          "date": "samedi 5 décembre, 16h35",
           "dom": "Vannes",
           "ext": "Bayonne"
         },
         {
-          "date": "dimanche 6 décembre (soirée)",
+          "date": "samedi 5 décembre, 21h00",
+          "dom": "Pau",
+          "ext": "Stade Français"
+        },
+        {
+          "date": "dimanche 6 décembre, 21h05",
           "dom": "Toulon",
           "ext": "Bordeaux-Bègles"
         }
@@ -361,6 +381,10 @@
     {
       "nom": "RugbyPass – Sempéré et le retour de Jalibert (18 nov. 2026)",
       "url": "https://www.rugbypass.com/news/sempere-retour-matthieu-jalibert-contre-argentine/"
+    },
+    {
+      "nom": "AllRugby – Top 14 : les horaires de la 11e journée (5 et 6 décembre 2026)",
+      "url": "https://www.allrugby.com/news/top-14-2027-j11-programmation-3902.html"
     }
   ]
 }
