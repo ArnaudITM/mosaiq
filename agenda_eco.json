@@ -1,46 +1,7 @@
 {
- "semaine": "2 – 15 décembre 2026",
+ "semaine": "3 – 16 décembre 2026",
  "fuseau": "Heures de Paris (UTC+1). null = heure non confirmée par les sources consultées.",
  "evenements": [
-  {
-   "date": "2026-12-02",
-   "heure": null,
-   "pays": "UEMOA",
-   "type": "banque centrale",
-   "titre": "Réunion du Comité de politique monétaire de la BCEAO à Dakar",
-   "attendu": "Taux directeur actuel : 3 % (taux marginal : 5 %), inchangé depuis la baisse de 25 pb de mars",
-   "enjeu": "Quatrième et dernière réunion de l'année de la banque centrale des huit pays de l'Union économique et monétaire ouest-africaine.",
-   "source": {
-    "nom": "Direction générale du Trésor de Côte d'Ivoire – « BCEAO : le Comité de politique monétaire se réunit le 2 décembre » (19/11/2026)",
-    "url": "https://tresor.gouv.ci/tres/bceao-le-comite-de-politique-monetaire-se-reunit-le-2-decembre/"
-   }
-  },
-  {
-   "date": "2026-12-02",
-   "heure": "11:00",
-   "pays": "Zone euro",
-   "type": "indicateur",
-   "titre": "Taux de chômage d'octobre (Eurostat)",
-   "enjeu": "État du marché du travail européen avant la réunion de la BCE.",
-   "source": {
-    "nom": "FinanceCalendar – décembre 2026 ; Bytes Europe",
-    "url": "https://www.financecalendar.com/events/month/2026-12/"
-   },
-   "attendu": "6,5 % (consensus), comme en septembre, selon Bytes Europe"
-  },
-  {
-   "date": "2026-12-02",
-   "heure": "14:15",
-   "pays": "États-Unis",
-   "type": "indicateur",
-   "titre": "Rapport ADP sur l'emploi privé (novembre)",
-   "enjeu": "Avant-goût du rapport officiel sur l'emploi du vendredi 4 décembre.",
-   "source": {
-    "nom": "FinanceCalendar – décembre 2026 ; Bytes Europe",
-    "url": "https://www.financecalendar.com/events/month/2026-12/"
-   },
-   "attendu": "80 000 créations de postes (consensus), après 86 000, selon Bytes Europe"
-  },
   {
    "date": "2026-12-03",
    "heure": "16:00",
@@ -87,10 +48,10 @@
    "titre": "Rapport officiel sur l'emploi de novembre (Employment Situation)",
    "enjeu": "Dernier rapport sur l'emploi avant la réunion de la Fed du 9 décembre, pour laquelle les marchés anticipent largement une hausse de taux.",
    "source": {
-    "nom": "Bureau of Labor Statistics – calendrier de décembre 2026 ; Bytes Europe",
-    "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    "nom": "Admiral Markets – US Jobs Report 4 December 2026: NFP Preview Before Fed ; Bureau of Labor Statistics",
+    "url": "https://admiralmarkets.com/analytics/traders-blog/nonfarm-payrolls-december-4-2026-preview"
    },
-   "attendu": "90 000 créations de postes (consensus), après 165 000 ; taux de chômage attendu stable à 4,1 %, selon Bytes Europe"
+   "attendu": "90 000 créations de postes (consensus au 27/11 cité par Admiral Markets), après 165 000 selon Bytes Europe ; taux de chômage attendu stable à 4,1 % ; salaire horaire moyen +0,3 % sur un mois"
   },
   {
    "date": "2026-12-04",
@@ -102,7 +63,8 @@
    "source": {
     "nom": "FinanceCalendar – décembre 2026",
     "url": "https://www.financecalendar.com/events/category/economic-indicators/2026-12/"
-   }
+   },
+   "attendu": "Taux de chômage autour de 6,6 %, selon FinanceCalendar"
   },
   {
    "date": "2026-12-04",
@@ -238,8 +200,8 @@
    "titre": "Indice des prix à la consommation de novembre (BLS)",
    "enjeu": "Publié au lendemain de la décision de la Fed du 9 décembre.",
    "source": {
-    "nom": "Bureau of Labor Statistics – calendrier de décembre 2026 ; Jorgai",
-    "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    "nom": "Admiral Markets – calendrier avant le rapport sur l'emploi ; Bureau of Labor Statistics",
+    "url": "https://admiralmarkets.com/analytics/traders-blog/nonfarm-payrolls-december-4-2026-preview"
    }
   },
   {
@@ -351,15 +313,51 @@
     "nom": "FinanceCalendar – décembre 2026",
     "url": "https://www.financecalendar.com/events/month/2026-12/"
    }
+  },
+  {
+   "date": "2026-12-16",
+   "heure": "08:00",
+   "pays": "Royaume-Uni",
+   "type": "indicateur",
+   "titre": "Indice des prix à la consommation de novembre (Office for National Statistics)",
+   "enjeu": "Dernière mesure de l'inflation britannique avant la décision de la Banque d'Angleterre du 17 décembre.",
+   "source": {
+    "nom": "FinanceCalendar – décembre 2026",
+    "url": "https://www.financecalendar.com/events/month/2026-12/"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "heure": "09:30",
+   "pays": "Suède",
+   "type": "banque centrale",
+   "titre": "Décision de politique monétaire de la Riksbank et rapport de politique monétaire",
+   "enjeu": "Dernière décision de l'année de la banque centrale suédoise, la veille de celles de la BCE et de la Banque d'Angleterre.",
+   "source": {
+    "nom": "Riksbank – calendrier 2026 ; FinanceCalendar (heure)",
+    "url": "https://www.riksbank.se/en-gb/press-and-published/calendar/calendar-2026/2026-12-16/"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "heure": "14:30",
+   "pays": "États-Unis",
+   "type": "indicateur",
+   "titre": "Ventes au détail de novembre (Census Bureau)",
+   "enjeu": "Consommation des ménages américains pendant la période du Black Friday, une semaine après la décision de la Fed.",
+   "source": {
+    "nom": "FinanceCalendar – décembre 2026",
+    "url": "https://www.financecalendar.com/events/month/2026-12/"
+   }
   }
  ],
  "hors_fenetre": [
   {
-   "date": "2026-12-16",
-   "titre": "Décision de la Riksbank (9 h 30) ; ventes au détail américaines de novembre",
+   "date": "2026-12-17",
+   "titre": "Indice Ifo du climat des affaires allemand (10 h 30) ; emploi australien de novembre (17/12, 1 h 30, heure de Paris)",
    "source": {
-    "nom": "Admiral Markets – décisions des banques centrales en décembre 2026 ; FinanceCalendar",
-    "url": "https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times"
+    "nom": "FinanceCalendar – décembre 2026",
+    "url": "https://www.financecalendar.com/events/month/2026-12/"
    }
   },
   {
@@ -403,5 +401,5 @@
    }
   }
  ],
- "non_trouve": "Aucun rendez-vous économique sourcé pour les dimanche 6, samedi 12 et dimanche 13 décembre (le Tankan japonais, publié le 13/12 à 23 h 50 GMT, tombe le 14/12 à 0 h 50, heure de Paris). Aucune réunion de la BCE dans la fenêtre : la décision de décembre est attendue le jeudi 17/12 (14 h 15) ; la Fed se réunit les 8 et 9 décembre (et non les 15-16), selon le calendrier officiel de la Réserve fédérale. Pour respecter la limite de trois rendez-vous par jour, ont été écartés notamment : résultats de Salesforce (2/12, date à confirmer), PMI définitifs britanniques et américains et inscriptions au chômage américaines (3/12 et 10/12), ventes au détail de la zone euro et confiance des consommateurs de l'université du Michigan (4/12), résultats de Lululemon (8/12, selon Jorgai, et non le 3/12 comme estimé précédemment), décision de la Banque de réserve de Nouvelle-Zélande et inflation chinoise (9/12 vers 2 h, heure de Paris), résultats d'Adobe (9/12 selon FinanceCalendar), inflation allemande définitive (10/12). Ventes au détail américaines : LiteFinance les place au 11/12, FinanceCalendar au 16/12 (discordance, non retenues dans la fenêtre). Résultats de Dollar General et Ulta Beauty (estimés au 3/12) non reconfirmés et retirés. PMI flash de décembre de la zone euro et commerce extérieur chinois de novembre : dates non vérifiées (quota de recherche atteint le 2/12). Rendez-vous du 1er/12 retirés (passés)."
+ "non_trouve": "Aucun rendez-vous économique sourcé pour les dimanche 6, samedi 12 et dimanche 13 décembre (le Tankan japonais, publié le 13/12 à 23 h 50 GMT, tombe le 14/12 à 0 h 50, heure de Paris). Aucune réunion de la BCE dans la fenêtre : décision attendue le jeudi 17/12 (14 h 15) ; la Fed se réunit les 8 et 9 décembre (décision le 9 à 20 h, heure de Paris, confirmé par Admiral Markets). SARB : prochaine décision le 28/01/2027 ; CBN (Nigeria) : prochaine réunion non trouvée ; aucune réunion de l'OPEP+ annoncée dans la fenêtre. PMI flash de décembre (zone euro, Royaume-Uni, États-Unis) : date non vérifiée (calendrier S&P Global illisible, quota de recherche atteint le 3/12), non retenus. Pour respecter la limite de trois rendez-vous par jour, ont été écartés notamment : inscriptions hebdomadaires au chômage américaines (3/12 et 10/12), PMI définitifs britanniques et américains (3/12), ventes au détail de la zone euro et confiance du Michigan (4/12), résultats de Lululemon (8/12), décision de la Banque de réserve de Nouvelle-Zélande et inflation chinoise de novembre (9/12 vers 2 h, heure de Paris), ventes de logements existants américains et résultats d'Adobe (9/12), production industrielle américaine et résultats d'Accenture et de Nike (16/12, dates à confirmer). Commerce extérieur chinois de novembre : date non vérifiée. Rendez-vous du 2/12 retirés (passés) : la BCEAO a maintenu ses taux à 3 % et 5 % (voir afrique_marches.json)."
 }

@@ -1,5 +1,5 @@
 {
- "maj": "2 décembre 2026",
+ "maj": "3 décembre 2026",
  "competitions": [
   {
    "id": "ligue-1",
@@ -75,56 +75,8 @@
   {
    "id": "premier-league",
    "nom": "Premier League",
-   "journee": "Fin de la 13e journée (2-3 décembre) et 14e journée (5-6 décembre)",
+   "journee": "Fin de la 13e journée (3 décembre) et 14e journée (5-6 décembre)",
    "matchs": [
-    {
-     "date": "2026-12-02",
-     "heure": "20:30",
-     "dom": "Man City",
-     "ext": "Leeds"
-    },
-    {
-     "date": "2026-12-02",
-     "heure": "20:30",
-     "dom": "Liverpool",
-     "ext": "Sunderland"
-    },
-    {
-     "date": "2026-12-02",
-     "heure": "20:30",
-     "dom": "Chelsea",
-     "ext": "Crystal Palace"
-    },
-    {
-     "date": "2026-12-02",
-     "heure": "20:30",
-     "dom": "Hull City",
-     "ext": "Nottingham Forest"
-    },
-    {
-     "date": "2026-12-02",
-     "heure": "21:15",
-     "dom": "Newcastle",
-     "ext": "Man United"
-    },
-    {
-     "date": "2026-12-02",
-     "heure": "21:15",
-     "dom": "Aston Villa",
-     "ext": "Everton"
-    },
-    {
-     "date": "2026-12-02",
-     "heure": "21:15",
-     "dom": "Brentford",
-     "ext": "Arsenal"
-    },
-    {
-     "date": "2026-12-02",
-     "heure": "21:15",
-     "dom": "Bournemouth",
-     "ext": "Brighton"
-    },
     {
      "date": "2026-12-03",
      "heure": "21:00",
@@ -192,7 +144,7 @@
      "ext": "Arsenal"
     }
    ],
-   "note": "13e journée : programme et horaires (heure de Paris) relevés sur Maxifoot. Mardi 1er décembre, Coventry a battu Ipswich 2-0 (doublé de Brandon Thomas-Asante), selon Sky Sports et ESPN. 14e journée : horaires de Forest-Brighton, Brentford-Man City, Newcastle-Sunderland, Everton-Fulham et Tottenham-Arsenal (derby du nord de Londres, dimanche 6 à 17 h 30) confirmés par Sky Sports, diffuseur ; les autres horaires proviennent de Legz, non recoupés avec le site de la Premier League."
+   "note": "13e journée : il ne reste que Tottenham-Fulham, jeudi 3 décembre à 21 h (heure de Paris), selon Maxifoot. Mercredi 2 décembre : Brentford 1-1 Arsenal, Man City 2-0 Leeds, Liverpool 2-1 Sunderland, Chelsea 2-1 Crystal Palace, Aston Villa 2-1 Everton, Hull 1-1 Nottingham Forest, Newcastle 2-1 Man United et Bournemouth 0-0 Brighton, selon IANS (Social News XYZ) et The Sports Encounter. 14e journée : horaires de Forest-Brighton, Brentford-Man City, Newcastle-Sunderland, Everton-Fulham et Tottenham-Arsenal (derby du nord de Londres, dimanche 6 à 17 h 30) confirmés par Sky Sports, diffuseur ; les autres horaires proviennent de Legz, non recoupés avec le site de la Premier League."
   },
   {
    "id": "liga",
@@ -864,6 +816,10 @@
   {
    "nom": "Legz – Premier League 2026-27, 14e journée",
    "url": "https://www.legz.com.au/epl/fixtures/2026-27/round-14"
+  },
+  {
+   "nom": "Social News XYZ (IANS) – résultats de Premier League du 2 déc. 2026",
+   "url": "https://www.socialnews.xyz/2026/12/02/arsenals-premier-league-lead-cut-to-four-points-as-man-city-liverpool-win"
   }
  ]
 }

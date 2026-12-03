@@ -1,69 +1,69 @@
 {
- "maj": "Derniers cours disponibles au mercredi 2 décembre 2026 au matin (Paris) : rand, cedi, livre égyptienne (Trading Economics), franc CFA (cours de référence BCE), or, Brent, cacao et café arabica au mardi 1er/12 ; cuivre au 2/12 (cotation matinale de Trading Economics) ; shilling kényan et cobalt au 30/11 (dernières cotations affichées) ; dirham (Bank Al-Maghrib) au 30/11 ; naira (marché officiel NFEM) au 25/11 ; birr et shilling tanzanien au 10/11 et au 6/11 (non actualisés). Taux directeurs non revérifiés le 2/12 (recherche limitée) : la CBN du Nigeria a maintenu son taux à 23 % le 24/11 ; la SARB l'a maintenu à 7,25 % le 19/11 ; la Banque du Ghana l'a abaissé à 11 % le 18/11 ; la BCEAO réunit son Comité de politique monétaire le 2/12 ; prochaine réunion de la CBK (Kenya) le 9/12, de la Banque centrale d'Égypte le 17/12. La suspension des exportations congolaises de cobalt est en vigueur depuis le 30/11.",
+ "maj": "Cours au jeudi 3 décembre 2026 au matin (Paris) : rand, cedi, livre égyptienne, or, Brent, cacao et café arabica au mercredi 2/12 (Trading Economics ; Brent et or recoupés par Investrade, USAGold et TradingKey) ; franc CFA au 2/12 (cours de référence BCE) ; cuivre au 3/12 (cotation matinale de Trading Economics) ; shilling kényan et cobalt au 1er/12 (dernières cotations affichées) ; dirham (Bank Al-Maghrib) et naira (moyenne NFEM selon PrimeTimes) au 1er/12 ; birr et shilling tanzanien au 10/11 et au 6/11 (non actualisés). Taux directeurs : la BCEAO a maintenu le 2/12 ses taux à 3 % et 5 % (Financial Afrik) ; autres taux non revérifiés le 3/12 : CBN 23 % (24/11), SARB 7,25 % (19/11), Banque du Ghana 11 % (18/11) ; prochaine réunion de la CBK (Kenya) le 9/12, de la Banque centrale d'Égypte le 17/12. La suspension des exportations congolaises de cobalt est en vigueur depuis le 30/11.",
  "convention": "Cours en unités de monnaie locale pour 1 dollar. La variation sur un mois est négative quand la monnaie locale s'est affaiblie face au dollar.",
  "devises": [
   {
    "code": "NGN",
    "nom": "naira nigérian",
    "pays": "Nigeria",
-   "usd": 1397.0,
-   "date": "2026-11-25",
-   "var_1m": "-4,6 %",
-   "note": "Clôture du marché officiel (NFEM) du mercredi 25/11 selon Arbiterz (1 397 nairas, contre 1 396,50 le 24/11) ; cours NFEM plus récent non trouvé (recherche impossible le 2/12, quota atteint). Marché parallèle à 1 437 nairas le 26/11 selon les bureaux de change cités par Arbiterz. Trading Economics affiche un cours nettement différent (1 359,59 nairas le 1er/12, +0,21 % ; naira en baisse de 1,39 % sur un mois), non retenu faute de concordance avec le marché officiel NFEM. Variation calculée par rapport à la clôture NFEM du 9 octobre (1 332,49), soit sur sept semaines. La CBN a maintenu son taux directeur à 23 % le 24/11."
+   "usd": 1380.55,
+   "date": "2026-12-01",
+   "var_1m": "-3,5 %",
+   "note": "Moyenne pondérée du marché officiel (NFEM) du mardi 1er/12 selon PrimeTimes (1 380,55 nairas, clôture à 1 382 ; 1 381,29 le 30/11). Marché parallèle à 1 465 nairas le 2/12 au matin (cotations indicatives non confirmées par PrimeTimes). Variation calculée par rapport à la clôture NFEM du 9 octobre (1 332,49), soit sur environ huit semaines. La CBN a maintenu son taux directeur à 23 % le 24/11."
   },
   {
    "code": "ZAR",
    "nom": "rand sud-africain",
    "pays": "Afrique du Sud",
-   "usd": 17.41,
-   "date": "2026-12-01",
-   "var_1m": "-4,9 %",
-   "note": "Cours indiqué par Trading Economics le mardi 1er/12 (17,4125 rands pour 1 dollar, +0,29 % sur la séance ; la section statistique de la même page donne 17,4013 et +0,23 %), soit un affaiblissement d'environ 4,9 % sur un mois. Selon le même site, le rand évolue près de son plus bas depuis octobre 2025, pénalisé par la vigueur du dollar, le recul de l'or et du platine et l'incertitude politique ; S&P Global Ratings a relevé la dette en monnaie locale sud-africaine en catégorie investissement. Le cours croisé de la BCE du 1er/12 (18,9137 rands pour 1 euro, 1,0907 dollar) donne environ 17,34."
+   "usd": 17.36,
+   "date": "2026-12-02",
+   "var_1m": "-4,6 %",
+   "note": "Cours indiqué par Trading Economics le mercredi 2/12 (17,3599 rands pour 1 dollar, −0,32 % sur la séance, soit un léger raffermissement du rand) ; le rand s'est affaibli de 4,57 % sur un mois selon le même site. Il se reprend après son plus bas en plus d'un an touché la semaine précédente, soutenu par la croissance du PIB au 3e trimestre (+0,4 %) et le relèvement de la note souveraine par S&P, selon Trading Economics. Le cours croisé de la BCE du 2/12 (18,9029 rands pour 1 euro, 1,0856 dollar) donne environ 17,41."
   },
   {
    "code": "GHS",
    "nom": "cedi ghanéen",
    "pays": "Ghana",
-   "usd": 11.91,
-   "date": "2026-12-01",
-   "var_1m": "-2,3 %",
-   "note": "Cours indiqué par Trading Economics à la date du mardi 1er/12 (11,9118 cedis pour 1 dollar, +0,29 % par rapport à la séance précédente), confirmé par la page consultée le 2/12 ; le cedi s'est affaibli de 2,34 % sur un mois et de 4,67 % sur un an selon le même site."
+   "usd": 12.02,
+   "date": "2026-12-02",
+   "var_1m": "-3,1 %",
+   "note": "Cours indiqué par Trading Economics le mercredi 2/12 (12,0214 cedis pour 1 dollar, +0,70 % sur la séance, soit un affaiblissement du cedi) ; le cedi a perdu environ 3,11 % sur un mois et 5,54 % sur un an selon le même site."
   },
   {
    "code": "KES",
    "nom": "shilling kényan",
    "pays": "Kenya",
-   "usd": 130.15,
-   "date": "2026-11-30",
+   "usd": 130.18,
+   "date": "2026-12-01",
    "var_1m": "-0,1 %",
-   "note": "Cours de marché indiqué par Trading Economics le lundi 30/11 (130,15 shillings pour 1 dollar, −0,04 % sur la séance), toujours affiché le 2/12 (cours du 1er/12 non publié) ; affaiblissement de 0,12 % sur un mois selon le même site. Prochaine réunion de la CBK le 9/12."
+   "note": "Cours de marché indiqué par Trading Economics le mardi 1er/12 (130,175 shillings pour 1 dollar, contre 130,15 le 30/11), dernier affiché le 3/12 ; affaiblissement de 0,13 % sur un mois selon le même site. Prochaine réunion de la CBK le 9/12."
   },
   {
    "code": "EGP",
    "nom": "livre égyptienne",
    "pays": "Égypte",
-   "usd": 53.94,
-   "date": "2026-12-01",
+   "usd": 53.85,
+   "date": "2026-12-02",
    "var_1m": "+2,6 %",
-   "note": "Cours indiqué par Trading Economics le mardi 1er/12 (53,94 livres pour 1 dollar, −0,81 % sur la séance, soit un raffermissement de la livre) ; la livre a gagné 2,55 % sur un mois mais recule de 13,53 % sur un an, selon le même site. Le site indique une clôture précédente de 54,38, différente des 54,62 relevés le 30/11 (cotations divergentes)."
+   "note": "Cours indiqué par Trading Economics le mercredi 2/12 (53,85 livres pour 1 dollar, contre 53,94 la veille, −0,17 %) ; la livre a gagné 2,64 % sur un mois mais recule d'environ 13 % sur un an, selon le même site. Prochaine réunion de la Banque centrale d'Égypte le 17/12."
   },
   {
    "code": "MAD",
    "nom": "dirham marocain",
    "pays": "Maroc",
-   "usd": 10.069,
-   "date": "2026-11-30",
+   "usd": 10.068,
+   "date": "2026-12-01",
    "var_1m": null,
-   "note": "Cours de virement moyen de Bank Al-Maghrib du lundi 30/11 (10,0690, contre 10,0310 le 27/11), dernier publié sur le site de la banque centrale au 2/12 au matin. L'euro s'échangeait à 10,9791 dirhams. Le dirham est rattaché à un panier euro/dollar."
+   "note": "Cours de virement moyen de Bank Al-Maghrib du mardi 1er/12 (10,0680, contre 10,0690 le 30/11), dernier publié au 3/12 au matin. L'euro s'échangeait à 10,9713 dirhams. Le dirham est rattaché à un panier euro/dollar."
   },
   {
    "code": "XOF",
    "nom": "franc CFA (UEMOA)",
    "pays": "Bénin, Burkina Faso, Côte d'Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo",
-   "usd": 601.41,
-   "date": "2026-12-01",
-   "var_1m": "-2,4 %",
-   "note": "Calculé à partir de la parité fixe de 655,957 FCFA pour 1 euro et du cours de référence BCE du 1er/12 (1,0907 dollar pour 1 euro, contre 1,0894 le 30/11). Variation calculée par rapport au cours BCE du 30/10 (1,1172, soit 587,14 FCFA). Le franc CFA suit mécaniquement l'euro face au dollar. Le Comité de politique monétaire de la BCEAO se réunit le 2/12 à Dakar."
+   "usd": 604.23,
+   "date": "2026-12-02",
+   "var_1m": "-3,2 %",
+   "note": "Calculé à partir de la parité fixe de 655,957 FCFA pour 1 euro et du cours de référence BCE du 2/12 (1,0856 dollar pour 1 euro, contre 1,0907 le 1er/12). Variation calculée par rapport au cours BCE du 2/11 (1,1216, soit 584,84 FCFA). Le franc CFA suit mécaniquement l'euro face au dollar. Le Comité de politique monétaire de la BCEAO a maintenu ses taux le 2/12 à Dakar."
   },
   {
    "code": "ETB",
@@ -72,7 +72,7 @@
    "usd": 159.71,
    "date": "2026-11-10",
    "var_1m": "-0,6 %",
-   "note": "Taux moyen pondéré de l'enchère de change n° 32 de la NBE. La variation compare les taux marginaux (158,17 le 13/10, 159,19 le 10/11), seule comparaison disponible. Non actualisé au 2/12."
+   "note": "Taux moyen pondéré de l'enchère de change n° 32 de la NBE. La variation compare les taux marginaux (158,17 le 13/10, 159,19 le 10/11), seule comparaison disponible. Non actualisé au 3/12."
   },
   {
    "code": "TZS",
@@ -81,57 +81,57 @@
    "usd": 2640.44,
    "date": "2026-11-06",
    "var_1m": null,
-   "note": "Rapport hebdomadaire de la Banque de Tanzanie : cours quasi stable sur une semaine (2 640,73 auparavant). Pas de variation sur un mois sourcée. Non actualisé au 2/12."
+   "note": "Rapport hebdomadaire de la Banque de Tanzanie : cours quasi stable sur une semaine (2 640,73 auparavant). Pas de variation sur un mois sourcée. Non actualisé au 3/12."
   }
  ],
  "matieres": [
   {
    "nom": "Cacao",
    "unite": "USD/t",
-   "valeur": 5241,
-   "date": "2026-12-01",
-   "var_1m": "-3,6 %",
-   "enjeu": "Premier produit d'exportation de la Côte d'Ivoire et du Ghana, qui fournissent ensemble plus de 60 % du cacao mondial selon Trading Economics (le prix bord-champ ivoirien est fixé à 1 200 FCFA/kg). Le cacao a regagné 0,93 %, à 5 241,18 dollars la tonne, le mardi 1er/12, après avoir touché environ 5 200 dollars, plus bas depuis le 19/11 ; il recule de 3,57 % sur un mois, selon Trading Economics. Les stocks ICE, au plus haut depuis deux ans et demi (3,89 millions de sacs), les bonnes conditions météo en Côte d'Ivoire et la réduction annoncée du poids du cacao dans les indices S&P GSCI et Bloomberg en 2027 pèsent sur les cours ; le risque El Niño et la prévision de StoneX d'une production mondiale en baisse de 9,6 %, à 4,74 millions de tonnes, les soutiennent."
+   "valeur": 5443,
+   "date": "2026-12-02",
+   "var_1m": "+0,5 %",
+   "enjeu": "Premier produit d'exportation de la Côte d'Ivoire et du Ghana, qui fournissent ensemble plus de 60 % du cacao mondial selon Trading Economics (le prix bord-champ ivoirien est fixé à 1 200 FCFA/kg). Le cacao a bondi de 4,35 %, à 5 443 dollars la tonne, le mercredi 2/12, près de ses plus hauts d'un mois, et gagne 0,54 % sur un mois, selon Trading Economics : des rachats de positions vendeuses ont suivi la dégradation des conditions de culture en Côte d'Ivoire (sécheresse). Les stocks ICE, au plus haut depuis deux ans et demi (3,91 millions de sacs), limitent la hausse ; StoneX prévoit une production mondiale en baisse de 9,6 % en 2026-27."
   },
   {
    "nom": "Or",
    "unite": "USD/once",
-   "valeur": 3636,
-   "date": "2026-12-01",
-   "var_1m": "-8,6 %",
-   "enjeu": "Ressource clé du Ghana, du Mali, du Burkina Faso, de l'Afrique du Sud et du Soudan. L'once a cédé 0,82 %, à 3 635,60 dollars, le mardi 1er/12 selon Motley Fool. Elle est passée sous 3 600 dollars le mercredi 2/12 (3 593 dollars, troisième séance de baisse, −8,6 % sur un mois) selon Trading Economics, sous l'effet de la hausse du dollar et des rendements obligataires et d'anticipations de hausses de taux plus marquées de la Fed (réunion des 8 et 9 décembre). Variation sur un mois calculée par Trading Economics au 2/12."
+   "valeur": 3661,
+   "date": "2026-12-02",
+   "var_1m": "-9,6 %",
+   "enjeu": "Ressource clé du Ghana, du Mali, du Burkina Faso, de l'Afrique du Sud et du Soudan. L'once a rebondi de plus de 1 % le mercredi 2/12, après être tombée près de 3 600 dollars en séance : clôture à 3 660,69 dollars selon Trading Economics (clôture précédente affichée le 3/12) ; USAGold indique 3 667,33 dollars (+1,65 %), TradingKey environ 3 658 dollars, et le contrat Comex de février a fini à 3 679,50 dollars (+1,43 %) selon Investrade. Le dollar proche d'un sommet de 21 mois et les anticipations de hausse des taux de la Fed (réunion des 8 et 9 décembre) limitent le rebond ; l'or recule d'environ 9,6 % sur un mois (Trading Economics, 3/12)."
   },
   {
    "nom": "Pétrole Brent",
    "unite": "USD/baril",
-   "valeur": 94.79,
-   "date": "2026-12-01",
-   "var_1m": "-8,3 %",
-   "enjeu": "Concerne directement le Nigeria, l'Angola, l'Algérie et la Libye. Le Brent a fini à environ 94,79 dollars le baril le mardi 1er/12 (clôture précédente indiquée par Trading Economics, contrat CFD), après une forte hausse, puis se maintenait au-dessus de 94 dollars le 2/12 (95,01 dollars) ; il recule d'environ 8,3 % sur un mois selon la même source. Selon Trading Economics, des attaques contre des pétroliers dans le détroit d'Ormuz (l'Iran affirme que trois navires ont heurté des mines) l'emportent sur les craintes d'excédent d'offre en 2027. AP mentionne « un bond des cours du pétrole » le 1er/12. L'OPEP+ a reporté le 29/11 sa décision sur les niveaux de production de 2027 à sa réunion du 6 juin 2027, sans objectif fixé pour janvier."
+   "valeur": 95.33,
+   "date": "2026-12-02",
+   "var_1m": null,
+   "enjeu": "Concerne directement le Nigeria, l'Angola, l'Algérie et la Libye. Le Brent a fini à 95,33 dollars le baril le mercredi 2/12 (+0,54 dollar, +0,57 %) selon Investrade, niveau identique à la clôture précédente affichée par Trading Economics le 3/12 ; BFM Bourse indiquait 95,29 dollars (contrat de février) en fin de séance européenne. Deuxième séance de hausse, soutenue par les attaques contre des pétroliers autour du détroit d'Ormuz, tandis que la hausse de 3,3 millions de barils des stocks américains entretient les craintes d'excédent, selon Trading Economics. Variation sur un mois non retenue : Trading Economics affichait −8,3 % le 2/12 puis +0,72 % le 3/12 (données discordantes). L'OPEP+ a reporté le 29/11 sa décision sur la production de 2027 à sa réunion du 6 juin 2027."
   },
   {
    "nom": "Cuivre (COMEX)",
    "unite": "USD/livre",
-   "valeur": 5.49,
-   "date": "2026-12-02",
-   "var_1m": "-13,9 %",
-   "enjeu": "Premier produit d'exportation de la Zambie et de la RD Congo. Le cuivre s'échangeait à 5,49 dollars la livre le 2/12 au matin (−0,20 %), en recul de 13,9 % sur un mois mais encore environ 3 % au-dessus de son niveau d'il y a un an, selon Trading Economics (la synthèse de la même page indique 5,47 dollars et −14,2 %). Il reste loin de son record de 6,85 dollars de septembre 2026, pénalisé par l'incertitude sur les dépenses d'infrastructures liées à l'IA et les anticipations de hausses de taux de la Fed."
+   "valeur": 5.62,
+   "date": "2026-12-03",
+   "var_1m": "-12,2 %",
+   "enjeu": "Premier produit d'exportation de la Zambie et de la RD Congo. Le cuivre s'échangeait à 5,62 dollars la livre le 3/12 au matin (clôture précédente du 2/12 : 5,59 dollars), en recul d'environ 12,2 % sur un mois mais environ 6 % au-dessus de son niveau d'il y a un an, selon Trading Economics. Il est remonté au-dessus de 5,50 dollars après des plus bas de onze mois, avec le regain d'optimisme sur les valeurs liées à l'IA, mais reste loin de son record de 6,85 dollars de septembre 2026 ; les anticipations de hausses de taux de la Fed pèsent sur les métaux."
   },
   {
    "nom": "Cobalt",
    "unite": "USD/t",
    "valeur": 46575,
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "var_1m": "+39,0 %",
-   "enjeu": "La RD Congo assure environ trois quarts de l'offre mondiale. Le cours CFD du cobalt est stable à 46 575 dollars la tonne le 30/11 (dernière cotation affichée le 2/12), en hausse de 38,99 % sur un mois selon Trading Economics, contre 33 525 dollars le 24/11 selon la même source (forte hausse à confirmer). La suspension de toutes les exportations congolaises de cobalt, annoncée le 24/11 par le ministre des Mines Louis Watum, est entrée en vigueur le lundi 30 novembre, sans date de fin ; l'Arecoms la réévaluera après quatre mois."
+   "enjeu": "La RD Congo assure environ trois quarts de l'offre mondiale. Le cours CFD du cobalt est stable à 46 575 dollars la tonne le 1er/12 (dernière cotation affichée le 3/12), en hausse de 38,99 % sur un mois mais en baisse de 6,92 % sur un an selon Trading Economics, contre 33 525 dollars le 24/11 selon la même source (forte hausse à confirmer). La suspension de toutes les exportations congolaises de cobalt, annoncée le 24/11 par le ministre des Mines Louis Watum, est en vigueur depuis le lundi 30 novembre, sans date de fin ; l'Arecoms la réévaluera après quatre mois."
   },
   {
    "nom": "Café arabica",
    "unite": "cents US/livre",
-   "valeur": 268.03,
-   "date": "2026-12-01",
-   "var_1m": "-8,2 %",
-   "enjeu": "Exportation majeure de l'Éthiopie, de l'Ouganda (surtout du robusta, non coté ici), du Kenya et de la Tanzanie. L'arabica (ICE) valait 268,03 cents la livre le mardi 1er/12 (−0,06 % sur la séance selon le tableau ; 268,38 et +0,07 % selon la synthèse de la même page), proche de ses plus bas de cinq mois, soit −8,24 % sur un mois et −33,91 % sur un an, selon Trading Economics : récolte brésilienne record, real faible, stocks certifiés ICE en hausse et projet de droits de douane américains visant notamment le Brésil, face à un risque d'inondations au Minas Gerais. La variation journalière affichée ne concorde pas avec la valeur de 273,74 cents relevée pour le 30/11."
+   "valeur": 266.6,
+   "date": "2026-12-02",
+   "var_1m": "-6,1 %",
+   "enjeu": "Exportation majeure de l'Éthiopie, de l'Ouganda (surtout du robusta, non coté ici), du Kenya et de la Tanzanie. L'arabica (ICE, contrat CFD) valait 266,60 cents la livre le mercredi 2/12 (+1,20 % sur la séance, contre 263,45 la veille), près de son plus bas depuis juin, soit −6,11 % sur un mois et −33,97 % sur un an, selon Trading Economics : stocks certifiés ICE au plus haut depuis plus de quatre mois (298 370 sacs) et perspective d'une récolte brésilienne abondante, face au risque d'un « super El Niño » jusqu'au premier semestre 2027. La valeur de la veille (263,45) ne concorde pas avec les 268,03 cents relevés pour le 1er/12."
   }
  ],
  "taux": [
@@ -181,8 +181,8 @@
    "pays": "UEMOA",
    "banque": "BCEAO",
    "taux": "3 %",
-   "derniere": "2026-09-09 (maintien)",
-   "prochaine": "2026-12-02 (réunion du Comité de politique monétaire à Dakar, décision non connue au 2/12 au matin)"
+   "derniere": "2026-12-02 (maintien du taux principal à 3 % et du guichet de prêt marginal à 5 % ; inflation de 1,5 % au 3e trimestre, croissance attendue à 6 % en 2026)",
+   "prochaine": null
   },
   {
    "pays": "CEMAC",
@@ -807,6 +807,78 @@
   {
    "nom": "Trésor de Côte d'Ivoire – réunion du CPM de la BCEAO le 2/12/2026",
    "url": "https://tresor.gouv.ci/tres/bceao-le-comite-de-politique-monetaire-se-reunit-le-2-decembre/"
+  },
+  {
+   "nom": "Financial Afrik – UEMOA : la BCEAO maintient ses taux directeurs à 3 % et 5 % (2/12/2026)",
+   "url": "https://www.financialafrik.com/2026/12/02/uemoa-la-bceao-maintient-ses-taux-directeurs-a-3-et-5/"
+  },
+  {
+   "nom": "BCE – historique des cours de référence sur 90 jours (2/12/2026, USD, ZAR)",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml"
+  },
+  {
+   "nom": "Trading Economics – rand sud-africain (2/12/2026)",
+   "url": "https://tradingeconomics.com/south-africa/currency"
+  },
+  {
+   "nom": "Trading Economics – cedi ghanéen (2/12/2026)",
+   "url": "https://tradingeconomics.com/ghana/currency"
+  },
+  {
+   "nom": "Trading Economics – shilling kényan (1er/12/2026)",
+   "url": "https://tradingeconomics.com/kenya/currency"
+  },
+  {
+   "nom": "Trading Economics – livre égyptienne (2/12/2026)",
+   "url": "https://tradingeconomics.com/egypt/currency"
+  },
+  {
+   "nom": "PrimeTimes – naira NFEM du 1er/12/2026",
+   "url": "https://primetimes.com.ng/2026/12/dollar-to-naira-today-naira-weakens-to-%E2%82%A61382-as-currency-trading-slows/"
+  },
+  {
+   "nom": "Bank Al-Maghrib – cours de virement du 1er/12/2026",
+   "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate"
+  },
+  {
+   "nom": "Trading Economics – or (2-3/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/gold"
+  },
+  {
+   "nom": "USAGold – rapport quotidien des métaux précieux du 2/12/2026",
+   "url": "https://www.usagold.com/daily-precious-metals-market-report-december-2-2026/"
+  },
+  {
+   "nom": "Investrade – Market Review, December 02, 2026 (Brent, or Comex)",
+   "url": "https://investrade.com/market-review-december-02-2026/"
+  },
+  {
+   "nom": "TradingKey – Today's Market Recap du 2/12/2026 (or)",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262332334-market-recap-dow-jensen-huang-gtc-salesforce-plunges-earnings-tradingkey"
+  },
+  {
+   "nom": "Trading Economics – Brent (2-3/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "nom": "BFM Bourse – séance du 2/12/2026 (Brent)",
+   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-catapulte-par-airbus-le-cac-40-se-reconcilie-avec-les-8300-points-1174856.html"
+  },
+  {
+   "nom": "Trading Economics – cacao (2/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/cocoa"
+  },
+  {
+   "nom": "Trading Economics – café arabica (2/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/coffee"
+  },
+  {
+   "nom": "Trading Economics – cuivre (3/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/copper"
+  },
+  {
+   "nom": "Trading Economics – cobalt (1er/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/cobalt"
   }
  ]
 }

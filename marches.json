@@ -1,5 +1,5 @@
 {
- "maj": "clôture du mardi 1er décembre 2026 pour le CAC 40, le S&P 500 et le Nasdaq Composite ; EUR/USD : cours de référence BCE du 1er décembre",
+ "maj": "clôture du mercredi 2 décembre 2026 pour le CAC 40, le S&P 500 et le Nasdaq Composite ; EUR/USD : cours de référence BCE du 2 décembre",
  "frequence": "quotidienne",
  "series": [
   {
@@ -7,10 +7,6 @@
    "nom": "CAC 40",
    "unite": "pts",
    "points": [
-    [
-     "2026-10-30",
-     7969.42
-    ],
     [
      "2026-11-02",
      8047.69
@@ -98,6 +94,10 @@
     [
      "2026-12-01",
      8217.69
+    ],
+    [
+     "2026-12-02",
+     8359.09
     ]
    ]
   },
@@ -106,10 +106,6 @@
    "nom": "S&P 500",
    "unite": "pts",
    "points": [
-    [
-     "2026-10-29",
-     7720.39
-    ],
     [
      "2026-10-30",
      7580.07
@@ -197,6 +193,10 @@
     [
      "2026-12-01",
      7404.2
+    ],
+    [
+     "2026-12-02",
+     7401.26
     ]
    ]
   },
@@ -205,10 +205,6 @@
    "nom": "Nasdaq Composite",
    "unite": "pts",
    "points": [
-    [
-     "2026-10-29",
-     26184.72
-    ],
     [
      "2026-10-30",
      25437.0
@@ -296,6 +292,10 @@
     [
      "2026-12-01",
      24800.05
+    ],
+    [
+     "2026-12-02",
+     24689.01
     ]
    ]
   },
@@ -305,10 +305,6 @@
    "unite": "USD pour 1 EUR",
    "note": "Cours de référence quotidien de la BCE (fixing vers 14h15 CET), et non cours de clôture de marché.",
    "points": [
-    [
-     "2026-10-30",
-     1.1172
-    ],
     [
      "2026-11-02",
      1.1216
@@ -396,11 +392,15 @@
     [
      "2026-12-01",
      1.0907
+    ],
+    [
+     "2026-12-02",
+     1.0856
     ]
    ]
   }
  ],
- "absent": "Séance du 1er/12 : CAC 40 +0,83 % à 8 217,69 points (Boursorama, horodatage 18 h 05) ; S&P 500 +0,8 % (+59,47 points) à 7 404,20, Nasdaq Composite +1,3 % (+320,84 points) à 24 800,05, Dow Jones +0,2 % à 50 935,33 (AP via La Nación ; chiffres concordants chez Motley Fool ; 24/7 Wall St indique 7 402,42 pour le S&P 500, écart non retenu) ; EUR/USD BCE 1,0907 (contre 1,0894 le 30/11). Points les plus anciens retirés pour conserver une fenêtre glissante de 23 séances (CAC 40 et EUR/USD depuis le 30/10, S&P 500 et Nasdaq depuis le 29/10, faute de séance américaine le 26/11). Brent non fourni en série quotidienne (voir afrique_marches.json).",
+ "absent": "Séance du 2/12 : CAC 40 +1,72 % à 8 359,09 points, porté par Airbus (Zonebourse ; chiffre identique chez BFM Bourse) ; S&P 500 −0,04 % à 7 401,26, Nasdaq Composite −0,45 % à 24 689,01, Dow Jones +0,63 % à 51 257,32 (TradingKey ; Investrade donne des variations concordantes, −2,73 points pour le S&P 500 et −111,03 pour le Nasdaq ; la dépêche AP n'a pas pu être lue) ; EUR/USD BCE 1,0856 (contre 1,0907 le 1er/12), fichier historique de la BCE ; BFM Bourse indiquait l'euro à 1,0841 dollar en fin de séance européenne. Points les plus anciens retirés pour conserver une fenêtre glissante de 23 séances (CAC 40 et EUR/USD depuis le 2/11, S&P 500 et Nasdaq depuis le 30/10, faute de séance américaine le 26/11). Brent non fourni en série quotidienne (voir afrique_marches.json).",
  "sources": [
   {
    "nom": "Boursorama – historique CAC 40",
@@ -609,6 +609,26 @@
   {
    "nom": "BCE – cours de référence du 1er/12/2026",
    "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "Zonebourse – CAC 40 : la Bourse de Paris finit en nette hausse, Airbus s'est distingué (2/12/2026)",
+   "url": "https://www.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-finit-en-nette-hausse-l-avionneur-airbus-s-est-distingue-ce7851dcde8bfe26"
+  },
+  {
+   "nom": "BFM Bourse – Catapulté par Airbus, le CAC 40 se réconcilie avec les 8 300 points (2/12/2026)",
+   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-catapulte-par-airbus-le-cac-40-se-reconcilie-avec-les-8300-points-1174856.html"
+  },
+  {
+   "nom": "TradingKey – Today's Market Recap, clôtures américaines du 2/12/2026",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262332334-market-recap-dow-jensen-huang-gtc-salesforce-plunges-earnings-tradingkey"
+  },
+  {
+   "nom": "Investrade – Market Review, December 02, 2026",
+   "url": "https://investrade.com/market-review-december-02-2026/"
+  },
+  {
+   "nom": "BCE – historique des cours de référence sur 90 jours (2/12/2026)",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml"
   }
  ]
 }

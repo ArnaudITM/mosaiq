@@ -1,5 +1,5 @@
 {
-  "maj": "2 décembre 2026, 5h30 – aucun match depuis la fin de la semaine 12 (Monday Night Football : Panthers 38-20 à Tampa Bay) ; classements établis par Mosaiq à partir des scores et bilans du fil de données Sportradar (consultés le 1er décembre). Égalités (Broncos-Chiefs à 8-3, Lions-Vikings à 8-3, Buccaneers-Falcons-Saints à 3-8) non départagées, ordre selon Sportradar. Leaders statistiques selon ESPN (revérifiés le 2 décembre, chiffres inchangés depuis le 30 novembre : les matchs de dimanche et lundi ne semblent pas intégrés). Programme de la semaine 13 selon Sportradar, ouverture jeudi soir (nuit de jeudi à vendredi) avec Chiefs-Rams ; heure de Paris = heure de l'Est + 6 h.",
+  "maj": "2 décembre 2026, 5h30 – aucun match depuis la fin de la semaine 12 (Monday Night Football : Panthers 38-20 à Tampa Bay) ; classements établis par Mosaiq à partir des scores et bilans du fil de données Sportradar (consultés le 1er décembre). Égalités (Broncos-Chiefs à 8-3, Lions-Vikings à 8-3, Buccaneers-Falcons-Saints à 3-8) non départagées, ordre selon Sportradar. Leaders statistiques selon ESPN (revérifiés le 2 décembre, chiffres inchangés depuis le 30 novembre : les matchs de dimanche et lundi ne semblent pas intégrés). Programme de la semaine 13 selon Sportradar, ouverture jeudi soir (nuit de jeudi à vendredi) avec Chiefs-Rams ; heure de Paris = heure de l'Est + 6 h. Ajout le 3 décembre : rapport de blessures Rams-Chiefs (aucun match joué depuis).",
   "divisions": [
     {
       "nom": "AFC Est",
@@ -569,6 +569,14 @@
   },
   "infos": [
     {
+      "titre": "Rams-Chiefs : quatre Chiefs forfaits pour le Thursday Night Football",
+      "texte": "Kansas City sera privé de Trey Smith, Jaylon Moore, Jalen Royals (cheville) et Omarr Norman-Lott pour son déplacement chez les Rams dans la nuit de jeudi à vendredi (2h15, heure de Paris), selon le rapport de blessures publié mercredi par les Rams ; côté Los Angeles, le joueur de ligne offensive Coleman Shelton (ischio-jambiers) est forfait.",
+      "source": {
+        "nom": "Los Angeles Rams – rapport de blessures, semaine 13 face aux Chiefs (2 déc. 2026)",
+        "url": "https://www.therams.com/news/rams-injury-report-week-13-2026-vs-chiefs-coleman-shelton-ruled-out-steve-avila-good-to-go-for-thursday-night-football"
+      }
+    },
+    {
       "titre": "Carolina s'impose à Tampa Bay et prend le large en NFC Sud",
       "texte": "Les Panthers ont battu les Buccaneers 38-20 lundi soir à Tampa, selon les données Sportradar : Chuba Hubbard a couru 198 yards en 25 portées avec trois touchdowns, et Bryce Young a complété 22 passes sur 29 pour 304 yards et deux touchdowns, dont un de 15 yards pour Jalen Coker (162 yards en réception). La défense de Carolina a réussi six sacks et deux interceptions face à Baker Mayfield ; Bucky Irving a couru 144 yards et marqué deux touchdowns pour Tampa Bay, dont le kicker a manqué deux field goals. Carolina (6-5) compte trois victoires d'avance sur ses trois rivaux de division (3-8).",
       "source": {
@@ -634,6 +642,10 @@
     }
   ],
   "sources": [
+    {
+      "nom": "Los Angeles Rams – rapport de blessures, semaine 13 face aux Chiefs (2 déc. 2026)",
+      "url": "https://www.therams.com/news/rams-injury-report-week-13-2026-vs-chiefs-coleman-shelton-ruled-out-steve-avila-good-to-go-for-thursday-night-football"
+    },
     {
       "nom": "FOX Sports – Panthers 38-20 Buccaneers, feuille de match (30 nov. 2026 ; statistiques selon Sportradar)",
       "url": "https://www.foxsports.com/nfl/week-12-carolina-panthers-vs-tampa-bay-buccaneers-nov-30-2026-game-boxscore-11296"
