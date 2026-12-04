@@ -3,7 +3,7 @@
  "nom": "Premier League",
  "pays": "Angleterre",
  "saison": "2026-27",
- "maj": "13e journée en cours : 9 matchs sur 10 joués (Coventry-Ipswich le mardi 1er décembre, 8 rencontres le mercredi 2 décembre) ; Tottenham-Fulham se joue le jeudi 3 décembre au soir",
+ "maj": "13e journée terminée (Coventry-Ipswich le mardi 1er décembre, 8 rencontres le mercredi 2 décembre, Tottenham-Fulham le jeudi 3 décembre)",
  "classement": [
   {
    "pos": 1,
@@ -91,6 +91,18 @@
   },
   {
    "pos": 8,
+   "club": "Tottenham",
+   "j": 13,
+   "g": 5,
+   "n": 4,
+   "p": 4,
+   "bp": 15,
+   "bc": 12,
+   "pts": 19,
+   "forme": "VDVVN"
+  },
+  {
+   "pos": 9,
    "club": "Chelsea",
    "j": 13,
    "g": 6,
@@ -102,7 +114,7 @@
    "forme": "VDDDV"
   },
   {
-   "pos": 9,
+   "pos": 10,
    "club": "Newcastle",
    "j": 13,
    "g": 5,
@@ -114,7 +126,7 @@
    "forme": "DNNVV"
   },
   {
-   "pos": 10,
+   "pos": 11,
    "club": "Hull",
    "j": 13,
    "g": 4,
@@ -124,18 +136,6 @@
    "bc": 14,
    "pts": 18,
    "forme": "NDVVN"
-  },
-  {
-   "pos": 11,
-   "club": "Tottenham",
-   "j": 12,
-   "g": 5,
-   "n": 3,
-   "p": 4,
-   "bp": 14,
-   "bc": 11,
-   "pts": 18,
-   "forme": "VVDVV"
   },
   {
    "pos": 12,
@@ -187,6 +187,18 @@
   },
   {
    "pos": 16,
+   "club": "Fulham",
+   "j": 13,
+   "g": 2,
+   "n": 6,
+   "p": 5,
+   "bp": 13,
+   "bc": 16,
+   "pts": 12,
+   "forme": "NNNDN"
+  },
+  {
+   "pos": 17,
    "club": "Ipswich",
    "j": 13,
    "g": 3,
@@ -196,18 +208,6 @@
    "bc": 26,
    "pts": 12,
    "forme": "NDDND"
-  },
-  {
-   "pos": 17,
-   "club": "Fulham",
-   "j": 12,
-   "g": 2,
-   "n": 5,
-   "p": 5,
-   "bp": 12,
-   "bc": 15,
-   "pts": 11,
-   "forme": "VNNND"
   },
   {
    "pos": 18,
@@ -381,7 +381,7 @@
   }
  ],
  "derniere_journee": {
-  "label": "13e journée (en cours, 9 matchs sur 10 joués)",
+  "label": "13e journée",
   "matchs": [
    {
     "dom": "Coventry",
@@ -427,6 +427,11 @@
     "dom": "Bournemouth",
     "ext": "Brighton",
     "score": "0-0"
+   },
+   {
+    "dom": "Tottenham",
+    "ext": "Fulham",
+    "score": "1-1"
    }
   ]
  },
@@ -534,6 +539,10 @@
   }
  },
  "sources": [
+  {
+   "nom": "Sky Sports – Tottenham 1-1 Fulham, compte rendu (3 déc. 2026)",
+   "url": "https://www.skysports.com/football/tottenham-hotspur-vs-fulham/report/559573"
+  },
   {
    "nom": "Social News XYZ (IANS) – l'avance d'Arsenal réduite à quatre points, City et Liverpool gagnent (2 déc. 2026)",
    "url": "https://www.socialnews.xyz/2026/12/02/arsenals-premier-league-lead-cut-to-four-points-as-man-city-liverpool-win"

@@ -1,5 +1,5 @@
 {
-  "maj": "2 décembre 2026 – Classement ATP officiel du 30 novembre 2026 (atptour.com) : top 20 identique, points compris, à celui du 23 novembre ; liste des Français du top 100 reprise du 23 novembre (non revérifiée sur le classement du 30 novembre). Top 20 WTA et Françaises : classement du 16 novembre (classement de fin d'année). Coupe Davis : finale Italie 2-1 Espagne du 29 novembre selon Univers Tennis et RTS. Calendrier : United Cup puis Open d'Australie (premières wild-cards annoncées le 30 novembre).",
+  "maj": "4 décembre 2026 – Classement ATP officiel du 30 novembre 2026 (atptour.com) ; liste des Français du top 100 revérifiée sur ce classement (Van Assche 33e, Mannarino 59e, Jacquet 86e). Top 20 WTA revérifié sur wtatennis.com le 4 décembre (Chwalińska 3 001 points) ; Françaises du top 100 : Parry (34e) confirmée, Jeanjean et Ferro non revérifiées (le bilan WTA du 19 novembre les situait 90e et 99e en fin d'année). Intersaison : WTA 125 d'Angers, finale des Interclubs le 5 décembre, ATP Awards à partir du 14 décembre ; puis United Cup et Open d'Australie.",
   "atp": {
     "date": "30 novembre 2026 (classement officiel ATP)",
     "top": [
@@ -126,7 +126,7 @@
     ]
   },
   "wta": {
-    "date": "16 novembre 2026 (après les WTA Finals)",
+    "date": "classement en vigueur sur wtatennis.com, consulté le 4 décembre 2026 (classement de fin d'année publié après les WTA Finals le 16 novembre)",
     "top": [
       {
         "rang": 1,
@@ -198,7 +198,7 @@
         "rang": 12,
         "joueur": "Maja Chwalińska",
         "pays": "POL",
-        "points": 3016
+        "points": 3001
       },
       {
         "rang": 13,
@@ -258,7 +258,7 @@
         "points": 3825
       },
       {
-        "rang": 34,
+        "rang": 33,
         "joueur": "Luca Van Assche",
         "points": 1492
       },
@@ -283,7 +283,7 @@
         "points": 920
       },
       {
-        "rang": 60,
+        "rang": 59,
         "joueur": "Adrian Mannarino",
         "points": 898
       },
@@ -298,7 +298,7 @@
         "points": 732
       },
       {
-        "rang": 87,
+        "rang": 86,
         "joueur": "Kyrian Jacquet",
         "points": 688
       },
@@ -414,10 +414,16 @@
   },
   "calendrier": [
     {
-      "dates": "24-29 novembre 2026",
-      "nom": "Coupe Davis – Final 8 (finale le 29 novembre : Italie 2-1 Espagne, quatrième titre consécutif de l'Italie)",
-      "lieu": "Bologne (Italie)",
-      "type": "Coupe Davis"
+      "dates": "5 décembre 2026",
+      "nom": "Interclubs – finale de Pro A masculine : TC Boulogne-sur-Mer – Tennis Padel Clermontois",
+      "lieu": "Grenoble Tennis Padel (France)",
+      "type": "Interclubs"
+    },
+    {
+      "dates": "à partir du 14 décembre 2026",
+      "nom": "Semaine des ATP Awards (dont le prix Stefan Edberg du fair-play)",
+      "lieu": "en ligne (ATP)",
+      "type": "ATP Awards"
     },
     {
       "dates": "1-10 janvier 2027",
@@ -433,6 +439,38 @@
     }
   ],
   "infos": [
+    {
+      "titre": "WTA 125 d'Angers : Burel seule Française en quarts",
+      "texte": "Clara Burel (tête de série n°8) a battu l'Ukrainienne Katarina Zavatska 7-6 (11), 6-0 jeudi au WTA 125 d'Angers et affrontera en quart de finale la Britannique Sonay Kartal, tête de série n°1, selon Tennis Actu. Océane Dodin a été éliminée par l'Allemande Mina Hodzic (6-4, 6-4) et Elsa Jacquemot par la Biélorusse Aliona Falei (6-1, 6-2).",
+      "source": {
+        "nom": "Tennis Actu – WTA d'Angers : Dodin éliminée, Jacquemot balayée, Burel sauve l'honneur (3 déc. 2026)",
+        "url": "https://www.tennisactu.net/news-wta-angers-dodin-eliminee-jacquemot-balayee-burel-sauve-l-honneur-128595.html"
+      }
+    },
+    {
+      "titre": "Interclubs : finale Boulogne-sur-Mer – Clermont samedi à Grenoble",
+      "texte": "La finale du championnat de France interclubs de Pro A masculine oppose samedi 5 décembre le TC Boulogne-sur-Mer au Tennis Padel Clermontois à Grenoble, selon Tennis Actu. Boulogne compte notamment Titouan Droguet, Terence Atmane et Hugo Gaston dans son effectif, Clermont Luca Van Assche, Arthur Géa et Kyrian Jacquet ; les compositions n'étaient pas encore connues mercredi.",
+      "source": {
+        "nom": "Tennis Actu – Interclubs (H) : finale Boulogne-sur-Mer – Clermont samedi, toutes les infos (2 déc. 2026)",
+        "url": "https://www.tennisactu.net/news-interclubs-h-finale-boulogne-sur-mer-clermont-samedi-toutes-les-infos-128592.html"
+      }
+    },
+    {
+      "titre": "ATP Awards : Monfils nommé pour le prix du fair-play",
+      "texte": "Gaël Monfils figure parmi les quatre nommés pour le prix Stefan Edberg du fair-play 2026, avec Carlos Alcaraz, Casper Ruud et Stan Wawrinka, selon Tennis Actu. Le lauréat sera dévoilé pendant la semaine des ATP Awards, qui débute le 14 décembre.",
+      "source": {
+        "nom": "Tennis Actu – ATP Awards : Gaël Monfils nommé dans une catégorie avec Alcaraz et Wawrinka (3 déc. 2026)",
+        "url": "https://www.tennisactu.net/news-atp-awards-gael-monfils-nomme-dans-une-categorie-avec-alcaraz-et-wawrinka-128612.html"
+      }
+    },
+    {
+      "titre": "Fils retrouvera Tiafoe en exhibition à Melbourne",
+      "texte": "Arthur Fils affrontera Frances Tiafoe le 15 janvier sur la Rod Laver Arena lors d'un match caritatif de l'Opening Week de l'Open d'Australie, selon le programme annoncé le 1er décembre par les organisateurs et rapporté par Tennis Actu. Le Français disputera auparavant la United Cup avec Diane Parry puis le Kooyong Classic (12-14 janvier).",
+      "source": {
+        "nom": "Tennis Actu – Open d'Australie : Arthur Fils va retrouver Frances Tiafoe dès janvier (3 déc. 2026)",
+        "url": "https://www.tennisactu.net/news-open-d-australie-arthur-fils-va-retrouver-frances-tiafoe-des-janvier-128566.html"
+      }
+    },
     {
       "titre": "Rinderknech visé par une procédure de l'ITIA",
       "texte": "Arthur Rinderknech (57e mondial) fait l'objet d'une procédure de l'Agence internationale pour l'intégrité du tennis (ITIA) pour un refus présumé de se soumettre à un contrôle antidopage inopiné début juin en Bretagne, rapporte Tennis Actu en citant L'Équipe. Il ne s'agit pas d'un contrôle positif ; le joueur conteste et doit être entendu en février par un tribunal indépendant, selon la même source. Son ancien entraîneur Lucas Pouille l'a dit « à 100 % innocent » sur RMC. Aucune sanction n'a été annoncée.",
@@ -532,6 +570,30 @@
   ],
   "sources": [
     {
+      "nom": "Tennis Actu – WTA d'Angers : Dodin éliminée, Jacquemot balayée, Burel sauve l'honneur (3 déc. 2026)",
+      "url": "https://www.tennisactu.net/news-wta-angers-dodin-eliminee-jacquemot-balayee-burel-sauve-l-honneur-128595.html"
+    },
+    {
+      "nom": "Tennis Actu – Interclubs (H) : finale Boulogne-sur-Mer – Clermont samedi, toutes les infos (2 déc. 2026)",
+      "url": "https://www.tennisactu.net/news-interclubs-h-finale-boulogne-sur-mer-clermont-samedi-toutes-les-infos-128592.html"
+    },
+    {
+      "nom": "Tennis Actu – ATP Awards : Gaël Monfils nommé dans une catégorie avec Alcaraz et Wawrinka (3 déc. 2026)",
+      "url": "https://www.tennisactu.net/news-atp-awards-gael-monfils-nomme-dans-une-categorie-avec-alcaraz-et-wawrinka-128612.html"
+    },
+    {
+      "nom": "Tennis Actu – Open d'Australie : Arthur Fils va retrouver Frances Tiafoe dès janvier (3 déc. 2026)",
+      "url": "https://www.tennisactu.net/news-open-d-australie-arthur-fils-va-retrouver-frances-tiafoe-des-janvier-128566.html"
+    },
+    {
+      "nom": "WTA – classement en simple (consulté le 4 déc. 2026)",
+      "url": "https://www.wtatennis.com/rankings/singles"
+    },
+    {
+      "nom": "WTA – bilan du classement de fin d'année 2026 (19 nov. 2026)",
+      "url": "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more"
+    },
+    {
       "nom": "ATP Tour – classement officiel en simple (30 nov. 2026)",
       "url": "https://www.atptour.com/en/rankings/singles"
     },
@@ -584,10 +646,6 @@
       "url": "https://thesportsencounter.com/2026/11/26/davis-cup-britain-germany-patten-skupski-norrie-semifinal/"
     },
     {
-      "nom": "WTA – bilan des classements de fin d'année 2026",
-      "url": "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more"
-    },
-    {
       "nom": "ANSA – Coupe Davis : Italie 2-1 Corée du Sud (25 nov. 2026)",
       "url": "https://www.ansa.it/sito/notizie/sport/2026/11/25/coppa-davis-litalia-soffre-ma-supera-la-corea-e-conquista-la-semifinale_2c31863d-a5dc-40ff-beac-95d4f18be0f3.html"
     },
@@ -618,10 +676,6 @@
     {
       "nom": "Tennis365 – points et classement après les ATP Finals 2026",
       "url": "https://www.tennis365.com/tennis-news/carlos-alcaraz-alexander-zverev-atp-finals-prize-money-ranking-points-2026"
-    },
-    {
-      "nom": "ATP – classement du 23 novembre 2026",
-      "url": "https://www.atptour.com/en/rankings/singles"
     },
     {
       "nom": "Tennis Actu – BJK Cup, France-Australie 0-4 (22 nov. 2026)",
@@ -684,16 +738,8 @@
       "url": "https://tennisuptodate.com/wta/wta-finals-2026-results-schedule-draw-field-prize-money-history-and-format"
     },
     {
-      "nom": "Tennis Uptodate – WTA Finals 2026",
-      "url": "https://tennisuptodate.com/wta/wta-finals-2026-results-schedule-draw-field-prize-money-history-and-format"
-    },
-    {
       "nom": "Univers Tennis – WTA Finals",
       "url": "https://www.universtennis.com/2026/11/12/wta-finals-2026-andreeva-humilie-sabalenka-et-file-en-demi-finales-svitolina-elimine-muchova/"
-    },
-    {
-      "nom": "Tennis TourTalk – programme Coupe Davis Final 8",
-      "url": "https://tennistourtalk.com/137708/schedule-confirmed-for-2026-davis-cup-final-8"
     },
     {
       "nom": "Tennis TourTalk – United Cup 2027",

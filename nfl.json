@@ -1,5 +1,5 @@
 {
-  "maj": "2 décembre 2026, 5h30 – aucun match depuis la fin de la semaine 12 (Monday Night Football : Panthers 38-20 à Tampa Bay) ; classements établis par Mosaiq à partir des scores et bilans du fil de données Sportradar (consultés le 1er décembre). Égalités (Broncos-Chiefs à 8-3, Lions-Vikings à 8-3, Buccaneers-Falcons-Saints à 3-8) non départagées, ordre selon Sportradar. Leaders statistiques selon ESPN (revérifiés le 2 décembre, chiffres inchangés depuis le 30 novembre : les matchs de dimanche et lundi ne semblent pas intégrés). Programme de la semaine 13 selon Sportradar, ouverture jeudi soir (nuit de jeudi à vendredi) avec Chiefs-Rams ; heure de Paris = heure de l'Est + 6 h. Ajout le 3 décembre : rapport de blessures Rams-Chiefs (aucun match joué depuis).",
+  "maj": "4 décembre 2026, 5h30 – semaine 13 entamée avec le Thursday Night Football (Chiefs 17-10 à Los Angeles face aux Rams) ; classements établis par Mosaiq à partir des scores et bilans du fil de données Sportradar (consultés le 4 décembre). Égalités (Lions-Vikings à 8-3, Buccaneers-Falcons-Saints à 3-8) non départagées, ordre selon Sportradar. Leaders statistiques selon ESPN (chiffres relevés le 30 novembre, non mis à jour : le match de jeudi n'y est pas intégré). Suite du programme de la semaine 13 selon Sportradar ; heure de Paris = heure de l'Est + 6 h.",
   "divisions": [
     {
       "nom": "AFC Est",
@@ -92,13 +92,13 @@
       "nom": "AFC Ouest",
       "equipes": [
         {
-          "equipe": "Broncos",
-          "v": 8,
+          "equipe": "Chiefs",
+          "v": 9,
           "d": 3,
           "n": 0
         },
         {
-          "equipe": "Chiefs",
+          "equipe": "Broncos",
           "v": 8,
           "d": 3,
           "n": 0
@@ -216,7 +216,7 @@
         {
           "equipe": "Rams",
           "v": 7,
-          "d": 4,
+          "d": 5,
           "n": 0
         },
         {
@@ -346,6 +346,13 @@
   },
   "derniers": [
     {
+      "date": "2026-12-03",
+      "dom": "Rams",
+      "ext": "Chiefs",
+      "score_dom": 10,
+      "score_ext": 17
+    },
+    {
       "date": "2026-11-30",
       "dom": "Buccaneers",
       "ext": "Panthers",
@@ -459,15 +466,8 @@
     }
   ],
   "a_venir": {
-    "semaine": "Semaine 13 (3 au 8 décembre) – dates et heures de Paris",
+    "semaine": "Semaine 13 (suite, 6 au 8 décembre) – dates et heures de Paris",
     "matchs": [
-      {
-        "date": "2026-12-04",
-        "heure_paris": "02:15",
-        "dom": "Rams",
-        "ext": "Chiefs",
-        "tv_us": "TNF"
-      },
       {
         "date": "2026-12-06",
         "heure_paris": "19:00",
@@ -569,11 +569,11 @@
   },
   "infos": [
     {
-      "titre": "Rams-Chiefs : quatre Chiefs forfaits pour le Thursday Night Football",
-      "texte": "Kansas City sera privé de Trey Smith, Jaylon Moore, Jalen Royals (cheville) et Omarr Norman-Lott pour son déplacement chez les Rams dans la nuit de jeudi à vendredi (2h15, heure de Paris), selon le rapport de blessures publié mercredi par les Rams ; côté Los Angeles, le joueur de ligne offensive Coleman Shelton (ischio-jambiers) est forfait.",
+      "titre": "Kansas City s'impose chez les Rams et prend seul la tête de l'AFC Ouest",
+      "texte": "Les Chiefs ont battu les Rams 17-10 dans la nuit de jeudi à vendredi à Los Angeles, selon les données Sportradar. Menés 9-10 au troisième quart-temps, ils ont pris l'avantage à 11 minutes de la fin sur un touchdown de 5 yards à la course de Kenneth Walker III, suivi d'une conversion à deux points de Patrick Mahomes pour Travis Kelce ; Justin Tucker avait réussi trois field goals (49, 34 et 32 yards). Mahomes a complété 28 passes sur 43 pour 315 yards, sans touchdown et avec deux interceptions (Quentin Lake, Kamren Kinchens). Côté Rams, Matthew Stafford (14 sur 22, 126 yards) a trouvé Max Klare pour un touchdown de 16 yards, Blake Corum a couru 107 yards et Chris Jones a réussi deux des trois sacks de Kansas City. Les Chiefs (9-3) devancent Denver (8-3), qui joue dimanche ; les Rams tombent à 7-5.",
       "source": {
-        "nom": "Los Angeles Rams – rapport de blessures, semaine 13 face aux Chiefs (2 déc. 2026)",
-        "url": "https://www.therams.com/news/rams-injury-report-week-13-2026-vs-chiefs-coleman-shelton-ruled-out-steve-avila-good-to-go-for-thursday-night-football"
+        "nom": "FOX Sports – Chiefs-Rams, feuille de match semaine 13 (3 déc. 2026)",
+        "url": "https://www.foxsports.com/nfl/week-13-kansas-city-chiefs-vs-los-angeles-rams-dec-03-2026-game-boxscore-11297"
       }
     },
     {
@@ -643,8 +643,16 @@
   ],
   "sources": [
     {
-      "nom": "Los Angeles Rams – rapport de blessures, semaine 13 face aux Chiefs (2 déc. 2026)",
-      "url": "https://www.therams.com/news/rams-injury-report-week-13-2026-vs-chiefs-coleman-shelton-ruled-out-steve-avila-good-to-go-for-thursday-night-football"
+      "nom": "FOX Sports – Chiefs-Rams, feuille de match semaine 13 (3 déc. 2026)",
+      "url": "https://www.foxsports.com/nfl/week-13-kansas-city-chiefs-vs-los-angeles-rams-dec-03-2026-game-boxscore-11297"
+    },
+    {
+      "nom": "theScore – Chiefs-Rams (3 déc. 2026)",
+      "url": "https://www.thescore.com/nfl/event/140756"
+    },
+    {
+      "nom": "Sportradar – fil de données NFL (scores, bilans, feuille de match et programme, consultés le 4 déc. 2026)",
+      "url": "https://www.nfl.com/standings/league/2026/reg"
     },
     {
       "nom": "FOX Sports – Panthers 38-20 Buccaneers, feuille de match (30 nov. 2026 ; statistiques selon Sportradar)",
@@ -653,10 +661,6 @@
     {
       "nom": "ESPN – Programme et résultats semaine 12 2026 (scores selon Sportradar)",
       "url": "https://www.espn.com/nfl/schedule/_/week/12"
-    },
-    {
-      "nom": "Sportradar – fil de données NFL (scores, bilans et programme, consultés le 1er déc. 2026)",
-      "url": "https://www.nfl.com/standings/league/2026/reg"
     },
     {
       "nom": "ESPN – Leaders statistiques 2026 (consultés le 30 novembre)",

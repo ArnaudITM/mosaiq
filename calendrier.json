@@ -1,5 +1,5 @@
 {
- "maj": "3 décembre 2026",
+ "maj": "4 décembre 2026",
  "competitions": [
   {
    "id": "ligue-1",
@@ -75,14 +75,8 @@
   {
    "id": "premier-league",
    "nom": "Premier League",
-   "journee": "Fin de la 13e journée (3 décembre) et 14e journée (5-6 décembre)",
+   "journee": "14e journée (5-6 décembre)",
    "matchs": [
-    {
-     "date": "2026-12-03",
-     "heure": "21:00",
-     "dom": "Tottenham",
-     "ext": "Fulham"
-    },
     {
      "date": "2026-12-05",
      "heure": "13:30",
@@ -144,7 +138,7 @@
      "ext": "Arsenal"
     }
    ],
-   "note": "13e journée : il ne reste que Tottenham-Fulham, jeudi 3 décembre à 21 h (heure de Paris), selon Maxifoot. Mercredi 2 décembre : Brentford 1-1 Arsenal, Man City 2-0 Leeds, Liverpool 2-1 Sunderland, Chelsea 2-1 Crystal Palace, Aston Villa 2-1 Everton, Hull 1-1 Nottingham Forest, Newcastle 2-1 Man United et Bournemouth 0-0 Brighton, selon IANS (Social News XYZ) et The Sports Encounter. 14e journée : horaires de Forest-Brighton, Brentford-Man City, Newcastle-Sunderland, Everton-Fulham et Tottenham-Arsenal (derby du nord de Londres, dimanche 6 à 17 h 30) confirmés par Sky Sports, diffuseur ; les autres horaires proviennent de Legz, non recoupés avec le site de la Premier League."
+   "note": "13e journée achevée jeudi 3 décembre sur Tottenham 1-1 Fulham (Muniz 21e, Bergvall 60e), selon Sky Sports. 14e journée : horaires de Forest-Brighton, Brentford-Man City, Newcastle-Sunderland, Everton-Fulham et Tottenham-Arsenal (derby du nord de Londres, dimanche 6 à 17 h 30) confirmés par Sky Sports, diffuseur ; les autres horaires proviennent de Legz, non recoupés avec le site de la Premier League."
   },
   {
    "id": "liga",
@@ -818,8 +812,8 @@
    "url": "https://www.legz.com.au/epl/fixtures/2026-27/round-14"
   },
   {
-   "nom": "Social News XYZ (IANS) – résultats de Premier League du 2 déc. 2026",
-   "url": "https://www.socialnews.xyz/2026/12/02/arsenals-premier-league-lead-cut-to-four-points-as-man-city-liverpool-win"
+   "nom": "Sky Sports – Tottenham 1-1 Fulham, compte rendu (3 déc. 2026)",
+   "url": "https://www.skysports.com/football/tottenham-hotspur-vs-fulham/report/559573"
   }
  ]
 }

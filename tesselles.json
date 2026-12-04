@@ -1,87 +1,87 @@
 {
  "titre": "Les Tesselles du week-end",
- "periode": "27-29 novembre 2026",
- "publie": "2026-11-27",
- "intro": "Un premier film centrafricain primé à Cannes, le cinéma français sous l'Occupation à la Fondation Pathé, le Cirque du Soleil à l'Arena Porte de la Chapelle, le prix Goncourt 2026 et la biennale de la photographie de Bamako : cinq sorties pour le week-end du 27 au 29 novembre.",
+ "periode": "4-6 décembre 2026",
+ "publie": "2026-12-04",
+ "intro": "Thomas Mann de retour en Allemagne chez Pawel Pawlikowski, les dessins originaux de Benjamin Lacombe, Dédé Saint-Prix au Trianon, le nouveau Blueberry de Christophe Blain et Joann Sfar et la Biennale de Dakar : cinq sorties pour le week-end du 4 au 6 décembre.",
  "items": [
   {
    "n": 1,
    "discipline": "cinéma",
-   "titre": "Congo Boy",
-   "qui": "Rafiki Fariala",
-   "quoi": "À Bangui, Robert, réfugié congolais de 17 ans qui rêve de musique, doit s'occuper seul de ses frères et sœurs après l'arrestation de ses parents, entre petits boulots, révisions du baccalauréat et milices. Un concours de musique devient son principal espoir.",
+   "titre": "Fatherland",
+   "qui": "Pawel Pawlikowski",
+   "quoi": "En 1949, l'écrivain Thomas Mann retourne en Allemagne avec sa fille Erika, dans un pays qu'il avait fui. Sandra Hüller, Hanns Zischler et August Diehl tiennent les rôles principaux.",
    "ou": "en salles",
-   "quand": "Sorti le mercredi 25 novembre 2026",
+   "quand": "Sorti le mercredi 2 décembre 2026",
    "prix": null,
-   "pourquoi": "Présenté dans la section Un Certain Regard du Festival de Cannes 2026, le film y a reçu le prix du meilleur acteur, selon le site du festival.",
-   "pays": "Central African Rep.",
+   "pourquoi": "Prix de la mise en scène au Festival de Cannes 2026 (ex aequo), le film repose selon Pierre Henri, de L'Officiel des spectacles, « sur la grande maîtrise de sa mise en scène ».",
+   "pays": "Poland",
    "source": {
-    "nom": "Festival de Cannes",
-    "url": "https://www.festival-cannes.com/f/congo-boy/"
+    "nom": "L'Officiel des spectacles",
+    "url": "https://www.offi.fr/tendances/cinema/fatherland-la-gloire-de-mon-pere-1182.html"
    }
   },
   {
    "n": 2,
    "discipline": "arts",
-   "titre": "Écrans sous contraintes. Le cinéma pendant l'Occupation",
-   "qui": "Fondation Jérôme Seydoux-Pathé",
-   "quoi": "Exposition consacrée au cinéma français de 1940 à 1944, entre censure, politiques d'exclusion antisémites et pénuries. Plus de 300 œuvres, extraits et documents, dont des actualités de propagande, sont présentés sur deux étages.",
-   "ou": "Fondation Jérôme Seydoux-Pathé, 73 avenue des Gobelins, Paris 13e",
-   "quand": "À partir du vendredi 27 novembre 2026, jusqu'au 10 juillet 2027 (sur réservation)",
-   "prix": "De 3 à 5 €",
-   "pourquoi": "Selon la Ville de Paris, l'exposition montre comment l'industrie du cinéma a été contrôlée pendant l'Occupation et comment les cinéastes ont travaillé avec la pénurie.",
+   "titre": "Rêves de papier",
+   "qui": "Benjamin Lacombe",
+   "quoi": "Exposition personnelle de l'illustrateur, qui réunit près d'une centaine de peintures originales et des croquis inédits. Les œuvres sont présentées dans une scénographie immersive conçue pour l'occasion.",
+   "ou": "Galerie Daniel Maghen, Paris",
+   "quand": "Du jeudi 3 décembre 2026 au 9 janvier 2027 (horaires à vérifier auprès de la galerie)",
+   "prix": null,
+   "pourquoi": "Sortiraparis classe l'exposition parmi les nouveautés parisiennes de décembre et met en avant ses dessins préparatoires jamais montrés.",
    "pays": "France",
    "source": {
-    "nom": "Paris.fr (agenda de la Ville de Paris)",
-    "url": "https://www.paris.fr/evenements/ecrans-sous-contraintes-le-cinema-pendant-l-occupation-127411"
+    "nom": "Sortiraparis",
+    "url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/guides/290145-new-in-paris-these-exhibitions-opening-in-december-2026"
    }
   },
   {
    "n": 3,
-   "discipline": "spectacle",
-   "titre": "OVO",
-   "qui": "Cirque du Soleil",
-   "quoi": "Spectacle d'acrobaties qui met en scène une colonie d'insectes, sur une musique inspirée des rythmes brésiliens. Cette version comprend de nouveaux numéros, costumes et une bande-son retravaillée.",
-   "ou": "Arena Porte de la Chapelle (Adidas Arena), Paris 18e",
-   "quand": "Vendredi 27 novembre à 19h, samedi 28 à 11h, 15h et 19h, dimanche 29 novembre 2026 à 13h (horaires indicatifs)",
-   "prix": "À partir de 57,60 €",
-   "pourquoi": "Sortiraparis annonce cette série de représentations parisiennes du 26 au 29 novembre ; la disponibilité des places n'est pas précisée.",
+   "discipline": "musique",
+   "titre": "Dédé Saint-Prix en concert",
+   "qui": "Dédé Saint-Prix",
+   "quoi": "Le musicien martiniquais, qui revendique plus de 60 ans de carrière et plus de 25 albums, défend notamment le chouval bwa. Accompagné de percussions et d'un groupe, il présente aussi son dernier album, Back to the Roots.",
+   "ou": "Le Trianon, 80 boulevard de Rochechouart, Paris 18e",
+   "quand": "Dimanche 6 décembre 2026 à 18h",
+   "prix": "De 38,50 à 44 €",
+   "pourquoi": "Selon l'agenda de la Ville de Paris, le concert met en avant la culture martiniquaise et la langue créole.",
    "pays": "France",
    "source": {
-    "nom": "Sortiraparis",
-    "url": "https://www.sortiraparis.com/scenes/spectacle/articles/342395-ovo-le-spectacle-vibrant-du-cirque-du-soleil-en-novembre-2026-a-l-arena-porte-de-la-chapelle"
+    "nom": "Paris.fr (agenda de la Ville de Paris)",
+    "url": "https://www.paris.fr/evenements/dede-saint-prix-en-concert-exceptionnel-au-trianon-le-6-decembre-a-18h-126010"
    }
   },
   {
    "n": 4,
-   "discipline": "livres",
-   "titre": "L'inconnue du quai de Javel",
-   "qui": "Philippe Jaenada",
-   "quoi": "Roman de 528 pages paru chez Flammarion qui revient sur la mort, en 1949, de Louise Cansot, modèle de Montparnasse retrouvée au bord de la Seine. L'affaire avait été classée sans suite et l'auteur propose sa propre résolution.",
+   "discipline": "BD",
+   "titre": "Une aventure du lieutenant Blueberry, vol. 2 : Les Hommes de non-justice",
+   "qui": "Christophe Blain, d'après une histoire de Joann Sfar",
+   "quoi": "Second et dernier tome du diptyque ouvert avec Amertume Apache (2019), dans lequel Blueberry tente d'éviter l'escalade entre soldats et Apaches après le meurtre de deux Amérindiennes. L'album de 72 pages paraît chez Dargaud, tiré à 70 000 exemplaires selon Livres Hebdo.",
    "ou": "en librairie",
-   "quand": "Disponible",
-   "prix": null,
-   "pourquoi": "Le livre a reçu le prix Goncourt 2026 le 3 novembre, par six voix contre trois, et s'était vendu à près de 60 000 exemplaires, selon Livres Hebdo.",
+   "quand": "Paru le vendredi 4 décembre 2026",
+   "prix": "18,50 €",
+   "pourquoi": "Selon la critique d'Anne-Claire Norot publiée par Livres Hebdo, Christophe Blain « orchestre à merveille ce huis clos à ciel ouvert ».",
    "pays": "France",
    "source": {
     "nom": "Livres Hebdo",
-    "url": "https://www.livreshebdo.fr/article/philippe-jaenada-remporte-le-prix-goncourt-2026"
+    "url": "https://www.livreshebdo.fr/article/joann-sfar-et-christophe-blain-une-aventure-du-lieutenant-blueberry-vol-2-les-hommes-de-non"
    }
   },
   {
    "n": 5,
    "discipline": "arts",
-   "titre": "Rencontres de Bamako, 15e biennale africaine de la photographie",
-   "qui": "Armelle Dakouo (commissaire générale)",
-   "quoi": "Biennale de la photographie organisée par le ministère malien de la Culture autour de la notion de « Refabulation », avec une semaine professionnelle jusqu'au 2 décembre. Elle se tient sur cinq sites, dont le Musée national du Mali et la Maison africaine de la photographie.",
-   "ou": "Bamako (Musée national du Mali, Maison africaine de la photographie, Mémorial Modibo Keïta, Palais de la culture, place OMVS)",
-   "quand": "Du jeudi 26 novembre 2026 au 26 janvier 2027",
-   "prix": null,
-   "pourquoi": "Selon Notre Nation, Armelle Dakouo présente la refabulation comme « une méthode » plutôt qu'un thème.",
-   "pays": "Mali",
+   "titre": "Dak'Art 2026, 16e Biennale de l'art africain contemporain",
+   "qui": "Morad Montazami (directeur artistique)",
+   "quoi": "La biennale a pour thème « (Anti)fragilité, arts de la réparation et stratégies du contrecoup », avec la République démocratique du Congo comme pays invité d'honneur. L'exposition internationale réunit 54 propositions artistiques et une section design dans l'ancien Palais de justice du Cap Manuel.",
+   "ou": "Dakar (ancien Palais de justice du Cap Manuel, Galerie nationale d'art et expositions « Off » dans la ville)",
+   "quand": "Jusqu'au 19 décembre 2026, tous les jours de 10h à 19h",
+   "prix": "Gratuit (programme officiel)",
+   "pourquoi": "Selon l'Associated Press, reprise par Gulf Today, Morad Montazami décrit l'antifragilité comme « un concept paradoxal » et plus de 450 expositions éphémères accompagnent la biennale dans la ville.",
+   "pays": "Senegal",
    "source": {
-    "nom": "Notre Nation",
-    "url": "https://notrenation.com/Rencontres-de-Bamako-la-15e-edition-prevue-du-26-novembre-2026-au-26-janvier"
+    "nom": "Bénin Web TV",
+    "url": "https://beninwebtv.bj/biennale-de-dakar-2026-les-expositions-ouvrent-au-public-des-le-20-novembre/"
    }
   }
  ]

@@ -1,5 +1,5 @@
 {
- "maj": "2 décembre 2026",
+ "maj": "4 décembre 2026",
  "fenetre": "Mercato d'hiver : ouverture le 1er janvier 2027 (dates selon les pays)",
  "dates_fenetre": [
   {
@@ -32,6 +32,35 @@
   }
  ],
  "items": [
+  {
+   "joueur": "Alex Scott",
+   "de": "Bournemouth",
+   "vers": "Chelsea",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Chelsea a proposé au milieu anglais de 23 ans un contrat jusqu'en 2033 et a ouvert des discussions avec Bournemouth, selon le journaliste Nicolo Schira, cité par FootballTransfers jeudi 3 décembre. Le site évoque un prix demandé d'environ 120 millions d'euros par Bournemouth, réticent à vendre ; Arsenal et Liverpool sont aussi cités. Le joueur est sous contrat jusqu'en 2028.",
+   "source": {
+    "nom": "FootballTransfers (d'après Nicolo Schira)",
+    "url": "https://footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/chelsea-transfer-news-alex-scott-bournemouth-contract-offer-january-2027"
+   },
+   "date": "2026-12-03",
+   "montant": "prix demandé : environ 120 M€ (selon FootballTransfers)"
+  },
+  {
+   "joueur": "Karim Adeyemi",
+   "de": "Barcelone",
+   "vers": "PSG",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le PSG considère l'ailier international allemand de 24 ans comme un « profil idéal » pour renforcer son attaque cet hiver, après les blessures de Khvicha Kvaratskhelia et Désiré Doué, selon le quotidien catalan Sport, repris par Get Spanish Football News (Yahoo Sports) jeudi 3 décembre. Ni le joueur ni le FC Barcelone n'envisagent toutefois un départ, selon la même source.",
+   "source": {
+    "nom": "Yahoo Sports / Get Spanish Football News (d'après Sport)",
+    "url": "https://sports.yahoo.com/soccer/articles/psg-add-barcelona-star-winger-222500012.html"
+   },
+   "date": "2026-12-03"
+  },
   {
    "joueur": "Facundo Herrera",
    "de": "Boca Juniors",
@@ -176,20 +205,6 @@
    },
    "date": "2026-11-28",
    "montant": "80 M€ demandés (selon Bild)"
-  },
-  {
-   "joueur": "Endrick",
-   "de": "Real Madrid",
-   "vers": "Milan",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Selon La Gazzetta dello Sport, citée par la revue de presse de Sky Sports samedi 28 novembre, l'AC Milan reste confiant de conclure un accord pour l'attaquant brésilien du Real Madrid, en janvier ou l'été prochain. Cadena SER, citée par Foot Mercato le 23 novembre, avait évoqué une offre de 70 millions d'euros. Aucune décision du Real Madrid n'est connue.",
-   "source": {
-    "nom": "Sky Sports (d'après La Gazzetta dello Sport)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk/13617847/arsenal-women-nick-cushing-among-candidates-to-replace-renee-slegers-at-the-emirates"
-   },
-   "date": "2026-11-28"
   },
   {
    "joueur": "Brahim Díaz",

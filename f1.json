@@ -1,5 +1,5 @@
 {
-  "maj": "30 novembre 2026 – classements après le Grand Prix du Qatar (manche 22/23, 29 novembre), calculés par Mosaiq à partir du classement du 29 novembre (après Las Vegas) et du résultat officiel publié par Formula1.com (barème 25-18-15-12-10-8-6-4-2-1, pas de sprint au Qatar). Red Bull et McLaren à égalité (456 points) pour la 3e place chez les constructeurs ; Hamilton (275) devance Norris (274) d'un point. Aucun Grand Prix disputé depuis (vérifié le 2 décembre). Dernière manche : Abu Dhabi, 6 décembre (départ 14h, heure de Paris, selon RacingNews365) ; Red Bull devance McLaren au nombre de victoires (4 contre 3) selon RacingNews365. Ajout le 3 décembre : programme d'Abu Dhabi selon ESPN (essais libres vendredi 10h30 et 14h, qualifications samedi 15h, course dimanche 14h, heure de Paris) ; Antonelli et Verstappen comptent chacun 10 victoires cette saison selon ESPN.",
+  "maj": "30 novembre 2026 – classements après le Grand Prix du Qatar (manche 22/23, 29 novembre), calculés par Mosaiq à partir du classement du 29 novembre (après Las Vegas) et du résultat officiel publié par Formula1.com (barème 25-18-15-12-10-8-6-4-2-1, pas de sprint au Qatar). Red Bull et McLaren à égalité (456 points) pour la 3e place chez les constructeurs ; Hamilton (275) devance Norris (274) d'un point. Aucun Grand Prix disputé depuis (vérifié le 2 décembre). Dernière manche : Abu Dhabi, 6 décembre (départ 14h, heure de Paris, selon RacingNews365) ; Red Bull devance McLaren au nombre de victoires (4 contre 3) selon RacingNews365. Ajout le 3 décembre : programme d'Abu Dhabi selon ESPN (essais libres vendredi 10h30 et 14h, qualifications samedi 15h, course dimanche 14h, heure de Paris) ; Antonelli et Verstappen comptent chacun 10 victoires cette saison selon ESPN. Vérifié le 4 décembre à 5h20 (heure de Paris) : les essais libres d'Abu Dhabi n'ont pas encore eu lieu ; classements inchangés (Gulf News, 30 novembre, confirme Red Bull et McLaren à égalité à 456 points).",
   "pilotes": [
     {
       "pos": 1,
@@ -251,7 +251,7 @@
       "fait": true
     },
     {
-      "date": "6 décembre 2026 (départ 14h, heure de Paris ; qualifications samedi 15h)",
+      "date": "6 décembre 2026 (départ 14h, heure de Paris ; essais libres vendredi 4 à 10h30 et 14h, qualifications samedi 15h)",
       "gp": "Grand Prix d'Abu Dhabi",
       "circuit": "Yas Marina",
       "fait": false
@@ -480,6 +480,10 @@
     {
       "nom": "RacingNews365 – Fred Vesti remplace George Russell en EL1 à Abu Dhabi (1er déc. 2026)",
       "url": "https://racingnews365.com/mercedes-make-george-russell-change-for-abu-dhabi-grand-prix-fp1"
+    },
+    {
+      "nom": "Gulf News – Abu Dhabi GP : Red Bull et McLaren se disputent la 3e place (30 nov. 2026)",
+      "url": "https://gulfnews.com/uae/abu-dhabi/abu-dhabi-gp-red-bull-and-mclaren-battle-for-third-place-1.500766023"
     }
   ]
 }
