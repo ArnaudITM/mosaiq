@@ -1,5 +1,5 @@
 {
- "maj": "4 décembre 2026",
+ "maj": "5 décembre 2026",
  "fenetre": "Mercato d'hiver : ouverture le 1er janvier 2027 (dates selon les pays)",
  "dates_fenetre": [
   {
@@ -32,6 +32,77 @@
   }
  ],
  "items": [
+  {
+   "joueur": "Endrick",
+   "de": "Real Madrid",
+   "vers": "Milan",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "L'attaquant brésilien de 20 ans souhaiterait quitter le Real Madrid dès janvier en raison de son faible temps de jeu, selon ESPN, et l'AC Milan ferait figure de favori pour l'accueillir, selon La Gazzetta dello Sport, informations reprises par Sky Sports vendredi 4 décembre. La forme du transfert (prêt ou vente) n'est pas précisée.",
+   "source": {
+    "nom": "Sky Sports (d'après ESPN et La Gazzetta dello Sport)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk"
+   },
+   "date": "2026-12-04"
+  },
+  {
+   "joueur": "Manu Koné",
+   "de": "Roma",
+   "vers": "",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le milieu français de 25 ans est suivi par plusieurs clubs de Premier League, mais la Roma ne compte pas le vendre en janvier, sauf offre impossible à refuser, selon le Corriere dello Sport, repris par Sky Sports vendredi 4 décembre.",
+   "source": {
+    "nom": "Sky Sports (d'après le Corriere dello Sport)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk"
+   },
+   "date": "2026-12-04",
+   "a_verifier": "FootballTransfers évoquait le 3 décembre un « accord » trouvé par la Roma pour un transfert en janvier, sans source nommée ni club acheteur ; information contradictoire non retenue."
+  },
+  {
+   "joueur": "Joshua Zirkzee",
+   "de": "Man United",
+   "vers": "",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Manchester United s'attend à au moins trois départs en janvier, l'attaquant néerlandais de 25 ans, le défenseur Ayden Heaven (20 ans) et le défenseur argentin Lisandro Martínez (28 ans) étant les plus susceptibles de partir, selon le Daily Mail, repris par Sky Sports vendredi 4 décembre.",
+   "source": {
+    "nom": "Sky Sports (d'après le Daily Mail)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk"
+   },
+   "date": "2026-12-04"
+  },
+  {
+   "joueur": "Lewis Hall",
+   "de": "Newcastle",
+   "vers": "Liverpool",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Liverpool a renoncé au latéral gauche anglais de 22 ans, le poste n'étant plus une priorité pour le mercato de janvier, selon le Daily Express, repris par Sky Sports vendredi 4 décembre.",
+   "source": {
+    "nom": "Sky Sports (d'après le Daily Express)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk"
+   },
+   "date": "2026-12-04"
+  },
+  {
+   "joueur": "Ryan Gravenberch",
+   "de": "Liverpool",
+   "vers": "Chelsea",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Chelsea s'intéresserait au milieu néerlandais de 24 ans, selon Football365, mais Liverpool n'envisage pas de le vendre à court terme, selon le journaliste Pete O'Rourke, d'après une revue de presse de The False 9 vendredi 4 décembre. Aucune offre n'a été signalée.",
+   "source": {
+    "nom": "The False 9 (d'après Football365 et Pete O'Rourke)",
+    "url": "https://thefalse9.com/2026/12/transfer-news-today-4-december-2026.html"
+   },
+   "date": "2026-12-04"
+  },
   {
    "joueur": "Alex Scott",
    "de": "Bournemouth",
@@ -106,20 +177,6 @@
    "date": "2026-12-01"
   },
   {
-   "joueur": "William Clem",
-   "de": "FC Copenhague",
-   "vers": "OM",
-   "championnat": "ligue-1",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le directeur sportif de l'OM, Grégory Lorenzi, s'intéresse au milieu défensif danois de 22 ans, dont le contrat avec Copenhague expire en juin 2027 et qui n'a pas prolongé, rapporte Foot Mercato (information exclusive) mardi 1er décembre ; Schalke 04 et Villarreal le suivent aussi.",
-   "source": {
-    "nom": "Foot Mercato",
-    "url": "https://www.footmercato.net/a4570241973106511840-une-premiere-piste-a-cout-zero-se-degage-pour-lom"
-   },
-   "date": "2026-12-01"
-  },
-  {
    "joueur": "Alejandro Garnacho",
    "de": "Aston Villa",
    "vers": "Getafe",
@@ -161,64 +218,6 @@
     "url": "https://www.footmercato.net/a722126626539761806-le-tres-courtise-ibrahim-maza-prolonge-au-bayer-leverkusen"
    },
    "date": "2026-11-30"
-  },
-  {
-   "joueur": "Amine Gouiri",
-   "de": "OM",
-   "vers": "Bayern",
-   "championnat": "ligue-1",
-   "type": "prêt",
-   "statut": "rumeur",
-   "texte": "Selon le quotidien munichois TZ, repris par Foot Mercato lundi 30 novembre, le Bayern a évoqué en interne le cas de l'attaquant algérien pour compenser les absences de Harry Kane et Luis Díaz ; un transfert sec semble peu probable, un prêt étant jugé plus réaliste.",
-   "source": {
-    "nom": "Foot Mercato (d'après TZ)",
-    "url": "https://www.footmercato.net/a1064574533138776797-bayern-munich-la-piste-amine-gouiri-est-confirmee"
-   },
-   "date": "2026-11-30"
-  },
-  {
-   "joueur": "Nico Paz",
-   "de": "Côme",
-   "vers": "",
-   "championnat": "serie-a",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Selon The Athletic et AS, cités par Foot Mercato dimanche 29 novembre, Manchester United a placé le milieu argentin sur sa liste en cas de départ de Bruno Fernandes, tandis que l'Inter et Arsenal s'y intéressent également, selon AS. Le Real Madrid, son club formateur, dispose d'une option de rachat de 80 millions d'euros et devrait avoir le dernier mot.",
-   "source": {
-    "nom": "Foot Mercato (d'après The Athletic et AS)",
-    "url": "https://www.footmercato.net/a8148369611249490997-mercato-3-cadors-europeens-viennent-de-se-positionner-sur-nico-paz"
-   },
-   "date": "2026-11-29",
-   "montant": "option de rachat : 80 M€"
-  },
-  {
-   "joueur": "Joane Gadou",
-   "de": "Dortmund",
-   "vers": "Arsenal",
-   "championnat": "bundesliga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Selon Bild, cité par Foot Mercato samedi 28 novembre, Arsenal ferait du défenseur central français de 19 ans, arrivé de Salzbourg l'été dernier pour un peu moins de 20 millions d'euros et sous contrat jusqu'en 2031, l'une de ses priorités ; Dortmund n'envisagerait pas une vente sous 80 millions d'euros. Le FC Barcelone et le Real Madrid le suivent aussi, selon SPORT (Foot Mercato, 29 novembre).",
-   "source": {
-    "nom": "Foot Mercato (d'après Bild)",
-    "url": "https://www.footmercato.net/a9114250388432291827-arsenal-pret-a-casser-sa-tirelire-pour-un-ancien-titi-du-psg"
-   },
-   "date": "2026-11-28",
-   "montant": "80 M€ demandés (selon Bild)"
-  },
-  {
-   "joueur": "Brahim Díaz",
-   "de": "Real Madrid",
-   "vers": "",
-   "championnat": "liga",
-   "type": "prolongation",
-   "statut": "officiel",
-   "texte": "Le Real Madrid a annoncé vendredi 27 novembre la prolongation du contrat du milieu offensif international marocain jusqu'au 30 juin 2031, selon le communiqué officiel du club.",
-   "source": {
-    "nom": "Real Madrid (communiqué officiel)",
-    "url": "https://www.realmadrid.com/fr-FR/actualites/club/announcements/comunicado-oficial-renovacion-de-brahim-27-11-2026"
-   },
-   "date": "2026-11-27"
   }
  ]
 }

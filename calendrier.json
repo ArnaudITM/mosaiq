@@ -1,18 +1,11 @@
 {
- "maj": "4 décembre 2026",
+ "maj": "5 décembre 2026",
  "competitions": [
   {
    "id": "ligue-1",
    "nom": "Ligue 1",
-   "journee": "13e journée (4-6 décembre)",
+   "journee": "13e journée (5-6 décembre)",
    "matchs": [
-    {
-     "date": "2026-12-04",
-     "heure": "20:45",
-     "dom": "Toulouse",
-     "ext": "PSG",
-     "tv": "Ligue 1+"
-    },
     {
      "date": "2026-12-05",
      "heure": "17:15",
@@ -70,7 +63,7 @@
      "tv": "Ligue 1+"
     }
    ],
-   "note": "Programmation et diffusion (tous les matchs sur Ligue 1+) selon la LFP (article du 20 octobre 2026), horaires concordants avec Maxifoot. Derniers matchs de la 12e journée (dimanche 29) : Auxerre 0-2 OM, Toulouse 3-2 Rennes, OL 1-3 Monaco, selon l'AFP."
+   "note": "Match d'ouverture de la 13e journée, vendredi 4 décembre : Toulouse 0-2 PSG (McKenzie c.s.c., Ferran Torres), selon Foot Mercato et Flashscore. Programmation et diffusion (tous les matchs sur Ligue 1+) selon la LFP (article du 20 octobre 2026), horaires concordants avec Maxifoot. Derniers matchs de la 12e journée (dimanche 29) : Auxerre 0-2 OM, Toulouse 3-2 Rennes, OL 1-3 Monaco, selon l'AFP."
   },
   {
    "id": "premier-league",
@@ -143,14 +136,8 @@
   {
    "id": "liga",
    "nom": "Liga",
-   "journee": "15e journée (4-7 décembre) et match interrompu à terminer (9 décembre)",
+   "journee": "15e journée (5-7 décembre) et match interrompu à terminer (9 décembre)",
    "matchs": [
-    {
-     "date": "2026-12-04",
-     "heure": "21:00",
-     "dom": "Alavés",
-     "ext": "Espanyol"
-    },
     {
      "date": "2026-12-05",
      "heure": "14:00",
@@ -212,20 +199,13 @@
      "ext": "Athletic Bilbao"
     }
    ],
-   "note": "Horaires (heure de Paris) relevés sur Futbol24 et Maxifoot ; Athletic-Real Madrid le dimanche 6 à 16 h 15 selon le Real Madrid. La 14e journée s'est achevée lundi 30 novembre sur Espanyol 0-0 Getafe. Rayo-Athletic (8e journée), interrompu à 0-0 à la 25e minute, reprendra le 9 décembre à huis clos à Vallecas pour les 65 minutes restantes, selon Bilbao Hiria."
+   "note": "Match d'ouverture de la 15e journée, vendredi 4 décembre : Alavés 2-2 Espanyol, selon Foot Mercato et La Nación. Horaires (heure de Paris) relevés sur Futbol24 et Maxifoot ; Athletic-Real Madrid le dimanche 6 à 16 h 15 selon le Real Madrid. La 14e journée s'est achevée lundi 30 novembre sur Espanyol 0-0 Getafe. Rayo-Athletic (8e journée), interrompu à 0-0 à la 25e minute, reprendra le 9 décembre à huis clos à Vallecas pour les 65 minutes restantes, selon Bilbao Hiria."
   },
   {
    "id": "serie-a",
    "nom": "Serie A",
-   "journee": "14e journée (4-7 décembre)",
+   "journee": "14e journée (5-7 décembre)",
    "matchs": [
-    {
-     "date": "2026-12-04",
-     "heure": "20:45",
-     "dom": "Bologne",
-     "ext": "Roma",
-     "tv": "DAZN (Italie)"
-    },
     {
      "date": "2026-12-05",
      "heure": "15:00",
@@ -290,19 +270,13 @@
      "tv": "DAZN / Sky (Italie)"
     }
    ],
-   "note": "Programme, horaires et diffuseurs italiens selon le calendrier des anticipi e posticipi publié par la Lega Serie A, repris par Calcio d'Angolo (26 sept. 2026) ; premiers matchs concordants avec Maxifoot, Juventus-Udinese confirmé par la Juventus. La 13e journée s'est achevée lundi 30 novembre : Lecce 1-2 Atalanta et Cagliari 0-1 Milan."
+   "note": "Match d'ouverture de la 14e journée, vendredi 4 décembre : Bologne 1-0 Roma (Pobega), selon Foot Mercato et Sport Notizie 24. Programme, horaires et diffuseurs italiens selon le calendrier des anticipi e posticipi publié par la Lega Serie A, repris par Calcio d'Angolo (26 sept. 2026) ; premiers matchs concordants avec Maxifoot, Juventus-Udinese confirmé par la Juventus. La 13e journée s'est achevée lundi 30 novembre : Lecce 1-2 Atalanta et Cagliari 0-1 Milan."
   },
   {
    "id": "bundesliga",
    "nom": "Bundesliga",
-   "journee": "12e journée (4-6 décembre)",
+   "journee": "12e journée (5-6 décembre)",
    "matchs": [
-    {
-     "date": "2026-12-04",
-     "heure": "20:30",
-     "dom": "Bayern",
-     "ext": "Paderborn"
-    },
     {
      "date": "2026-12-05",
      "heure": "15:30",
@@ -352,7 +326,7 @@
      "ext": "Stuttgart"
     }
    ],
-   "note": "Horaires selon anstosszeiten.de, concordants avec Maxifoot. Résultats de la 11e journée (dimanche 29) selon Maxifoot : Fribourg 2-2 Leipzig, Hoffenheim 0-4 Augsbourg, Dortmund 1-2 Leverkusen."
+   "note": "Match d'ouverture de la 12e journée, vendredi 4 décembre : Bayern 1-0 Paderborn (Olise), selon Foot Mercato et Flashscore. Horaires selon anstosszeiten.de, concordants avec Maxifoot. Résultats de la 11e journée (dimanche 29) selon Maxifoot : Fribourg 2-2 Leipzig, Hoffenheim 0-4 Augsbourg, Dortmund 1-2 Leverkusen."
   },
   {
    "id": "ligue-des-champions",
@@ -711,6 +685,10 @@
   }
  ],
  "sources": [
+  {
+   "nom": "Foot Mercato – résultats du vendredi 4 décembre 2026",
+   "url": "https://www.footmercato.net/live/2026-12-04"
+  },
   {
    "nom": "UEFA – Ligue des champions 2026/27 : calendrier de la phase de ligue (4 nov. 2026)",
    "url": "https://fr.uefa.com/uefachampionsleague/news/02a8-217680c70b8d-878c5efa7b92-1000--ligue-des-champions-2026-27-calendrier-et-resultats-de-la/"

@@ -3,10 +3,22 @@
  "nom": "Bundesliga",
  "pays": "Allemagne",
  "saison": "2026-27",
- "maj": "11e journée terminée (matchs du 27 au 29 novembre)",
+ "maj": "12e journée en cours (Bayern-Paderborn joué le vendredi 4 décembre ; suite les 5 et 6 décembre)",
  "classement": [
   {
    "pos": 1,
+   "club": "Bayern",
+   "j": 12,
+   "g": 7,
+   "n": 5,
+   "p": 0,
+   "bp": 31,
+   "bc": 10,
+   "pts": 26,
+   "forme": "NVNNV"
+  },
+  {
+   "pos": 2,
    "club": "Dortmund",
    "j": 11,
    "g": 7,
@@ -16,18 +28,6 @@
    "bc": 9,
    "pts": 24,
    "forme": "VNVVD"
-  },
-  {
-   "pos": 2,
-   "club": "Bayern",
-   "j": 11,
-   "g": 6,
-   "n": 5,
-   "p": 0,
-   "bp": 30,
-   "bc": 10,
-   "pts": 23,
-   "forme": "VNVNN"
   },
   {
    "pos": 3,
@@ -128,14 +128,14 @@
   {
    "pos": 11,
    "club": "Paderborn",
-   "j": 11,
+   "j": 12,
    "g": 3,
    "n": 4,
-   "p": 4,
+   "p": 5,
    "bp": 16,
-   "bc": 16,
+   "bc": 17,
    "pts": 13,
-   "forme": "VNNDV"
+   "forme": "NNDVD"
   },
   {
    "pos": 12,
@@ -249,6 +249,11 @@
    "buts": 7
   },
   {
+   "joueur": "Michael Olise",
+   "club": "Bayern",
+   "buts": 7
+  },
+  {
    "joueur": "Christopher Nkunku",
    "club": "Leipzig",
    "buts": 6
@@ -261,11 +266,6 @@
   {
    "joueur": "Igor Matanović",
    "club": "Fribourg",
-   "buts": 6
-  },
-  {
-   "joueur": "Michael Olise",
-   "club": "Bayern",
    "buts": 6
   },
   {
@@ -347,52 +347,12 @@
   }
  ],
  "derniere_journee": {
-  "label": "11e journée",
+  "label": "12e journée en cours",
   "matchs": [
    {
-    "dom": "Brême",
-    "ext": "Gladbach",
-    "score": "3-3"
-   },
-   {
-    "dom": "Paderborn",
-    "ext": "Schalke",
-    "score": "8-1"
-   },
-   {
-    "dom": "Mayence",
-    "ext": "Union Berlin",
-    "score": "2-1"
-   },
-   {
-    "dom": "Hambourg",
-    "ext": "Bayern",
-    "score": "0-0"
-   },
-   {
-    "dom": "Cologne",
-    "ext": "Elversberg",
-    "score": "5-0"
-   },
-   {
-    "dom": "Stuttgart",
-    "ext": "Francfort",
-    "score": "2-2"
-   },
-   {
-    "dom": "Fribourg",
-    "ext": "Leipzig",
-    "score": "2-2"
-   },
-   {
-    "dom": "Hoffenheim",
-    "ext": "Augsbourg",
-    "score": "0-4"
-   },
-   {
-    "dom": "Dortmund",
-    "ext": "Leverkusen",
-    "score": "1-2"
+    "dom": "Bayern",
+    "ext": "Paderborn",
+    "score": "1-0"
    }
   ]
  },
@@ -465,6 +425,18 @@
   }
  },
  "sources": [
+  {
+   "nom": "Foot Mercato – résultats du vendredi 4 décembre 2026 (Toulouse 0-2 PSG, Alavés 2-2 Espanyol, Bayern 1-0 Paderborn, Bologne 1-0 Roma)",
+   "url": "https://www.footmercato.net/live/2026-12-04"
+  },
+  {
+   "nom": "Flashscore – Bayern 1-0 Paderborn : but de Michael Olise sur passe de Lennart Karl, le Bayern provisoirement en tête (4 déc. 2026)",
+   "url": "https://www.flashscore.com/news/bayern-paderborn-bundesliga-report-december-4-2026/Y14xuqgM/"
+  },
+  {
+   "nom": "ESPN Deportes – Bayern 1-0 Paderborn, résultat final (4 déc. 2026)",
+   "url": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401884718"
+  },
   {
    "nom": "t-online – Bundesliga 2026/27, 11e journée : résultats et classement (29 nov. 2026)",
    "url": "https://www.t-online.de/sport/ergebnisse-tabelle/fussball/bundesliga/ergebnisse/sdc_fmdo-22/bundesliga-aktueller-spieltag.html"

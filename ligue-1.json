@@ -3,18 +3,18 @@
  "nom": "Ligue 1",
  "pays": "France",
  "saison": "2026-27",
- "maj": "12e journée terminée (matchs du 27 au 29 novembre)",
+ "maj": "13e journée en cours (Toulouse-PSG joué le vendredi 4 décembre ; suite les 5 et 6 décembre)",
  "classement": [
   {
    "pos": 1,
    "club": "PSG",
-   "j": 12,
-   "g": 9,
+   "j": 13,
+   "g": 10,
    "n": 2,
    "p": 1,
-   "bp": 27,
+   "bp": 29,
    "bc": 12,
-   "pts": 29,
+   "pts": 32,
    "forme": "VVVVV"
   },
   {
@@ -116,14 +116,14 @@
   {
    "pos": 10,
    "club": "Toulouse",
-   "j": 12,
+   "j": 13,
    "g": 4,
    "n": 5,
-   "p": 3,
+   "p": 4,
    "bp": 19,
-   "bc": 17,
+   "bc": 19,
    "pts": 17,
-   "forme": "NDVNV"
+   "forme": "DVNVD"
   },
   {
    "pos": 11,
@@ -271,7 +271,7 @@
   {
    "joueur": "Ferran Torres",
    "club": "PSG",
-   "buts": 5
+   "buts": 6
   },
   {
    "joueur": "Josh Maja",
@@ -367,52 +367,12 @@
   }
  ],
  "derniere_journee": {
-  "label": "12e journée",
+  "label": "13e journée en cours",
   "matchs": [
    {
-    "dom": "Brest",
-    "ext": "Paris FC",
-    "score": "1-0"
-   },
-   {
-    "dom": "Angers",
-    "ext": "Lens",
-    "score": "2-5"
-   },
-   {
-    "dom": "Le Havre",
-    "ext": "Strasbourg",
-    "score": "1-3"
-   },
-   {
-    "dom": "Le Mans",
-    "ext": "Lille",
-    "score": "2-1"
-   },
-   {
-    "dom": "Nice",
-    "ext": "Troyes",
-    "score": "4-1"
-   },
-   {
-    "dom": "PSG",
-    "ext": "Lorient",
-    "score": "2-0"
-   },
-   {
-    "dom": "Auxerre",
-    "ext": "OM",
-    "score": "0-2"
-   },
-   {
     "dom": "Toulouse",
-    "ext": "Rennes",
-    "score": "3-2"
-   },
-   {
-    "dom": "OL",
-    "ext": "Monaco",
-    "score": "1-3"
+    "ext": "PSG",
+    "score": "0-2"
    }
   ]
  },
@@ -513,6 +473,18 @@
   }
  },
  "sources": [
+  {
+   "nom": "Foot Mercato – résultats du vendredi 4 décembre 2026 (Toulouse 0-2 PSG, Alavés 2-2 Espanyol, Bayern 1-0 Paderborn, Bologne 1-0 Roma)",
+   "url": "https://www.footmercato.net/live/2026-12-04"
+  },
+  {
+   "nom": "Flashscore – Toulouse 0-2 PSG : but contre son camp de Mark McKenzie puis Ferran Torres sur passe de Nuno Mendes (4 déc. 2026)",
+   "url": "https://www.flashscore.com/news/psg-toulouse-ligue-1-report-december-4-2026/UXk8ZMGq/"
+  },
+  {
+   "nom": "beIN Sports – Toulouse vs PSG : buts de McKenzie (c.s.c., 15e) et Ferran Torres (30e) (4 déc. 2026)",
+   "url": "https://www.beinsports.com/en-us/soccer/ligue-1/articles/toulouse-vs-psg-highlights-ligue-1-2026-12-04"
+  },
   {
    "nom": "Maxifoot – résultats et classement Ligue 1 2026-2027 (12e journée, matchs des 27 et 28 nov.)",
    "url": "https://www.maxifoot.fr/resultat-ligue-1-france.htm"

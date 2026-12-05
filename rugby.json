@@ -1,6 +1,6 @@
 {
   "top14": {
-    "maj": "après la 10e journée (dimanche 29 novembre, saison 2026-2027) – classement publié par itsrugby.fr, recoupé avec Planète Rugby (trio de tête à 32 points, La Rochelle 6e) ; Clermont 40-14 Toulon dimanche selon AllRugby et Rugbyscope (quatre essais à deux, pas de bonus offensif). Ordre des égalités selon itsrugby.fr ; classement officiel LNR non consulté.",
+    "maj": "après la 10e journée (dimanche 29 novembre, saison 2026-2027) – classement publié par itsrugby.fr, recoupé avec Planète Rugby (trio de tête à 32 points, La Rochelle 6e). Mise à jour du 5 décembre : classement inchangé, la 11e journée débutant samedi 5 décembre à 14h30 (Toulouse-Racing 92) ; horaires selon AllRugby. Ordre des égalités selon itsrugby.fr ; classement officiel LNR non consulté. Champions Cup : 2e journée du 11 au 13 décembre selon Planet Rugby.",
     "classement": [
       {
         "pos": 1,
@@ -193,6 +193,14 @@
   },
   "infos": [
     {
+      "titre": "Toulouse retrouve Ramos et Barassi, sans Dupont, face au Racing 92",
+      "texte": "Pour la réception du Racing 92 samedi (14h30) en ouverture de la 11e journée de Top 14, le Stade Toulousain retrouve Thomas Ramos à l'ouverture, Pierre-Louis Barassi au centre et Anthony Jelonch en troisième ligne, selon Rugbyscope ; Antoine Dupont est laissé au repos après le titre des Bleus au Championnat des nations et Jack Willis est capitaine. Le Racing 92 aligne Maxime Machenaud à la mêlée et Antoine Gibert à l'ouverture, avec Max Spring à l'arrière et capitaine, selon la même source.",
+      "source": {
+        "nom": "Rugbyscope – Barassi et Ramos de retour, Machenaud à la mêlée : les compositions de Toulouse-Racing 92 (4 déc. 2026)",
+        "url": "https://www.rugbyscope.fr/top-14-barassi-et-ramos-de-retour-machenaud-a-la-melee-les-compositions-de-toulouse-racing-92/"
+      }
+    },
+    {
       "titre": "Bielle-Biarrey absent au moins quatre mois, forfait pour le Tournoi",
       "texte": "Louis Bielle-Biarrey, blessé dimanche en finale du Championnat des nations contre l'Afrique du Sud, souffre d'une fracture du péroné droit et d'une rupture du ligament interne de la même jambe, selon Orange Sports (Media365). L'ailier de Bordeaux-Bègles devait être opéré mercredi à Bordeaux et n'est pas attendu sur les terrains avant début avril : il manquera le prochain Tournoi des Six Nations.",
       "source": {
@@ -258,6 +266,10 @@
     }
   ],
   "sources": [
+    {
+      "nom": "Rugbyscope – Barassi et Ramos de retour, Machenaud à la mêlée : les compositions de Toulouse-Racing 92 (4 déc. 2026)",
+      "url": "https://www.rugbyscope.fr/top-14-barassi-et-ramos-de-retour-machenaud-a-la-melee-les-compositions-de-toulouse-racing-92/"
+    },
     {
       "nom": "Orange Sports (Media365) – Bielle-Biarrey opéré, absent quatre mois (2 déc. 2026)",
       "url": "https://sports.orange.fr/rugby/top-14/bordeaux-begles/article/bordeaux-begles-verdict-confirme-pour-bielle-biarrey-qui-sera-opere-et-absent-quatre-mois-exclu-CNT000002uaeCx.html"

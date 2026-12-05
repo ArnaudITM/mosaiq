@@ -1,5 +1,5 @@
 {
-  "maj": "30 novembre 2026 – classements après le Grand Prix du Qatar (manche 22/23, 29 novembre), calculés par Mosaiq à partir du classement du 29 novembre (après Las Vegas) et du résultat officiel publié par Formula1.com (barème 25-18-15-12-10-8-6-4-2-1, pas de sprint au Qatar). Red Bull et McLaren à égalité (456 points) pour la 3e place chez les constructeurs ; Hamilton (275) devance Norris (274) d'un point. Aucun Grand Prix disputé depuis (vérifié le 2 décembre). Dernière manche : Abu Dhabi, 6 décembre (départ 14h, heure de Paris, selon RacingNews365) ; Red Bull devance McLaren au nombre de victoires (4 contre 3) selon RacingNews365. Ajout le 3 décembre : programme d'Abu Dhabi selon ESPN (essais libres vendredi 10h30 et 14h, qualifications samedi 15h, course dimanche 14h, heure de Paris) ; Antonelli et Verstappen comptent chacun 10 victoires cette saison selon ESPN. Vérifié le 4 décembre à 5h20 (heure de Paris) : les essais libres d'Abu Dhabi n'ont pas encore eu lieu ; classements inchangés (Gulf News, 30 novembre, confirme Red Bull et McLaren à égalité à 456 points).",
+  "maj": "5 décembre 2026, 5h30 – classements après le Grand Prix du Qatar (manche 22/23, 29 novembre), calculés par Mosaiq à partir du classement du 29 novembre (après Las Vegas) et du résultat officiel publié par Formula1.com ; inchangés tant que la course d'Abu Dhabi (dimanche 6 décembre, 14h heure de Paris) n'a pas eu lieu. Red Bull et McLaren à égalité (456 points) pour la 3e place chez les constructeurs ; Hamilton (275) devance Norris (274) d'un point. Essais libres d'Abu Dhabi (vendredi 4 décembre) selon Formula1.com : Max Verstappen le plus rapide en EL1 (1'26\"381) devant Charles Leclerc et Lewis Hamilton, Lando Norris en tête de l'EL2 (1'25\"178) devant Verstappen (+0\"141), George Russell, Leclerc et Kimi Antonelli. Qualifications samedi 5 décembre à 15h (heure de Paris) : pas encore disputées lors de la mise à jour.",
   "pilotes": [
     {
       "pos": 1,
@@ -251,14 +251,14 @@
       "fait": true
     },
     {
-      "date": "6 décembre 2026 (départ 14h, heure de Paris ; essais libres vendredi 4 à 10h30 et 14h, qualifications samedi 15h)",
+      "date": "6 décembre 2026 (départ 14h, heure de Paris ; qualifications samedi 5 à 15h ; essais libres du 4 décembre : Verstappen 1er en EL1, Norris 1er en EL2)",
       "gp": "Grand Prix d'Abu Dhabi",
       "circuit": "Yas Marina",
       "fait": false
     }
   ],
-  "titre": "Antonelli s'impose au Qatar, doublé Mercedes : Kimi Antonelli (Mercedes), déjà titré, a remporté dimanche le Grand Prix du Qatar devant George Russell et Oscar Piastri, selon Formula1.com. Avant la dernière manche à Abu Dhabi le 6 décembre, Max Verstappen (316 points) reste 2e du championnat avec 34 points d'avance sur Russell (282), devant Lewis Hamilton (275) et Lando Norris (274), selon le calcul de Mosaiq.",
-  "francais": "Isack Hadjar (Red Bull), parti 5e, a terminé 8e du Grand Prix du Qatar (4 points), selon Formula1.com ; il reste 8e du championnat avec 126 points. Pierre Gasly (Alpine), parti 12e, a fini 14e à un tour et reste 10e avec 52 points. Esteban Ocon (Haas) ne court plus cette saison. Pour Abu Dhabi, Isack Hadjar cédera sa Red Bull au Japonais Ayumu Iwasa lors de la première séance d'essais libres vendredi, l'écurie devant remplir l'obligation de faire rouler un pilote débutant, rapporte GPblog (repris par Yahoo Sports, 2 décembre).",
+  "titre": "Abu Dhabi : Norris en tête des essais libres, Verstappen le plus rapide le matin : Lando Norris (McLaren) a signé le meilleur temps de la deuxième séance d'essais libres du Grand Prix d'Abu Dhabi vendredi, 0\"141 devant Max Verstappen (Red Bull), qui avait dominé la première, selon Formula1.com. Avant les qualifications samedi (15h) et la dernière course de la saison dimanche (14h), la 3e place des pilotes reste en jeu entre George Russell (282 points), Lewis Hamilton (275) et Norris (274), et Red Bull et McLaren sont à égalité (456 points) chez les constructeurs, selon le calcul de Mosaiq.",
+  "francais": "Isack Hadjar (Red Bull) a pris la 6e place de la deuxième séance d'essais libres d'Abu Dhabi vendredi, après avoir cédé son volant à Ayumu Iwasa (5e) lors de la première, selon Formula1.com ; il est 8e du championnat avec 126 points. Pierre Gasly (Alpine), 10e en EL1 et 9e en EL2, a fait l'objet d'une enquête des commissaires après la séance pour avoir gêné Nico Hülkenberg au virage 4, rapporte Formula1.com ; il est 10e du championnat avec 52 points. Esteban Ocon (Haas) ne court plus cette saison.",
   "evolution": {
     "gps": [
       "AUS",
@@ -385,6 +385,14 @@
     "note": "Cumul calculé à partir des résultats course et sprint du tableau Wikipedia (barème 25-18-15-12-10-8-6-4-2-1, sprint 8 à 1) jusqu'à Las Vegas, puis du résultat officiel du GP du Qatar (Formula1.com) ; les totaux concordent avec le classement officiel avant le Qatar."
   },
   "sources": [
+    {
+      "nom": "Formula1.com – EL2 : Norris devance Verstappen à Abu Dhabi (4 déc. 2026)",
+      "url": "https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1"
+    },
+    {
+      "nom": "Formula1.com – EL1 : Verstappen le plus rapide devant Leclerc et Hamilton à Abu Dhabi (4 déc. 2026)",
+      "url": "https://www.formula1.com/en/latest/article/fp1-verstappen-fastest-in-opening-practice-from-leclerc-and-hamilton-in-abu-dhabi.4LlhjZAZ1bIfIuQZeVTobl"
+    },
     {
       "nom": "Yahoo Sports (GPblog) – Red Bull remplace Hadjar par Iwasa en EL1 à Abu Dhabi (2 déc. 2026)",
       "url": "https://sports.yahoo.com/f1/articles/red-bull-names-temporary-replacement-140900838.html"

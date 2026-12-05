@@ -3,7 +3,7 @@
  "nom": "Serie A",
  "pays": "Italie",
  "saison": "2026-27",
- "maj": "13e journée terminée (matchs du 27 au 30 novembre)",
+ "maj": "14e journée en cours (Bologne-Roma joué le vendredi 4 décembre ; suite du 5 au 7 décembre)",
  "classement": [
   {
    "pos": 1,
@@ -20,14 +20,14 @@
   {
    "pos": 2,
    "club": "Roma",
-   "j": 13,
+   "j": 14,
    "g": 10,
    "n": 3,
-   "p": 0,
+   "p": 1,
    "bp": 40,
-   "bc": 11,
+   "bc": 12,
    "pts": 33,
-   "forme": "VVVVV"
+   "forme": "VVVVD"
   },
   {
    "pos": 3,
@@ -79,6 +79,18 @@
   },
   {
    "pos": 7,
+   "club": "Bologne",
+   "j": 14,
+   "g": 6,
+   "n": 4,
+   "p": 4,
+   "bp": 18,
+   "bc": 15,
+   "pts": 22,
+   "forme": "VVNNV"
+  },
+  {
+   "pos": 8,
    "club": "Juventus",
    "j": 13,
    "g": 6,
@@ -90,7 +102,7 @@
    "forme": "DVNVD"
   },
   {
-   "pos": 8,
+   "pos": 9,
    "club": "Naples",
    "j": 13,
    "g": 5,
@@ -100,18 +112,6 @@
    "bc": 14,
    "pts": 19,
    "forme": "VDNVN"
-  },
-  {
-   "pos": 9,
-   "club": "Bologne",
-   "j": 13,
-   "g": 5,
-   "n": 4,
-   "p": 4,
-   "bp": 17,
-   "bc": 15,
-   "pts": 19,
-   "forme": "VVVNN"
   },
   {
    "pos": 10,
@@ -416,57 +416,12 @@
   }
  ],
  "derniere_journee": {
-  "label": "13e journée",
+  "label": "14e journée en cours",
   "matchs": [
    {
-    "dom": "Venise",
-    "ext": "Bologne",
-    "score": "0-0"
-   },
-   {
-    "dom": "Frosinone",
-    "ext": "Parme",
-    "score": "3-0"
-   },
-   {
-    "dom": "Torino",
-    "ext": "Lazio",
-    "score": "1-2"
-   },
-   {
-    "dom": "Inter",
-    "ext": "Genoa",
-    "score": "4-0"
-   },
-   {
-    "dom": "Udinese",
-    "ext": "Fiorentina",
+    "dom": "Bologne",
+    "ext": "Roma",
     "score": "1-0"
-   },
-   {
-    "dom": "Sassuolo",
-    "ext": "Naples",
-    "score": "0-0"
-   },
-   {
-    "dom": "Roma",
-    "ext": "Monza",
-    "score": "4-0"
-   },
-   {
-    "dom": "Côme",
-    "ext": "Juventus",
-    "score": "3-0"
-   },
-   {
-    "dom": "Lecce",
-    "ext": "Atalanta",
-    "score": "1-2"
-   },
-   {
-    "dom": "Cagliari",
-    "ext": "Milan",
-    "score": "0-1"
    }
   ]
  },
@@ -546,6 +501,18 @@
   }
  },
  "sources": [
+  {
+   "nom": "Foot Mercato – résultats du vendredi 4 décembre 2026 (Toulouse 0-2 PSG, Alavés 2-2 Espanyol, Bayern 1-0 Paderborn, Bologne 1-0 Roma)",
+   "url": "https://www.footmercato.net/live/2026-12-04"
+  },
+  {
+   "nom": "Sport Notizie 24 – Bologne 1-0 Roma : but de Tommaso Pobega (44e), classement mis à jour (4 déc. 2026)",
+   "url": "https://www.sportnotizie24.com/cronaca-risultato-bologna-roma-classifica-serie-a-4-dicembre-2026/"
+  },
+  {
+   "nom": "Sky Sport – Bologne-Roma 1-0, notes du match (4 déc. 2026)",
+   "url": "https://sport.sky.it/calcio/serie-a/2026/12/04/bologna-roma-pagelle"
+  },
   {
    "nom": "Maxifoot – classement Serie A 2026-2027 (maj 29 nov. 2026, complété avec les matchs du 30 nov.)",
    "url": "https://www.maxifoot.fr/resultat-serie-a-italie.htm"

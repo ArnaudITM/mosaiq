@@ -1,5 +1,5 @@
 {
-  "maj": "4 décembre 2026 – Classement ATP officiel du 30 novembre 2026 (atptour.com) ; liste des Français du top 100 revérifiée sur ce classement (Van Assche 33e, Mannarino 59e, Jacquet 86e). Top 20 WTA revérifié sur wtatennis.com le 4 décembre (Chwalińska 3 001 points) ; Françaises du top 100 : Parry (34e) confirmée, Jeanjean et Ferro non revérifiées (le bilan WTA du 19 novembre les situait 90e et 99e en fin d'année). Intersaison : WTA 125 d'Angers, finale des Interclubs le 5 décembre, ATP Awards à partir du 14 décembre ; puis United Cup et Open d'Australie.",
+  "maj": "5 décembre 2026 – Classement ATP officiel du 30 novembre 2026 (atptour.com), inchangé pendant l'intersaison ; liste des Français du top 100 vérifiée sur ce classement (Van Assche 33e, Mannarino 59e, Jacquet 86e). Top 20 WTA revérifié sur wtatennis.com le 4 décembre ; Françaises du top 100 : Parry (34e) confirmée, Jeanjean et Ferro non revérifiées (le bilan WTA du 19 novembre les situait 90e et 99e en fin d'année). Classements non revérifiés le 5 décembre (aucune nouvelle publication attendue). Intersaison : Clara Burel en demi-finales du WTA 125 d'Angers (Ouest-France, 4 décembre ; score non vérifié), finale des Interclubs de Pro A samedi 5 décembre à Grenoble, ATP Awards à partir du 14 décembre ; puis United Cup et Open d'Australie.",
   "atp": {
     "date": "30 novembre 2026 (classement officiel ATP)",
     "top": [
@@ -440,6 +440,14 @@
   ],
   "infos": [
     {
+      "titre": "WTA 125 d'Angers : Burel élimine Kartal et rejoint les demi-finales",
+      "texte": "Clara Burel (tête de série n°8) s'est qualifiée vendredi pour les demi-finales du WTA 125 d'Angers en éliminant la Britannique Sonay Kartal, tête de série n°1, rapporte Ouest-France. Le score et l'adversaire de la Française en demi-finale n'ont pas pu être vérifiés lors de la mise à jour.",
+      "source": {
+        "nom": "Ouest-France – Clara Burel élimine la tête de série numéro 1 et se hisse en demi-finale de l'Open d'Angers (4 déc. 2026)",
+        "url": "https://www.ouest-france.fr/sport/tennis/clara-burel/le-meilleur-match-que-je-lai-vue-faire-clara-burel-elimine-la-tete-de-serie-numero-1-et-se-hisse-en-demi-finale-de-lopen-dangers-2fdd451e-f02e-11f1-8acf-855600396791"
+      }
+    },
+    {
       "titre": "WTA 125 d'Angers : Burel seule Française en quarts",
       "texte": "Clara Burel (tête de série n°8) a battu l'Ukrainienne Katarina Zavatska 7-6 (11), 6-0 jeudi au WTA 125 d'Angers et affrontera en quart de finale la Britannique Sonay Kartal, tête de série n°1, selon Tennis Actu. Océane Dodin a été éliminée par l'Allemande Mina Hodzic (6-4, 6-4) et Elsa Jacquemot par la Biélorusse Aliona Falei (6-1, 6-2).",
       "source": {
@@ -569,6 +577,10 @@
     }
   ],
   "sources": [
+    {
+      "nom": "Ouest-France – Clara Burel élimine la tête de série numéro 1 et se hisse en demi-finale de l'Open d'Angers (4 déc. 2026)",
+      "url": "https://www.ouest-france.fr/sport/tennis/clara-burel/le-meilleur-match-que-je-lai-vue-faire-clara-burel-elimine-la-tete-de-serie-numero-1-et-se-hisse-en-demi-finale-de-lopen-dangers-2fdd451e-f02e-11f1-8acf-855600396791"
+    },
     {
       "nom": "Tennis Actu – WTA d'Angers : Dodin éliminée, Jacquemot balayée, Burel sauve l'honneur (3 déc. 2026)",
       "url": "https://www.tennisactu.net/news-wta-angers-dodin-eliminee-jacquemot-balayee-burel-sauve-l-honneur-128595.html"

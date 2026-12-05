@@ -3,7 +3,7 @@
  "nom": "Liga",
  "pays": "Espagne",
  "saison": "2026-27",
- "maj": "14e journée terminée (matchs du 27 au 30 novembre ; Rayo-Athletic, interrompu lors de la 8e journée, reprendra le 9 décembre)",
+ "maj": "15e journée en cours (Alavés-Espanyol joué le vendredi 4 décembre ; suite du 5 au 7 décembre ; Rayo-Athletic, interrompu lors de la 8e journée, reprendra le 9 décembre)",
  "classement": [
   {
    "pos": 1,
@@ -79,6 +79,18 @@
   },
   {
    "pos": 7,
+   "club": "Alavés",
+   "j": 15,
+   "g": 5,
+   "n": 5,
+   "p": 5,
+   "bp": 22,
+   "bc": 21,
+   "pts": 20,
+   "forme": "DNVVN"
+  },
+  {
+   "pos": 8,
    "club": "Racing Santander",
    "j": 14,
    "g": 6,
@@ -90,7 +102,7 @@
    "forme": "VDVVV"
   },
   {
-   "pos": 8,
+   "pos": 9,
    "club": "Athletic Bilbao",
    "j": 13,
    "g": 5,
@@ -100,18 +112,6 @@
    "bc": 15,
    "pts": 19,
    "forme": "VVNDV"
-  },
-  {
-   "pos": 9,
-   "club": "Alavés",
-   "j": 14,
-   "g": 5,
-   "n": 4,
-   "p": 5,
-   "bp": 20,
-   "bc": 19,
-   "pts": 19,
-   "forme": "NDNVV"
   },
   {
    "pos": 10,
@@ -128,13 +128,13 @@
   {
    "pos": 11,
    "club": "Espanyol",
-   "j": 14,
+   "j": 15,
    "g": 4,
-   "n": 4,
+   "n": 5,
    "p": 6,
-   "bp": 14,
-   "bc": 14,
-   "pts": 16
+   "bp": 16,
+   "bc": 16,
+   "pts": 17
   },
   {
    "pos": 12,
@@ -275,6 +275,11 @@
    "buts": 8
   },
   {
+   "joueur": "Roberto Fernández",
+   "club": "Espanyol",
+   "buts": 8
+  },
+  {
    "joueur": "Adrián Niño",
    "club": "Malaga",
    "buts": 7
@@ -285,8 +290,8 @@
    "buts": 7
   },
   {
-   "joueur": "Roberto Fernández",
-   "club": "Espanyol",
+   "joueur": "Lucas Boyé",
+   "club": "Alavés",
    "buts": 7
   },
   {
@@ -297,11 +302,6 @@
   {
    "joueur": "Fer Niño",
    "club": "Elche",
-   "buts": 6
-  },
-  {
-   "joueur": "Lucas Boyé",
-   "club": "Alavés",
    "buts": 6
   },
   {
@@ -319,7 +319,7 @@
   {
    "joueur": "Javi Hernández",
    "club": "Espanyol",
-   "passes": 6
+   "passes": 7
   },
   {
    "joueur": "Mariano Díaz",
@@ -383,57 +383,12 @@
   }
  ],
  "derniere_journee": {
-  "label": "14e journée",
+  "label": "15e journée en cours",
   "matchs": [
    {
-    "dom": "Levante",
-    "ext": "Racing Santander",
-    "score": "1-3"
-   },
-   {
-    "dom": "Betis",
-    "ext": "Rayo Vallecano",
-    "score": "0-1"
-   },
-   {
-    "dom": "Malaga",
-    "ext": "Athletic Bilbao",
-    "score": "3-4"
-   },
-   {
-    "dom": "Elche",
-    "ext": "Atlético",
-    "score": "2-3"
-   },
-   {
-    "dom": "Real Madrid",
-    "ext": "Alavés",
-    "score": "1-2"
-   },
-   {
-    "dom": "Valence",
-    "ext": "Osasuna",
-    "score": "1-1"
-   },
-   {
-    "dom": "La Corogne",
-    "ext": "Barça",
-    "score": "1-5"
-   },
-   {
-    "dom": "Celta Vigo",
-    "ext": "Villarreal",
-    "score": "1-2"
-   },
-   {
-    "dom": "Real Sociedad",
-    "ext": "Séville",
-    "score": "2-4"
-   },
-   {
-    "dom": "Espanyol",
-    "ext": "Getafe",
-    "score": "0-0"
+    "dom": "Alavés",
+    "ext": "Espanyol",
+    "score": "2-2"
    }
   ]
  },
@@ -506,6 +461,14 @@
   }
  },
  "sources": [
+  {
+   "nom": "Foot Mercato – résultats du vendredi 4 décembre 2026 (Toulouse 0-2 PSG, Alavés 2-2 Espanyol, Bayern 1-0 Paderborn, Bologne 1-0 Roma)",
+   "url": "https://www.footmercato.net/live/2026-12-04"
+  },
+  {
+   "nom": "La Nación – Alavés 2-2 Espanyol : Boyé (s.p., 11e), Riedel (43e), Roberto Fernández (76e), Toni Martínez (s.p., 90e+4) (4 déc. 2026)",
+   "url": "https://www.lanacion.com.ar/deportes/canchallena/alaves-empato-2-2-con-espanyol-por-la-liga-de-espana-nid04122026/"
+  },
   {
    "nom": "LaLiga – résultats LALIGA EA SPORTS 2026/27, 14e journée",
    "url": "https://www.laliga.com/laliga-easports/resultados"
