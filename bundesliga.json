@@ -3,7 +3,7 @@
  "nom": "Bundesliga",
  "pays": "Allemagne",
  "saison": "2026-27",
- "maj": "12e journée en cours (Bayern-Paderborn joué le vendredi 4 décembre ; suite les 5 et 6 décembre)",
+ "maj": "12e journée en cours (Bayern-Paderborn le vendredi 4 décembre, six matchs le samedi 5 ; Schalke-Dortmund et Elversberg-Stuttgart le dimanche 6)",
  "classement": [
   {
    "pos": 1,
@@ -19,6 +19,30 @@
   },
   {
    "pos": 2,
+   "club": "Leverkusen",
+   "j": 12,
+   "g": 8,
+   "n": 1,
+   "p": 3,
+   "bp": 29,
+   "bc": 19,
+   "pts": 25,
+   "forme": "DVVVV"
+  },
+  {
+   "pos": 3,
+   "club": "Fribourg",
+   "j": 12,
+   "g": 7,
+   "n": 3,
+   "p": 2,
+   "bp": 24,
+   "bc": 13,
+   "pts": 24,
+   "forme": "VVVNN"
+  },
+  {
+   "pos": 4,
    "club": "Dortmund",
    "j": 11,
    "g": 7,
@@ -30,79 +54,79 @@
    "forme": "VNVVD"
   },
   {
-   "pos": 3,
-   "club": "Fribourg",
-   "j": 11,
-   "g": 7,
-   "n": 2,
-   "p": 2,
-   "bp": 23,
-   "bc": 12,
-   "pts": 23,
-   "forme": "DVVVN"
-  },
-  {
-   "pos": 4,
-   "club": "Leipzig",
-   "j": 11,
-   "g": 7,
-   "n": 1,
-   "p": 3,
-   "bp": 34,
-   "bc": 16,
-   "pts": 22,
-   "forme": "VVVVN"
-  },
-  {
    "pos": 5,
-   "club": "Leverkusen",
-   "j": 11,
+   "club": "Leipzig",
+   "j": 12,
    "g": 7,
    "n": 1,
-   "p": 3,
-   "bp": 26,
-   "bc": 18,
+   "p": 4,
+   "bp": 35,
+   "bc": 19,
    "pts": 22,
-   "forme": "DDVVV"
+   "forme": "VVVND"
   },
   {
    "pos": 6,
    "club": "Brême",
-   "j": 11,
+   "j": 12,
    "g": 5,
    "n": 4,
-   "p": 2,
-   "bp": 24,
-   "bc": 18,
+   "p": 3,
+   "bp": 25,
+   "bc": 20,
    "pts": 19,
-   "forme": "VVDVN"
+   "forme": "VDVND"
   },
   {
    "pos": 7,
    "club": "Francfort",
-   "j": 11,
-   "g": 4,
+   "j": 12,
+   "g": 5,
    "n": 4,
    "p": 3,
-   "bp": 18,
-   "bc": 22,
-   "pts": 16,
-   "forme": "DVNVN"
+   "bp": 20,
+   "bc": 23,
+   "pts": 19,
+   "forme": "VNVNV"
   },
   {
    "pos": 8,
    "club": "Augsbourg",
-   "j": 11,
-   "g": 4,
+   "j": 12,
+   "g": 5,
    "n": 3,
    "p": 4,
-   "bp": 27,
+   "bp": 29,
    "bc": 21,
-   "pts": 15,
-   "forme": "NDDVV"
+   "pts": 18,
+   "forme": "DDVVV"
   },
   {
    "pos": 9,
+   "club": "Mayence",
+   "j": 12,
+   "g": 5,
+   "n": 1,
+   "p": 6,
+   "bp": 24,
+   "bc": 24,
+   "pts": 16,
+   "forme": "DDDVV"
+  },
+  {
+   "pos": 10,
+   "club": "Hambourg",
+   "j": 12,
+   "g": 5,
+   "n": 1,
+   "p": 6,
+   "bp": 12,
+   "bc": 25,
+   "pts": 16,
+   "forme": "DVDNV"
+  },
+  {
+   "pos": 11,
    "club": "Stuttgart",
    "j": 11,
    "g": 4,
@@ -114,19 +138,19 @@
    "forme": "DVVNN"
   },
   {
-   "pos": 10,
+   "pos": 12,
    "club": "Cologne",
-   "j": 11,
+   "j": 12,
    "g": 3,
    "n": 4,
-   "p": 4,
+   "p": 5,
    "bp": 16,
-   "bc": 15,
+   "bc": 17,
    "pts": 13,
-   "forme": "NNDNV"
+   "forme": "NDNVD"
   },
   {
-   "pos": 11,
+   "pos": 13,
    "club": "Paderborn",
    "j": 12,
    "g": 3,
@@ -138,19 +162,19 @@
    "forme": "NNDVD"
   },
   {
-   "pos": 12,
-   "club": "Mayence",
-   "j": 11,
+   "pos": 14,
+   "club": "Hoffenheim",
+   "j": 12,
    "g": 4,
    "n": 1,
-   "p": 6,
-   "bp": 21,
+   "p": 7,
+   "bp": 17,
    "bc": 23,
    "pts": 13,
-   "forme": "DDDDV"
+   "forme": "DVDDN"
   },
   {
-   "pos": 13,
+   "pos": 15,
    "club": "Elversberg",
    "j": 11,
    "g": 4,
@@ -160,30 +184,6 @@
    "bc": 24,
    "pts": 13,
    "forme": "DVDDD"
-  },
-  {
-   "pos": 14,
-   "club": "Hambourg",
-   "j": 11,
-   "g": 4,
-   "n": 1,
-   "p": 6,
-   "bp": 10,
-   "bc": 24,
-   "pts": 13,
-   "forme": "DDVDN"
-  },
-  {
-   "pos": 15,
-   "club": "Hoffenheim",
-   "j": 11,
-   "g": 4,
-   "n": 0,
-   "p": 7,
-   "bp": 16,
-   "bc": 22,
-   "pts": 12,
-   "forme": "VDVDD"
   },
   {
    "pos": 16,
@@ -200,38 +200,43 @@
   {
    "pos": 17,
    "club": "Union Berlin",
-   "j": 11,
+   "j": 12,
    "g": 1,
    "n": 4,
-   "p": 6,
-   "bp": 9,
-   "bc": 28,
+   "p": 7,
+   "bp": 10,
+   "bc": 30,
    "pts": 7,
-   "forme": "NNDDD"
+   "forme": "NDDDD"
   },
   {
    "pos": 18,
    "club": "Gladbach",
-   "j": 11,
+   "j": 12,
    "g": 1,
    "n": 2,
-   "p": 8,
-   "bp": 15,
-   "bc": 29,
+   "p": 9,
+   "bp": 16,
+   "bc": 32,
    "pts": 5,
-   "forme": "VNDDN"
+   "forme": "NDDND"
   }
  ],
  "buteurs": [
+  {
+   "joueur": "Patrik Schick",
+   "club": "Leverkusen",
+   "buts": 13
+  },
   {
    "joueur": "Niclas Füllkrug",
    "club": "Brême",
    "buts": 11
   },
   {
-   "joueur": "Patrik Schick",
-   "club": "Leverkusen",
-   "buts": 10
+   "joueur": "Phillip Tietz",
+   "club": "Mayence",
+   "buts": 8
   },
   {
    "joueur": "Michael Gregoritsch",
@@ -241,11 +246,6 @@
   {
    "joueur": "Younes Ebnoutalib",
    "club": "Francfort",
-   "buts": 7
-  },
-  {
-   "joueur": "Phillip Tietz",
-   "club": "Mayence",
    "buts": 7
   },
   {
@@ -353,6 +353,36 @@
     "dom": "Bayern",
     "ext": "Paderborn",
     "score": "1-0"
+   },
+   {
+    "dom": "Leipzig",
+    "ext": "Mayence",
+    "score": "1-3"
+   },
+   {
+    "dom": "Leverkusen",
+    "ext": "Gladbach",
+    "score": "3-1"
+   },
+   {
+    "dom": "Fribourg",
+    "ext": "Hoffenheim",
+    "score": "1-1"
+   },
+   {
+    "dom": "Augsbourg",
+    "ext": "Cologne",
+    "score": "2-0"
+   },
+   {
+    "dom": "Union Berlin",
+    "ext": "Hambourg",
+    "score": "1-2"
+   },
+   {
+    "dom": "Francfort",
+    "ext": "Brême",
+    "score": "2-1"
    }
   ]
  },
@@ -426,6 +456,22 @@
  },
  "sources": [
   {
+   "nom": "Foot Mercato – résultats du samedi 5 décembre 2026 (six matchs de la 12e journée de Bundesliga)",
+   "url": "https://www.footmercato.net/live/2026-12-05"
+  },
+  {
+   "nom": "ORF Sport – 12e journée : buteurs de Leipzig-Mayence, Leverkusen-Gladbach (triplé de Schick), Fribourg-Hoffenheim, Augsbourg-Cologne, Union-HSV (5 déc. 2026)",
+   "url": "https://sport.orf.at/stories/3165871"
+  },
+  {
+   "nom": "buten un binnen – Francfort 2-1 Brême : Schmetgens, Friedl c.s.c., Chaibi (5 déc. 2026)",
+   "url": "https://www.butenunbinnen.de/sport/fussball-werder-bundesliga-frankfurt-100.html"
+  },
+  {
+   "nom": "Sport News Africa – Leverkusen 3-1 Gladbach, triplé tardif de Schick (5 déc. 2026)",
+   "url": "https://sportnewsafrica.com/en/news/schick-hat-trick-completes-leverkusen-comeback-against-gladbach/"
+  },
+  {
    "nom": "Foot Mercato – résultats du vendredi 4 décembre 2026 (Toulouse 0-2 PSG, Alavés 2-2 Espanyol, Bayern 1-0 Paderborn, Bologne 1-0 Roma)",
    "url": "https://www.footmercato.net/live/2026-12-04"
   },
@@ -436,18 +482,6 @@
   {
    "nom": "ESPN Deportes – Bayern 1-0 Paderborn, résultat final (4 déc. 2026)",
    "url": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401884718"
-  },
-  {
-   "nom": "t-online – Bundesliga 2026/27, 11e journée : résultats et classement (29 nov. 2026)",
-   "url": "https://www.t-online.de/sport/ergebnisse-tabelle/fussball/bundesliga/ergebnisse/sdc_fmdo-22/bundesliga-aktueller-spieltag.html"
-  },
-  {
-   "nom": "Maxifoot – résultats et classement Bundesliga 2026-2027 (11e journée, matchs des 27 et 28 nov.)",
-   "url": "https://www.maxifoot.fr/resultat-bundesliga-allemagne.htm"
-  },
-  {
-   "nom": "hessenschau – Bundesliga 2026/27 (Fribourg 2-2 Leipzig, 29 nov. 2026)",
-   "url": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100.html"
   },
   {
    "nom": "Bundesliga – statistiques buteurs 2026-2027",

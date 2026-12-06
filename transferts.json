@@ -1,5 +1,5 @@
 {
- "maj": "5 décembre 2026",
+ "maj": "6 décembre 2026",
  "fenetre": "Mercato d'hiver : ouverture le 1er janvier 2027 (dates selon les pays)",
  "dates_fenetre": [
   {
@@ -32,6 +32,92 @@
   }
  ],
  "items": [
+  {
+   "joueur": "Francesco Pio Esposito",
+   "de": "Inter",
+   "vers": "Bayern",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le Bayern Munich préparerait une offre de plus de 60 millions d'euros, bonus en plus, pour l'attaquant italien de l'Inter, selon La Repubblica, repris par la revue de presse de Sky Sports. Aucune offre officielle n'a été confirmée.",
+   "source": {
+    "nom": "Sky Sports (d'après La Repubblica)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk/13620148/nico-paz-transfer-real-madrid-left-amused-by-man-utd-boss-mauricio-pochettinos-interest-in-como-star-paper-talk"
+   },
+   "date": "2026-12-04",
+   "montant": "plus de 60 M€ + bonus (selon La Repubblica)"
+  },
+  {
+   "joueur": "Nico Paz",
+   "de": "Côme",
+   "vers": "Man United",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le Real Madrid, qui dispose d'une clause de rachat estimée à 80 millions d'euros sur le milieu argentin de Côme, s'amuserait de l'intérêt de Manchester United, selon The Sun, repris par la revue de presse de Sky Sports.",
+   "source": {
+    "nom": "Sky Sports (d'après The Sun)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk/13620148/nico-paz-transfer-real-madrid-left-amused-by-man-utd-boss-mauricio-pochettinos-interest-in-como-star-paper-talk"
+   },
+   "date": "2026-12-04",
+   "montant": "clause de rachat du Real Madrid : 80 M€ (selon The Sun)"
+  },
+  {
+   "joueur": "Dodô",
+   "de": "Fiorentina",
+   "vers": "Atlético",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "L'Atlético de Madrid serait proche d'un accord pour le latéral brésilien de la Fiorentina, selon le journaliste Matteo Moretto, cité par la revue de presse de Sky Sports.",
+   "source": {
+    "nom": "Sky Sports (d'après Matteo Moretto)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk/13620148/nico-paz-transfer-real-madrid-left-amused-by-man-utd-boss-mauricio-pochettinos-interest-in-como-star-paper-talk"
+   },
+   "date": "2026-12-04"
+  },
+  {
+   "joueur": "Destiny Udogie",
+   "de": "Tottenham",
+   "vers": "Milan",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "L'AC Milan, intéressé par le latéral gauche italien de Tottenham, ferait face à la concurrence de la Juventus et de la Roma, selon La Gazzetta dello Sport, reprise par la revue de presse de Sky Sports.",
+   "source": {
+    "nom": "Sky Sports (d'après La Gazzetta dello Sport)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk/13620148/nico-paz-transfer-real-madrid-left-amused-by-man-utd-boss-mauricio-pochettinos-interest-in-como-star-paper-talk"
+   },
+   "date": "2026-12-04"
+  },
+  {
+   "joueur": "Younes Ebnoutalib",
+   "de": "Francfort",
+   "vers": "Dortmund",
+   "championnat": "bundesliga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "L'attaquant de l'Eintracht Francfort serait le candidat prioritaire du Borussia Dortmund pour remplacer Serhou Guirassy, selon Sky Allemagne, cité par la revue de presse de Sky Sports.",
+   "source": {
+    "nom": "Sky Sports (d'après Sky Allemagne)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk/13620148/nico-paz-transfer-real-madrid-left-amused-by-man-utd-boss-mauricio-pochettinos-interest-in-como-star-paper-talk"
+   },
+   "date": "2026-12-04"
+  },
+  {
+   "joueur": "Nathan Ngoy",
+   "de": "Lille",
+   "vers": "Man City",
+   "championnat": "ligue-1",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Manchester City s'est joint à la course pour le défenseur lillois, également suivi par le PSG et le Bayern Munich, selon le journaliste Sacha Tavolieri, cité par la revue de presse de Sky Sports.",
+   "source": {
+    "nom": "Sky Sports (d'après Sacha Tavolieri)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk/13620148/nico-paz-transfer-real-madrid-left-amused-by-man-utd-boss-mauricio-pochettinos-interest-in-como-star-paper-talk"
+   },
+   "date": "2026-12-04"
+  },
   {
    "joueur": "Endrick",
    "de": "Real Madrid",
@@ -131,93 +217,6 @@
     "url": "https://sports.yahoo.com/soccer/articles/psg-add-barcelona-star-winger-222500012.html"
    },
    "date": "2026-12-03"
-  },
-  {
-   "joueur": "Facundo Herrera",
-   "de": "Boca Juniors",
-   "vers": "PSG",
-   "championnat": "ligue-1",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Selon le journaliste Daniel Baretto (Radio La Red), le PSG devait envoyer mardi 1er décembre une première offre pour le défenseur central argentin de 20 ans. D'après El Intransigente, cité par Foot Mercato, Boca Juniors n'accepterait de le laisser partir cet hiver que si le PSG le lui prête jusqu'à l'été 2027. Dortmund et Manchester United sont aussi cités.",
-   "source": {
-    "nom": "Foot Mercato (d'après Radio La Red et El Intransigente)",
-    "url": "https://www.footmercato.net/a450073158749096877-mercato-boca-juniors-impose-une-condition-pour-vendre-son-mike-jagger-au-psg"
-   },
-   "date": "2026-12-01",
-   "montant": "clause : 20 M$ (environ 18 M€)"
-  },
-  {
-   "joueur": "Nico Williams",
-   "de": "Athletic Bilbao",
-   "vers": "PSG",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Selon la radio espagnole Cadena SER, citée par Foot Mercato mardi 1er décembre, l'Athletic Bilbao n'entend pas faciliter le départ de l'ailier espagnol de 24 ans, convoité par le PSG : il faudrait payer sa clause libératoire. Le même jour, Foot Mercato rapporte que le PSG ne recrutera pas cet hiver « sauf véritable opportunité de marché ».",
-   "source": {
-    "nom": "Foot Mercato (d'après Cadena SER)",
-    "url": "https://www.footmercato.net/a3865464574631826825-mercato-le-psg-connait-le-prix-a-payer-pour-arracher-nico-williams"
-   },
-   "date": "2026-12-01",
-   "montant": "clause : 95 M€"
-  },
-  {
-   "joueur": "Yassir Zabiri",
-   "de": "Rennes",
-   "vers": "Barcelone",
-   "championnat": "ligue-1",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le FC Barcelone a contacté le Stade Rennais au sujet de l'attaquant international marocain, prêté cette saison au Racing Santander et sous contrat avec Rennes jusqu'en juin 2029, selon le journaliste Albert Fernández (Radio Marca), cité par Foot Mercato mardi 1er décembre. Rennes l'avait recruté l'hiver dernier à Famalicão pour environ 10 millions d'euros.",
-   "source": {
-    "nom": "Foot Mercato (d'après Radio Marca)",
-    "url": "https://www.footmercato.net/a907576714784233683-le-fc-barcelone-a-contacte-rennes-pour-la-sensation-yassir-zabiri"
-   },
-   "date": "2026-12-01"
-  },
-  {
-   "joueur": "Alejandro Garnacho",
-   "de": "Aston Villa",
-   "vers": "Getafe",
-   "championnat": "premier-league",
-   "type": "prêt",
-   "statut": "rumeur",
-   "texte": "Prêté à Aston Villa par Chelsea, l'ailier argentin pourrait rebondir à Getafe, prêt à lui offrir une porte de sortie cet hiver, selon le Daily Mirror, cité par la revue de presse de Sky Sports mardi 1er décembre. Le type exact d'opération n'est pas précisé.",
-   "source": {
-    "nom": "Sky Sports (d'après le Daily Mirror)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk/13618823/aston-villa-transfer-news-alejandro-garnacho-offered-way-out-of-villa-park-by-spanish-side-getafe-paper-talk"
-   },
-   "date": "2026-12-01",
-   "a_verifier": "type d'opération (prêt ou autre) non précisé par la source"
-  },
-  {
-   "joueur": "Richarlison",
-   "de": "Tottenham",
-   "vers": "Man United",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Selon Fabrizio Romano, cité par Football365 mardi 1er décembre, l'attaquant brésilien quittera Tottenham en janvier, sa relation avec le club étant « complètement rompue » ; ses agents l'ont proposé à Manchester United, ainsi qu'à d'autres clubs anglais, italiens et turcs. Il s'agit à ce stade de simples propositions.",
-   "source": {
-    "nom": "Football365 (d'après Fabrizio Romano)",
-    "url": "https://www.football365.com/news/man-utd-richarlison-offered-latest-transfer-plan"
-   },
-   "date": "2026-12-01"
-  },
-  {
-   "joueur": "Ibrahim Maza",
-   "de": "Leverkusen",
-   "vers": "",
-   "championnat": "bundesliga",
-   "type": "prolongation",
-   "statut": "officiel",
-   "texte": "Le Bayer Leverkusen a annoncé lundi 30 novembre la prolongation d'un an du milieu offensif international algérien de 21 ans, désormais lié au club jusqu'au 30 juin 2031, rapporte Foot Mercato, qui cite le communiqué du club.",
-   "source": {
-    "nom": "Foot Mercato (d'après le communiqué du Bayer Leverkusen)",
-    "url": "https://www.footmercato.net/a722126626539761806-le-tres-courtise-ibrahim-maza-prolonge-au-bayer-leverkusen"
-   },
-   "date": "2026-11-30"
   }
  ]
 }

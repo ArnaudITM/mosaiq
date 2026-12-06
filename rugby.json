@@ -1,20 +1,20 @@
 {
   "top14": {
-    "maj": "après la 10e journée (dimanche 29 novembre, saison 2026-2027) – classement publié par itsrugby.fr, recoupé avec Planète Rugby (trio de tête à 32 points, La Rochelle 6e). Mise à jour du 5 décembre : classement inchangé, la 11e journée débutant samedi 5 décembre à 14h30 (Toulouse-Racing 92) ; horaires selon AllRugby. Ordre des égalités selon itsrugby.fr ; classement officiel LNR non consulté. Champions Cup : 2e journée du 11 au 13 décembre selon Planet Rugby.",
+    "maj": "après les six matchs du samedi 5 décembre (11e journée, saison 2026-2027), Toulon-Bordeaux-Bègles restant à jouer dimanche soir – classement calculé par Mosaiq à partir du classement de la 10e journée (itsrugby.fr) et des scores publiés par RugbyPass et Sud Radio (bonus offensifs de Toulouse, Pau, Montpellier et Vannes ; bonus défensifs de Perpignan et Castres, battus de moins de cinq points), recoupé avec l'ordre publié par Sud Radio (Pau et Toulouse à 37 points, Perpignan et Vannes à 16). Classement officiel LNR non consulté ; égalités Perpignan-Vannes départagées selon Sud Radio. Champions Cup : 2e journée du 11 au 13 décembre selon Planet Rugby.",
     "classement": [
       {
         "pos": 1,
-        "club": "Toulouse",
-        "j": 10,
-        "pts": 32,
-        "diff": 55
+        "club": "Pau",
+        "j": 11,
+        "pts": 37,
+        "diff": 128
       },
       {
         "pos": 2,
-        "club": "Pau",
-        "j": 10,
-        "pts": 32,
-        "diff": 92
+        "club": "Toulouse",
+        "j": 11,
+        "pts": 37,
+        "diff": 72
       },
       {
         "pos": 3,
@@ -25,24 +25,24 @@
       },
       {
         "pos": 4,
-        "club": "Lyon",
-        "j": 10,
-        "pts": 28,
-        "diff": 29
+        "club": "Montpellier",
+        "j": 11,
+        "pts": 32,
+        "diff": 95
       },
       {
         "pos": 5,
-        "club": "Montpellier",
-        "j": 10,
-        "pts": 27,
-        "diff": 75
+        "club": "Lyon",
+        "j": 11,
+        "pts": 32,
+        "diff": 31
       },
       {
         "pos": 6,
         "club": "La Rochelle",
-        "j": 10,
+        "j": 11,
         "pts": 26,
-        "diff": -1
+        "diff": -21
       },
       {
         "pos": 7,
@@ -54,86 +54,56 @@
       {
         "pos": 8,
         "club": "Bayonne",
-        "j": 10,
+        "j": 11,
         "pts": 25,
-        "diff": -8
+        "diff": -24
       },
       {
         "pos": 9,
-        "club": "Stade Français",
-        "j": 10,
-        "pts": 21,
-        "diff": -20
+        "club": "Clermont",
+        "j": 11,
+        "pts": 24,
+        "diff": -6
       },
       {
         "pos": 10,
-        "club": "Clermont",
-        "j": 10,
-        "pts": 20,
-        "diff": -7
+        "club": "Stade Français",
+        "j": 11,
+        "pts": 21,
+        "diff": -56
       },
       {
         "pos": 11,
         "club": "Racing 92",
-        "j": 10,
+        "j": 11,
         "pts": 19,
-        "diff": -59
+        "diff": -76
       },
       {
         "pos": 12,
         "club": "Perpignan",
-        "j": 10,
-        "pts": 15,
-        "diff": -87
+        "j": 11,
+        "pts": 16,
+        "diff": -88
       },
       {
         "pos": 13,
-        "club": "Castres",
-        "j": 10,
-        "pts": 14,
-        "diff": -109
+        "club": "Vannes",
+        "j": 11,
+        "pts": 16,
+        "diff": -56
       },
       {
         "pos": 14,
-        "club": "Vannes",
-        "j": 10,
-        "pts": 11,
-        "diff": -72
+        "club": "Castres",
+        "j": 11,
+        "pts": 15,
+        "diff": -111
       }
     ],
     "prochaine": {
-      "journee": "11e journée (5 et 6 décembre), horaires selon AllRugby (heure de Paris) – 10e journée : Bordeaux-Bègles 40-10 Montpellier, Bayonne 41-12 Castres, La Rochelle 34-23 Perpignan, Stade Français 28-28 Vannes, Racing 92 29-27 Pau, Lyon 35-22 Toulouse, Clermont 40-14 Toulon",
+      "journee": "11e journée (fin) – heure de Paris. Résultats du samedi 5 décembre : Toulouse 29-12 Racing 92, Castres 18-20 Lyon, Montpellier 45-25 La Rochelle, Perpignan 16-17 Clermont, Vannes 38-22 Bayonne, Pau 45-9 Stade Français (RugbyPass, Sud Radio)",
       "matchs": [
-        {
-          "date": "samedi 5 décembre, 14h30",
-          "dom": "Toulouse",
-          "ext": "Racing 92"
-        },
-        {
-          "date": "samedi 5 décembre, 16h35",
-          "dom": "Castres",
-          "ext": "Lyon"
-        },
-        {
-          "date": "samedi 5 décembre, 16h35",
-          "dom": "Montpellier",
-          "ext": "La Rochelle"
-        },
-        {
-          "date": "samedi 5 décembre, 16h35",
-          "dom": "Perpignan",
-          "ext": "Clermont"
-        },
-        {
-          "date": "samedi 5 décembre, 16h35",
-          "dom": "Vannes",
-          "ext": "Bayonne"
-        },
-        {
-          "date": "samedi 5 décembre, 21h00",
-          "dom": "Pau",
-          "ext": "Stade Français"
-        },
         {
           "date": "dimanche 6 décembre, 21h05",
           "dom": "Toulon",
@@ -193,11 +163,27 @@
   },
   "infos": [
     {
-      "titre": "Toulouse retrouve Ramos et Barassi, sans Dupont, face au Racing 92",
-      "texte": "Pour la réception du Racing 92 samedi (14h30) en ouverture de la 11e journée de Top 14, le Stade Toulousain retrouve Thomas Ramos à l'ouverture, Pierre-Louis Barassi au centre et Anthony Jelonch en troisième ligne, selon Rugbyscope ; Antoine Dupont est laissé au repos après le titre des Bleus au Championnat des nations et Jack Willis est capitaine. Le Racing 92 aligne Maxime Machenaud à la mêlée et Antoine Gibert à l'ouverture, avec Max Spring à l'arrière et capitaine, selon la même source.",
+      "titre": "Top 14 : Pau écrase le Stade Français et rejoint Toulouse en tête",
+      "texte": "Pau a battu le Stade Français 45-9 samedi soir avec le bonus offensif (cinq essais) et occupe la première place à égalité de points (37) avec Toulouse, devant à la différence de points, selon Sud Radio. Les Parisiens ont concédé 16 pénalités et deux cartons jaunes, selon la même source. Plus tôt, Toulouse avait battu le Racing 92 29-12 en arrachant le bonus offensif plus de quatre minutes après la sirène sur le premier essai en Top 14 de l'ailier Jérémy Nemor, rapporte RugbyPass. Bordeaux-Bègles (32 points) se déplace à Toulon dimanche soir.",
       "source": {
-        "nom": "Rugbyscope – Barassi et Ramos de retour, Machenaud à la mêlée : les compositions de Toulouse-Racing 92 (4 déc. 2026)",
-        "url": "https://www.rugbyscope.fr/top-14-barassi-et-ramos-de-retour-machenaud-a-la-melee-les-compositions-de-toulouse-racing-92/"
+        "nom": "Sud Radio – Top 14 : Pau répond à Toulouse, Castres s'enfonce et Vannes respire (5 déc. 2026)",
+        "url": "https://www.sudradio.fr/sport-rugby/rugby/top-14-pau-repond-a-toulouse-castres-senfonce-et-vannes-respire"
+      }
+    },
+    {
+      "titre": "Triplé de Tolofua, Montpellier corrige La Rochelle",
+      "texte": "Montpellier a battu La Rochelle 45-25 samedi avec le bonus offensif obtenu après la sirène, grâce notamment à un triplé du talonneur Christopher Tolofua (13e, 38e, 48e) et à un essai de Florian Verhaeghe, selon RugbyPass. Lyon s'est imposé 20-18 à Castres sur un essai de Geoffrey Palis à la 74e minute, et Clermont a gagné 17-16 à Perpignan, qui concède une cinquième défaite de suite, selon la même source.",
+      "source": {
+        "nom": "RugbyPass – Top 14 : résultats et statistiques de la 11e journée (5 déc. 2026)",
+        "url": "https://www.rugbypass.com/fr/news/top-14-2026-2027-journee-11-resultats-stats/"
+      }
+    },
+    {
+      "titre": "Vannes quitte la dernière place, Castres lanterne rouge",
+      "texte": "Mené 14-22 à la pause, Vannes a battu Bayonne 38-22 samedi avec le bonus offensif, obtenu sur un essai à la 82e minute, et quitte la dernière place du Top 14, selon Sud Radio et RugbyPass. Castres, battu 20-18 par Lyon malgré le bonus défensif, enchaîne une quatrième défaite et devient lanterne rouge, rapporte RugbyPass.",
+      "source": {
+        "nom": "RugbyPass – Top 14 : résultats et statistiques de la 11e journée (5 déc. 2026)",
+        "url": "https://www.rugbypass.com/fr/news/top-14-2026-2027-journee-11-resultats-stats/"
       }
     },
     {
@@ -266,6 +252,14 @@
     }
   ],
   "sources": [
+    {
+      "nom": "RugbyPass – Top 14 : résultats et statistiques de la 11e journée (5 déc. 2026)",
+      "url": "https://www.rugbypass.com/fr/news/top-14-2026-2027-journee-11-resultats-stats/"
+    },
+    {
+      "nom": "Sud Radio – Top 14 : Pau répond à Toulouse, Castres s'enfonce et Vannes respire (5 déc. 2026)",
+      "url": "https://www.sudradio.fr/sport-rugby/rugby/top-14-pau-repond-a-toulouse-castres-senfonce-et-vannes-respire"
+    },
     {
       "nom": "Rugbyscope – Barassi et Ramos de retour, Machenaud à la mêlée : les compositions de Toulouse-Racing 92 (4 déc. 2026)",
       "url": "https://www.rugbyscope.fr/top-14-barassi-et-ramos-de-retour-machenaud-a-la-melee-les-compositions-de-toulouse-racing-92/"

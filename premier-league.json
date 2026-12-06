@@ -3,7 +3,7 @@
  "nom": "Premier League",
  "pays": "Angleterre",
  "saison": "2026-27",
- "maj": "13e journée terminée (Coventry-Ipswich le mardi 1er décembre, 8 rencontres le mercredi 2 décembre, Tottenham-Fulham le jeudi 3 décembre)",
+ "maj": "14e journée en cours : 7 matchs du samedi 5 décembre inclus ; restent Everton-Fulham, Newcastle-Sunderland et Tottenham-Arsenal le dimanche 6 décembre",
  "classement": [
   {
    "pos": 1,
@@ -20,77 +20,101 @@
   {
    "pos": 2,
    "club": "Man City",
-   "j": 13,
+   "j": 14,
    "g": 8,
-   "n": 2,
+   "n": 3,
    "p": 3,
-   "bp": 26,
-   "bc": 16,
-   "pts": 26,
-   "forme": "DDNNV"
+   "bp": 27,
+   "bc": 17,
+   "pts": 27,
+   "forme": "DNNVN"
   },
   {
    "pos": 3,
    "club": "Liverpool",
-   "j": 13,
+   "j": 14,
    "g": 7,
    "n": 4,
-   "p": 2,
+   "p": 3,
    "bp": 21,
-   "bc": 12,
+   "bc": 15,
    "pts": 25,
-   "forme": "DVVNV"
+   "forme": "VVNVD"
   },
   {
    "pos": 4,
    "club": "Brighton",
-   "j": 13,
+   "j": 14,
    "g": 7,
-   "n": 2,
+   "n": 3,
    "p": 4,
    "bp": 26,
    "bc": 10,
-   "pts": 23,
-   "forme": "VVDDN"
+   "pts": 24,
+   "forme": "VDDNN"
   },
   {
    "pos": 5,
-   "club": "Bournemouth",
-   "j": 13,
+   "club": "Leeds",
+   "j": 14,
    "g": 6,
-   "n": 4,
+   "n": 5,
    "p": 3,
-   "bp": 20,
-   "bc": 15,
-   "pts": 22,
-   "forme": "VVVVN"
+   "bp": 19,
+   "bc": 12,
+   "pts": 23,
+   "forme": "VVVDV"
   },
   {
    "pos": 6,
    "club": "Brentford",
-   "j": 13,
+   "j": 14,
    "g": 5,
-   "n": 6,
+   "n": 7,
    "p": 2,
-   "bp": 25,
-   "bc": 12,
-   "pts": 21,
-   "forme": "VDVVN"
+   "bp": 26,
+   "bc": 13,
+   "pts": 22,
+   "forme": "DVVNN"
   },
   {
    "pos": 7,
-   "club": "Leeds",
-   "j": 13,
-   "g": 5,
-   "n": 5,
-   "p": 3,
-   "bp": 17,
-   "bc": 11,
-   "pts": 20,
-   "forme": "DVVVD"
+   "club": "Chelsea",
+   "j": 14,
+   "g": 7,
+   "n": 1,
+   "p": 6,
+   "bp": 27,
+   "bc": 24,
+   "pts": 22,
+   "forme": "DDDVV"
   },
   {
    "pos": 8,
+   "club": "Bournemouth",
+   "j": 14,
+   "g": 6,
+   "n": 4,
+   "p": 4,
+   "bp": 20,
+   "bc": 17,
+   "pts": 22,
+   "forme": "VVVND"
+  },
+  {
+   "pos": 9,
+   "club": "Hull",
+   "j": 14,
+   "g": 5,
+   "n": 6,
+   "p": 3,
+   "bp": 19,
+   "bc": 14,
+   "pts": 21,
+   "forme": "DVVNV"
+  },
+  {
+   "pos": 10,
    "club": "Tottenham",
    "j": 13,
    "g": 5,
@@ -102,19 +126,7 @@
    "forme": "VDVVN"
   },
   {
-   "pos": 9,
-   "club": "Chelsea",
-   "j": 13,
-   "g": 6,
-   "n": 1,
-   "p": 6,
-   "bp": 24,
-   "bc": 24,
-   "pts": 19,
-   "forme": "VDDDV"
-  },
-  {
-   "pos": 10,
+   "pos": 11,
    "club": "Newcastle",
    "j": 13,
    "g": 5,
@@ -126,28 +138,16 @@
    "forme": "DNNVV"
   },
   {
-   "pos": 11,
-   "club": "Hull",
-   "j": 13,
-   "g": 4,
-   "n": 6,
-   "p": 3,
-   "bp": 17,
-   "bc": 14,
-   "pts": 18,
-   "forme": "NDVVN"
-  },
-  {
    "pos": 12,
    "club": "Aston Villa",
-   "j": 13,
+   "j": 14,
    "g": 4,
-   "n": 6,
+   "n": 7,
    "p": 3,
-   "bp": 18,
-   "bc": 20,
-   "pts": 18,
-   "forme": "NNNNV"
+   "bp": 21,
+   "bc": 23,
+   "pts": 19,
+   "forme": "NNNVN"
   },
   {
    "pos": 13,
@@ -164,26 +164,26 @@
   {
    "pos": 14,
    "club": "Coventry",
-   "j": 13,
+   "j": 14,
    "g": 5,
    "n": 0,
-   "p": 8,
-   "bp": 15,
-   "bc": 24,
+   "p": 9,
+   "bp": 16,
+   "bc": 27,
    "pts": 15,
-   "forme": "VDVDV"
+   "forme": "DVDVD"
   },
   {
    "pos": 15,
    "club": "Nottingham Forest",
-   "j": 13,
+   "j": 14,
    "g": 3,
-   "n": 4,
+   "n": 5,
    "p": 6,
    "bp": 13,
    "bc": 18,
-   "pts": 13,
-   "forme": "DVDVN"
+   "pts": 14,
+   "forme": "VDVNN"
   },
   {
    "pos": 16,
@@ -200,17 +200,29 @@
   {
    "pos": 17,
    "club": "Ipswich",
-   "j": 13,
+   "j": 14,
    "g": 3,
    "n": 3,
-   "p": 7,
-   "bp": 17,
-   "bc": 26,
+   "p": 8,
+   "bp": 18,
+   "bc": 28,
    "pts": 12,
-   "forme": "NDDND"
+   "forme": "DDNDD"
   },
   {
    "pos": 18,
+   "club": "Man United",
+   "j": 14,
+   "g": 2,
+   "n": 5,
+   "p": 7,
+   "bp": 18,
+   "bc": 30,
+   "pts": 11,
+   "forme": "NDDDV"
+  },
+  {
+   "pos": 19,
    "club": "Sunderland",
    "j": 13,
    "g": 2,
@@ -222,35 +234,28 @@
    "forme": "DVNDD"
   },
   {
-   "pos": 19,
-   "club": "Man United",
-   "j": 13,
-   "g": 1,
-   "n": 5,
-   "p": 7,
-   "bp": 15,
-   "bc": 29,
-   "pts": 8,
-   "forme": "DNDDD"
-  },
-  {
    "pos": 20,
    "club": "Crystal Palace",
-   "j": 13,
+   "j": 14,
    "g": 2,
-   "n": 1,
+   "n": 2,
    "p": 10,
-   "bp": 15,
-   "bc": 32,
-   "pts": 7,
-   "forme": "DDDDD"
+   "bp": 18,
+   "bc": 35,
+   "pts": 8,
+   "forme": "DDDDN"
   }
  ],
  "buteurs": [
   {
    "joueur": "Erling Haaland",
    "club": "Man City",
-   "buts": 11
+   "buts": 12
+  },
+  {
+   "joueur": "Dominic Calvert-Lewin",
+   "club": "Leeds",
+   "buts": 8
   },
   {
    "joueur": "Alexander Isak",
@@ -278,11 +283,6 @@
    "buts": 6
   },
   {
-   "joueur": "Dominic Calvert-Lewin",
-   "club": "Leeds",
-   "buts": 6
-  },
-  {
    "joueur": "Harvey Barnes",
    "club": "Newcastle",
    "buts": 6
@@ -305,6 +305,11 @@
   {
    "joueur": "Morgan Rogers",
    "club": "Chelsea",
+   "buts": 5
+  },
+  {
+   "joueur": "Bruno Fernandes",
+   "club": "Man United",
    "buts": 5
   }
  ],
@@ -381,56 +386,41 @@
   }
  ],
  "derniere_journee": {
-  "label": "13e journée",
+  "label": "14e journée en cours",
   "matchs": [
    {
-    "dom": "Coventry",
-    "ext": "Ipswich",
-    "score": "2-0"
-   },
-   {
-    "dom": "Man City",
-    "ext": "Leeds",
-    "score": "2-0"
-   },
-   {
-    "dom": "Liverpool",
-    "ext": "Sunderland",
-    "score": "2-1"
-   },
-   {
     "dom": "Chelsea",
-    "ext": "Crystal Palace",
-    "score": "2-1"
-   },
-   {
-    "dom": "Hull",
-    "ext": "Nottingham Forest",
-    "score": "1-1"
-   },
-   {
-    "dom": "Newcastle",
-    "ext": "Man United",
-    "score": "2-1"
+    "ext": "Liverpool",
+    "score": "3-0"
    },
    {
     "dom": "Aston Villa",
-    "ext": "Everton",
-    "score": "2-1"
-   },
-   {
-    "dom": "Brentford",
-    "ext": "Arsenal",
-    "score": "1-1"
+    "ext": "Crystal Palace",
+    "score": "3-3"
    },
    {
     "dom": "Bournemouth",
+    "ext": "Hull",
+    "score": "0-2"
+   },
+   {
+    "dom": "Leeds",
+    "ext": "Ipswich",
+    "score": "2-1"
+   },
+   {
+    "dom": "Man United",
+    "ext": "Coventry",
+    "score": "3-1"
+   },
+   {
+    "dom": "Nottingham Forest",
     "ext": "Brighton",
     "score": "0-0"
    },
    {
-    "dom": "Tottenham",
-    "ext": "Fulham",
+    "dom": "Brentford",
+    "ext": "Man City",
     "score": "1-1"
    }
   ]
@@ -540,35 +530,27 @@
  },
  "sources": [
   {
-   "nom": "Sky Sports – Tottenham 1-1 Fulham, compte rendu (3 déc. 2026)",
-   "url": "https://www.skysports.com/football/tottenham-hotspur-vs-fulham/report/559573"
+   "nom": "Foot Mercato – résultats du samedi 5 décembre 2026 (Ligue 1, Premier League, Liga)",
+   "url": "https://www.footmercato.net/live/2026-12-05"
   },
   {
-   "nom": "Social News XYZ (IANS) – l'avance d'Arsenal réduite à quatre points, City et Liverpool gagnent (2 déc. 2026)",
-   "url": "https://www.socialnews.xyz/2026/12/02/arsenals-premier-league-lead-cut-to-four-points-as-man-city-liverpool-win"
+   "nom": "The Sports Encounter – résultats de Premier League du 5 déc. 2026 (Chelsea 3-0 Liverpool, Villa 3-3 Palace, Brentford 1-1 Man City…)",
+   "url": "https://thesportsencounter.com/2026/12/06/premier-league-results-chelsea-villa-comeback-man-city/"
   },
   {
-   "nom": "The Sports Encounter – résultats de la 13e journée de Premier League (2 déc. 2026)",
-   "url": "https://thesportsencounter.com/2026/12/02/premier-league-results-haaland-arsenal-man-united/"
+   "nom": "Dimsum Daily – Chelsea bat Liverpool réduit à dix 3-0, Brentford tient Manchester City (5 déc. 2026)",
+   "url": "https://www.dimsumdaily.hk/chelsea-beats-10-man-liverpool-3-0-as-brentford-holds-manchester-city-in-premier-league-action/"
   },
   {
-   "nom": "Vanguard – Newcastle 2-1 Man United (2 déc. 2026)",
-   "url": "https://www.vanguardngr.com/2026/12/newcastle-pile-more-misery-on-man-united-with-2-1-win/"
-  },
-  {
-   "nom": "101 Great Goals – Chelsea renverse Crystal Palace, Aston Villa bat Everton (2 déc. 2026)",
-   "url": "https://www.101greatgoals.com/football/premier-league/premier-league-round-up-chelsea-stun-crystal-palace-aston-villa-beat-everton/"
-  },
-  {
-   "nom": "Maxifoot – classement Premier League 2026-2027 après la 12e journée et Coventry-Ipswich (maj 1er déc. 2026), base du calcul",
+   "nom": "Maxifoot – classement Premier League 2026-2027 (14e journée, maj 5 déc. 2026)",
    "url": "https://www.maxifoot.fr/resultat-premier-league-angleterre.htm"
   },
   {
-   "nom": "Sky Sports – Coventry 2-0 Ipswich (1er déc. 2026)",
-   "url": "https://www.skysports.com/football/coventry-city-vs-ipswich-town/559568"
+   "nom": "World in Sport – programme de la 14e journée (5-6 déc. 2026)",
+   "url": "https://worldinsport.com/premier-league-weekend-preview-5-6-december-2026/"
   },
   {
-   "nom": "Foot Mercato – buteurs Premier League 2026/2027",
+   "nom": "Foot Mercato – buteurs Premier League 2026/2027 (avant le 5 déc., complété avec les buts du samedi)",
    "url": "https://www.footmercato.net/angleterre/premier-league/buteur"
   },
   {

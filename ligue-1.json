@@ -3,7 +3,7 @@
  "nom": "Ligue 1",
  "pays": "France",
  "saison": "2026-27",
- "maj": "13e journée en cours (Toulouse-PSG joué le vendredi 4 décembre ; suite les 5 et 6 décembre)",
+ "maj": "13e journée en cours : Toulouse-PSG (vendredi 4 décembre) et les 5 matchs du samedi 5 décembre inclus ; restent Troyes-OL, Rennes-Brest et OM-Nice le dimanche 6 décembre",
  "classement": [
   {
    "pos": 1,
@@ -20,17 +20,41 @@
   {
    "pos": 2,
    "club": "Paris FC",
-   "j": 12,
+   "j": 13,
    "g": 7,
-   "n": 2,
+   "n": 3,
    "p": 3,
    "bp": 21,
    "bc": 11,
-   "pts": 23,
-   "forme": "DVVVD"
+   "pts": 24,
+   "forme": "VVVDN"
   },
   {
    "pos": 3,
+   "club": "Monaco",
+   "j": 13,
+   "g": 6,
+   "n": 5,
+   "p": 2,
+   "bp": 19,
+   "bc": 14,
+   "pts": 23,
+   "forme": "DNNVV"
+  },
+  {
+   "pos": 4,
+   "club": "Lille",
+   "j": 13,
+   "g": 6,
+   "n": 4,
+   "p": 3,
+   "bp": 16,
+   "bc": 11,
+   "pts": 22,
+   "forme": "VVDDN"
+  },
+  {
+   "pos": 5,
    "club": "OM",
    "j": 12,
    "g": 7,
@@ -42,7 +66,7 @@
    "forme": "VVVDV"
   },
   {
-   "pos": 4,
+   "pos": 6,
    "club": "Brest",
    "j": 12,
    "g": 6,
@@ -54,19 +78,7 @@
    "forme": "DVVVV"
   },
   {
-   "pos": 5,
-   "club": "Lille",
-   "j": 12,
-   "g": 6,
-   "n": 3,
-   "p": 3,
-   "bp": 15,
-   "bc": 10,
-   "pts": 21,
-   "forme": "NVVDD"
-  },
-  {
-   "pos": 6,
+   "pos": 7,
    "club": "Nice",
    "j": 12,
    "g": 6,
@@ -78,7 +90,7 @@
    "forme": "VVVDV"
   },
   {
-   "pos": 7,
+   "pos": 8,
    "club": "OL",
    "j": 12,
    "g": 6,
@@ -90,31 +102,31 @@
    "forme": "DVDVD"
   },
   {
-   "pos": 8,
-   "club": "Monaco",
-   "j": 12,
-   "g": 5,
-   "n": 5,
-   "p": 2,
-   "bp": 17,
-   "bc": 13,
-   "pts": 20,
-   "forme": "NDNNV"
-  },
-  {
    "pos": 9,
-   "club": "Lens",
-   "j": 12,
+   "club": "Lorient",
+   "j": 13,
    "g": 5,
-   "n": 2,
-   "p": 5,
-   "bp": 23,
-   "bc": 18,
-   "pts": 17,
-   "forme": "VDDNV"
+   "n": 4,
+   "p": 4,
+   "bp": 12,
+   "bc": 11,
+   "pts": 19,
+   "forme": "DVNDV"
   },
   {
    "pos": 10,
+   "club": "Lens",
+   "j": 13,
+   "g": 5,
+   "n": 2,
+   "p": 6,
+   "bp": 23,
+   "bc": 19,
+   "pts": 17,
+   "forme": "DDNVD"
+  },
+  {
+   "pos": 11,
    "club": "Toulouse",
    "j": 13,
    "g": 4,
@@ -126,7 +138,7 @@
    "forme": "DVNVD"
   },
   {
-   "pos": 11,
+   "pos": 12,
    "club": "Rennes",
    "j": 12,
    "g": 5,
@@ -138,43 +150,43 @@
    "forme": "VDDND"
   },
   {
-   "pos": 12,
-   "club": "Lorient",
-   "j": 12,
-   "g": 4,
-   "n": 4,
-   "p": 4,
-   "bp": 10,
-   "bc": 11,
-   "pts": 16,
-   "forme": "NDVND"
-  },
-  {
    "pos": 13,
    "club": "Le Mans",
-   "j": 12,
+   "j": 13,
    "g": 3,
-   "n": 5,
+   "n": 6,
    "p": 4,
    "bp": 17,
    "bc": 22,
-   "pts": 14,
-   "forme": "NDNVV"
+   "pts": 15,
+   "forme": "DNVVN"
   },
   {
    "pos": 14,
    "club": "Strasbourg",
-   "j": 12,
+   "j": 13,
    "g": 4,
    "n": 1,
-   "p": 7,
+   "p": 8,
    "bp": 21,
-   "bc": 24,
+   "bc": 26,
    "pts": 13,
-   "forme": "DVDDV"
+   "forme": "VDDVD"
   },
   {
    "pos": 15,
+   "club": "Auxerre",
+   "j": 13,
+   "g": 3,
+   "n": 3,
+   "p": 7,
+   "bp": 15,
+   "bc": 28,
+   "pts": 12,
+   "forme": "DDNDN"
+  },
+  {
+   "pos": 16,
    "club": "Troyes",
    "j": 12,
    "g": 3,
@@ -186,40 +198,28 @@
    "forme": "NVDVD"
   },
   {
-   "pos": 16,
-   "club": "Auxerre",
-   "j": 12,
-   "g": 3,
-   "n": 2,
-   "p": 7,
-   "bp": 14,
-   "bc": 27,
-   "pts": 11,
-   "forme": "NDDND"
-  },
-  {
    "pos": 17,
    "club": "Angers",
-   "j": 12,
+   "j": 13,
    "g": 2,
    "n": 2,
-   "p": 8,
-   "bp": 11,
-   "bc": 28,
+   "p": 9,
+   "bp": 12,
+   "bc": 30,
    "pts": 8,
-   "forme": "NDDDD"
+   "forme": "DDDDD"
   },
   {
    "pos": 18,
    "club": "Le Havre",
-   "j": 12,
-   "g": 0,
+   "j": 13,
+   "g": 1,
    "n": 2,
    "p": 10,
-   "bp": 11,
+   "bp": 12,
    "bc": 28,
-   "pts": 2,
-   "forme": "DDDDD"
+   "pts": 5,
+   "forme": "DDDDV"
   }
  ],
  "buteurs": [
@@ -244,6 +244,11 @@
    "buts": 9
   },
   {
+   "joueur": "Cameron Archer",
+   "club": "Auxerre",
+   "buts": 7
+  },
+  {
    "joueur": "B. Dia",
    "club": "Rennes",
    "buts": 6
@@ -251,11 +256,6 @@
   {
    "joueur": "Abdallah Sima",
    "club": "Lens",
-   "buts": 6
-  },
-  {
-   "joueur": "Cameron Archer",
-   "club": "Auxerre",
    "buts": 6
   },
   {
@@ -286,6 +286,11 @@
   {
    "joueur": "Ludovic Ajorque",
    "club": "Brest",
+   "buts": 5
+  },
+  {
+   "joueur": "Amine El Ouazzani",
+   "club": "Angers",
    "buts": 5
   }
  ],
@@ -373,6 +378,31 @@
     "dom": "Toulouse",
     "ext": "PSG",
     "score": "0-2"
+   },
+   {
+    "dom": "Lille",
+    "ext": "Auxerre",
+    "score": "1-1"
+   },
+   {
+    "dom": "Lens",
+    "ext": "Le Havre",
+    "score": "0-1"
+   },
+   {
+    "dom": "Monaco",
+    "ext": "Angers",
+    "score": "2-1"
+   },
+   {
+    "dom": "Strasbourg",
+    "ext": "Lorient",
+    "score": "0-2"
+   },
+   {
+    "dom": "Paris FC",
+    "ext": "Le Mans",
+    "score": "0-0"
    }
   ]
  },
@@ -474,35 +504,31 @@
  },
  "sources": [
   {
-   "nom": "Foot Mercato – résultats du vendredi 4 décembre 2026 (Toulouse 0-2 PSG, Alavés 2-2 Espanyol, Bayern 1-0 Paderborn, Bologne 1-0 Roma)",
-   "url": "https://www.footmercato.net/live/2026-12-04"
+   "nom": "Foot Mercato – résultats du samedi 5 décembre 2026 (Ligue 1, Premier League, Liga)",
+   "url": "https://www.footmercato.net/live/2026-12-05"
+  },
+  {
+   "nom": "Foot Mercato – Lens chute contre Le Havre (Sasso), Monaco bat Angers, doublé de Mamadou Koné à Strasbourg, Paris FC-Le Mans 0-0 (5 déc. 2026)",
+   "url": "https://www.footmercato.net/a6454579805805974131-ligue-1-lens-chute-a-domicile-contre-le-havre-monaco-sen-sort-tres-bien-le-paris-fc-bute-sur-linfatigable-le-mans"
+  },
+  {
+   "nom": "Flashscore – Lille 1-1 Auxerre, 13e journée (5 déc. 2026)",
+   "url": "https://www.flashscore.co.uk/match/football/auxerre-MTLr36WA/lille-pfDZL71o/"
+  },
+  {
+   "nom": "Le Phocéen – résultats du samedi 5 déc. et programme du dimanche 6 déc. (Troyes-OL, Rennes-Brest, OM-Nice)",
+   "url": "https://www.lephoceen.fr/infos-om/vdm/lens-et-le-paris-fc-calent-monaco-en-profite-240016"
   },
   {
    "nom": "Flashscore – Toulouse 0-2 PSG : but contre son camp de Mark McKenzie puis Ferran Torres sur passe de Nuno Mendes (4 déc. 2026)",
    "url": "https://www.flashscore.com/news/psg-toulouse-ligue-1-report-december-4-2026/UXk8ZMGq/"
   },
   {
-   "nom": "beIN Sports – Toulouse vs PSG : buts de McKenzie (c.s.c., 15e) et Ferran Torres (30e) (4 déc. 2026)",
-   "url": "https://www.beinsports.com/en-us/soccer/ligue-1/articles/toulouse-vs-psg-highlights-ligue-1-2026-12-04"
-  },
-  {
-   "nom": "Maxifoot – résultats et classement Ligue 1 2026-2027 (12e journée, matchs des 27 et 28 nov.)",
+   "nom": "Maxifoot – classement Ligue 1 2026-2027 après Toulouse-PSG (base du calcul)",
    "url": "https://www.maxifoot.fr/resultat-ligue-1-france.htm"
   },
   {
-   "nom": "deux-zero.com – résultats Ligue 1 2026-2027, 12e journée (dont les matchs du 29 nov.)",
-   "url": "https://www.deux-zero.com/ligue-1/resultats"
-  },
-  {
-   "nom": "Footeo – classement Ligue 1 après la 12e journée (29 nov. 2026)",
-   "url": "https://news.footeo.com/2026/11/29/classement-ligue-1-lom-monte-sur-le-podium-lyon-glisse-au-7e-rang-monaco-recolle-18993"
-  },
-  {
-   "nom": "Sud Radio (AFP) – Auxerre 0-2 OM, Toulouse 3-2 Rennes, OL 1-3 Monaco (29 nov. 2026)",
-   "url": "https://www.sudradio.fr/sport-rugby/sport/l1-marseille-se-relance-lyon-rate-le-coche-rennes-toujours-plombe"
-  },
-  {
-   "nom": "Foot Mercato – buteurs Ligue 1 2026/2027 (complété avec les buts du 29 nov.)",
+   "nom": "Foot Mercato – buteurs Ligue 1 2026/2027 (avant le 5 déc., complété avec les buts du samedi : Archer, El Ouazzani)",
    "url": "https://www.footmercato.net/france/ligue-1/buteur"
   },
   {

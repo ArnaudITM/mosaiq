@@ -3,7 +3,7 @@
  "nom": "Serie A",
  "pays": "Italie",
  "saison": "2026-27",
- "maj": "14e journée en cours (Bologne-Roma joué le vendredi 4 décembre ; suite du 5 au 7 décembre)",
+ "maj": "14e journée en cours (Bologne-Roma le vendredi 4 décembre, trois matchs le samedi 5 ; suite les 6 et 7 décembre)",
  "classement": [
   {
    "pos": 1,
@@ -32,14 +32,14 @@
   {
    "pos": 3,
    "club": "Inter",
-   "j": 13,
+   "j": 14,
    "g": 10,
-   "n": 2,
+   "n": 3,
    "p": 1,
-   "bp": 36,
-   "bc": 17,
-   "pts": 32,
-   "forme": "VDVNV"
+   "bp": 40,
+   "bc": 21,
+   "pts": 33,
+   "forme": "DVNVN"
   },
   {
    "pos": 4,
@@ -56,26 +56,26 @@
   {
    "pos": 5,
    "club": "Côme",
-   "j": 13,
+   "j": 14,
    "g": 9,
    "n": 2,
-   "p": 2,
+   "p": 3,
    "bp": 23,
-   "bc": 10,
+   "bc": 12,
    "pts": 29,
-   "forme": "VVDVV"
+   "forme": "VDVVD"
   },
   {
    "pos": 6,
    "club": "Frosinone",
-   "j": 13,
+   "j": 14,
    "g": 7,
-   "n": 2,
+   "n": 3,
    "p": 4,
-   "bp": 28,
-   "bc": 20,
-   "pts": 23,
-   "forme": "VVDDV"
+   "bp": 32,
+   "bc": 24,
+   "pts": 24,
+   "forme": "VDDVN"
   },
   {
    "pos": 7,
@@ -104,14 +104,14 @@
   {
    "pos": 9,
    "club": "Naples",
-   "j": 13,
+   "j": 14,
    "g": 5,
    "n": 4,
-   "p": 4,
+   "p": 5,
    "bp": 19,
-   "bc": 14,
+   "bc": 15,
    "pts": 19,
-   "forme": "VDNVN"
+   "forme": "DNVND"
   },
   {
    "pos": 10,
@@ -164,26 +164,26 @@
   {
    "pos": 14,
    "club": "Monza",
-   "j": 13,
-   "g": 3,
+   "j": 14,
+   "g": 4,
    "n": 1,
    "p": 9,
-   "bp": 20,
+   "bp": 22,
    "bc": 29,
-   "pts": 10,
-   "forme": "DDDVD"
+   "pts": 13,
+   "forme": "DDVDV"
   },
   {
    "pos": 15,
    "club": "Lecce",
-   "j": 13,
-   "g": 3,
+   "j": 14,
+   "g": 4,
    "n": 1,
    "p": 9,
-   "bp": 13,
+   "bp": 14,
    "bc": 27,
-   "pts": 10,
-   "forme": "DDNDD"
+   "pts": 13,
+   "forme": "DNDDV"
   },
   {
    "pos": 16,
@@ -255,7 +255,12 @@
   {
    "joueur": "Gustavo Varela",
    "club": "Monza",
-   "buts": 11
+   "buts": 12
+  },
+  {
+   "joueur": "Marcus Thuram",
+   "club": "Inter",
+   "buts": 9
   },
   {
    "joueur": "Antonio Raimondo",
@@ -263,13 +268,13 @@
    "buts": 8
   },
   {
-   "joueur": "Marcus Thuram",
-   "club": "Inter",
+   "joueur": "Nikola Krstović",
+   "club": "Atalanta",
    "buts": 8
   },
   {
-   "joueur": "Nikola Krstović",
-   "club": "Atalanta",
+   "joueur": "Francesco Pio Esposito",
+   "club": "Inter",
    "buts": 8
   },
   {
@@ -280,11 +285,6 @@
   {
    "joueur": "Alphadjo Cissé",
    "club": "Milan",
-   "buts": 6
-  },
-  {
-   "joueur": "Francesco Pio Esposito",
-   "club": "Inter",
    "buts": 6
   },
   {
@@ -375,6 +375,11 @@
    "passes": 5
   },
   {
+   "joueur": "Andy Diouf",
+   "club": "Inter",
+   "passes": 5
+  },
+  {
    "joueur": "Paulo Dybala",
    "club": "Roma",
    "passes": 4
@@ -382,11 +387,6 @@
   {
    "joueur": "D. Moreira",
    "club": "Milan",
-   "passes": 4
-  },
-  {
-   "joueur": "Andy Diouf",
-   "club": "Inter",
    "passes": 4
   },
   {
@@ -422,6 +422,21 @@
     "dom": "Bologne",
     "ext": "Roma",
     "score": "1-0"
+   },
+   {
+    "dom": "Monza",
+    "ext": "Côme",
+    "score": "2-0"
+   },
+   {
+    "dom": "Frosinone",
+    "ext": "Inter",
+    "score": "4-4"
+   },
+   {
+    "dom": "Naples",
+    "ext": "Lecce",
+    "score": "0-1"
    }
   ]
  },
@@ -502,6 +517,22 @@
  },
  "sources": [
   {
+   "nom": "Foot Mercato – résultats du samedi 5 décembre 2026 (Monza 2-0 Côme, Frosinone 4-4 Inter, Naples 0-1 Lecce)",
+   "url": "https://www.footmercato.net/live/2026-12-05"
+  },
+  {
+   "nom": "Pianetafanta – Serie A 2026/27, 14e journée : scores et buteurs (Mangas et Varela pour Monza, Geubbels pour Lecce, Esposito x2, Luis Henrique et Thuram pour l'Inter)",
+   "url": "https://www.pianetafanta.it/utility/resoconto-giornata?giornata=14"
+  },
+  {
+   "nom": "FC Inter 1908 – Frosinone-Inter 4-4 : Ghedjemis 2e, Thuram 9e, Oyono 23e, Bobcek 30e, Zerbin 46e, Esposito 73e, Luis Henrique 90e, Esposito 90+1 (5 déc. 2026)",
+   "url": "https://www.fcinter1908.it/cronaca-live/frosinone-inter-diretta-live-serie-a-2026-questa-conversazione-ti-e-stata-utile-finora/"
+  },
+  {
+   "nom": "Eurosport Italia – Frosinone-Inter 4-4, les notes du match (5 déc. 2026)",
+   "url": "https://www.eurosport.it/calcio/serie-a/2026-2027/frosinone-inter-4-4-le-pagelle-del-match-dello-stirpe-francesco-pio-esposito-che-impatto-alessio-zerbin-incontenibile-manuel-akanji-disastroso_sto23361895/story.shtml"
+  },
+  {
    "nom": "Foot Mercato – résultats du vendredi 4 décembre 2026 (Toulouse 0-2 PSG, Alavés 2-2 Espanyol, Bayern 1-0 Paderborn, Bologne 1-0 Roma)",
    "url": "https://www.footmercato.net/live/2026-12-04"
   },
@@ -512,26 +543,6 @@
   {
    "nom": "Sky Sport – Bologne-Roma 1-0, notes du match (4 déc. 2026)",
    "url": "https://sport.sky.it/calcio/serie-a/2026/12/04/bologna-roma-pagelle"
-  },
-  {
-   "nom": "Maxifoot – classement Serie A 2026-2027 (maj 29 nov. 2026, complété avec les matchs du 30 nov.)",
-   "url": "https://www.maxifoot.fr/resultat-serie-a-italie.htm"
-  },
-  {
-   "nom": "TMW – 13e journée de Serie A conclue : résultats et buteurs, dont Lecce 1-2 Atalanta et Cagliari 0-1 Milan (30 nov. 2026)",
-   "url": "https://www.tuttomercatoweb.com/serie-a/conclusa-13a-giornata-serie-a-risultati-tabellini-pagelle-tmw-2299275"
-  },
-  {
-   "nom": "Eurosport Italia – Lecce-Atalanta 1-2 : Elmas, Krstović, puis Berisha ; penalty manqué par Kessié (30 nov. 2026)",
-   "url": "https://www.eurosport.it/calcio/serie-a/2026-2027/lecce-atalanta-1-2-al-via-del-mare-succede-tutto-nei-primi-8.-uno-due-elmas-krstovic-poi-berisha.-kessie-fallisce-il-rigore-del-tris-al-78_sto23360382/story.shtml"
-  },
-  {
-   "nom": "Sky Sport – Cagliari-Milan 0-1, but de Rabiot sur une erreur de Caprile (30 nov. 2026)",
-   "url": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-13/cagliari-milan/risultato-gol"
-  },
-  {
-   "nom": "Spettacolo Musica Sport – Serie A, 13e journée : Roma 4-0 Monza, Udinese 1-0 Fiorentina, Sassuolo 0-0 Napoli, Côme 3-0 Juventus (29 nov. 2026)",
-   "url": "https://spettacolomusicasport.com/2026/11/29/serie-a-13giornata-la-roma-risponde-a-lazio-e-inter-con-il-4-0-sul-monza-nel-pomeriggio-vittoria-delludinese-1-0-sulla-fiorentina-e-pareggio-0-0-fra-sassuolo-e-napoli/"
   },
   {
    "nom": "Foot Mercato – buteurs Serie A 2026/2027",

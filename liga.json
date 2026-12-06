@@ -3,19 +3,19 @@
  "nom": "Liga",
  "pays": "Espagne",
  "saison": "2026-27",
- "maj": "15e journée en cours (Alavés-Espanyol joué le vendredi 4 décembre ; suite du 5 au 7 décembre ; Rayo-Athletic, interrompu lors de la 8e journée, reprendra le 9 décembre)",
+ "maj": "15e journée en cours : Alavés-Espanyol (vendredi 4 décembre) et les 4 matchs du samedi 5 décembre inclus ; restent Osasuna-Elche, Athletic-Real Madrid, Getafe-Valence et Atlético-Betis le 6 décembre, Séville-Malaga le 7 ; Rayo-Athletic (8e journée) reprendra le 9 décembre",
  "classement": [
   {
    "pos": 1,
    "club": "Barça",
-   "j": 14,
-   "g": 13,
+   "j": 15,
+   "g": 14,
    "n": 0,
    "p": 1,
-   "bp": 56,
-   "bc": 16,
-   "pts": 39,
-   "forme": "DVVVV"
+   "bp": 60,
+   "bc": 17,
+   "pts": 42,
+   "forme": "VVVVV"
   },
   {
    "pos": 2,
@@ -68,17 +68,29 @@
   {
    "pos": 6,
    "club": "Real Sociedad",
-   "j": 14,
+   "j": 15,
    "g": 7,
    "n": 1,
-   "p": 6,
-   "bp": 25,
-   "bc": 27,
+   "p": 7,
+   "bp": 26,
+   "bc": 30,
    "pts": 22,
-   "forme": "VDVDD"
+   "forme": "DVDDD"
   },
   {
    "pos": 7,
+   "club": "Villarreal",
+   "j": 15,
+   "g": 6,
+   "n": 3,
+   "p": 6,
+   "bp": 24,
+   "bc": 20,
+   "pts": 21,
+   "forme": "DVDVV"
+  },
+  {
+   "pos": 8,
    "club": "Alavés",
    "j": 15,
    "g": 5,
@@ -90,19 +102,19 @@
    "forme": "DNVVN"
   },
   {
-   "pos": 8,
+   "pos": 9,
    "club": "Racing Santander",
-   "j": 14,
+   "j": 15,
    "g": 6,
    "n": 2,
-   "p": 6,
-   "bp": 23,
-   "bc": 33,
+   "p": 7,
+   "bp": 24,
+   "bc": 35,
    "pts": 20,
-   "forme": "VDVVV"
+   "forme": "DVVVD"
   },
   {
-   "pos": 9,
+   "pos": 10,
    "club": "Athletic Bilbao",
    "j": 13,
    "g": 5,
@@ -114,19 +126,30 @@
    "forme": "VVNDV"
   },
   {
-   "pos": 10,
-   "club": "Villarreal",
+   "pos": 11,
+   "club": "La Corogne",
+   "j": 15,
+   "g": 4,
+   "n": 6,
+   "p": 5,
+   "bp": 19,
+   "bc": 23,
+   "pts": 18,
+   "forme": "VNDDV"
+  },
+  {
+   "pos": 12,
+   "club": "Rayo Vallecano",
    "j": 14,
    "g": 5,
    "n": 3,
    "p": 6,
-   "bp": 21,
-   "bc": 19,
-   "pts": 18,
-   "forme": "VDVDV"
+   "bp": 18,
+   "bc": 23,
+   "pts": 18
   },
   {
-   "pos": 11,
+   "pos": 13,
    "club": "Espanyol",
    "j": 15,
    "g": 4,
@@ -137,7 +160,7 @@
    "pts": 17
   },
   {
-   "pos": 12,
+   "pos": 14,
    "club": "Osasuna",
    "j": 14,
    "g": 4,
@@ -147,29 +170,6 @@
    "bc": 24,
    "pts": 16,
    "forme": "DDNVN"
-  },
-  {
-   "pos": 13,
-   "club": "Rayo Vallecano",
-   "j": 13,
-   "g": 4,
-   "n": 3,
-   "p": 6,
-   "bp": 16,
-   "bc": 22,
-   "pts": 15
-  },
-  {
-   "pos": 14,
-   "club": "La Corogne",
-   "j": 14,
-   "g": 3,
-   "n": 6,
-   "p": 5,
-   "bp": 17,
-   "bc": 22,
-   "pts": 15,
-   "forme": "DVNDD"
   },
   {
    "pos": 15,
@@ -186,14 +186,14 @@
   {
    "pos": 16,
    "club": "Celta Vigo",
-   "j": 14,
+   "j": 15,
    "g": 2,
    "n": 7,
-   "p": 5,
-   "bp": 12,
-   "bc": 14,
+   "p": 6,
+   "bp": 13,
+   "bc": 18,
    "pts": 13,
-   "forme": "NDNDD"
+   "forme": "DNDDD"
   },
   {
    "pos": 17,
@@ -210,14 +210,14 @@
   {
    "pos": 18,
    "club": "Levante",
-   "j": 14,
+   "j": 15,
    "g": 2,
    "n": 6,
-   "p": 6,
-   "bp": 18,
-   "bc": 25,
+   "p": 7,
+   "bp": 19,
+   "bc": 27,
    "pts": 12,
-   "forme": "DDNND"
+   "forme": "DNNDD"
   },
   {
    "pos": 19,
@@ -247,7 +247,7 @@
   {
    "joueur": "Raphinha",
    "club": "Barça",
-   "buts": 18
+   "buts": 21
   },
   {
    "joueur": "Kylian Mbappé",
@@ -262,7 +262,7 @@
   {
    "joueur": "Lamine Yamal",
    "club": "Barça",
-   "buts": 11
+   "buts": 12
   },
   {
    "joueur": "Ante Budimir",
@@ -282,6 +282,11 @@
   {
    "joueur": "Adrián Niño",
    "club": "Malaga",
+   "buts": 7
+  },
+  {
+   "joueur": "Pierre-Emerick Aubameyang",
+   "club": "La Corogne",
    "buts": 7
   },
   {
@@ -308,6 +313,16 @@
    "joueur": "Alejandro Grimaldo",
    "club": "Atlético",
    "buts": 6
+  },
+  {
+   "joueur": "Georges Mikautadze",
+   "club": "Villarreal",
+   "buts": 6
+  },
+  {
+   "joueur": "Luka Sučić",
+   "club": "Real Sociedad",
+   "buts": 6
   }
  ],
  "passeurs": [
@@ -322,8 +337,28 @@
    "passes": 7
   },
   {
+   "joueur": "Alberto Moleiro",
+   "club": "Villarreal",
+   "passes": 6
+  },
+  {
+   "joueur": "Fermín López",
+   "club": "Barça",
+   "passes": 6
+  },
+  {
+   "joueur": "Arda Güler",
+   "club": "Real Madrid",
+   "passes": 6
+  },
+  {
    "joueur": "Mariano Díaz",
    "club": "Alavés",
+   "passes": 5
+  },
+  {
+   "joueur": "Julián Álvarez",
+   "club": "Atlético",
    "passes": 5
   },
   {
@@ -332,18 +367,13 @@
    "passes": 5
   },
   {
-   "joueur": "Alberto Moleiro",
-   "club": "Villarreal",
+   "joueur": "Mikel Oyarzabal",
+   "club": "Real Sociedad",
    "passes": 5
   },
   {
-   "joueur": "Fermín López",
+   "joueur": "Dani Olmo",
    "club": "Barça",
-   "passes": 5
-  },
-  {
-   "joueur": "Julián Álvarez",
-   "club": "Atlético",
    "passes": 4
   },
   {
@@ -352,28 +382,18 @@
    "passes": 4
   },
   {
-   "joueur": "Arda Güler",
-   "club": "Real Madrid",
-   "passes": 4
-  },
-  {
-   "joueur": "Mikel Oyarzabal",
-   "club": "Real Sociedad",
-   "passes": 4
-  },
-  {
    "joueur": "Ángel Pérez",
    "club": "Alavés",
    "passes": 4
   },
   {
-   "joueur": "Pedri",
-   "club": "Barça",
+   "joueur": "Jude Bellingham",
+   "club": "Real Madrid",
    "passes": 4
   },
   {
-   "joueur": "Jude Bellingham",
-   "club": "Real Madrid",
+   "joueur": "Pedri",
+   "club": "Barça",
    "passes": 4
   },
   {
@@ -389,6 +409,26 @@
     "dom": "Alavés",
     "ext": "Espanyol",
     "score": "2-2"
+   },
+   {
+    "dom": "Racing Santander",
+    "ext": "La Corogne",
+    "score": "1-2"
+   },
+   {
+    "dom": "Rayo Vallecano",
+    "ext": "Levante",
+    "score": "2-1"
+   },
+   {
+    "dom": "Villarreal",
+    "ext": "Real Sociedad",
+    "score": "3-1"
+   },
+   {
+    "dom": "Barça",
+    "ext": "Celta Vigo",
+    "score": "4-1"
    }
   ]
  },
@@ -462,35 +502,31 @@
  },
  "sources": [
   {
-   "nom": "Foot Mercato – résultats du vendredi 4 décembre 2026 (Toulouse 0-2 PSG, Alavés 2-2 Espanyol, Bayern 1-0 Paderborn, Bologne 1-0 Roma)",
-   "url": "https://www.footmercato.net/live/2026-12-04"
+   "nom": "Foot Mercato – résultats du samedi 5 décembre 2026 (Ligue 1, Premier League, Liga)",
+   "url": "https://www.footmercato.net/live/2026-12-05"
   },
   {
-   "nom": "La Nación – Alavés 2-2 Espanyol : Boyé (s.p., 11e), Riedel (43e), Roberto Fernández (76e), Toni Martínez (s.p., 90e+4) (4 déc. 2026)",
+   "nom": "LaLiga – résultats et programme de la 15e journée LALIGA EA SPORTS 2026/27",
+   "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-15"
+  },
+  {
+   "nom": "La Grada – résultats et buteurs de la 15e journée de LaLiga 26-27 (5 déc. 2026)",
+   "url": "https://lagrada.org/laliga-26-27-jornada-15-resultados-clasificacion-cronica-resumen-partidos-alaves-espanyol-sabado/"
+  },
+  {
+   "nom": "La Hora – le Barça bat le Celta 4-1 et conforte sa première place (5 déc. 2026)",
+   "url": "https://lahora.gt/secciones-para-ti/deportes/hbeteta/2026/12/05/con-un-marcador-de-4-1-ante-el-celta-el-barcelona-consolida-su-primer-lugar-en-laliga/"
+  },
+  {
+   "nom": "La Nación – Alavés 2-2 Espanyol (4 déc. 2026)",
    "url": "https://www.lanacion.com.ar/deportes/canchallena/alaves-empato-2-2-con-espanyol-por-la-liga-de-espana-nid04122026/"
   },
   {
-   "nom": "LaLiga – résultats LALIGA EA SPORTS 2026/27, 14e journée",
-   "url": "https://www.laliga.com/laliga-easports/resultados"
-  },
-  {
-   "nom": "Maxifoot – classement Liga 2026-2027 après les matchs des 27-29 nov. (Athletic et Rayo avec un match de moins)",
+   "nom": "Maxifoot – classement Liga 2026-2027 (Athletic et Rayo avec un match de moins)",
    "url": "https://www.maxifoot.fr/resultat-liga-espagne.htm"
   },
   {
-   "nom": "La Grada – Espanyol 0-0 Getafe, résultats et classement de la 14e journée de LaLiga 26-27 (30 nov. 2026)",
-   "url": "https://lagrada.org/laliga-26-27-jornada-14-resultados-clasificacion-cronica-resumen-partidos-espanyol-getafe-lunes/"
-  },
-  {
-   "nom": "Gidstats – Espanyol 0-0 Getafe (30 nov. 2026)",
-   "url": "https://gidstats.com/football/la-liga/2026-11-30-1570467-espanyol-vs-getafe/"
-  },
-  {
-   "nom": "FC Barcelone – Deportivo 1-5 FC Barcelone (29 nov. 2026)",
-   "url": "https://www.fcbarcelona.com/en/matches/138412/deportivo-de-la-coruna-fc-barcelona-la-liga-2026-2027"
-  },
-  {
-   "nom": "Foot Mercato – buteurs Liga 2026/2027 (complété avec les buts de Deportivo-Barça)",
+   "nom": "Foot Mercato – buteurs Liga 2026/2027 (relevé du 5 déc. avant Villarreal-Real Sociedad et Barça-Celta, complété avec leurs buts)",
    "url": "https://www.footmercato.net/espagne/liga/buteur"
   },
   {
