@@ -8,14 +8,18 @@
   "dates": {"debut": "2028-06-09", "fin": "2028-07-09"},
   "statut": "a_venir",
   "tenant": "Espagne (2024)",
-  "maj": "23 novembre 2026",
-  "resume": "Les éliminatoires de l'Euro 2028 n'ont pas encore commencé : le tirage au sort des 12 groupes a lieu le 6 décembre 2026 à Belfast, et les chapeaux ont été établis d'après le classement intermédiaire de la Ligue des nations 2026-27, dont la phase de ligue s'est achevée le 17 novembre ; le tirage du 20 novembre a placé la France face à l'Espagne en quarts de finale (mars 2027). Cette Ligue des nations sert aussi de deuxième voie : ses vainqueurs de groupe non qualifiés directement peuvent obtenir une place en barrages (mars 2028). L'Irlande du Nord, privée de matchs après l'abandon du projet de Casement Park, n'est plus pays hôte et dispute les éliminatoires sans place réservée.",
+  "maj": "7 décembre 2026",
+  "resume": "Le tirage au sort des éliminatoires de l'Euro 2028 a eu lieu le 6 décembre 2026 à Belfast : 54 équipes réparties en six groupes de quatre et six groupes de cinq, selon l'UEFA. Les places des huit quart-de-finalistes de la Ligue des nations dépendront de leurs confrontations de mars 2027 : le vainqueur d'Espagne - France rejoindra le groupe A (Tchéquie, Pologne, îles Féroé), le perdant le groupe B (Irlande, Macédoine du Nord, Arménie). L'Italie (groupe K), la Grèce (H), le Danemark (J) et la Croatie (L) connaissent déjà leurs adversaires. Les éliminatoires débutent le 26 mars 2027 et s'achèvent le 16 novembre 2027 ; les 12 premiers et les 8 meilleurs deuxièmes se qualifient directement, deux places étant réservées aux pays hôtes non qualifiés, et les barrages auront lieu du 23 au 28 mars 2028. L'Irlande du Nord, privée de matchs après l'abandon du projet de Casement Park, n'est plus pays hôte et dispute les éliminatoires sans place réservée.",
   "etapes": [
     {"date": "2026-11-17", "titre": "Fin de la phase de ligue de la Ligue des nations 2026-27 (classement servant aux chapeaux)", "fait": true},
     {"date": "2026-11-20", "titre": "Tirage des quarts de finale de la Ligue des nations : Espagne - France, Norvège - Angleterre, Pays-Bas - Portugal, Belgique - Allemagne", "fait": true},
-    {"date": "2026-12-06", "titre": "Tirage au sort des éliminatoires à Belfast", "fait": false},
-    {"date": "2027-03-25", "titre": "Début des éliminatoires (quarts de finale de la Ligue des nations en parallèle, 25-30 mars)", "fait": false},
+    {"date": "2026-12-06", "titre": "Tirage au sort des éliminatoires à Belfast : 12 groupes (six de quatre, six de cinq)", "fait": true},
+    {"date": "2027-03-25", "titre": "Quarts de finale de la Ligue des nations (25-30 mars) : ils fixent le groupe de chaque quart-de-finaliste", "fait": false},
+    {"date": "2027-03-26", "titre": "1re journée des éliminatoires (2e journée le 29 mars)", "fait": false},
+    {"date": "2027-06-11", "titre": "3e et 4e journées des éliminatoires (11-15 juin)", "fait": false},
     {"date": "2027-06-09", "titre": "Phase finale de la Ligue des nations (9-13 juin)", "fait": false},
+    {"date": "2027-09-23", "titre": "5e à 8e journées des éliminatoires (23 septembre - 5 octobre)", "fait": false},
+    {"date": "2027-11-11", "titre": "9e et 10e journées des éliminatoires (11-16 novembre)", "fait": false},
     {"date": "2027-11-16", "titre": "Fin de la phase de groupes des éliminatoires", "fait": false},
     {"date": "2028-03-23", "titre": "Barrages (demi-finales 23-25 mars, finales 26-28 mars)", "fait": false},
     {"date": "2028-06-09", "titre": "Match d'ouverture à Cardiff", "fait": false},
@@ -23,9 +27,87 @@
     {"date": "2028-07-09", "titre": "Finale à Wembley (Londres)", "fait": false}
   ],
   "qualifications": {
-    "format": "54 équipes réparties en 12 groupes de 4 ou 5, matchs aller-retour en 2027 : les 12 premiers et les 8 meilleurs deuxièmes sont qualifiés directement ; deux places sont réservées aux deux pays hôtes les mieux classés non qualifiés directement, et les places restantes se jouent en barrages (mars 2028) entre les moins bons deuxièmes et les vainqueurs de groupe de la Ligue des nations 2026-27 non qualifiés. Chapeaux du tirage : chapeau 1 Espagne, Portugal, France, Angleterre, Italie, Pays-Bas, Grèce, Belgique, Allemagne, Danemark, Norvège, Croatie ; chapeau 2 Suisse, Turquie, Serbie, pays de Galles, Suède, Autriche, Hongrie, Bosnie-Herzégovine, Irlande du Nord, Tchéquie, Slovénie, Irlande ; chapeau 3 Roumanie, Macédoine du Nord, Monténégro, Slovaquie, Géorgie, Pologne, Ukraine, Israël, Albanie, Islande, Écosse, Kosovo ; chapeau 4 Arménie, Moldavie, Kazakhstan, Lettonie, Saint-Marin, Finlande, Chypre, îles Féroé, Bulgarie, Luxembourg, Biélorussie, Estonie ; chapeau 5 Malte, Azerbaïdjan, Lituanie, Andorre, Gibraltar, Liechtenstein. Les pays hôtes sont placés dans des groupes différents et les quart-de-finalistes de la Ligue des nations dans des groupes de quatre.",
+    "format": "54 équipes réparties en 12 groupes de 4 ou 5, matchs aller-retour en 2027 : les 12 premiers et les 8 meilleurs deuxièmes sont qualifiés directement ; deux places sont réservées aux deux pays hôtes les mieux classés non qualifiés directement, et les places restantes se jouent en barrages (mars 2028) entre les moins bons deuxièmes et les vainqueurs de groupe de la Ligue des nations 2026-27 non qualifiés. Chapeaux du tirage : chapeau 1 Espagne, Portugal, France, Angleterre, Italie, Pays-Bas, Grèce, Belgique, Allemagne, Danemark, Norvège, Croatie ; chapeau 2 Suisse, Turquie, Serbie, pays de Galles, Suède, Autriche, Hongrie, Bosnie-Herzégovine, Irlande du Nord, Tchéquie, Slovénie, Irlande ; chapeau 3 Roumanie, Macédoine du Nord, Monténégro, Slovaquie, Géorgie, Pologne, Ukraine, Israël, Albanie, Islande, Écosse, Kosovo ; chapeau 4 Arménie, Moldavie, Kazakhstan, Lettonie, Saint-Marin, Finlande, Chypre, îles Féroé, Bulgarie, Luxembourg, Biélorussie, Estonie ; chapeau 5 Malte, Azerbaïdjan, Lituanie, Andorre, Gibraltar, Liechtenstein. Les pays hôtes et l'Irlande du Nord ont été placés dans des groupes différents ; les huit quart-de-finalistes de la Ligue des nations sont versés dans les six groupes de quatre, leur groupe définitif dépendant du résultat des quarts (mars 2027). Calendrier : 26 et 29 mars, 11-15 juin, 23 septembre - 5 octobre et 11-16 novembre 2027.",
     "qualifies": [],
     "groupes": [
+      {"nom": "Éliminatoires · Groupe A", "classement": [
+        {"equipe": "Vainqueur Espagne/France", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Tchéquie", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Pologne", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Îles Féroé", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null}
+      ]},
+      {"nom": "Éliminatoires · Groupe B", "classement": [
+        {"equipe": "Perdant Espagne/France", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Irlande", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Macédoine du Nord", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Arménie", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null}
+      ]},
+      {"nom": "Éliminatoires · Groupe C", "classement": [
+        {"equipe": "Vainqueur Pays-Bas/Portugal", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Slovénie", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Islande", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Bulgarie", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null}
+      ]},
+      {"nom": "Éliminatoires · Groupe D", "classement": [
+        {"equipe": "Perdant Norvège/Angleterre", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Serbie", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Israël", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Estonie", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null}
+      ]},
+      {"nom": "Éliminatoires · Groupe E", "classement": [
+        {"equipe": "Vainqueur Norvège/Angleterre", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Suède", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Roumanie", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Biélorussie", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null}
+      ]},
+      {"nom": "Éliminatoires · Groupe F", "classement": [
+        {"equipe": "Vainqueur Belgique/Allemagne", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Pays de Galles", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Géorgie", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Chypre", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null}
+      ]},
+      {"nom": "Éliminatoires · Groupe G", "classement": [
+        {"equipe": "Perdant Pays-Bas/Portugal", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Irlande du Nord", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Monténégro", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Luxembourg", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Lituanie", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null}
+      ]},
+      {"nom": "Éliminatoires · Groupe H", "classement": [
+        {"equipe": "Grèce", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Hongrie", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Ukraine", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Kazakhstan", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Liechtenstein", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null}
+      ]},
+      {"nom": "Éliminatoires · Groupe I", "classement": [
+        {"equipe": "Perdant Belgique/Allemagne", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Turquie", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Slovaquie", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Saint-Marin", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Azerbaïdjan", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null}
+      ]},
+      {"nom": "Éliminatoires · Groupe J", "classement": [
+        {"equipe": "Danemark", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Suisse", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Écosse", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Lettonie", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Malte", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null}
+      ]},
+      {"nom": "Éliminatoires · Groupe K", "classement": [
+        {"equipe": "Italie", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Bosnie-Herzégovine", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Albanie", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Finlande", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Andorre", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null}
+      ]},
+      {"nom": "Éliminatoires · Groupe L", "classement": [
+        {"equipe": "Croatie", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Autriche", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Kosovo", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Moldavie", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null},
+        {"equipe": "Gibraltar", "j": 0, "g": 0, "n": 0, "p": 0, "bp": 0, "bc": 0, "pts": 0, "statut": null}
+      ]},
       {"nom": "Ligue des nations 2026-27 · Ligue A, groupe 1 (groupe des Bleus, classement final)", "classement": [
         {"equipe": "France", "j": 6, "g": 4, "n": 1, "p": 1, "bp": 10, "bc": 6, "pts": 13, "statut": null},
         {"equipe": "Belgique", "j": 6, "g": 4, "n": 0, "p": 2, "bp": 12, "bc": 7, "pts": 12, "statut": null},
@@ -74,7 +156,7 @@
   },
   "buteurs": [],
   "passeurs": [],
-  "stats_portee": "Éliminatoires de l'Euro 2028 non commencés (au 18 novembre 2026)",
+  "stats_portee": "Éliminatoires de l'Euro 2028 non commencés (au 7 décembre 2026)",
   "palmares": [
     {"annee": 2024, "vainqueur": "Espagne", "finaliste": "Angleterre", "score": "2-1", "hote": "Allemagne"},
     {"annee": 2020, "vainqueur": "Italie", "finaliste": "Angleterre", "score": "1-1 a.p. (3-2 t.a.b.)", "hote": "Onze villes européennes (disputé en 2021)"},
@@ -87,9 +169,11 @@
   ],
   "focus": {
     "titre": "Les Bleus dans la compétition",
-    "texte": "Sous la direction de Zinédine Zidane, successeur de Didier Deschamps après la demi-finale perdue contre l'Espagne au Mondial 2026, la France a terminé première de son groupe de Ligue des nations (13 points, devant la Belgique, l'Italie et la Turquie), conclu par une victoire 2-1 contre la Turquie le 15 novembre à Bordeaux. Qualifiée pour les quarts de finale de mars 2027, où le tirage du 20 novembre lui a attribué l'Espagne (le vainqueur affrontera Pays-Bas ou Portugal en demi-finale en juin), elle figure dans le chapeau 1 du tirage des éliminatoires du 6 décembre et sera donc versée dans un groupe de quatre équipes. Double championne d'Europe (1984, 2000), la France avait été éliminée en demi-finale de l'Euro 2024 par l'Espagne."
+    "texte": "Sous la direction de Zinédine Zidane, successeur de Didier Deschamps après la demi-finale perdue contre l'Espagne au Mondial 2026, la France a terminé première de son groupe de Ligue des nations (13 points, devant la Belgique, l'Italie et la Turquie), conclu par une victoire 2-1 contre la Turquie le 15 novembre à Bordeaux. Qualifiée pour les quarts de finale de mars 2027, où le tirage du 20 novembre lui a attribué l'Espagne (le vainqueur affrontera Pays-Bas ou Portugal en demi-finale en juin), elle connaît depuis le tirage du 6 décembre ses deux groupes possibles pour les éliminatoires : en cas de qualification face à l'Espagne, le groupe A avec la Tchéquie, la Pologne et les îles Féroé ; en cas d'élimination, le groupe B avec l'Irlande, la Macédoine du Nord et l'Arménie. Double championne d'Europe (1984, 2000), la France avait été éliminée en demi-finale de l'Euro 2024 par l'Espagne."
   },
   "sources": [
+    {"nom": "UEFA – Le tirage au sort des qualifications de l'UEFA EURO 2028 effectué (6 décembre 2026)", "url": "https://fr.uefa.com/euro2028/news/02ac-223e5e412086-809e97f355d1-1000--le-tirage-au-sort-des-qualifications-de-l-uefa-euro-2028-eff/"},
+    {"nom": "Foot Mercato – Euro 2028 : le tirage au sort complet des qualifications", "url": "https://www.footmercato.net/a2235682152868968543-euro-2028-le-tirage-au-sort-complet-des-qualifications-joli-programme-pour-la-france"},
     {"nom": "UEFA – Le format des éliminatoires de l'EURO 2028", "url": "https://fr.uefa.com/european-qualifiers/news/0299-1dcf491b1223-d52201d31929-1000--le-format-des-eliminatoires-de-l-uefa-euro-2028-devoile/"},
     {"nom": "UEFA – Calendrier de l'EURO 2028", "url": "https://fr.uefa.com/euro2028/news/029f-1f2ffba54e25-b5975480939d-1000--le-calendrier-de-l-euro-2028-annonce-dates-et-lieux-des-ma/"},
     {"nom": "UEFA – Ligue des nations 2026/27, tout ce qu'il faut savoir", "url": "https://fr.uefa.com/uefanationsleague/news/029a-1de7259f7188-7c52b2031018-1000--ligue-des-nations-de-l-uefa-2026-27-tout-ce-qu-il-faut-s/"},

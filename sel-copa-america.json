@@ -4,32 +4,36 @@
   "nom_court": "Copa América 2028",
   "confederation": "CONMEBOL",
   "edition": "49e édition",
-  "hote": null,
-  "dates": {"debut": null, "fin": null},
+  "hote": "États-Unis",
+  "dates": {"debut": "2028-06-09", "fin": "2028-07-09"},
   "statut": "a_venir",
   "tenant": "Argentine (2024)",
-  "maj": "23 novembre 2026",
-  "resume": "La 49e Copa América doit se disputer en juin-juillet 2028, mais la CONMEBOL n'a encore officialisé ni le pays hôte, ni les dates, ni le nombre d’équipes au 23 novembre 2026. Selon plusieurs médias (The Times, O Estado de S. Paulo, The Athletic), les États-Unis, déjà hôtes en 2016 et 2024, tiennent la corde après des discussions avancées entre la CONMEBOL et la CONCACAF, tandis que les candidatures de l'Équateur et de l'Argentine auraient été écartées. L'Argentine, double tenante du titre (2021 et 2024), détient le record de 16 sacres.",
+  "maj": "7 décembre 2026",
+  "resume": "La CONMEBOL et la CONCACAF ont officialisé le 24 novembre 2026 l'organisation de la 49e Copa América aux États-Unis, du 9 juin au 9 juillet 2028, déjà hôtes en 2016 et 2024. Le tournoi réunira 16 équipes : les 10 sélections sud-américaines et six équipes de la CONCACAF, qualifiées sur le plan sportif via la Gold Cup 2027 (17 juin - 11 juillet 2027), selon le communiqué commun. Les villes hôtes et les stades doivent être annoncés ultérieurement. L'Argentine, double tenante du titre (2021 et 2024), détient le record de 16 sacres.",
   "etapes": [
     {"date": "2024-06-20", "titre": "Ouverture de la 48e édition aux États-Unis (16 équipes : 10 de la CONMEBOL, 6 de la CONCACAF)", "fait": true},
     {"date": "2024-07-14", "titre": "Finale 2024 à Miami Gardens : Argentine 1-0 Colombie après prolongation", "fait": true},
     {"date": "2025-12-01", "titre": "The Athletic fait état de discussions approfondies entre CONMEBOL et CONCACAF pour une édition 2028 aux États-Unis", "fait": true},
     {"date": "2026-06-21", "titre": "Réunion CONMEBOL-CONCACAF à Miami ; selon l'Estadão, la candidature de l'Équateur est écartée (infrastructures, sécurité)", "fait": true},
-    {"date": "2026-10-07", "titre": "Selon The Times, les États-Unis seraient retenus ; aucune annonce officielle de la CONMEBOL", "fait": true}
+    {"date": "2026-10-07", "titre": "Selon The Times, les États-Unis seraient retenus ; aucune annonce officielle de la CONMEBOL", "fait": true},
+    {"date": "2026-11-24", "titre": "La CONMEBOL et la CONCACAF officialisent l'édition 2028 aux États-Unis (9 juin - 9 juillet, 16 équipes)", "fait": true},
+    {"date": "2027-06-17", "titre": "Début de la Gold Cup 2027, qualificative pour les six places de la CONCACAF (finale le 11 juillet)", "fait": false},
+    {"date": "2028-06-09", "titre": "Début de la Copa América 2028 aux États-Unis", "fait": false},
+    {"date": "2028-07-09", "titre": "Finale de la Copa América 2028", "fait": false}
   ],
   "qualifications": {
-    "format": "Les 10 sélections de la CONMEBOL sont qualifiées d'office. En cas d'édition élargie à la CONCACAF comme en 2024, six équipes invitées de la CONCACAF compléteraient le plateau ; le mode de sélection de ces invités n'a pas été officialisé.",
+    "format": "Les 10 sélections de la CONMEBOL sont qualifiées d'office. Les six équipes de la CONCACAF se qualifieront sur le plan sportif lors de la Gold Cup 2027 (17 juin - 11 juillet 2027), selon le communiqué commun CONMEBOL-CONCACAF du 24 novembre 2026 ; les critères précis n'ont pas été détaillés.",
     "qualifies": ["Argentine", "Bolivie", "Brésil", "Chili", "Colombie", "Équateur", "Paraguay", "Pérou", "Uruguay", "Venezuela"],
     "groupes": [],
     "matchs": [],
     "prochains": []
   },
   "phase_finale": {
-    "format": "Non officialisé. L'édition 2024 réunissait 16 équipes en quatre groupes de quatre, les deux premiers de chaque groupe accédant aux quarts de finale ; une formule à 20 équipes a été évoquée dans la presse sans confirmation."
+    "format": "16 équipes (10 de la CONMEBOL, 6 de la CONCACAF) du 9 juin au 9 juillet 2028 aux États-Unis ; la formule détaillée, les villes hôtes et les stades n'ont pas encore été annoncés. L'édition 2024 réunissait 16 équipes en quatre groupes de quatre, les deux premiers de chaque groupe accédant aux quarts de finale."
   },
   "buteurs": [],
   "passeurs": [],
-  "stats_portee": "Aucune statistique : édition 2028 non commencée (au 18 novembre 2026)",
+  "stats_portee": "Aucune statistique : édition 2028 non commencée (au 7 décembre 2026)",
   "palmares": [
     {"annee": 2024, "vainqueur": "Argentine", "finaliste": "Colombie", "score": "1-0 a.p.", "hote": "États-Unis"},
     {"annee": 2021, "vainqueur": "Argentine", "finaliste": "Brésil", "score": "1-0", "hote": "Brésil"},
@@ -45,6 +49,8 @@
     "texte": "Vainqueure en 2021 au Maracanã puis en 2024 à Miami Gardens grâce à un but de Lautaro Martínez à la 112e minute, l'Argentine compte 16 titres, un record. Lautaro Martínez avait aussi terminé meilleur buteur de l'édition 2024 avec 5 buts, et le Colombien James Rodríguez avait été élu meilleur joueur."
   },
   "sources": [
+    {"nom": "CONCACAF – CONMEBOL et Concacaf organiseront la Copa América 2028 aux États-Unis (24 novembre 2026)", "url": "https://www.concacaf.com/competitions/concacaf/news/conmebol-and-concacaf-extend-strategic-partnership-to-jointly-organize-conmebol-copa-america-2028-in-the-united-states"},
+    {"nom": "CONMEBOL Copa América – Estados Unidos, sede de la Copa América 2028", "url": "https://copaamerica.com/es/novedades/estados-unidos-sede-conmebol-copa-america-2028"},
     {"nom": "Wikipédia (EN) – 2028 Copa América", "url": "https://en.wikipedia.org/wiki/2028_Copa_Am%C3%A9rica"},
     {"nom": "Wikipédia (EN) – 2024 Copa América", "url": "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"},
     {"nom": "Wikipédia (EN) – List of Copa América finals", "url": "https://en.wikipedia.org/wiki/List_of_Copa_Am%C3%A9rica_finals"},

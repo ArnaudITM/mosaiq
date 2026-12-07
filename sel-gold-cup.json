@@ -11,8 +11,8 @@
   },
   "statut": "qualifications",
   "tenant": "Mexique (2025)",
-  "maj": "30 novembre 2026",
-  "resume": "La Gold Cup 2027 (17 juin - 11 juillet 2027) étrennera une nouvelle formule à 16 équipes réparties en deux groupes de huit ; le ou les pays hôtes et les stades n'ont pas encore été annoncés par la CONCACAF. Huit sélections sont qualifiées (États-Unis, Mexique, Canada, Panama, Guyana, Sainte-Lucie, Cuba, Saint-Vincent-et-les-Grenadines), auxquelles s'ajoute l'Arabie saoudite, invitée. Les sept dernières places se joueront en mars 2027 lors d'un tour préliminaire aller-retour dont la CONCACAF a publié les affiches le 18 novembre : Jamaïque - Aruba, Costa Rica - Porto Rico, Haïti - Nicaragua, Honduras - Guyane, Guatemala - République dominicaine, Curaçao - Salvador et Suriname - Trinité-et-Tobago. Le Final Four de la Ligue des nations se jouera les 25 et 28 mars 2027 au SoFi Stadium de Los Angeles.",
+  "maj": "7 décembre 2026",
+  "resume": "La Gold Cup 2027 (17 juin - 11 juillet 2027) étrennera une nouvelle formule à 16 équipes réparties en deux groupes de huit ; le ou les pays hôtes et les stades n'ont pas encore été annoncés par la CONCACAF. Huit sélections sont qualifiées (États-Unis, Mexique, Canada, Panama, Guyana, Sainte-Lucie, Cuba, Saint-Vincent-et-les-Grenadines), auxquelles s'ajoute l'Arabie saoudite, invitée. Les sept dernières places se joueront en mars 2027 lors d'un tour préliminaire aller-retour dont la CONCACAF a publié les affiches le 18 novembre : Jamaïque - Aruba, Costa Rica - Porto Rico, Haïti - Nicaragua, Honduras - Guyane, Guatemala - République dominicaine, Curaçao - Salvador et Suriname - Trinité-et-Tobago. Le 24 novembre 2026, la CONMEBOL et la CONCACAF ont annoncé que la Gold Cup 2027 attribuera les six places de la CONCACAF pour la Copa América 2028, organisée aux États-Unis du 9 juin au 9 juillet 2028. Le Final Four de la Ligue des nations se jouera les 25 et 28 mars 2027 au SoFi Stadium de Los Angeles.",
   "etapes": [
     {
       "date": "2026-08-24",
@@ -42,6 +42,11 @@
     {
       "date": "2026-11-18",
       "titre": "La CONCACAF publie les sept affiches du tour préliminaire de mars 2027 et le programme du Final Four",
+      "fait": true
+    },
+    {
+      "date": "2026-11-24",
+      "titre": "La CONMEBOL et la CONCACAF annoncent que la Gold Cup 2027 qualifiera six équipes pour la Copa América 2028 aux États-Unis",
       "fait": true
     },
     {
@@ -1054,6 +1059,10 @@
     "texte": "Vainqueure de la Barbade (2-0) lors de la dernière journée du groupe B de la Ligue B, Sainte-Lucie s'est qualifiée pour la première Gold Cup de son histoire. Saint-Vincent-et-les-Grenadines retrouve le tournoi pour la première fois depuis 1996. Côté Ligue A, le Mexique n'a éliminé la Jamaïque (3-3 au total) qu'à la règle des buts à l'extérieur."
   },
   "sources": [
+    {
+      "nom": "CONCACAF – CONMEBOL et Concacaf organiseront la Copa América 2028 aux États-Unis (24 novembre 2026)",
+      "url": "https://www.concacaf.com/competitions/concacaf/news/conmebol-and-concacaf-extend-strategic-partnership-to-jointly-organize-conmebol-copa-america-2028-in-the-united-states"
+    },
     {
       "nom": "CONCACAF – Parcours de qualification de la Gold Cup 2027",
       "url": "https://www.concacaf.com/competitions/gold-cup/news/2027-concacaf-gold-cup-qualification-pathway-confirmed"

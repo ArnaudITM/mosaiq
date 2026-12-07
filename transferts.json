@@ -1,5 +1,5 @@
 {
- "maj": "6 décembre 2026",
+ "maj": "7 décembre 2026",
  "fenetre": "Mercato d'hiver : ouverture le 1er janvier 2027 (dates selon les pays)",
  "dates_fenetre": [
   {
@@ -32,6 +32,34 @@
   }
  ],
  "items": [
+  {
+   "joueur": "Leonardo Balerdi",
+   "de": "OM",
+   "vers": "Roma",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Prêté par l'OM à la Roma l'été dernier (1 million d'euros) avec une option d'achat de 9, 11 ou 14 millions d'euros selon son temps de jeu, le défenseur argentin devrait être conservé définitivement par le club romain, qui semble prêt à payer le montant maximal, selon TuttoMercatoWeb, repris par Foot Mercato dimanche 6 décembre. Les conditions sportives restent à préciser.",
+   "source": {
+    "nom": "Foot Mercato (d'après TuttoMercatoWeb)",
+    "url": "https://www.footmercato.net/a992958822814781336-mercato-om-un-joli-coup-a-plusieurs-millions-se-dessine-en-coulisses"
+   },
+   "date": "2026-12-06"
+  },
+  {
+   "joueur": "Nico Paz, Igor Thiago, Wesley, Rayan…",
+   "de": "",
+   "vers": "Man United",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Manchester United aurait ciblé sept joueurs (Jacobo Ramón, Nico Paz, Igor Thiago, Rayan, Wesley, Agustín Giay et « Flaco » López) et disposerait d'un budget de plus de 100 millions d'euros pour janvier, selon le quotidien espagnol AS, repris par Foot Mercato (article mis à jour le 6 décembre). Les cinq premiers ne seraient visés qu'en cas de maintien du club en Premier League, selon la même source.",
+   "source": {
+    "nom": "Foot Mercato (d'après AS)",
+    "url": "https://www.footmercato.net/a2648786712019083117-manchester-united-a-deja-cible-sept-joueurs-pour-sa-reconstruction"
+   },
+   "date": "2026-12-06"
+  },
   {
    "joueur": "Francesco Pio Esposito",
    "de": "Inter",
@@ -203,20 +231,6 @@
    },
    "date": "2026-12-03",
    "montant": "prix demandé : environ 120 M€ (selon FootballTransfers)"
-  },
-  {
-   "joueur": "Karim Adeyemi",
-   "de": "Barcelone",
-   "vers": "PSG",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le PSG considère l'ailier international allemand de 24 ans comme un « profil idéal » pour renforcer son attaque cet hiver, après les blessures de Khvicha Kvaratskhelia et Désiré Doué, selon le quotidien catalan Sport, repris par Get Spanish Football News (Yahoo Sports) jeudi 3 décembre. Ni le joueur ni le FC Barcelone n'envisagent toutefois un départ, selon la même source.",
-   "source": {
-    "nom": "Yahoo Sports / Get Spanish Football News (d'après Sport)",
-    "url": "https://sports.yahoo.com/soccer/articles/psg-add-barcelona-star-winger-222500012.html"
-   },
-   "date": "2026-12-03"
   }
  ]
 }

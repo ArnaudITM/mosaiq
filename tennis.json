@@ -1,5 +1,5 @@
 {
-  "maj": "6 décembre 2026 – Classement ATP officiel du 30 novembre 2026 (atptour.com), inchangé pendant l'intersaison ; liste des Français du top 100 vérifiée sur ce classement (Van Assche 33e, Mannarino 59e, Jacquet 86e). Top 20 WTA revérifié sur wtatennis.com le 4 décembre ; Françaises du top 100 : Parry (34e) confirmée, Jeanjean et Ferro non revérifiées (le bilan WTA du 19 novembre les situait 90e et 99e en fin d'année). Classements non revérifiés les 5 et 6 décembre (aucune nouvelle publication attendue). Intersaison : Clara Burel en finale du WTA 125 d'Angers dimanche 6 décembre contre Aliona Falei (Tennis Actu) ; résultat de la finale des Interclubs de Pro A (samedi 5 décembre à Grenoble) non vérifié ; ATP Awards à partir du 14 décembre ; puis United Cup et Open d'Australie.",
+  "maj": "7 décembre 2026 – Classement ATP officiel du 30 novembre 2026 (atptour.com), inchangé pendant l'intersaison ; liste des Français du top 100 vérifiée sur ce classement (Van Assche 33e, Mannarino 59e, Jacquet 86e). Top 20 WTA revérifié sur wtatennis.com le 4 décembre ; Françaises du top 100 : Parry (34e) confirmée, Jeanjean et Ferro non revérifiées (le bilan WTA du 19 novembre les situait 90e et 99e en fin d'année). Classements non revérifiés du 5 au 7 décembre (aucune nouvelle publication attendue). Intersaison : Clara Burel a remporté dimanche le WTA 125 d'Angers (6-7, 7-6, 6-4 contre Aliona Falei, selon My Angers) et devrait passer d'environ 152e à 124e mondiale ; résultat de la finale des Interclubs de Pro A (samedi 5 décembre à Grenoble) non vérifié ; exhibition Alcaraz-Fonseca à São Paulo le 12 décembre ; ATP Awards à partir du 14 décembre ; Six Kings Slam reporté à fin décembre (dates non précisées) ; puis United Cup et Open d'Australie.",
   "atp": {
     "date": "30 novembre 2026 (classement officiel ATP)",
     "top": [
@@ -414,16 +414,22 @@
   },
   "calendrier": [
     {
-      "dates": "6 décembre 2026",
-      "nom": "WTA 125 d'Angers – finale : Clara Burel – Aliona Falei",
-      "lieu": "Angers (France)",
-      "type": "WTA 125"
+      "dates": "12 décembre 2026",
+      "nom": "Exhibition Carlos Alcaraz – João Fonseca",
+      "lieu": "São Paulo (Brésil)",
+      "type": "Exhibition"
     },
     {
       "dates": "à partir du 14 décembre 2026",
       "nom": "Semaine des ATP Awards (dont le prix Stefan Edberg du fair-play)",
       "lieu": "en ligne (ATP)",
       "type": "ATP Awards"
+    },
+    {
+      "dates": "fin décembre 2026 (dates non précisées)",
+      "nom": "Six Kings Slam (retour annoncé de Jannik Sinner)",
+      "lieu": "Arabie saoudite",
+      "type": "Exhibition"
     },
     {
       "dates": "1-10 janvier 2027",
@@ -439,6 +445,22 @@
     }
   ],
   "infos": [
+    {
+      "titre": "WTA 125 d'Angers : Clara Burel s'offre un deuxième titre",
+      "texte": "Clara Burel a remporté dimanche le WTA 125 d'Angers en battant la Biélorusse Aliona Falei (200e mondiale) 6-7, 7-6, 6-4 en 3 h 22, rapporte My Angers. Menée d'un set après avoir laissé filer un avantage de 4-0 dans le premier jeu décisif, la Française a remporté le second 7-2 avant de faire la différence au troisième set. Elle s'était déjà imposée à Angers en 2023 ; les 125 points gagnés devraient la faire passer de la 152e à environ la 124e place mondiale, selon la même source.",
+      "source": {
+        "nom": "My Angers – Clara Burel remporte l'Open d'Angers au terme d'une finale de plus de trois heures (6 déc. 2026)",
+        "url": "https://my-angers.info/12/06/tennis-clara-burel-remporte-lopen-dangers-au-terme-dune-finale-de-plus-de-trois-heures/203655"
+      }
+    },
+    {
+      "titre": "Exhibitions : Alcaraz à São Paulo, Sinner vise le Six Kings Slam",
+      "texte": "Carlos Alcaraz affrontera le Brésilien João Fonseca le 12 décembre à São Paulo lors d'un match exhibition, selon Yardbarker. Jannik Sinner, blessé au genou, prévoit de faire son retour au Six Kings Slam, reporté à fin décembre en Arabie saoudite en raison du conflit au Moyen-Orient, rapporte ESPN, qui ne précise pas les dates.",
+      "source": {
+        "nom": "ESPN – Sinner prévoit son retour au Six Kings Slam (nov. 2026)",
+        "url": "https://www.espn.com/tennis/story/_/id/50441535/jannik-sinner-knee-plans-return-saudi-exhibition"
+      }
+    },
     {
       "titre": "WTA 125 d'Angers : Burel en finale au bout du suspense",
       "texte": "Clara Burel (tête de série n°8) s'est qualifiée samedi pour la finale du WTA 125 d'Angers en battant la Serbe Teodora Kostovic (150e mondiale, tête de série n°7) 5-7, 6-4, 7-6 (4), selon Tennis Actu. La Française affronte dimanche la Biélorusse Aliona Falei, qui avait éliminé Elsa Jacquemot au premier tour.",
@@ -585,6 +607,18 @@
     }
   ],
   "sources": [
+    {
+      "nom": "My Angers – Clara Burel remporte l'Open d'Angers au terme d'une finale de plus de trois heures (6 déc. 2026)",
+      "url": "https://my-angers.info/12/06/tennis-clara-burel-remporte-lopen-dangers-au-terme-dune-finale-de-plus-de-trois-heures/203655"
+    },
+    {
+      "nom": "Yardbarker – Alcaraz affrontera Fonseca en exhibition le 12 décembre (23 oct. 2026)",
+      "url": "https://www.yardbarker.com/tennis/articles/carlos_alcaraz_adds_another_exhibition_match_to_his_calendar_with_december_showdown_confirmed/s1_17460_44464329"
+    },
+    {
+      "nom": "ESPN – Sinner prévoit son retour au Six Kings Slam (nov. 2026)",
+      "url": "https://www.espn.com/tennis/story/_/id/50441535/jannik-sinner-knee-plans-return-saudi-exhibition"
+    },
     {
       "nom": "Tennis Actu – WTA d'Angers : au bout du suspense, Clara Burel file en finale (5 déc. 2026)",
       "url": "https://www.tennisactu.net/news-wta-angers-au-bout-du-suspense-clara-burel-file-en-finale-128615.html"

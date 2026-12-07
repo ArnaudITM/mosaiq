@@ -1,6 +1,6 @@
 {
   "top14": {
-    "maj": "après les six matchs du samedi 5 décembre (11e journée, saison 2026-2027), Toulon-Bordeaux-Bègles restant à jouer dimanche soir – classement calculé par Mosaiq à partir du classement de la 10e journée (itsrugby.fr) et des scores publiés par RugbyPass et Sud Radio (bonus offensifs de Toulouse, Pau, Montpellier et Vannes ; bonus défensifs de Perpignan et Castres, battus de moins de cinq points), recoupé avec l'ordre publié par Sud Radio (Pau et Toulouse à 37 points, Perpignan et Vannes à 16). Classement officiel LNR non consulté ; égalités Perpignan-Vannes départagées selon Sud Radio. Champions Cup : 2e journée du 11 au 13 décembre selon Planet Rugby.",
+    "maj": "après la 11e journée complète (saison 2026-2027), Toulon ayant battu Bordeaux-Bègles 20-6 avec le bonus offensif dimanche 6 décembre – classement repris de Sports Infos (ski-nordique.net), concordant avec le calcul de Mosaiq à partir du classement de la 10e journée et des scores publiés par RugbyPass, Sud Radio, Rugbyscope et Orange Sports. Classement officiel LNR non consulté ; égalités (Bordeaux-Bègles, Montpellier, Lyon à 32 points ; Perpignan et Vannes à 16) départagées selon cette source. Pas de Top 14 le week-end prochain : 2e journée de Champions Cup du 11 au 13 décembre (Planet Rugby) ; date de la 12e journée non vérifiée.",
     "classement": [
       {
         "pos": 1,
@@ -19,9 +19,9 @@
       {
         "pos": 3,
         "club": "Bordeaux-Bègles",
-        "j": 10,
+        "j": 11,
         "pts": 32,
-        "diff": 96
+        "diff": 82
       },
       {
         "pos": 4,
@@ -39,17 +39,17 @@
       },
       {
         "pos": 6,
+        "club": "Toulon",
+        "j": 11,
+        "pts": 31,
+        "diff": 30
+      },
+      {
+        "pos": 7,
         "club": "La Rochelle",
         "j": 11,
         "pts": 26,
         "diff": -21
-      },
-      {
-        "pos": 7,
-        "club": "Toulon",
-        "j": 10,
-        "pts": 26,
-        "diff": 16
       },
       {
         "pos": 8,
@@ -102,12 +102,47 @@
       }
     ],
     "prochaine": {
-      "journee": "11e journée (fin) – heure de Paris. Résultats du samedi 5 décembre : Toulouse 29-12 Racing 92, Castres 18-20 Lyon, Montpellier 45-25 La Rochelle, Perpignan 16-17 Clermont, Vannes 38-22 Bayonne, Pau 45-9 Stade Français (RugbyPass, Sud Radio)",
+      "journee": "Champions Cup, 2e journée (clubs français) – heure de Paris. 11e journée de Top 14 : Toulon 20-6 Bordeaux-Bègles le 6 décembre (Rugbyscope, Orange Sports), après Toulouse 29-12 Racing 92, Castres 18-20 Lyon, Montpellier 45-25 La Rochelle, Perpignan 16-17 Clermont, Vannes 38-22 Bayonne et Pau 45-9 Stade Français le 5 décembre (RugbyPass, Sud Radio)",
       "matchs": [
         {
-          "date": "dimanche 6 décembre, 21h05",
-          "dom": "Toulon",
-          "ext": "Bordeaux-Bègles"
+          "date": "vendredi 11 décembre",
+          "dom": "Stade Français",
+          "ext": "Northampton"
+        },
+        {
+          "date": "vendredi 11 décembre",
+          "dom": "Glasgow",
+          "ext": "Pau"
+        },
+        {
+          "date": "samedi 12 décembre",
+          "dom": "Lions",
+          "ext": "Toulouse"
+        },
+        {
+          "date": "samedi 12 décembre",
+          "dom": "Leicester",
+          "ext": "Clermont"
+        },
+        {
+          "date": "samedi 12 décembre, 16h15 (France 2)",
+          "dom": "Montpellier",
+          "ext": "Bulls"
+        },
+        {
+          "date": "samedi 12 décembre",
+          "dom": "Saracens",
+          "ext": "La Rochelle"
+        },
+        {
+          "date": "dimanche 13 décembre, 16h15 (France 2)",
+          "dom": "Bordeaux-Bègles",
+          "ext": "Stormers"
+        },
+        {
+          "date": "dimanche 13 décembre",
+          "dom": "Racing 92",
+          "ext": "Gloucester"
         }
       ]
     }
@@ -163,6 +198,14 @@
   },
   "infos": [
     {
+      "titre": "Top 14 : Toulon dompte Bordeaux-Bègles et entre dans le top 6",
+      "texte": "Toulon a battu Bordeaux-Bègles 20-6 dimanche soir à Mayol en clôture de la 11e journée, avec le bonus offensif, son septième en onze matchs, selon Orange Sports : trois essais en première période, signés Pierre Damond (2e), Swan Rebbadj (23e) et Mikheili Shioshvili (36e), contre deux pénalités d'Arthur Retière pour l'UBB, selon Rugbyscope. Privé de Damian Penaud, forfait de dernière minute, le double champion d'Europe reste 3e avec 32 points, à égalité avec Montpellier et Lyon ; Toulon remonte 6e (31 points).",
+      "source": {
+        "nom": "Orange Sports – Top 14 (J11) : Toulon prend le meilleur sur Bordeaux-Bègles (6 déc. 2026)",
+        "url": "https://sports.orange.fr/rugby/top-14/article/top-14-j11-toulon-prend-le-meilleur-sur-bordeaux-begles-exclu-CNT000002ueaxS.html"
+      }
+    },
+    {
       "titre": "Top 14 : Pau écrase le Stade Français et rejoint Toulouse en tête",
       "texte": "Pau a battu le Stade Français 45-9 samedi soir avec le bonus offensif (cinq essais) et occupe la première place à égalité de points (37) avec Toulouse, devant à la différence de points, selon Sud Radio. Les Parisiens ont concédé 16 pénalités et deux cartons jaunes, selon la même source. Plus tôt, Toulouse avait battu le Racing 92 29-12 en arrachant le bonus offensif plus de quatre minutes après la sirène sur le premier essai en Top 14 de l'ailier Jérémy Nemor, rapporte RugbyPass. Bordeaux-Bègles (32 points) se déplace à Toulon dimanche soir.",
       "source": {
@@ -196,7 +239,7 @@
     },
     {
       "titre": "Champions Cup : la 2e journée du 11 au 13 décembre",
-      "texte": "Après la 11e journée de Top 14 ce week-end, la Champions Cup reprend du 11 au 13 décembre avec sa 2e journée, selon le calendrier publié par Planet Rugby : Stade Français-Northampton et Glasgow-Pau le vendredi 11, Lions-Toulouse (Ellis Park), Leicester-Clermont, Montpellier-Bulls et Saracens-La Rochelle le samedi 12, Bordeaux-Bègles-Stormers et Racing 92-Gloucester le dimanche 13. La 1re journée s'était disputée du 16 au 18 octobre ; les 3e et 4e journées auront lieu les week-ends des 8-10 et 15-17 janvier.",
+      "texte": "La Champions Cup reprend du 11 au 13 décembre avec sa 2e journée, selon le calendrier publié par Planet Rugby : Stade Français-Northampton et Glasgow-Pau le vendredi 11, Lions-Toulouse (Ellis Park), Leicester-Clermont, Montpellier-Bulls et Saracens-La Rochelle le samedi 12, Bordeaux-Bègles-Stormers et Racing 92-Gloucester le dimanche 13. La 1re journée s'était disputée du 16 au 18 octobre ; les 3e et 4e journées auront lieu les week-ends des 8-10 et 15-17 janvier. Montpellier-Bulls (samedi) et Bordeaux-Bègles-Stormers (dimanche) seront diffusés sur France 2 à 16h15, selon France Télévisions.",
       "source": {
         "nom": "Planet Rugby – Champions Cup 2026-27 : le calendrier des poules (10 juil. 2026)",
         "url": "https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures"
@@ -252,6 +295,22 @@
     }
   ],
   "sources": [
+    {
+      "nom": "Orange Sports – Top 14 (J11) : Toulon prend le meilleur sur Bordeaux-Bègles (6 déc. 2026)",
+      "url": "https://sports.orange.fr/rugby/top-14/article/top-14-j11-toulon-prend-le-meilleur-sur-bordeaux-begles-exclu-CNT000002ueaxS.html"
+    },
+    {
+      "nom": "Rugbyscope – RC Toulon-Union Bordeaux-Bègles : score et statistiques (6 déc. 2026)",
+      "url": "https://www.rugbyscope.fr/match/rc-toulon-union-bordeaux-begles-2026-12-06/"
+    },
+    {
+      "nom": "Sports Infos – Top 14 2026/2027 : classement après la 11e journée (6 déc. 2026)",
+      "url": "https://www.ski-nordique.net/top-14-20262027-classement-apres-j11-pau-et-toulouse-en-tete-a-37-points-toulon-fait-tomber-lubb.6752689-72348.html"
+    },
+    {
+      "nom": "France Télévisions – communiqué : Champions Cup sur France 2 (24 nov. 2026)",
+      "url": "https://www.francetvpro.fr/contenu-de-presse/79426081"
+    },
     {
       "nom": "RugbyPass – Top 14 : résultats et statistiques de la 11e journée (5 déc. 2026)",
       "url": "https://www.rugbypass.com/fr/news/top-14-2026-2027-journee-11-resultats-stats/"

@@ -3,7 +3,7 @@
  "nom": "Ligue 1",
  "pays": "France",
  "saison": "2026-27",
- "maj": "13e journée en cours : Toulouse-PSG (vendredi 4 décembre) et les 5 matchs du samedi 5 décembre inclus ; restent Troyes-OL, Rennes-Brest et OM-Nice le dimanche 6 décembre",
+ "maj": "13e journée terminée (dimanche 6 décembre : Troyes-OL 1-2, Rennes-Brest 4-3, OM-Nice 1-0 inclus). Buteurs mis à jour avec les buts du dimanche ; passeurs : relevé Foot Mercato antérieur au dimanche",
  "classement": [
   {
    "pos": 1,
@@ -19,6 +19,18 @@
   },
   {
    "pos": 2,
+   "club": "OM",
+   "j": 13,
+   "g": 8,
+   "n": 0,
+   "p": 5,
+   "bp": 27,
+   "bc": 17,
+   "pts": 24,
+   "forme": "VVDVV"
+  },
+  {
+   "pos": 3,
    "club": "Paris FC",
    "j": 13,
    "g": 7,
@@ -30,7 +42,19 @@
    "forme": "VVVDN"
   },
   {
-   "pos": 3,
+   "pos": 4,
+   "club": "OL",
+   "j": 13,
+   "g": 7,
+   "n": 2,
+   "p": 4,
+   "bp": 19,
+   "bc": 13,
+   "pts": 23,
+   "forme": "VDVDV"
+  },
+  {
+   "pos": 5,
    "club": "Monaco",
    "j": 13,
    "g": 6,
@@ -42,7 +66,7 @@
    "forme": "DNNVV"
   },
   {
-   "pos": 4,
+   "pos": 6,
    "club": "Lille",
    "j": 13,
    "g": 6,
@@ -54,55 +78,43 @@
    "forme": "VVDDN"
   },
   {
-   "pos": 5,
-   "club": "OM",
-   "j": 12,
-   "g": 7,
-   "n": 0,
-   "p": 5,
-   "bp": 26,
-   "bc": 17,
-   "pts": 21,
-   "forme": "VVVDV"
-  },
-  {
-   "pos": 6,
+   "pos": 7,
    "club": "Brest",
-   "j": 12,
+   "j": 13,
    "g": 6,
    "n": 3,
-   "p": 3,
-   "bp": 20,
-   "bc": 12,
-   "pts": 21,
-   "forme": "DVVVV"
-  },
-  {
-   "pos": 7,
-   "club": "Nice",
-   "j": 12,
-   "g": 6,
-   "n": 2,
    "p": 4,
-   "bp": 21,
+   "bp": 23,
    "bc": 16,
-   "pts": 20,
-   "forme": "VVVDV"
+   "pts": 21,
+   "forme": "VVVVD"
   },
   {
    "pos": 8,
-   "club": "OL",
-   "j": 12,
+   "club": "Nice",
+   "j": 13,
    "g": 6,
    "n": 2,
-   "p": 4,
-   "bp": 17,
-   "bc": 12,
+   "p": 5,
+   "bp": 21,
+   "bc": 17,
    "pts": 20,
-   "forme": "DVDVD"
+   "forme": "VVDVD"
   },
   {
    "pos": 9,
+   "club": "Rennes",
+   "j": 13,
+   "g": 6,
+   "n": 2,
+   "p": 5,
+   "bp": 28,
+   "bc": 28,
+   "pts": 20,
+   "forme": "DDNDV"
+  },
+  {
+   "pos": 10,
    "club": "Lorient",
    "j": 13,
    "g": 5,
@@ -114,7 +126,7 @@
    "forme": "DVNDV"
   },
   {
-   "pos": 10,
+   "pos": 11,
    "club": "Lens",
    "j": 13,
    "g": 5,
@@ -126,7 +138,7 @@
    "forme": "DDNVD"
   },
   {
-   "pos": 11,
+   "pos": 12,
    "club": "Toulouse",
    "j": 13,
    "g": 4,
@@ -136,18 +148,6 @@
    "bc": 19,
    "pts": 17,
    "forme": "DVNVD"
-  },
-  {
-   "pos": 12,
-   "club": "Rennes",
-   "j": 12,
-   "g": 5,
-   "n": 2,
-   "p": 5,
-   "bp": 24,
-   "bc": 25,
-   "pts": 17,
-   "forme": "VDDND"
   },
   {
    "pos": 13,
@@ -188,14 +188,14 @@
   {
    "pos": 16,
    "club": "Troyes",
-   "j": 12,
+   "j": 13,
    "g": 3,
    "n": 2,
-   "p": 7,
-   "bp": 11,
-   "bc": 22,
+   "p": 8,
+   "bp": 12,
+   "bc": 24,
    "pts": 11,
-   "forme": "NVDVD"
+   "forme": "VDVDD"
   },
   {
    "pos": 17,
@@ -224,6 +224,11 @@
  ],
  "buteurs": [
   {
+   "joueur": "Esteban Lepaul",
+   "club": "Rennes",
+   "buts": 11
+  },
+  {
    "joueur": "Elye Wahi",
    "club": "Nice",
    "buts": 9
@@ -236,11 +241,6 @@
   {
    "joueur": "Amine Gouiri",
    "club": "OM",
-   "buts": 9
-  },
-  {
-   "joueur": "Esteban Lepaul",
-   "club": "Rennes",
    "buts": 9
   },
   {
@@ -274,6 +274,11 @@
    "buts": 6
   },
   {
+   "joueur": "Ludovic Ajorque",
+   "club": "Brest",
+   "buts": 6
+  },
+  {
    "joueur": "Josh Maja",
    "club": "Le Havre",
    "buts": 5
@@ -281,11 +286,6 @@
   {
    "joueur": "Florian Thauvin",
    "club": "Lens",
-   "buts": 5
-  },
-  {
-   "joueur": "Ludovic Ajorque",
-   "club": "Brest",
    "buts": 5
   },
   {
@@ -372,7 +372,7 @@
   }
  ],
  "derniere_journee": {
-  "label": "13e journée en cours",
+  "label": "13e journée",
   "matchs": [
    {
     "dom": "Toulouse",
@@ -403,6 +403,21 @@
     "dom": "Paris FC",
     "ext": "Le Mans",
     "score": "0-0"
+   },
+   {
+    "dom": "Troyes",
+    "ext": "OL",
+    "score": "1-2"
+   },
+   {
+    "dom": "Rennes",
+    "ext": "Brest",
+    "score": "4-3"
+   },
+   {
+    "dom": "OM",
+    "ext": "Nice",
+    "score": "1-0"
    }
   ]
  },
@@ -419,7 +434,8 @@
    9,
    10,
    11,
-   12
+   12,
+   13
   ],
   "clubs": {
    "PSG": [
@@ -433,7 +449,8 @@
     20,
     23,
     26,
-    29
+    29,
+    32
    ],
    "Lille": [
     4,
@@ -446,7 +463,8 @@
     18,
     21,
     21,
-    21
+    21,
+    22
    ],
    "Paris FC": [
     4,
@@ -459,7 +477,8 @@
     17,
     20,
     23,
-    23
+    23,
+    24
    ],
    "OM": [
     3,
@@ -472,7 +491,8 @@
     15,
     18,
     18,
-    21
+    21,
+    24
    ],
    "OL": [
     4,
@@ -485,7 +505,8 @@
     17,
     17,
     20,
-    20
+    20,
+    23
    ],
    "Nice": [
     1,
@@ -498,6 +519,7 @@
     14,
     17,
     17,
+    20,
     20
    ]
   }
@@ -516,10 +538,6 @@
    "url": "https://www.flashscore.co.uk/match/football/auxerre-MTLr36WA/lille-pfDZL71o/"
   },
   {
-   "nom": "Le Phocéen – résultats du samedi 5 déc. et programme du dimanche 6 déc. (Troyes-OL, Rennes-Brest, OM-Nice)",
-   "url": "https://www.lephoceen.fr/infos-om/vdm/lens-et-le-paris-fc-calent-monaco-en-profite-240016"
-  },
-  {
    "nom": "Flashscore – Toulouse 0-2 PSG : but contre son camp de Mark McKenzie puis Ferran Torres sur passe de Nuno Mendes (4 déc. 2026)",
    "url": "https://www.flashscore.com/news/psg-toulouse-ligue-1-report-december-4-2026/UXk8ZMGq/"
   },
@@ -534,6 +552,14 @@
   {
    "nom": "Foot Mercato – passeurs Ligue 1 2026/2027",
    "url": "https://www.footmercato.net/france/ligue-1/passeur"
+  },
+  {
+   "nom": "La Nación (AP) – tour d'Europe du 6 déc. 2026 : OM-Nice 1-0 (Höjbjerg), Troyes-OL 1-2 (Gomes Rodríguez, Himbert), Rennes-Brest 4-3 (doublé de Lepaul, 11 buts)",
+   "url": "https://www.lanacion.com.ar/usa/real-madrid-drops-more-points-in-spain-mussolini-scores-for-unbeaten-lazio-and-arsenal-scrapes-draw-nid06122026/"
+  },
+  {
+   "nom": "ESPN – Rennes 4-3 Brest, 13e journée (6 déc. 2026)",
+   "url": "https://www.espn.co.uk/football/match/_/gameId/401876380"
   }
  ]
 }

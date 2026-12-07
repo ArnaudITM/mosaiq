@@ -3,19 +3,19 @@
  "nom": "Serie A",
  "pays": "Italie",
  "saison": "2026-27",
- "maj": "14e journée en cours (Bologne-Roma le vendredi 4 décembre, trois matchs le samedi 5 ; suite les 6 et 7 décembre)",
+ "maj": "14e journée en cours (huit matchs joués du 4 au 6 décembre ; Venise-Sassuolo et Fiorentina-Cagliari le lundi 7 décembre)",
  "classement": [
   {
    "pos": 1,
    "club": "Lazio",
-   "j": 13,
+   "j": 14,
    "g": 11,
-   "n": 2,
+   "n": 3,
    "p": 0,
-   "bp": 30,
-   "bc": 10,
-   "pts": 35,
-   "forme": "VVNVV"
+   "bp": 32,
+   "bc": 12,
+   "pts": 36,
+   "forme": "VNVVN"
   },
   {
    "pos": 2,
@@ -44,14 +44,14 @@
   {
    "pos": 4,
    "club": "Milan",
-   "j": 13,
-   "g": 9,
+   "j": 14,
+   "g": 10,
    "n": 3,
    "p": 1,
-   "bp": 29,
+   "bp": 30,
    "bc": 14,
-   "pts": 30,
-   "forme": "DVVVV"
+   "pts": 33,
+   "forme": "VVVVV"
   },
   {
    "pos": 5,
@@ -79,6 +79,18 @@
   },
   {
    "pos": 7,
+   "club": "Juventus",
+   "j": 14,
+   "g": 7,
+   "n": 3,
+   "p": 4,
+   "bp": 23,
+   "bc": 15,
+   "pts": 24,
+   "forme": "VNVDV"
+  },
+  {
+   "pos": 8,
    "club": "Bologne",
    "j": 14,
    "g": 6,
@@ -88,18 +100,6 @@
    "bc": 15,
    "pts": 22,
    "forme": "VVNNV"
-  },
-  {
-   "pos": 8,
-   "club": "Juventus",
-   "j": 13,
-   "g": 6,
-   "n": 3,
-   "p": 4,
-   "bp": 19,
-   "bc": 15,
-   "pts": 21,
-   "forme": "DVNVD"
   },
   {
    "pos": 9,
@@ -116,26 +116,26 @@
   {
    "pos": 10,
    "club": "Atalanta",
-   "j": 13,
+   "j": 14,
    "g": 5,
-   "n": 3,
+   "n": 4,
    "p": 5,
-   "bp": 23,
-   "bc": 25,
-   "pts": 18,
-   "forme": "NDVNV"
+   "bp": 25,
+   "bc": 27,
+   "pts": 19,
+   "forme": "DVNVN"
   },
   {
    "pos": 11,
    "club": "Genoa",
-   "j": 13,
+   "j": 14,
    "g": 5,
-   "n": 1,
+   "n": 2,
    "p": 7,
-   "bp": 13,
-   "bc": 20,
-   "pts": 16,
-   "forme": "VVDVD"
+   "bp": 15,
+   "bc": 22,
+   "pts": 17,
+   "forme": "VDVDN"
   },
   {
    "pos": 12,
@@ -152,14 +152,14 @@
   {
    "pos": 13,
    "club": "Torino",
-   "j": 13,
+   "j": 14,
    "g": 4,
-   "n": 2,
+   "n": 3,
    "p": 7,
-   "bp": 16,
-   "bc": 20,
-   "pts": 14,
-   "forme": "DDNDD"
+   "bp": 18,
+   "bc": 22,
+   "pts": 15,
+   "forme": "DNDDN"
   },
   {
    "pos": 14,
@@ -187,18 +187,6 @@
   },
   {
    "pos": 16,
-   "club": "Udinese",
-   "j": 13,
-   "g": 2,
-   "n": 3,
-   "p": 8,
-   "bp": 14,
-   "bc": 26,
-   "pts": 9,
-   "forme": "NDDNV"
-  },
-  {
-   "pos": 17,
    "club": "Fiorentina",
    "j": 13,
    "g": 2,
@@ -210,7 +198,7 @@
    "forme": "NVNDD"
   },
   {
-   "pos": 18,
+   "pos": 17,
    "club": "Sassuolo",
    "j": 13,
    "g": 2,
@@ -222,16 +210,28 @@
    "forme": "DDDDN"
   },
   {
+   "pos": 18,
+   "club": "Udinese",
+   "j": 14,
+   "g": 2,
+   "n": 3,
+   "p": 9,
+   "bp": 14,
+   "bc": 30,
+   "pts": 9,
+   "forme": "DDNVD"
+  },
+  {
    "pos": 19,
    "club": "Parme",
-   "j": 13,
+   "j": 14,
    "g": 2,
    "n": 2,
-   "p": 9,
+   "p": 10,
    "bp": 10,
-   "bc": 25,
+   "bc": 26,
    "pts": 8,
-   "forme": "NVDDD"
+   "forme": "VDDDD"
   },
   {
    "pos": 20,
@@ -263,13 +263,13 @@
    "buts": 9
   },
   {
-   "joueur": "Antonio Raimondo",
-   "club": "Frosinone",
-   "buts": 8
-  },
-  {
    "joueur": "Nikola Krstović",
    "club": "Atalanta",
+   "buts": 9
+  },
+  {
+   "joueur": "Antonio Raimondo",
+   "club": "Frosinone",
    "buts": 8
   },
   {
@@ -380,6 +380,11 @@
    "passes": 5
   },
   {
+   "joueur": "Tijjani Noslin",
+   "club": "Lazio",
+   "passes": 5
+  },
+  {
    "joueur": "Paulo Dybala",
    "club": "Roma",
    "passes": 4
@@ -387,11 +392,6 @@
   {
    "joueur": "D. Moreira",
    "club": "Milan",
-   "passes": 4
-  },
-  {
-   "joueur": "Tijjani Noslin",
-   "club": "Lazio",
    "passes": 4
   },
   {
@@ -437,6 +437,26 @@
     "dom": "Naples",
     "ext": "Lecce",
     "score": "0-1"
+   },
+   {
+    "dom": "Genoa",
+    "ext": "Torino",
+    "score": "2-2"
+   },
+   {
+    "dom": "Lazio",
+    "ext": "Atalanta",
+    "score": "2-2"
+   },
+   {
+    "dom": "Juventus",
+    "ext": "Udinese",
+    "score": "4-0"
+   },
+   {
+    "dom": "Milan",
+    "ext": "Parme",
+    "score": "1-0"
    }
   ]
  },
@@ -450,7 +470,8 @@
    10,
    11,
    12,
-   13
+   13,
+   14
   ],
   "clubs": {
    "Lazio": [
@@ -461,7 +482,8 @@
     28,
     29,
     32,
-    35
+    35,
+    36
    ],
    "Inter": [
     16,
@@ -471,7 +493,8 @@
     25,
     28,
     29,
-    32
+    32,
+    33
    ],
    "Roma": [
     14,
@@ -481,6 +504,7 @@
     24,
     27,
     30,
+    33,
     33
    ],
    "Milan": [
@@ -491,7 +515,8 @@
     21,
     24,
     27,
-    30
+    30,
+    33
    ],
    "Côme": [
     11,
@@ -501,6 +526,7 @@
     23,
     23,
     26,
+    29,
     29
    ],
    "Frosinone": [
@@ -511,11 +537,28 @@
     20,
     20,
     20,
-    23
+    23,
+    24
    ]
   }
  },
  "sources": [
+  {
+   "nom": "Foot Mercato – résultats du dimanche 6 décembre 2026 (Genoa 2-2 Torino, Lazio 2-2 Atalanta, Juventus 4-0 Udinese, Milan 1-0 Parme)",
+   "url": "https://www.footmercato.net/live/2026-12-06"
+  },
+  {
+   "nom": "TuttoAtalanta – Serie A, 14e journée : résultats, buteurs (Casadei, H. Traoré, Messias, Pellegri ; Kessie s.p., Krstović, Floriani Mussolini, Zaccagni ; c.s.c., Woltemade, Alajbegovic, Boga), classement et programme (6 déc. 2026)",
+   "url": "https://www.tuttoatalanta.com/serie-a/serie-a-14a-giornata-risultati-classifica-aggiornata-atalanta-ferma-lazio-olimpico-143327"
+  },
+  {
+   "nom": "365Scores – Milan-Parme 1-0 : Jashari, entré en jeu, décide à la 83e ; Milan à 33 points (6 déc. 2026)",
+   "url": "https://www.365scores.com/it/news/serie-a/milan-parma-1-0-jashari-entra-e-decide-all-83/"
+  },
+  {
+   "nom": "Pianetafanta – Serie A 2026/27, 14e journée : scores, buteurs et passeurs décisifs (Noslin pour la Lazio, Kabasele c.s.c. pour Juventus-Udinese)",
+   "url": "https://www.pianetafanta.it/utility/resoconto-giornata?giornata=14"
+  },
   {
    "nom": "Foot Mercato – résultats du samedi 5 décembre 2026 (Monza 2-0 Côme, Frosinone 4-4 Inter, Naples 0-1 Lecce)",
    "url": "https://www.footmercato.net/live/2026-12-05"

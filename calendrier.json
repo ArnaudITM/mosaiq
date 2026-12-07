@@ -1,90 +1,150 @@
 {
- "maj": "6 décembre 2026",
+ "maj": "7 décembre 2026",
  "competitions": [
   {
    "id": "ligue-1",
    "nom": "Ligue 1",
-   "journee": "13e journée (fin le 6 décembre)",
+   "journee": "14e journée (11-13 décembre)",
    "matchs": [
     {
-     "date": "2026-12-06",
-     "heure": "15:00",
-     "dom": "Troyes",
-     "ext": "OL",
+     "date": "2026-12-11",
+     "heure": "20:45",
+     "dom": "Auxerre",
+     "ext": "Toulouse",
      "tv": "Ligue 1+"
     },
     {
-     "date": "2026-12-06",
+     "date": "2026-12-12",
+     "heure": "17:15",
+     "dom": "PSG",
+     "ext": "Paris FC",
+     "tv": "Ligue 1+"
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "20:45",
+     "dom": "Nice",
+     "ext": "Lens",
+     "tv": "Ligue 1+"
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "20:45",
+     "dom": "Angers",
+     "ext": "Strasbourg",
+     "tv": "Ligue 1+"
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "20:45",
+     "dom": "Brest",
+     "ext": "Troyes",
+     "tv": "Ligue 1+"
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "20:45",
+     "dom": "Le Havre",
+     "ext": "Le Mans",
+     "tv": "Ligue 1+"
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "15:00",
+     "dom": "Lorient",
+     "ext": "Lille",
+     "tv": "Ligue 1+"
+    },
+    {
+     "date": "2026-12-13",
      "heure": "17:15",
      "dom": "Rennes",
-     "ext": "Brest",
+     "ext": "Monaco",
      "tv": "Ligue 1+"
     },
     {
-     "date": "2026-12-06",
+     "date": "2026-12-13",
      "heure": "20:45",
-     "dom": "OM",
-     "ext": "Nice",
+     "dom": "OL",
+     "ext": "OM",
      "tv": "Ligue 1+"
     }
    ],
-   "note": "Samedi 5 décembre (13e journée) : Lille 1-1 Auxerre, Lens 0-1 Le Havre, Monaco 2-1 Angers, Strasbourg 0-2 Lorient, Paris FC 0-0 Le Mans, selon Foot Mercato ; vendredi 4 : Toulouse 0-2 PSG. Programmation et diffusion (tous les matchs sur Ligue 1+) selon la LFP (article du 20 octobre 2026), horaires concordants avec Maxifoot."
+   "note": "Dimanche 6 décembre (fin de la 13e journée) : Troyes 1-2 OL, Rennes 4-3 Brest, OM 1-0 Nice, selon Foot Mercato. Programme et horaires de la 14e journée selon Maxifoot ; tous les matchs diffusés sur Ligue 1+ selon la LFP."
   },
   {
    "id": "premier-league",
    "nom": "Premier League",
-   "journee": "14e journée (fin le 6 décembre)",
+   "journee": "15e journée (12-14 décembre)",
    "matchs": [
     {
-     "date": "2026-12-06",
-     "heure": "15:00",
-     "dom": "Newcastle",
-     "ext": "Sunderland"
+     "date": "2026-12-12",
+     "heure": "16:00",
+     "dom": "Liverpool",
+     "ext": "Leeds"
     },
     {
-     "date": "2026-12-06",
-     "heure": "15:00",
-     "dom": "Everton",
-     "ext": "Fulham"
+     "date": "2026-12-12",
+     "heure": "16:00",
+     "dom": "Ipswich",
+     "ext": "Newcastle"
     },
     {
-     "date": "2026-12-06",
+     "date": "2026-12-12",
+     "heure": "16:00",
+     "dom": "Fulham",
+     "ext": "Brentford"
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "18:30",
+     "dom": "Man City",
+     "ext": "Chelsea"
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "15:00",
+     "dom": "Arsenal",
+     "ext": "Bournemouth"
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "15:00",
+     "dom": "Brighton",
+     "ext": "Everton"
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "15:00",
+     "dom": "Sunderland",
+     "ext": "Nottingham Forest"
+    },
+    {
+     "date": "2026-12-13",
      "heure": "17:30",
-     "dom": "Tottenham",
-     "ext": "Arsenal"
+     "dom": "Coventry",
+     "ext": "Aston Villa"
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "20:00",
+     "dom": "Crystal Palace",
+     "ext": "Man United"
+    },
+    {
+     "date": "2026-12-14",
+     "heure": "21:00",
+     "dom": "Hull City",
+     "ext": "Tottenham"
     }
    ],
-   "note": "Samedi 5 décembre (14e journée) : Chelsea 3-0 Liverpool, Aston Villa 3-3 Crystal Palace, Bournemouth 0-2 Hull City, Leeds 2-1 Ipswich, Man United 3-1 Coventry, Nottingham Forest 0-0 Brighton, Brentford 1-1 Man City, selon Foot Mercato. Horaires du dimanche (dont Tottenham-Arsenal à 17 h 30) confirmés par Sky Sports, diffuseur."
+   "note": "Dimanche 6 décembre (fin de la 14e journée) : Newcastle 0-1 Sunderland, Everton 2-2 Fulham, Tottenham 1-1 Arsenal, selon Foot Mercato. Programme et horaires (heure de Paris) de la 15e journée selon Maxifoot."
   },
   {
    "id": "liga",
    "nom": "Liga",
-   "journee": "15e journée (6-7 décembre) et match interrompu à terminer (9 décembre)",
+   "journee": "Fin de la 15e journée (7 décembre), match interrompu à terminer (9 décembre), début de la 16e journée (11-12 décembre)",
    "matchs": [
-    {
-     "date": "2026-12-06",
-     "heure": "14:00",
-     "dom": "Osasuna",
-     "ext": "Elche"
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "16:15",
-     "dom": "Athletic Bilbao",
-     "ext": "Real Madrid"
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "18:30",
-     "dom": "Getafe",
-     "ext": "Valence"
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "21:00",
-     "dom": "Atlético",
-     "ext": "Betis"
-    },
     {
      "date": "2026-12-07",
      "heure": "21:00",
@@ -96,43 +156,45 @@
      "heure": "20:00",
      "dom": "Rayo Vallecano",
      "ext": "Athletic Bilbao"
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "21:00",
+     "dom": "Elche",
+     "ext": "Séville"
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "14:00",
+     "dom": "Levante",
+     "ext": "Alavés"
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "16:15",
+     "dom": "Villarreal",
+     "ext": "Rayo Vallecano"
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "18:30",
+     "dom": "Malaga",
+     "ext": "Barça"
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "21:00",
+     "dom": "Betis",
+     "ext": "Racing Santander"
     }
    ],
-   "note": "Samedi 5 décembre (15e journée) : Racing Santander 1-2 La Corogne, Rayo Vallecano 2-1 Levante, Villarreal 3-1 Real Sociedad, Barça 4-1 Celta Vigo, selon Foot Mercato ; vendredi 4 : Alavés 2-2 Espanyol. Horaires (heure de Paris) relevés sur Futbol24 et Maxifoot ; Athletic-Real Madrid le dimanche 6 à 16 h 15 selon le Real Madrid. Rayo-Athletic (8e journée), interrompu à 0-0 à la 25e minute, reprendra le 9 décembre à huis clos à Vallecas pour les 65 minutes restantes, selon Bilbao Hiria."
+   "note": "Dimanche 6 décembre (15e journée) : Osasuna 2-0 Elche, Athletic Bilbao 1-1 Real Madrid, Getafe 0-3 Valence, Atlético 5-6 Betis, selon Foot Mercato. Horaires de la 16e journée selon Maxifoot, qui n'affichait que les cinq premiers matchs (programme des 13 et 14 décembre non consulté). Rayo-Athletic (8e journée), interrompu à 0-0 à la 25e minute, reprendra le 9 décembre à huis clos à Vallecas pour les 65 minutes restantes, selon Bilbao Hiria."
   },
   {
    "id": "serie-a",
    "nom": "Serie A",
-   "journee": "14e journée (6-7 décembre)",
+   "journee": "Fin de la 14e journée (7 décembre) et 15e journée (11-14 décembre)",
    "matchs": [
-    {
-     "date": "2026-12-06",
-     "heure": "12:30",
-     "dom": "Genoa",
-     "ext": "Torino",
-     "tv": "DAZN (Italie)"
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "15:00",
-     "dom": "Lazio",
-     "ext": "Atalanta",
-     "tv": "DAZN (Italie)"
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "18:00",
-     "dom": "Juventus",
-     "ext": "Udinese",
-     "tv": "DAZN / Sky (Italie)"
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "20:45",
-     "dom": "Milan",
-     "ext": "Parme",
-     "tv": "DAZN (Italie)"
-    },
     {
      "date": "2026-12-07",
      "heure": "18:30",
@@ -146,29 +208,131 @@
      "dom": "Fiorentina",
      "ext": "Cagliari",
      "tv": "DAZN / Sky (Italie)"
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "20:45",
+     "dom": "Udinese",
+     "ext": "Frosinone"
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "15:00",
+     "dom": "Cagliari",
+     "ext": "Venise"
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "18:00",
+     "dom": "Lecce",
+     "ext": "Sassuolo"
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "20:45",
+     "dom": "Côme",
+     "ext": "Bologne"
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "12:30",
+     "dom": "Lazio",
+     "ext": "Roma"
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "15:00",
+     "dom": "Inter",
+     "ext": "Torino"
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "18:00",
+     "dom": "Parme",
+     "ext": "Fiorentina"
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "20:45",
+     "dom": "Naples",
+     "ext": "Milan"
+    },
+    {
+     "date": "2026-12-14",
+     "heure": "18:30",
+     "dom": "Atalanta",
+     "ext": "Genoa"
+    },
+    {
+     "date": "2026-12-14",
+     "heure": "20:45",
+     "dom": "Juventus",
+     "ext": "Monza"
     }
    ],
-   "note": "Samedi 5 décembre (14e journée) : Monza 2-0 Côme, Frosinone 4-4 Inter, Naples 0-1 Lecce, selon Foot Mercato ; vendredi 4 : Bologne 1-0 Roma. Programme, horaires et diffuseurs italiens selon le calendrier des anticipi e posticipi publié par la Lega Serie A, repris par Calcio d'Angolo (26 sept. 2026) ; Juventus-Udinese confirmé par la Juventus."
+   "note": "Dimanche 6 décembre (14e journée) : Genoa 2-2 Torino, Lazio 2-2 Atalanta, Juventus 4-0 Udinese, Milan 1-0 Parme, selon Foot Mercato. Programme de la 15e journée selon TuttoAtalanta ; diffuseurs des matchs du 7 décembre selon la Lega Serie A (via Calcio d'Angolo)."
   },
   {
    "id": "bundesliga",
    "nom": "Bundesliga",
-   "journee": "12e journée (fin le 6 décembre)",
+   "journee": "13e journée (11-13 décembre)",
    "matchs": [
     {
-     "date": "2026-12-06",
-     "heure": "15:30",
-     "dom": "Schalke 04",
-     "ext": "Dortmund"
+     "date": "2026-12-11",
+     "heure": "20:30",
+     "dom": "Hambourg",
+     "ext": "Schalke 04"
     },
     {
-     "date": "2026-12-06",
+     "date": "2026-12-12",
+     "heure": "15:30",
+     "dom": "Cologne",
+     "ext": "Leipzig"
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "15:30",
+     "dom": "Dortmund",
+     "ext": "Augsbourg"
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "15:30",
+     "dom": "Stuttgart",
+     "ext": "Union Berlin"
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "15:30",
+     "dom": "Paderborn",
+     "ext": "Elversberg"
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "18:30",
+     "dom": "Mönchengladbach",
+     "ext": "Francfort"
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "15:30",
+     "dom": "Mayence",
+     "ext": "Fribourg"
+    },
+    {
+     "date": "2026-12-13",
      "heure": "17:30",
-     "dom": "Elversberg",
-     "ext": "Stuttgart"
+     "dom": "Hoffenheim",
+     "ext": "Bayern"
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "19:30",
+     "dom": "Werder Brême",
+     "ext": "Leverkusen"
     }
    ],
-   "note": "Samedi 5 décembre (12e journée) : Leipzig 1-3 Mayence, Leverkusen 3-1 Mönchengladbach, Fribourg 1-1 Hoffenheim, Augsbourg 2-0 Cologne, Union Berlin 1-2 Hambourg, Francfort 2-1 Werder Brême, selon Foot Mercato ; vendredi 4 : Bayern 1-0 Paderborn. Horaires selon anstosszeiten.de, concordants avec Hessenschau."
+   "note": "Dimanche 6 décembre (fin de la 12e journée) : Schalke 0-1 Dortmund, Elversberg 5-2 Stuttgart, selon Foot Mercato ; Dortmund repasse en tête, selon Flashscore. Programme et horaires (heure de Paris) de la 13e journée selon Maxifoot."
   },
   {
    "id": "ligue-des-champions",
@@ -284,7 +448,7 @@
      "ext": "Lille"
     }
    ],
-   "note": "Programme et horaires (heure de Paris) relevés sur Maxifoot (vérifié le 6 décembre)."
+   "note": "Aucune journée jouée depuis la 5e (24-25 novembre). Programme et horaires (heure de Paris) relevés sur Maxifoot (vérifié le 6 décembre) ; calendrier de la phase de ligue selon l'UEFA."
   },
   {
    "id": "ligue-europa",
@@ -523,17 +687,21 @@
    "nom": "Sélections nationales",
    "journee": "Aucun match des Bleus avant mars 2027",
    "matchs": [],
-   "note": "Tirage au sort des qualifications de l'Euro 2028 le dimanche 6 décembre 2026 à 18 h (heure de Paris) à l'International Convention Centre de Belfast, selon l'UEFA ; matchs entre mars et novembre 2027 selon la FFF. Rassemblements des Bleus prévus en mars et juin 2027 (dates non fixées), selon 90min."
+   "note": "Le tirage au sort des qualifications de l'Euro 2028 était programmé le dimanche 6 décembre 2026 à 18 h (heure de Paris) à Belfast, selon l'UEFA ; matchs entre mars et novembre 2027 selon la FFF. Rassemblements des Bleus prévus en mars et juin 2027 (dates non fixées), selon 90min."
   }
  ],
  "sources": [
   {
-   "nom": "Foot Mercato – résultats du samedi 5 décembre 2026",
-   "url": "https://www.footmercato.net/live/2026-12-05"
+   "nom": "Foot Mercato – résultats du dimanche 6 décembre 2026",
+   "url": "https://www.footmercato.net/live/2026-12-06"
   },
   {
-   "nom": "Hessenschau – Bundesliga 2026/27, 12e journée (programme)",
-   "url": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100~_matchday-12.html"
+   "nom": "TuttoAtalanta – Serie A, programme de la 15e journée (6 déc. 2026)",
+   "url": "https://www.tuttoatalanta.com/serie-a/serie-a-14a-giornata-risultati-classifica-aggiornata-atalanta-ferma-lazio-olimpico-143327"
+  },
+  {
+   "nom": "Flashscore – Schalke 0-1 Dortmund, Dortmund de retour en tête (6 déc. 2026)",
+   "url": "https://www.flashscore.com/news/schalke-dortmund-match-report-december-06-2026/0x0iETd4/"
   },
   {
    "nom": "UEFA – Ligue des champions 2026/27 : calendrier de la phase de ligue (4 nov. 2026)",
@@ -572,14 +740,6 @@
    "url": "https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"
   },
   {
-   "nom": "Real Madrid – L'Athletic-Real Madrid se jouera le dimanche 6 décembre à 16 h 15 (15 nov. 2026)",
-   "url": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-athletic-club-real-madrid-se-jugara-el-domingo-6-de-diciembre-a-las-16-15-h-15-11-2026"
-  },
-  {
-   "nom": "LaLiga – Atlético-Betis (15e journée)",
-   "url": "https://www.laliga.com/es-NG/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-real-betis-15"
-  },
-  {
    "nom": "LaLiga – Séville-Malaga (15e journée)",
    "url": "https://www.laliga.com/es-NL/partido/temporada-2026-2027-laliga-ea-sports-sevilla-fc-malaga-cf-15"
   },
@@ -592,23 +752,19 @@
    "url": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove"
   },
   {
-   "nom": "anstosszeiten.de – Bundesliga 12. Spieltag",
-   "url": "https://anstosszeiten.de/bundesliga/spieltag-12/"
-  },
-  {
    "nom": "UEFA – Tirage des qualifications de l'Euro 2028 (18 nov. 2026)",
    "url": "https://www.uefa.com/euro2028/news/02ab-220f53285777-d06eb4905ec1-1000--uefa-euro-2028-qualifying-draw/"
   },
   {
-   "nom": "Maxifoot – Ligue 1 2026-2027, 13e journée",
+   "nom": "Maxifoot – Ligue 1 2026-2027, 14e journée",
    "url": "https://www.maxifoot.fr/resultat-ligue-1-france.htm"
   },
   {
-   "nom": "Maxifoot – Premier League 2026-2027, 12e et 13e journées",
+   "nom": "Maxifoot – Premier League 2026-2027, 15e journée",
    "url": "https://www.maxifoot.fr/resultat-premier-league-angleterre.htm"
   },
   {
-   "nom": "Maxifoot – Liga 2026-2027, 15e journée",
+   "nom": "Maxifoot – Liga 2026-2027, 15e et 16e journées",
    "url": "https://www.maxifoot.fr/resultat-liga-espagne.htm"
   },
   {
@@ -616,16 +772,8 @@
    "url": "https://www.maxifoot.fr/resultat-serie-a-italie.htm"
   },
   {
-   "nom": "Maxifoot – Bundesliga 2026-2027, 11e et 12e journées",
+   "nom": "Maxifoot – Bundesliga 2026-2027, 13e journée",
    "url": "https://www.maxifoot.fr/resultat-bundesliga-allemagne.htm"
-  },
-  {
-   "nom": "Sky Sports – Matchs de Premier League diffusés en décembre 2026",
-   "url": "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december"
-  },
-  {
-   "nom": "Legz – Premier League 2026-27, 14e journée",
-   "url": "https://www.legz.com.au/epl/fixtures/2026-27/round-14"
   }
  ]
 }

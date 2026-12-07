@@ -3,55 +3,55 @@
  "nom": "Liga",
  "pays": "Espagne",
  "saison": "2026-27",
- "maj": "15e journée en cours : Alavés-Espanyol (vendredi 4 décembre) et les 4 matchs du samedi 5 décembre inclus ; restent Osasuna-Elche, Athletic-Real Madrid, Getafe-Valence et Atlético-Betis le 6 décembre, Séville-Malaga le 7 ; Rayo-Athletic (8e journée) reprendra le 9 décembre",
+ "maj": "15e journée en cours : vendredi 4, samedi 5 et dimanche 6 décembre inclus (Osasuna-Elche 2-0, Athletic-Real Madrid 1-1, Getafe-Valence 0-3, Atlético-Betis 5-6) ; reste Séville-Malaga ce lundi 7 décembre (21 h), Rayo-Athletic (8e journée) le 9 décembre. Classement corrigé : il intègre désormais les matchs avancés/en retard de la semaine du 1er décembre (dont Barça-Atlético 2-1 le 2 décembre), d'où Barça, Real Madrid, Atlético et Real Sociedad à 16 matchs. Série d'évolution non prolongée tant que la 15e journée n'est pas terminée",
  "classement": [
   {
    "pos": 1,
    "club": "Barça",
-   "j": 15,
-   "g": 14,
+   "j": 16,
+   "g": 15,
    "n": 0,
    "p": 1,
-   "bp": 60,
-   "bc": 17,
-   "pts": 42,
+   "bp": 62,
+   "bc": 18,
+   "pts": 45,
    "forme": "VVVVV"
   },
   {
    "pos": 2,
-   "club": "Atlético",
-   "j": 14,
-   "g": 11,
+   "club": "Real Madrid",
+   "j": 16,
+   "g": 12,
    "n": 1,
-   "p": 2,
-   "bp": 29,
-   "bc": 12,
-   "pts": 34,
-   "forme": "VVDVV"
+   "p": 3,
+   "bp": 39,
+   "bc": 14,
+   "pts": 37,
+   "forme": "VVDVN"
   },
   {
    "pos": 3,
-   "club": "Real Madrid",
-   "j": 14,
+   "club": "Atlético",
+   "j": 16,
    "g": 11,
-   "n": 0,
-   "p": 3,
-   "bp": 34,
-   "bc": 13,
-   "pts": 33,
-   "forme": "VVVVD"
+   "n": 1,
+   "p": 4,
+   "bp": 35,
+   "bc": 20,
+   "pts": 34,
+   "forme": "DVVDD"
   },
   {
    "pos": 4,
    "club": "Betis",
-   "j": 14,
-   "g": 8,
+   "j": 15,
+   "g": 9,
    "n": 3,
    "p": 3,
-   "bp": 21,
-   "bc": 17,
-   "pts": 27,
-   "forme": "NVVND"
+   "bp": 27,
+   "bc": 22,
+   "pts": 30,
+   "forme": "VVNDV"
   },
   {
    "pos": 5,
@@ -68,14 +68,14 @@
   {
    "pos": 6,
    "club": "Real Sociedad",
-   "j": 15,
+   "j": 16,
    "g": 7,
    "n": 1,
-   "p": 7,
+   "p": 8,
    "bp": 26,
-   "bc": 30,
+   "bc": 34,
    "pts": 22,
-   "forme": "DVDDD"
+   "forme": "VDDDD"
   },
   {
    "pos": 7,
@@ -91,6 +91,18 @@
   },
   {
    "pos": 8,
+   "club": "Athletic Bilbao",
+   "j": 14,
+   "g": 5,
+   "n": 5,
+   "p": 4,
+   "bp": 20,
+   "bc": 16,
+   "pts": 20,
+   "forme": "VNDVN"
+  },
+  {
+   "pos": 9,
    "club": "Alavés",
    "j": 15,
    "g": 5,
@@ -102,7 +114,7 @@
    "forme": "DNVVN"
   },
   {
-   "pos": 9,
+   "pos": 10,
    "club": "Racing Santander",
    "j": 15,
    "g": 6,
@@ -114,19 +126,19 @@
    "forme": "DVVVD"
   },
   {
-   "pos": 10,
-   "club": "Athletic Bilbao",
-   "j": 13,
+   "pos": 11,
+   "club": "Osasuna",
+   "j": 15,
    "g": 5,
    "n": 4,
-   "p": 4,
-   "bp": 19,
-   "bc": 15,
+   "p": 6,
+   "bp": 16,
+   "bc": 24,
    "pts": 19,
-   "forme": "VVNDV"
+   "forme": "DNVNV"
   },
   {
-   "pos": 11,
+   "pos": 12,
    "club": "La Corogne",
    "j": 15,
    "g": 4,
@@ -138,7 +150,7 @@
    "forme": "VNDDV"
   },
   {
-   "pos": 12,
+   "pos": 13,
    "club": "Rayo Vallecano",
    "j": 14,
    "g": 5,
@@ -149,7 +161,7 @@
    "pts": 18
   },
   {
-   "pos": 13,
+   "pos": 14,
    "club": "Espanyol",
    "j": 15,
    "g": 4,
@@ -160,28 +172,16 @@
    "pts": 17
   },
   {
-   "pos": 14,
-   "club": "Osasuna",
-   "j": 14,
-   "g": 4,
-   "n": 4,
-   "p": 6,
-   "bp": 14,
-   "bc": 24,
-   "pts": 16,
-   "forme": "DDNVN"
-  },
-  {
    "pos": 15,
    "club": "Valence",
-   "j": 14,
-   "g": 3,
+   "j": 15,
+   "g": 4,
    "n": 4,
    "p": 7,
-   "bp": 10,
+   "bp": 13,
    "bc": 21,
-   "pts": 13,
-   "forme": "DVDVN"
+   "pts": 16,
+   "forme": "VDVNV"
   },
   {
    "pos": 16,
@@ -198,14 +198,14 @@
   {
    "pos": 17,
    "club": "Getafe",
-   "j": 14,
+   "j": 15,
    "g": 3,
    "n": 4,
-   "p": 7,
+   "p": 8,
    "bp": 8,
-   "bc": 21,
+   "bc": 24,
    "pts": 13,
-   "forme": "DVDDN"
+   "forme": "VDDND"
   },
   {
    "pos": 18,
@@ -222,14 +222,14 @@
   {
    "pos": 19,
    "club": "Elche",
-   "j": 14,
+   "j": 15,
    "g": 2,
    "n": 5,
-   "p": 7,
+   "p": 8,
    "bp": 17,
-   "bc": 24,
+   "bc": 26,
    "pts": 11,
-   "forme": "VDDND"
+   "forme": "DDNDD"
   },
   {
    "pos": 20,
@@ -267,7 +267,7 @@
   {
    "joueur": "Ante Budimir",
    "club": "Osasuna",
-   "buts": 9
+   "buts": 10
   },
   {
    "joueur": "Fermín López",
@@ -295,13 +295,23 @@
    "buts": 7
   },
   {
+   "joueur": "Álex Baena",
+   "club": "Atlético",
+   "buts": 7
+  },
+  {
    "joueur": "Lucas Boyé",
    "club": "Alavés",
    "buts": 7
   },
   {
-   "joueur": "Álex Baena",
+   "joueur": "Alejandro Grimaldo",
    "club": "Atlético",
+   "buts": 7
+  },
+  {
+   "joueur": "Luka Sučić",
+   "club": "Real Sociedad",
    "buts": 6
   },
   {
@@ -310,18 +320,8 @@
    "buts": 6
   },
   {
-   "joueur": "Alejandro Grimaldo",
-   "club": "Atlético",
-   "buts": 6
-  },
-  {
    "joueur": "Georges Mikautadze",
    "club": "Villarreal",
-   "buts": 6
-  },
-  {
-   "joueur": "Luka Sučić",
-   "club": "Real Sociedad",
    "buts": 6
   }
  ],
@@ -352,13 +352,13 @@
    "passes": 6
   },
   {
-   "joueur": "Mariano Díaz",
-   "club": "Alavés",
-   "passes": 5
-  },
-  {
    "joueur": "Julián Álvarez",
    "club": "Atlético",
+   "passes": 6
+  },
+  {
+   "joueur": "Mariano Díaz",
+   "club": "Alavés",
    "passes": 5
   },
   {
@@ -429,6 +429,26 @@
     "dom": "Barça",
     "ext": "Celta Vigo",
     "score": "4-1"
+   },
+   {
+    "dom": "Osasuna",
+    "ext": "Elche",
+    "score": "2-0"
+   },
+   {
+    "dom": "Athletic Bilbao",
+    "ext": "Real Madrid",
+    "score": "1-1"
+   },
+   {
+    "dom": "Getafe",
+    "ext": "Valence",
+    "score": "0-3"
+   },
+   {
+    "dom": "Atlético",
+    "ext": "Betis",
+    "score": "5-6"
    }
   ]
  },
@@ -522,15 +542,27 @@
    "url": "https://www.lanacion.com.ar/deportes/canchallena/alaves-empato-2-2-con-espanyol-por-la-liga-de-espana-nid04122026/"
   },
   {
-   "nom": "Maxifoot – classement Liga 2026-2027 (Athletic et Rayo avec un match de moins)",
+   "nom": "Maxifoot – classement Liga 2026-2027 mis à jour le 5 déc. 2026 à 23h01 (base du calcul, matchs de la semaine inclus)",
    "url": "https://www.maxifoot.fr/resultat-liga-espagne.htm"
   },
   {
-   "nom": "Foot Mercato – buteurs Liga 2026/2027 (relevé du 5 déc. avant Villarreal-Real Sociedad et Barça-Celta, complété avec leurs buts)",
+   "nom": "Estrella Digital – Athletic 1-1 Real Madrid (Laporte, Huijsen ; Tchouaméni expulsé), Getafe 0-3 Valence, Osasuna 2-0 Elche et classement (6 déc. 2026)",
+   "url": "https://www.estrelladigital.es/deportes/futbol/athletic-real-madrid-1-1-huijsen-laporte-tchouameni-getafe-valencia-osasuna-elche-clasificacion-laliga/20261206211932454724.html"
+  },
+  {
+   "nom": "The Sports Encounter – le Betis gagne 6-5 chez l'Atlético, le Real Madrid accroché (7 déc. 2026)",
+   "url": "https://thesportsencounter.com/2026/12/07/la-liga-results-betis-atletico-11-goal-thriller-madrid/"
+  },
+  {
+   "nom": "La Nación (AP) – tour d'Europe du 6 déc. 2026",
+   "url": "https://www.lanacion.com.ar/usa/real-madrid-drops-more-points-in-spain-mussolini-scores-for-unbeaten-lazio-and-arsenal-scrapes-draw-nid06122026/"
+  },
+  {
+   "nom": "Foot Mercato – buteurs Liga 2026/2027 (mis à jour le 7 déc. à 5h21, dimanche inclus)",
    "url": "https://www.footmercato.net/espagne/liga/buteur"
   },
   {
-   "nom": "Foot Mercato – passeurs Liga 2026/2027",
+   "nom": "Foot Mercato – passeurs Liga 2026/2027 (relevé du 6 déc., complété avec la passe de Julián Álvarez à Jonathan David)",
    "url": "https://www.footmercato.net/espagne/liga/passeur"
   }
  ]
