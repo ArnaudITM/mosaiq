@@ -1,5 +1,5 @@
 {
- "maj": "7 décembre 2026, 5h30 – semaine 13 : tous les matchs du dimanche 6 décembre sont intégrés, y compris le Sunday Night Football (Steelers 13-10 Texans) ; le Monday Night Football Seahawks-Cowboys (nuit du 7 au 8 décembre, 2h15 heure de Paris) n'est pas encore joué. Bilans et ordre dans les divisions selon le fil de données Sportradar consulté le 7 décembre ; égalités (Steelers-Bengals et Broncos-Chiefs à 9-3/8-4, Lions-Vikings à 9-3, Falcons-Saints à 3-9) non départagées par Mosaiq. Chargers, Dolphins et Titans sont éliminés de la course aux play-offs selon Sportradar. Leaders statistiques selon ESPN (chiffres relevés le 30 novembre, non revérifiés). Programme de la semaine 14 (10 au 14 décembre) selon Sportradar ; le Monday Night de la semaine 14 n'y figure pas encore et Cowboys, Steelers, Jaguars et Cardinals sont absents du programme consulté (exempts non confirmés). Heure de Paris = heure de l'Est + 6 h.",
+ "maj": "8 décembre 2026, 5h30 – semaine 13 complète : le Monday Night Football Seahawks 36-10 Cowboys (nuit du 7 au 8 décembre) est intégré. Bilans et ordre dans les divisions selon le fil de données Sportradar consulté le 8 décembre ; égalités (Steelers-Bengals et Broncos-Chiefs à 8-4/9-3, Lions-Vikings à 9-3, Seahawks-Rams à 7-5, Falcons-Saints à 3-9) départagées selon le rang Sportradar. Chargers, Dolphins et Titans sont éliminés de la course aux play-offs selon Sportradar. Leaders statistiques selon ESPN (chiffres relevés le 30 novembre, non revérifiés). Programme de la semaine 14 (10 au 15 décembre) selon Sportradar, Monday Night Jaguars-Steelers compris ; Cowboys et Cardinals, absents de ce programme, sont présumés exempts (non confirmé par une source officielle). Heure de Paris = heure de l'Est + 6 h.",
  "divisions": [
   {
    "nom": "AFC Est",
@@ -135,7 +135,7 @@
     {
      "equipe": "Cowboys",
      "v": 5,
-     "d": 7,
+     "d": 8,
      "n": 0
     },
     {
@@ -214,14 +214,14 @@
      "n": 0
     },
     {
-     "equipe": "Rams",
+     "equipe": "Seahawks",
      "v": 7,
      "d": 5,
      "n": 0
     },
     {
-     "equipe": "Seahawks",
-     "v": 6,
+     "equipe": "Rams",
+     "v": 7,
      "d": 5,
      "n": 0
     },
@@ -346,6 +346,13 @@
  },
  "derniers": [
   {
+   "date": "2026-12-07",
+   "dom": "Seahawks",
+   "ext": "Cowboys",
+   "score_dom": 36,
+   "score_ext": 10
+  },
+  {
    "date": "2026-12-06",
    "dom": "Steelers",
    "ext": "Texans",
@@ -456,25 +463,11 @@
    "ext": "Seahawks",
    "score_dom": 20,
    "score_ext": 17
-  },
-  {
-   "date": "2026-11-29",
-   "dom": "Cardinals",
-   "ext": "Commanders",
-   "score_dom": 17,
-   "score_ext": 27
   }
  ],
  "a_venir": {
-  "semaine": "Fin de la semaine 13 (Monday Night) et semaine 14 (10 au 14 décembre) – dates et heures de Paris",
+  "semaine": "Semaine 14 (10 au 15 décembre) – dates et heures de Paris",
   "matchs": [
-   {
-    "date": "2026-12-08",
-    "heure_paris": "02:15",
-    "dom": "Seahawks",
-    "ext": "Cowboys",
-    "tv_us": "MNF"
-   },
    {
     "date": "2026-12-11",
     "heure_paris": "02:15",
@@ -572,11 +565,29 @@
     "dom": "Packers",
     "ext": "Bills",
     "tv_us": "SNF"
+   },
+   {
+    "date": "2026-12-15",
+    "heure_paris": "02:15",
+    "dom": "Jaguars",
+    "ext": "Steelers",
+    "tv_us": "MNF"
    }
   ],
-  "exempts": []
+  "exempts": [
+   "Cowboys",
+   "Cardinals"
+  ]
  },
  "infos": [
+  {
+   "titre": "Seattle corrige Dallas au Monday Night Football",
+   "texte": "Les Seahawks ont battu les Cowboys 36-10 lundi soir à Seattle, selon les données Sportradar. Menés 0-7 après une passe de touchdown de 67 yards de Dak Prescott pour CeeDee Lamb, puis 7-10, ils ont inscrit les 29 derniers points du match : Zach Charbonnet (23 courses, 111 yards) et le tight end AJ Barner ont marqué chacun deux touchdowns à la course, et Jason Myers a réussi trois field goals. Sam Darnold a complété 10 passes sur 14 pour 137 yards. La défense de Seattle a provoqué trois pertes de balle (interceptions d'Uchenna Nwosu et Devon Witherspoon, fumble de Prescott forcé par Dante Fowler Jr.). Les Seahawks (7-5) passent devant les Rams au 2e rang de la NFC Ouest ; Dallas tombe à 5-8.",
+   "source": {
+    "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 8 déc. 2026)",
+    "url": "https://www.nfl.com/standings/league/2026/reg"
+   }
+  },
   {
    "titre": "Arizona renverse Philadelphie sur un field goal à 1 min 16 de la fin",
    "texte": "Les Cardinals ont battu les Eagles 39-38 dimanche à Glendale, selon les données Sportradar. Menés 27-38 au quatrième quart-temps, ils sont revenus grâce à une passe de touchdown de 91 yards de Kedon Slovis pour Reggie Virgil (conversion à deux points manquée), avant que Chad Ryland ne réussisse son quatrième field goal (32 yards) à 1 min 16 de la fin. Slovis a lancé pour 309 yards et trois touchdowns, Tyler Allgeier a couru 141 yards. Côté Philadelphie, Saquon Barkley a couru 100 yards avec deux touchdowns et Jalen Carter a marqué sur un retour d'interception. Les Eagles tombent à 4-8.",
@@ -618,10 +629,10 @@
    }
   },
   {
-   "titre": "Seattle-Dallas en clôture de la semaine 13",
-   "texte": "Les Seahawks (6-5) reçoivent les Cowboys (5-7) lundi soir, à 2h15 dans la nuit de lundi à mardi (heure de Paris), pour le Monday Night Football, selon Sportradar. La semaine 14 s'ouvrira jeudi avec Patriots-Vikings (2h15 dans la nuit de jeudi à vendredi), avant Packers-Bills au Sunday Night Football le 13 décembre.",
+   "titre": "Semaine 14 : Patriots-Vikings en ouverture jeudi",
+   "texte": "La semaine 14 s'ouvre avec Patriots-Vikings dans la nuit de jeudi à vendredi (2h15, heure de Paris), selon Sportradar. Dimanche 13 décembre, Packers-Bills est programmé au Sunday Night Football (2h20 dans la nuit de dimanche à lundi), et Jaguars-Steelers clôturera la semaine au Monday Night Football (2h15 dans la nuit du 14 au 15 décembre). Cowboys et Cardinals ne figurent pas au programme.",
    "source": {
-    "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 7 déc. 2026)",
+    "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 8 déc. 2026)",
     "url": "https://www.nfl.com/standings/league/2026/reg"
    }
   },
@@ -632,27 +643,11 @@
     "nom": "FOX Sports – Chiefs-Rams, feuille de match semaine 13 (3 déc. 2026)",
     "url": "https://www.foxsports.com/nfl/week-13-kansas-city-chiefs-vs-los-angeles-rams-dec-03-2026-game-boxscore-11297"
    }
-  },
-  {
-   "titre": "Carolina s'impose à Tampa Bay et prend le large en NFC Sud",
-   "texte": "Les Panthers ont battu les Buccaneers 38-20 lundi soir à Tampa, selon les données Sportradar : Chuba Hubbard a couru 198 yards en 25 portées avec trois touchdowns, et Bryce Young a complété 22 passes sur 29 pour 304 yards et deux touchdowns, dont un de 15 yards pour Jalen Coker (162 yards en réception). La défense de Carolina a réussi six sacks et deux interceptions face à Baker Mayfield ; Bucky Irving a couru 144 yards et marqué deux touchdowns pour Tampa Bay, dont le kicker a manqué deux field goals. Carolina (6-5) compte trois victoires d'avance sur ses trois rivaux de division (3-8).",
-   "source": {
-    "nom": "FOX Sports – Panthers 38-20 Buccaneers, feuille de match (30 nov. 2026 ; statistiques selon Sportradar)",
-    "url": "https://www.foxsports.com/nfl/week-12-carolina-panthers-vs-tampa-bay-buccaneers-nov-30-2026-game-boxscore-11296"
-   }
-  },
-  {
-   "titre": "Las Vegas s'impose à Cleveland au pied",
-   "texte": "Les Raiders ont battu les Browns 16-13 dimanche soir à Cleveland, selon les données Sportradar : Matt Gay a réussi trois field goals (54, 38 et 43 yards), dont celui de la victoire à 6 min 44 de la fin, et Fernando Mendoza a lancé une passe de touchdown de 22 yards pour Michael Mayer. Le seul touchdown de Cleveland est venu d'une passe de 4 yards pour Jerry Jeudy à la fin de la première période. Las Vegas passe à 5-7, Cleveland recule à 6-5.",
-   "source": {
-    "nom": "ESPN – Programme et résultats semaine 12 2026 (scores selon Sportradar)",
-    "url": "https://www.espn.com/nfl/schedule/_/week/12"
-   }
   }
  ],
  "sources": [
   {
-   "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 7 déc. 2026)",
+   "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 8 déc. 2026)",
    "url": "https://www.nfl.com/standings/league/2026/reg"
   },
   {

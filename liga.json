@@ -3,7 +3,7 @@
  "nom": "Liga",
  "pays": "Espagne",
  "saison": "2026-27",
- "maj": "15e journée en cours : vendredi 4, samedi 5 et dimanche 6 décembre inclus (Osasuna-Elche 2-0, Athletic-Real Madrid 1-1, Getafe-Valence 0-3, Atlético-Betis 5-6) ; reste Séville-Malaga ce lundi 7 décembre (21 h), Rayo-Athletic (8e journée) le 9 décembre. Classement corrigé : il intègre désormais les matchs avancés/en retard de la semaine du 1er décembre (dont Barça-Atlético 2-1 le 2 décembre), d'où Barça, Real Madrid, Atlético et Real Sociedad à 16 matchs. Série d'évolution non prolongée tant que la 15e journée n'est pas terminée",
+ "maj": "15e journée terminée (lundi 7 décembre : Séville 6-1 Malaga). Reste le match en retard Rayo-Athletic (8e journée, interrompu à 0-0) le 9 décembre. Barça, Real Madrid, Atlético et Real Sociedad comptent 16 matchs (matchs avancés/en retard de la semaine du 1er décembre inclus). Buteurs : relevé Foot Mercato du 7 décembre, avant Séville-Malaga (aucun buteur du lundi n'atteint le seuil de la liste) ; passeurs : relevé antérieur au lundi",
  "classement": [
   {
    "pos": 1,
@@ -56,14 +56,14 @@
   {
    "pos": 5,
    "club": "Séville",
-   "j": 14,
-   "g": 6,
+   "j": 15,
+   "g": 7,
    "n": 4,
    "p": 4,
-   "bp": 22,
-   "bc": 22,
-   "pts": 22,
-   "forme": "VDNNV"
+   "bp": 28,
+   "bc": 23,
+   "pts": 25,
+   "forme": "DNNVV"
   },
   {
    "pos": 6,
@@ -234,12 +234,12 @@
   {
    "pos": 20,
    "club": "Malaga",
-   "j": 14,
+   "j": 15,
    "g": 0,
    "n": 5,
-   "p": 9,
-   "bp": 12,
-   "bc": 28,
+   "p": 10,
+   "bp": 13,
+   "bc": 34,
    "pts": 5
   }
  ],
@@ -403,7 +403,7 @@
   }
  ],
  "derniere_journee": {
-  "label": "15e journée en cours",
+  "label": "15e journée",
   "matchs": [
    {
     "dom": "Alavés",
@@ -449,6 +449,11 @@
     "dom": "Atlético",
     "ext": "Betis",
     "score": "5-6"
+   },
+   {
+    "dom": "Séville",
+    "ext": "Malaga",
+    "score": "6-1"
    }
   ]
  },
@@ -461,7 +466,8 @@
    11,
    12,
    13,
-   14
+   14,
+   15
   ],
   "clubs": {
    "Barça": [
@@ -471,7 +477,8 @@
     30,
     33,
     36,
-    39
+    39,
+    45
    ],
    "Real Madrid": [
     18,
@@ -480,7 +487,8 @@
     27,
     30,
     33,
-    33
+    33,
+    37
    ],
    "Atlético": [
     19,
@@ -489,6 +497,7 @@
     28,
     28,
     31,
+    34,
     34
    ],
    "Betis": [
@@ -498,13 +507,15 @@
     23,
     26,
     27,
-    27
+    27,
+    30
    ],
    "Real Sociedad": [
     13,
     16,
     19,
     19,
+    22,
     22,
     22,
     22
@@ -516,11 +527,24 @@
     17,
     18,
     19,
-    22
+    22,
+    25
    ]
   }
  },
  "sources": [
+  {
+   "nom": "Foot Mercato – résultats du lundi 7 décembre 2026 (Séville 6-1 Malaga, Venise 2-1 Sassuolo, Fiorentina 3-1 Cagliari)",
+   "url": "https://www.footmercato.net/live/2026-12-07"
+  },
+  {
+   "nom": "Infobae (EFE) – 6-1 : le Séville se déchaîne et s'accroche à la 5e place, Malaga s'enfonce (7 déc. 2026)",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/07/6-1-el-sevilla-se-desata-para-aferrarse-a-la-quinta-plaza-y-hunde-aun-mas-al-malaga/"
+  },
+  {
+   "nom": "La Nación – Séville bat Malaga 6-1 (7 déc. 2026)",
+   "url": "https://www.lanacion.com.ar/deportes/canchallena/sevilla-vencio-6-1-a-malaga-por-la-liga-de-espana-2026-nid07122026/"
+  },
   {
    "nom": "Foot Mercato – résultats du samedi 5 décembre 2026 (Ligue 1, Premier League, Liga)",
    "url": "https://www.footmercato.net/live/2026-12-05"

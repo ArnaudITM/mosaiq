@@ -1,7 +1,7 @@
 {
-  "maj": "7 décembre 2026 – Classement ATP officiel du 30 novembre 2026 (atptour.com), inchangé pendant l'intersaison ; liste des Français du top 100 vérifiée sur ce classement (Van Assche 33e, Mannarino 59e, Jacquet 86e). Top 20 WTA revérifié sur wtatennis.com le 4 décembre ; Françaises du top 100 : Parry (34e) confirmée, Jeanjean et Ferro non revérifiées (le bilan WTA du 19 novembre les situait 90e et 99e en fin d'année). Classements non revérifiés du 5 au 7 décembre (aucune nouvelle publication attendue). Intersaison : Clara Burel a remporté dimanche le WTA 125 d'Angers (6-7, 7-6, 6-4 contre Aliona Falei, selon My Angers) et devrait passer d'environ 152e à 124e mondiale ; résultat de la finale des Interclubs de Pro A (samedi 5 décembre à Grenoble) non vérifié ; exhibition Alcaraz-Fonseca à São Paulo le 12 décembre ; ATP Awards à partir du 14 décembre ; Six Kings Slam reporté à fin décembre (dates non précisées) ; puis United Cup et Open d'Australie.",
+  "maj": "8 décembre 2026 – Classement ATP officiel du 7 décembre 2026 (atptour.com) : top 20 identique à celui du 30 novembre, Français du top 100 inchangés (Fils 6e, Van Assche 33e, Humbert 38e, Halys 45e, Géa 48e, Rinderknech 57e, Mannarino 59e, Atmane 75e, Droguet 80e, Jacquet 86e, Bonzi 93e). Top 20 WTA revérifié sur wtatennis.com le 7 décembre (seul changement : Chwalińska 2 987 points) ; Françaises du top 100 : Parry (34e) confirmée, Jeanjean et Ferro non revérifiées. Clara Burel, titrée à Angers, est 124e mondiale selon la FFT ; Thomas Faurel monte au 237e rang ATP. Interclubs de Pro A : Boulogne-sur-Mer (messieurs) et Boulogne-Billancourt (dames) titrés à Grenoble, selon la FFT (scores non précisés). Calendrier : exhibition Alcaraz-Fonseca à São Paulo le 12 décembre ; ATP Awards à partir du 14 décembre ; Six Kings Slam reporté à fin décembre (dates non précisées) ; puis United Cup et Open d'Australie.",
   "atp": {
-    "date": "30 novembre 2026 (classement officiel ATP)",
+    "date": "7 décembre 2026 (classement officiel ATP)",
     "top": [
       {
         "rang": 1,
@@ -126,7 +126,7 @@
     ]
   },
   "wta": {
-    "date": "classement en vigueur sur wtatennis.com, consulté le 4 décembre 2026 (classement de fin d'année publié après les WTA Finals le 16 novembre)",
+    "date": "classement en vigueur sur wtatennis.com, consulté le 7 décembre 2026",
     "top": [
       {
         "rang": 1,
@@ -198,7 +198,7 @@
         "rang": 12,
         "joueur": "Maja Chwalińska",
         "pays": "POL",
-        "points": 3001
+        "points": 2987
       },
       {
         "rang": 13,
@@ -446,6 +446,30 @@
   ],
   "infos": [
     {
+      "titre": "Interclubs : Boulogne-sur-Mer conserve son titre, Boulogne-Billancourt sacré chez les dames",
+      "texte": "Le TC Boulogne-sur-Mer a remporté un deuxième titre consécutif de champion de France de Pro A messieurs en battant le CT Clermontois, au terme d'une finale serrée disputée à Grenoble le week-end dernier, selon la FFT. Chez les dames, le TC Boulogne-Billancourt a décroché son premier titre face à son voisin du TC Paris. La fédération ne précise pas les scores.",
+      "source": {
+        "nom": "FFT – Une semaine en bleu : Faurel, Burel, Interclubs de Pro A (7 déc. 2026)",
+        "url": "https://www.fft.fr/actualites/semaine-bleu-faurel-challenger-burel-wta-pro-a-gianotti-beach-efremova-jade"
+      }
+    },
+    {
+      "titre": "Burel 124e mondiale, premier titre Challenger pour Thomas Faurel",
+      "texte": "Après son titre au WTA 125 d'Angers, son quatrième de la saison après le W35 de Nice et les WTA 125 de Valence et Lisbonne, Clara Burel pointe au 124e rang mondial dans le classement publié lundi, alors qu'elle était retombée autour de la 1 500e place en mai, selon la FFT. Thomas Faurel a remporté son premier tournoi Challenger, à Chișinău (Moldavie), et gagne 36 places pour atteindre le 237e rang, son meilleur classement ; il est le 17e Français titré en Challenger cette saison, selon la même source.",
+      "source": {
+        "nom": "FFT – Une semaine en bleu : Faurel, Burel, Interclubs de Pro A (7 déc. 2026)",
+        "url": "https://www.fft.fr/actualites/semaine-bleu-faurel-challenger-burel-wta-pro-a-gianotti-beach-efremova-jade"
+      }
+    },
+    {
+      "titre": "Sorana Cîrstea renonce à sa retraite, Kyrgios rejoue samedi",
+      "texte": "La Roumaine Sorana Cîrstea, 16e mondiale, a annoncé vendredi sur les réseaux sociaux qu'elle poursuivrait sa carrière en 2027, revenant sur sa retraite annoncée, selon The Athletic cité par Fiend at Court. Nick Kyrgios doit disputer samedi un match de la Tennis Victoria Premier League, le premier depuis une suspension d'un mois pour usage de drogue, selon ABC.",
+      "source": {
+        "nom": "Fiend at Court – Tennis Beyond the Headlines (7 déc. 2026), d'après The Athletic et ABC",
+        "url": "https://fiendatcourt.com/tennis-beyond-the-headlines-december-7-2026/"
+      }
+    },
+    {
       "titre": "WTA 125 d'Angers : Clara Burel s'offre un deuxième titre",
       "texte": "Clara Burel a remporté dimanche le WTA 125 d'Angers en battant la Biélorusse Aliona Falei (200e mondiale) 6-7, 7-6, 6-4 en 3 h 22, rapporte My Angers. Menée d'un set après avoir laissé filer un avantage de 4-0 dans le premier jeu décisif, la Française a remporté le second 7-2 avant de faire la différence au troisième set. Elle s'était déjà imposée à Angers en 2023 ; les 125 points gagnés devraient la faire passer de la 152e à environ la 124e place mondiale, selon la même source.",
       "source": {
@@ -607,6 +631,22 @@
     }
   ],
   "sources": [
+    {
+      "nom": "FFT – Une semaine en bleu : Faurel, Burel, Interclubs de Pro A (7 déc. 2026)",
+      "url": "https://www.fft.fr/actualites/semaine-bleu-faurel-challenger-burel-wta-pro-a-gianotti-beach-efremova-jade"
+    },
+    {
+      "nom": "Fiend at Court – Tennis Beyond the Headlines (7 déc. 2026), d'après The Athletic et ABC",
+      "url": "https://fiendatcourt.com/tennis-beyond-the-headlines-december-7-2026/"
+    },
+    {
+      "nom": "ATP Tour – classement officiel du 7 décembre 2026 (top 100)",
+      "url": "https://www.atptour.com/en/rankings/singles?rankRange=0-100&region=all&countryCode=FRA"
+    },
+    {
+      "nom": "WTA – classement en simple (consulté le 7 déc. 2026)",
+      "url": "https://www.wtatennis.com/rankings/singles"
+    },
     {
       "nom": "My Angers – Clara Burel remporte l'Open d'Angers au terme d'une finale de plus de trois heures (6 déc. 2026)",
       "url": "https://my-angers.info/12/06/tennis-clara-burel-remporte-lopen-dangers-au-terme-dune-finale-de-plus-de-trois-heures/203655"

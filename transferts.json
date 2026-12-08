@@ -1,5 +1,5 @@
 {
- "maj": "7 décembre 2026",
+ "maj": "8 décembre 2026",
  "fenetre": "Mercato d'hiver : ouverture le 1er janvier 2027 (dates selon les pays)",
  "dates_fenetre": [
   {
@@ -32,6 +32,76 @@
   }
  ],
  "items": [
+  {
+   "joueur": "JJ Gabriel",
+   "de": "Man United",
+   "vers": "Real Madrid",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "avancé",
+   "texte": "Manchester United et le Real Madrid sont en négociations pour l'attaquant de 16 ans, qui aurait trouvé un accord avec le club madrilène, selon le journaliste Ben Jacobs, cité par TEAMtalk le 7 décembre. Aucune annonce officielle des clubs ; les modalités et le calendrier d'un départ restent à définir.",
+   "source": {
+    "nom": "TEAMtalk (d'après Ben Jacobs)",
+    "url": "https://teamtalk.com/manchester-united/real-madrid-man-utd-jj-gabriel-january-transfer-latest"
+   },
+   "date": "2026-12-07"
+  },
+  {
+   "joueur": "Gustavo Varela",
+   "de": "Monza",
+   "vers": "Inter",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "L'Inter préparerait une offre de 25 millions d'euros plus bonus pour l'attaquant de Monza, deuxième meilleur buteur de Serie A (12 buts), avec un éventuel prêt à Monza jusqu'à la fin de saison ; Monza demanderait 35 millions et Naples et la Juventus seraient aussi intéressés, selon TuttoMercatoWeb (7 décembre).",
+   "source": {
+    "nom": "TuttoMercatoWeb – Calciomercato no stop (7 déc. 2026)",
+    "url": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529"
+   },
+   "date": "2026-12-07"
+  },
+  {
+   "joueur": "David Raum",
+   "de": "Leipzig",
+   "vers": "Milan",
+   "championnat": "bundesliga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le latéral gauche de Leipzig, sous contrat jusqu'en juin 2027, est suivi par Milan et la Juventus, selon TuttoMercatoWeb (7 décembre), qui précise que Milan souhaite céder Pervis Estupiñán.",
+   "source": {
+    "nom": "TuttoMercatoWeb – Calciomercato no stop (7 déc. 2026)",
+    "url": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529"
+   },
+   "date": "2026-12-07"
+  },
+  {
+   "joueur": "Alejandro Balde",
+   "de": "Barça",
+   "vers": "Roma",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "La Roma étudierait la piste du latéral du FC Barcelone, évalué à environ 25 millions d'euros, pour remplacer Wesley, selon TuttoMercatoWeb (7 décembre).",
+   "source": {
+    "nom": "TuttoMercatoWeb – Calciomercato no stop (7 déc. 2026)",
+    "url": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529"
+   },
+   "date": "2026-12-07"
+  },
+  {
+   "joueur": "Antonio Nusa",
+   "de": "Leipzig",
+   "vers": "",
+   "championnat": "bundesliga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Arsenal et le PSG s'intéresseraient à l'ailier norvégien de Leipzig, sous contrat jusqu'en 2029, selon TuttoMercatoWeb (7 décembre) ; le joueur a minimisé ces rumeurs.",
+   "source": {
+    "nom": "TuttoMercatoWeb – Calciomercato no stop (7 déc. 2026)",
+    "url": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529"
+   },
+   "date": "2026-12-07"
+  },
   {
    "joueur": "Leonardo Balerdi",
    "de": "OM",
@@ -105,20 +175,6 @@
    "date": "2026-12-04"
   },
   {
-   "joueur": "Destiny Udogie",
-   "de": "Tottenham",
-   "vers": "Milan",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "L'AC Milan, intéressé par le latéral gauche italien de Tottenham, ferait face à la concurrence de la Juventus et de la Roma, selon La Gazzetta dello Sport, reprise par la revue de presse de Sky Sports.",
-   "source": {
-    "nom": "Sky Sports (d'après La Gazzetta dello Sport)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk/13620148/nico-paz-transfer-real-madrid-left-amused-by-man-utd-boss-mauricio-pochettinos-interest-in-como-star-paper-talk"
-   },
-   "date": "2026-12-04"
-  },
-  {
    "joueur": "Younes Ebnoutalib",
    "de": "Francfort",
    "vers": "Dortmund",
@@ -174,63 +230,6 @@
    },
    "date": "2026-12-04",
    "a_verifier": "FootballTransfers évoquait le 3 décembre un « accord » trouvé par la Roma pour un transfert en janvier, sans source nommée ni club acheteur ; information contradictoire non retenue."
-  },
-  {
-   "joueur": "Joshua Zirkzee",
-   "de": "Man United",
-   "vers": "",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Manchester United s'attend à au moins trois départs en janvier, l'attaquant néerlandais de 25 ans, le défenseur Ayden Heaven (20 ans) et le défenseur argentin Lisandro Martínez (28 ans) étant les plus susceptibles de partir, selon le Daily Mail, repris par Sky Sports vendredi 4 décembre.",
-   "source": {
-    "nom": "Sky Sports (d'après le Daily Mail)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk"
-   },
-   "date": "2026-12-04"
-  },
-  {
-   "joueur": "Lewis Hall",
-   "de": "Newcastle",
-   "vers": "Liverpool",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Liverpool a renoncé au latéral gauche anglais de 22 ans, le poste n'étant plus une priorité pour le mercato de janvier, selon le Daily Express, repris par Sky Sports vendredi 4 décembre.",
-   "source": {
-    "nom": "Sky Sports (d'après le Daily Express)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk"
-   },
-   "date": "2026-12-04"
-  },
-  {
-   "joueur": "Ryan Gravenberch",
-   "de": "Liverpool",
-   "vers": "Chelsea",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Chelsea s'intéresserait au milieu néerlandais de 24 ans, selon Football365, mais Liverpool n'envisage pas de le vendre à court terme, selon le journaliste Pete O'Rourke, d'après une revue de presse de The False 9 vendredi 4 décembre. Aucune offre n'a été signalée.",
-   "source": {
-    "nom": "The False 9 (d'après Football365 et Pete O'Rourke)",
-    "url": "https://thefalse9.com/2026/12/transfer-news-today-4-december-2026.html"
-   },
-   "date": "2026-12-04"
-  },
-  {
-   "joueur": "Alex Scott",
-   "de": "Bournemouth",
-   "vers": "Chelsea",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Chelsea a proposé au milieu anglais de 23 ans un contrat jusqu'en 2033 et a ouvert des discussions avec Bournemouth, selon le journaliste Nicolo Schira, cité par FootballTransfers jeudi 3 décembre. Le site évoque un prix demandé d'environ 120 millions d'euros par Bournemouth, réticent à vendre ; Arsenal et Liverpool sont aussi cités. Le joueur est sous contrat jusqu'en 2028.",
-   "source": {
-    "nom": "FootballTransfers (d'après Nicolo Schira)",
-    "url": "https://footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/chelsea-transfer-news-alex-scott-bournemouth-contract-offer-january-2027"
-   },
-   "date": "2026-12-03",
-   "montant": "prix demandé : environ 120 M€ (selon FootballTransfers)"
   }
  ]
 }

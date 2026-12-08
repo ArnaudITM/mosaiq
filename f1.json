@@ -1,5 +1,5 @@
 {
-  "maj": "7 décembre 2026, 5h30 – classements finaux de la saison 2026 après le Grand Prix d'Abu Dhabi (manche 23/23, 6 décembre), calculés par Mosaiq à partir du classement après le Qatar et du résultat de la course (RaceFans) corrigé de la pénalité de 5 secondes infligée après la course à Lando Norris (rétrogradé de la 4e à la 5e place, selon Formula1.com), George Russell remontant 4e. Totaux cohérents avec Formula1.com : Red Bull (485) devance McLaren (484) d'un point pour la 3e place des constructeurs. McLaren envisage une demande de droit de révision (Formula1.com) : classement susceptible d'évoluer.",
+  "maj": "8 décembre 2026, 5h30 – classements finaux de la saison 2026 après le Grand Prix d'Abu Dhabi (manche 23/23, 6 décembre), calculés par Mosaiq à partir du classement après le Qatar et du résultat de la course (RaceFans) corrigé de la pénalité de 5 secondes infligée après la course à Lando Norris (rétrogradé de la 4e à la 5e place, selon Formula1.com), George Russell remontant 4e. Totaux cohérents avec Formula1.com : Red Bull (485) devance McLaren (484) d'un point pour la 3e place des constructeurs. McLaren n'avait pas encore déposé de demande de droit de révision lundi (Sky Sports, Motorsport Week) ; le délai expirerait mardi ou mercredi selon les sources, avant la remise des prix de la FIA samedi à Shanghai (Sky Sports) : classement susceptible d'évoluer. Essais post-saison mardi 8 décembre à Yas Marina (RaceFans).",
   "pilotes": [
     {
       "pos": 1,
@@ -257,8 +257,8 @@
       "fait": true
     }
   ],
-  "titre": "Abu Dhabi : Verstappen gagne la finale, Red Bull prend la 3e place aux dépens de McLaren : Max Verstappen (Red Bull) a remporté dimanche le dernier Grand Prix de la saison en dépassant Oscar Piastri (McLaren) dans l'avant-dernier tour, devant Kimi Antonelli, sacré champion du monde avant cette course, selon Formula1.com. Après l'arrivée, les commissaires ont infligé 5 secondes de pénalité à Lando Norris, rétrogradé de la 4e à la 5e place : McLaren termine à un point de Red Bull au classement des constructeurs. « L'équipe est en désaccord avec la décision des commissaires », a déclaré le directeur d'équipe Andrea Stella, cité par Formula1.com, qui évoque une possible demande de droit de révision. Antonelli termine la saison avec 442 points, 101 de plus que Verstappen.",
-  "francais": "Parti en pole position, la première de sa carrière, Isack Hadjar (Red Bull) a perdu deux places dès le début de course face à Kimi Antonelli et Max Verstappen, puis d'autres face à George Russell et Lewis Hamilton, et termine 8e, selon Formula1.com et RaceFans ; il finit la saison 8e du championnat avec 130 points. Pierre Gasly (Alpine), parti 11e, a pris 5 secondes de pénalité pour un accrochage avec Arvid Lindblad mais termine 9e (2 points) et achève la saison 10e avec 54 points. Esteban Ocon (Haas), qui ne courait plus, termine 17e avec 7 points.",
+  "titre": "Abu Dhabi : Verstappen gagne la finale, Red Bull prend la 3e place aux dépens de McLaren : Max Verstappen (Red Bull) a remporté dimanche le dernier Grand Prix de la saison en dépassant Oscar Piastri (McLaren) dans l'avant-dernier tour, devant Kimi Antonelli, sacré champion du monde avant cette course, selon Formula1.com. Après l'arrivée, les commissaires ont infligé 5 secondes de pénalité à Lando Norris, rétrogradé de la 4e à la 5e place : McLaren termine à un point de Red Bull au classement des constructeurs. « L'équipe est en désaccord avec la décision des commissaires », a déclaré le directeur d'équipe Andrea Stella, cité par Formula1.com, qui évoque une possible demande de droit de révision. Antonelli termine la saison avec 442 points, 101 de plus que Verstappen. Lundi, l'écurie n'avait pas encore tranché : une demande de révision suppose un « élément nouveau, significatif et pertinent », et les commissaires décident seuls de sa recevabilité, rappelle Sky Sports, qui situe la date limite à mardi en raison de la remise des prix de la FIA prévue samedi à Shanghai (PlanetF1 évoque mercredi). Les équipes bouclent la saison mardi par une journée d'essais à Yas Marina, consacrée notamment aux pneus Pirelli 2027 et aux jeunes pilotes, selon RaceFans.",
+  "francais": "Parti en pole position, la première de sa carrière, Isack Hadjar (Red Bull) a perdu deux places dès le début de course face à Kimi Antonelli et Max Verstappen, puis d'autres face à George Russell et Lewis Hamilton, et termine 8e, selon Formula1.com et RaceFans ; il finit la saison 8e du championnat avec 130 points. Pierre Gasly (Alpine), parti 11e, a pris 5 secondes de pénalité pour un accrochage avec Arvid Lindblad mais termine 9e (2 points) et achève la saison 10e avec 54 points. Esteban Ocon (Haas), qui ne courait plus, termine 17e avec 7 points. Hadjar doit piloter la Red Bull lors des essais pneumatiques Pirelli de mardi à Yas Marina, Max Verstappen ne roulant pas, selon RaceFans.",
   "evolution": {
     "gps": [
       "AUS",
@@ -390,6 +390,22 @@
     "note": "Cumul calculé à partir des résultats course et sprint du tableau Wikipedia (barème 25-18-15-12-10-8-6-4-2-1, sprint 8 à 1) jusqu'à Las Vegas, puis des résultats du GP du Qatar (Formula1.com) et du GP d'Abu Dhabi (RaceFans, corrigé de la pénalité de Norris annoncée par Formula1.com) ; les totaux concordent avec le classement officiel avant le Qatar."
   },
   "sources": [
+    {
+      "nom": "Sky Sports – McLaren envisage un droit de révision après la pénalité de Norris (7 déc. 2026)",
+      "url": "https://www.skysports.com/f1/news/13621156/mclaren-weighing-up-right-of-review-challenge-after-lando-norris-abu-dhabi-gp-penalty-cost-third-in-constructors-championship"
+    },
+    {
+      "nom": "Motorsport Week – McLaren dénonce une pénalité « décevante » et coûteuse (7 déc. 2026)",
+      "url": "https://www.motorsportweek.com/2026/12/07/mclaren-damns-costly-lando-norris-f1-abu-dhabi-gp-penalty/"
+    },
+    {
+      "nom": "RaceFans – qui pilote quoi lors des essais post-saison à Yas Marina (7 déc. 2026)",
+      "url": "https://www.racefans.net/2026/12/07/whos-driving-what-in-f1s-post-season-test-at-yas-marina/"
+    },
+    {
+      "nom": "PlanetF1 – première réaction de Norris après la pénalité (6 déc. 2026)",
+      "url": "https://planetf1.com/news/lando-norris-responds-fia-abu-dhabi-gp-penalty"
+    },
     {
       "nom": "Formula1.com – Verstappen s'impose devant Piastri à Abu Dhabi (6 déc. 2026)",
       "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW"

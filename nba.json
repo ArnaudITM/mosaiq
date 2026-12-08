@@ -1,5 +1,5 @@
 {
- "maj": "au 7 décembre 2026, 5h30 (heure de Paris) – classements établis par Mosaiq à partir des bilans du fil de données Sportradar (consultés le 7 décembre), qui intègrent les sept matchs de la nuit du 6 au 7 décembre et le quart de finale de NBA Cup Portland-Memphis (102-88 pour Memphis). Ordre selon le rang de conférence Sportradar, écarts et séries recalculés par Mosaiq. Denver-Sacramento : le tableau des scores Sportradar affiche 115-102, mais les statistiques d'équipe et la somme des points des joueurs donnent 118-102 ; score retenu 118-102, à vérifier. Leaders et moyennes des Français selon Basketball-Reference (page révisée le 1er décembre, non mise à jour depuis : non revérifiés, n'intègrent pas les matchs récents). Programme des nuits du 7 au 8 et du 8 au 9 décembre (demi-finales de NBA Cup) selon Sportradar ; heure de Paris = heure de l'Est + 6 h.",
+ "maj": "au 8 décembre 2026, 5h30 (heure de Paris) – classements selon les bilans et rangs de conférence du fil de données Sportradar (consultés le 8 décembre), qui intègrent les quatre matchs de la nuit du 7 au 8 décembre ; écarts et séries recalculés par Mosaiq. Denver-Sacramento (6 décembre) : le tableau des scores Sportradar affiche toujours 115-102, alors que les statistiques d'équipe donnent 118-102 ; score retenu 118-102, à vérifier. Leaders et moyennes des Français selon Basketball-Reference (page révisée le 1er décembre, non revérifiés : n'intègrent pas les matchs récents, dont les 54 points de Scottie Barnes). Programme selon Sportradar : demi-finales de NBA Cup dans la nuit du 8 au 9 décembre, aucun match prévu dans la nuit du 9 au 10, reprise du championnat dans la nuit du 10 au 11 ; heure de Paris = heure de l'Est + 6 h.",
  "est": [
   {
    "pos": 1,
@@ -13,16 +13,6 @@
   },
   {
    "pos": 2,
-   "equipe": "Heat",
-   "ville": "Miami",
-   "v": 14,
-   "d": 7,
-   "pct": ".667",
-   "ecart": "2.5",
-   "serie": "V4"
-  },
-  {
-   "pos": 3,
    "equipe": "Celtics",
    "ville": "Boston",
    "v": 15,
@@ -32,17 +22,17 @@
    "serie": "V3"
   },
   {
-   "pos": 4,
-   "equipe": "Hawks",
-   "ville": "Atlanta",
+   "pos": 3,
+   "equipe": "Heat",
+   "ville": "Miami",
    "v": 14,
    "d": 8,
    "pct": ".636",
    "ecart": "3",
-   "serie": "V1"
+   "serie": "D1"
   },
   {
-   "pos": 5,
+   "pos": 4,
    "equipe": "Pistons",
    "ville": "Detroit",
    "v": 14,
@@ -50,6 +40,16 @@
    "pct": ".636",
    "ecart": "3",
    "serie": "D1"
+  },
+  {
+   "pos": 5,
+   "equipe": "Hawks",
+   "ville": "Atlanta",
+   "v": 14,
+   "d": 8,
+   "pct": ".636",
+   "ecart": "3",
+   "serie": "V1"
   },
   {
    "pos": 6,
@@ -85,31 +85,31 @@
    "pos": 9,
    "equipe": "Raptors",
    "ville": "Toronto",
-   "v": 8,
+   "v": 9,
    "d": 13,
-   "pct": ".381",
-   "ecart": "8.5",
-   "serie": "D2"
+   "pct": ".409",
+   "ecart": "8",
+   "serie": "V1"
   },
   {
    "pos": 10,
-   "equipe": "Bulls",
-   "ville": "Chicago",
-   "v": 8,
-   "d": 13,
-   "pct": ".381",
+   "equipe": "Pacers",
+   "ville": "Indiana",
+   "v": 9,
+   "d": 14,
+   "pct": ".391",
    "ecart": "8.5",
-   "serie": "D1"
+   "serie": "V3"
   },
   {
    "pos": 11,
-   "equipe": "Pacers",
-   "ville": "Indiana",
+   "equipe": "Bulls",
+   "ville": "Chicago",
    "v": 8,
    "d": 14,
    "pct": ".364",
    "ecart": "9",
-   "serie": "V2"
+   "serie": "D2"
   },
   {
    "pos": 12,
@@ -125,21 +125,21 @@
    "pos": 13,
    "equipe": "Nets",
    "ville": "Brooklyn",
-   "v": 6,
+   "v": 7,
    "d": 15,
-   "pct": ".286",
-   "ecart": "10.5",
-   "serie": "V1"
+   "pct": ".318",
+   "ecart": "10",
+   "serie": "V2"
   },
   {
    "pos": 14,
    "equipe": "Hornets",
    "ville": "Charlotte",
    "v": 5,
-   "d": 15,
-   "pct": ".250",
-   "ecart": "11",
-   "serie": "D1"
+   "d": 16,
+   "pct": ".238",
+   "ecart": "11.5",
+   "serie": "D2"
   },
   {
    "pos": 15,
@@ -237,11 +237,11 @@
    "pos": 9,
    "equipe": "Warriors",
    "ville": "Golden State",
-   "v": 11,
+   "v": 12,
    "d": 10,
-   "pct": ".524",
-   "ecart": "6.5",
-   "serie": "D1"
+   "pct": ".545",
+   "ecart": "6",
+   "serie": "V1"
   },
   {
    "pos": 10,
@@ -268,10 +268,10 @@
    "equipe": "Pelicans",
    "ville": "La Nouvelle-Orléans",
    "v": 7,
-   "d": 16,
-   "pct": ".304",
-   "ecart": "11.5",
-   "serie": "D1"
+   "d": 17,
+   "pct": ".292",
+   "ecart": "12",
+   "serie": "D2"
   },
   {
    "pos": 13,
@@ -407,13 +407,13 @@
    "joueur": "Victor Wembanyama",
    "equipe": "Spurs",
    "stats": "30,9 pts, 12,6 rbd, 3,9 contres (20 matchs)",
-   "texte": "Pas de match dans la nuit de dimanche à lundi. San Antonio (19-5, 1er de l'Ouest) affronte Memphis en demi-finale de la NBA Cup dans la nuit de mardi à mercredi (3h30, heure de Paris), selon Sportradar. Vendredi, il avait marqué 40 points en quart de finale à Dallas."
+   "texte": "Pas de match dans la nuit de lundi à mardi. San Antonio (19-5, 1er de l'Ouest) affronte Memphis en demi-finale de la NBA Cup dans la nuit de mardi à mercredi (3h30, heure de Paris), selon Sportradar, qui donne 76 % de chances de victoire aux Spurs. Vendredi, il avait marqué 40 points en quart de finale à Dallas."
   },
   {
    "joueur": "Noa Essengue",
    "equipe": "Bulls",
    "stats": "5,3 pts, 2,9 rbd (18 matchs)",
-   "texte": "Pas de match dimanche. Chicago (8-13) reçoit Brooklyn dans la nuit de lundi à mardi (2h, heure de Paris), selon Sportradar."
+   "texte": "6 points (2 sur 6 au tir, 2 sur 4 à trois points), 3 rebonds, 1 passe décisive et 3 balles perdues dans la défaite 91-118 de Chicago contre Brooklyn dans la nuit de lundi à mardi, selon les données Sportradar. Les Bulls (8-14) concèdent une deuxième défaite de suite."
   },
   {
    "joueur": "Mohamed Diawara",
@@ -443,7 +443,7 @@
    "joueur": "Nolan Traoré",
    "equipe": "Nets",
    "stats": "12,9 pts, 1,6 rbd, 2,7 pd (14 matchs)",
-   "texte": "Forfait (ischio-jambiers, retour estimé au 27 janvier selon ESPN). Les Nets (6-15) jouent à Chicago dans la nuit de lundi à mardi, selon Sportradar."
+   "texte": "Forfait (ischio-jambiers, retour estimé au 27 janvier selon ESPN). Sans lui, les Nets (7-15) ont gagné 118-91 à Chicago dans la nuit de lundi à mardi, selon les données Sportradar."
   },
   {
    "joueur": "Alex Sarr",
@@ -467,7 +467,13 @@
    "joueur": "Tidjane Salaün",
    "equipe": "Hornets",
    "stats": "4,8 pts, 3,2 rbd (17 matchs)",
-   "texte": "Pas de match dimanche. Charlotte (5-15) joue à Toronto dans la nuit de lundi à mardi (1h30, heure de Paris), selon Sportradar."
+   "texte": "2 points (2 sur 2 aux lancers francs, aucun tir tenté) et 2 rebonds dans la défaite 111-117 de Charlotte à Toronto dans la nuit de lundi à mardi, selon les données Sportradar. Les Hornets (5-16) enchaînent une deuxième défaite."
+  },
+  {
+   "joueur": "Moussa Diabaté",
+   "equipe": "Hornets",
+   "stats": "moyennes non relevées",
+   "texte": "19 points (5 sur 10 au tir, 9 sur 12 aux lancers francs), 11 rebonds dont 8 offensifs et 2 interceptions dans la défaite 111-117 de Charlotte à Toronto dans la nuit de lundi à mardi, selon les données Sportradar."
   },
   {
    "joueur": "Ousmane Dieng",
@@ -483,6 +489,34 @@
   }
  ],
  "derniers": [
+  {
+   "date": "2026-12-07",
+   "dom": "Bulls",
+   "ext": "Nets",
+   "score_dom": 91,
+   "score_ext": 118
+  },
+  {
+   "date": "2026-12-07",
+   "dom": "Pelicans",
+   "ext": "Warriors",
+   "score_dom": 119,
+   "score_ext": 120
+  },
+  {
+   "date": "2026-12-07",
+   "dom": "Raptors",
+   "ext": "Hornets",
+   "score_dom": 117,
+   "score_ext": 111
+  },
+  {
+   "date": "2026-12-07",
+   "dom": "Pacers",
+   "ext": "Heat",
+   "score_dom": 138,
+   "score_ext": 110
+  },
   {
    "date": "2026-12-06",
    "dom": "Nuggets",
@@ -545,61 +579,9 @@
    "ext": "Celtics",
    "score_dom": 103,
    "score_ext": 117
-  },
-  {
-   "date": "2026-12-04",
-   "dom": "Mavericks",
-   "ext": "Spurs",
-   "score_dom": 122,
-   "score_ext": 129
-  },
-  {
-   "date": "2026-12-04",
-   "dom": "Hawks",
-   "ext": "76ers",
-   "score_dom": 107,
-   "score_ext": 98
-  },
-  {
-   "date": "2026-12-03",
-   "dom": "Trail Blazers",
-   "ext": "Jazz",
-   "score_dom": 118,
-   "score_ext": 109
-  },
-  {
-   "date": "2026-12-03",
-   "dom": "Heat",
-   "ext": "Wizards",
-   "score_dom": 125,
-   "score_ext": 121
   }
  ],
  "a_venir": [
-  {
-   "date": "2026-12-08",
-   "heure_paris": "01:00",
-   "dom": "Pacers",
-   "ext": "Heat"
-  },
-  {
-   "date": "2026-12-08",
-   "heure_paris": "01:30",
-   "dom": "Raptors",
-   "ext": "Hornets"
-  },
-  {
-   "date": "2026-12-08",
-   "heure_paris": "02:00",
-   "dom": "Pelicans",
-   "ext": "Warriors"
-  },
-  {
-   "date": "2026-12-08",
-   "heure_paris": "02:00",
-   "dom": "Bulls",
-   "ext": "Nets"
-  },
   {
    "date": "2026-12-09",
    "heure_paris": "01:00",
@@ -611,14 +593,124 @@
    "heure_paris": "03:30",
    "dom": "Grizzlies",
    "ext": "Spurs"
+  },
+  {
+   "date": "2026-12-11",
+   "heure_paris": "01:00",
+   "dom": "Wizards",
+   "ext": "Pacers"
+  },
+  {
+   "date": "2026-12-11",
+   "heure_paris": "01:00",
+   "dom": "Hornets",
+   "ext": "Knicks"
+  },
+  {
+   "date": "2026-12-11",
+   "heure_paris": "01:00",
+   "dom": "76ers",
+   "ext": "Pistons"
+  },
+  {
+   "date": "2026-12-11",
+   "heure_paris": "01:00",
+   "dom": "Magic",
+   "ext": "Bulls"
+  },
+  {
+   "date": "2026-12-11",
+   "heure_paris": "01:30",
+   "dom": "Nets",
+   "ext": "Pelicans"
+  },
+  {
+   "date": "2026-12-11",
+   "heure_paris": "01:30",
+   "dom": "Heat",
+   "ext": "Cavaliers"
+  },
+  {
+   "date": "2026-12-11",
+   "heure_paris": "02:00",
+   "dom": "Mavericks",
+   "ext": "Trail Blazers"
+  },
+  {
+   "date": "2026-12-11",
+   "heure_paris": "02:00",
+   "dom": "Bucks",
+   "ext": "Raptors"
+  },
+  {
+   "date": "2026-12-11",
+   "heure_paris": "03:00",
+   "dom": "Suns",
+   "ext": "Thunder"
+  },
+  {
+   "date": "2026-12-11",
+   "heure_paris": "04:00",
+   "dom": "Lakers",
+   "ext": "Jazz"
+  },
+  {
+   "date": "2026-12-11",
+   "heure_paris": "04:00",
+   "dom": "Warriors",
+   "ext": "Nuggets"
+  },
+  {
+   "date": "2026-12-11",
+   "heure_paris": "04:00",
+   "dom": "Kings",
+   "ext": "Timberwolves"
+  },
+  {
+   "date": "2026-12-11",
+   "heure_paris": "04:30",
+   "dom": "Clippers",
+   "ext": "Rockets"
   }
  ],
  "infos": [
   {
-   "titre": "NBA Cup : Memphis élimine Portland, le dernier carré est complet",
-   "texte": "Les Grizzlies ont battu les Trail Blazers 102-88 à Portland dans la nuit de samedi à dimanche en quart de finale de la NBA Cup, selon les données Sportradar, après un deuxième quart-temps remporté 32-19. Cam Spencer a marqué 24 points (5 sur 8 à trois points) avec 7 passes décisives, Ty Jerome 15 points ; Ja Morant (26 points) et Deni Avdija (23 points, 9 rebonds) n'ont pas suffi à Portland, limité à 36 % de réussite au tir. Les demi-finales se jouent dans la nuit de mardi à mercredi : Atlanta-Boston à 1h et Memphis-San Antonio à 3h30 (heure de Paris), selon Sportradar.",
+   "titre": "Scottie Barnes marque 54 points, Toronto bat Charlotte",
+   "texte": "Scottie Barnes a inscrit 54 points (23 sur 38 au tir, 7 sur 10 aux lancers francs), avec 7 rebonds et 7 passes décisives, dans la victoire 117-111 des Raptors contre les Hornets dans la nuit de lundi à mardi, selon les données Sportradar. Jakob Poeltl a ajouté 18 points et 10 rebonds. Pour Charlotte, Naz Reid a marqué 24 points avec 14 rebonds, Coby White 20 points et Moussa Diabaté 19 points et 11 rebonds. Toronto (9-13) met fin à une série de deux défaites ; Charlotte tombe à 5-16.",
    "source": {
-    "nom": "Sportradar – fil de données NBA (scores, bilans, feuilles de match et programme, consultés le 7 déc. 2026)",
+    "nom": "Sportradar – fil de données NBA (scores, bilans, feuilles de match et programme, consultés le 8 déc. 2026)",
+    "url": "https://www.cbssports.com/nba/schedule/"
+   }
+  },
+  {
+   "titre": "Stephen Curry (47 points) fait gagner Golden State d'un point",
+   "texte": "Les Warriors ont gagné 120-119 à La Nouvelle-Orléans, selon les données Sportradar : Stephen Curry a marqué 47 points à 14 sur 21 au tir, dont 9 sur 12 à trois points, et 10 sur 11 aux lancers francs. Charles Bassey a réussi un double-double (14 points, 11 rebonds) et Draymond Green a délivré 9 passes décisives. Zion Williamson (29 points, 9 rebonds) et Jalen Green (19 points) ont mené les Pelicans, qui ont remporté le dernier quart-temps 32-29. Golden State remonte à 12-10, New Orleans tombe à 7-17.",
+   "source": {
+    "nom": "Sportradar – fil de données NBA (scores, bilans, feuilles de match et programme, consultés le 8 déc. 2026)",
+    "url": "https://www.cbssports.com/nba/schedule/"
+   }
+  },
+  {
+   "titre": "Indiana écrase Miami, Haliburton à 33 points",
+   "texte": "Les Pacers ont battu le Heat 138-110, en menant jusqu'à 32 points, selon les données Sportradar. Tyrese Haliburton a marqué 33 points (11 sur 15 au tir, 6 sur 8 à trois points), Pascal Siakam 22 et Ivica Zubac 16 avec 12 rebonds, sans manquer un tir (5 sur 5, 6 sur 6 aux lancers francs). Indiana a réussi 20 tirs à trois points sur 37. Bam Adebayo (20 points) a été le meilleur marqueur de Miami (14-8), dont la série de quatre victoires s'arrête ; les Pacers (9-14) gagnent un troisième match de suite.",
+   "source": {
+    "nom": "Sportradar – fil de données NBA (scores, bilans, feuilles de match et programme, consultés le 8 déc. 2026)",
+    "url": "https://www.cbssports.com/nba/schedule/"
+   }
+  },
+  {
+   "titre": "Brooklyn domine Chicago",
+   "texte": "Les Nets ont gagné 118-91 à Chicago, après un troisième quart-temps remporté 35-14, selon les données Sportradar. Julius Randle a marqué 24 points (10 sur 10 aux lancers francs), Danny Wolf 22 points et 10 rebonds avec 6 tirs à trois points sur 8, et Michael Porter Jr. 21 points. Brooklyn a mené jusqu'à 37 points. Chez les Bulls, Jaylin Sellers a inscrit 13 points et Dailyn Swain 12. Brooklyn (7-15) signe une deuxième victoire de suite, Chicago recule à 8-14.",
+   "source": {
+    "nom": "Sportradar – fil de données NBA (scores, bilans, feuilles de match et programme, consultés le 8 déc. 2026)",
+    "url": "https://www.cbssports.com/nba/schedule/"
+   }
+  },
+  {
+   "titre": "NBA Cup : place aux demi-finales",
+   "texte": "Les demi-finales de la NBA Cup se jouent dans la nuit de mardi à mercredi, selon Sportradar : Atlanta-Boston à 1h, puis Memphis-San Antonio à 3h30 (heure de Paris). Le fil de données Sportradar donne Boston (65,6 %) et San Antonio (76 %) favoris. Atlanta avait éliminé Philadelphie (107-98), Boston Detroit (117-103), Memphis Portland (102-88) et San Antonio Dallas (129-122) en quarts de finale. Aucun match n'est prévu la nuit suivante ; le championnat reprend dans la nuit de jeudi à vendredi avec treize rencontres.",
+   "source": {
+    "nom": "Sportradar – fil de données NBA (scores, bilans, feuilles de match et programme, consultés le 8 déc. 2026)",
     "url": "https://www.cbssports.com/nba/schedule/"
    }
   },
@@ -629,43 +721,11 @@
     "nom": "Sportradar – fil de données NBA (scores, bilans, feuilles de match et programme, consultés le 7 déc. 2026)",
     "url": "https://www.cbssports.com/nba/schedule/"
    }
-  },
-  {
-   "titre": "Anthony Davis (37 points) fait tomber les Knicks",
-   "texte": "Washington a gagné 115-112 à New York, selon les données Sportradar : Anthony Davis a marqué 37 points avec 16 rebonds, AJ Dybantsa 22 points et Trae Young 15 points et 12 passes décisives. Jalen Brunson (37 points, 15 sur 26 au tir) et Karl-Anthony Towns (20 points, 13 rebonds) n'ont pas empêché une cinquième défaite de suite des Knicks (12-11). Les Wizards (8-15) stoppent leur série de quatre revers.",
-   "source": {
-    "nom": "Sportradar – fil de données NBA (scores, bilans, feuilles de match et programme, consultés le 7 déc. 2026)",
-    "url": "https://www.cbssports.com/nba/schedule/"
-   }
-  },
-  {
-   "titre": "Franz Wagner porte Orlando à Cleveland",
-   "texte": "Le Magic a battu les Cavaliers 118-105 à Cleveland, après un dernier quart-temps remporté 40-33, selon les données Sportradar. Franz Wagner a marqué 37 points (14 sur 21 au tir) avec 7 rebonds et 7 passes décisives, Desmond Bane 20 points. Donovan Mitchell a inscrit 31 points pour Cleveland, James Harden 12 points à 4 sur 17. Orlando (11-10) signe une quatrième victoire de suite, Cleveland retombe à 10-13.",
-   "source": {
-    "nom": "Sportradar – fil de données NBA (scores, bilans, feuilles de match et programme, consultés le 7 déc. 2026)",
-    "url": "https://www.cbssports.com/nba/schedule/"
-   }
-  },
-  {
-   "titre": "Houston enchaîne une sixième victoire, Sengun à 35 points",
-   "texte": "Les Rockets ont battu les Suns 121-110, après avoir mené de 25 points, selon les données Sportradar. Alperen Sengun a réussi 35 points, 12 rebonds et 8 passes décisives, Jabari Smith Jr. 20 points et Reed Sheppard 18 (7 sur 9 au tir). Dillon Brooks (32 points) et Devin Booker (31 points, 14 sur 15 aux lancers francs) ont porté Phoenix (10-12). Houston (18-5) est 2e de l'Ouest, à un demi-match de San Antonio.",
-   "source": {
-    "nom": "Sportradar – fil de données NBA (scores, bilans, feuilles de match et programme, consultés le 7 déc. 2026)",
-    "url": "https://www.cbssports.com/nba/schedule/"
-   }
-  },
-  {
-   "titre": "Jokic en triple-double, Minnesota gagne d'un point",
-   "texte": "Nikola Jokic a réussi un triple-double (33 points, 13 rebonds, 10 passes décisives) dans la victoire de Denver contre Sacramento, selon les données Sportradar, dont le tableau des scores affiche 115-102 et les statistiques d'équipe 118-102 ; De'Andre Hunter (26 points, 10 rebonds) et Darius Acuff Jr. (22 points) ont été les meilleurs marqueurs des Kings (2-20). Minnesota a battu les Clippers 105-104 malgré 35 points de Brandon Ingram ; Jonathan Kuminga a marqué 21 points pour les Timberwolves (18-6). Utah a dominé Milwaukee 136-109 avec 23 points d'Ace Bailey et 22 de Keyonte George.",
-   "source": {
-    "nom": "Sportradar – fil de données NBA (scores, bilans, feuilles de match et programme, consultés le 7 déc. 2026)",
-    "url": "https://www.cbssports.com/nba/schedule/"
-   }
   }
  ],
  "sources": [
   {
-   "nom": "Sportradar – fil de données NBA (scores, bilans, feuilles de match et programme, consultés le 7 déc. 2026)",
+   "nom": "Sportradar – fil de données NBA (scores, bilans, feuilles de match et programme, consultés le 8 déc. 2026)",
    "url": "https://www.cbssports.com/nba/schedule/"
   },
   {

@@ -3,7 +3,7 @@
  "nom": "Serie A",
  "pays": "Italie",
  "saison": "2026-27",
- "maj": "14e journée en cours (huit matchs joués du 4 au 6 décembre ; Venise-Sassuolo et Fiorentina-Cagliari le lundi 7 décembre)",
+ "maj": "14e journée terminée (lundi 7 décembre : Venise 2-1 Sassuolo, Fiorentina 3-1 Cagliari). Ordre des égalités selon Mediagol. Buteurs : relevé Foot Mercato complété avec le doublé de Mateo Pellegrino ; passeurs : relevé antérieur au lundi",
  "classement": [
   {
    "pos": 1,
@@ -103,18 +103,6 @@
   },
   {
    "pos": 9,
-   "club": "Naples",
-   "j": 14,
-   "g": 5,
-   "n": 4,
-   "p": 5,
-   "bp": 19,
-   "bc": 15,
-   "pts": 19,
-   "forme": "DNVND"
-  },
-  {
-   "pos": 10,
    "club": "Atalanta",
    "j": 14,
    "g": 5,
@@ -124,6 +112,18 @@
    "bc": 27,
    "pts": 19,
    "forme": "DVNVN"
+  },
+  {
+   "pos": 10,
+   "club": "Naples",
+   "j": 14,
+   "g": 5,
+   "n": 4,
+   "p": 5,
+   "bp": 19,
+   "bc": 15,
+   "pts": 19,
+   "forme": "DNVND"
   },
   {
    "pos": 11,
@@ -140,14 +140,14 @@
   {
    "pos": 12,
    "club": "Cagliari",
-   "j": 13,
+   "j": 14,
    "g": 5,
    "n": 1,
-   "p": 7,
-   "bp": 10,
-   "bc": 18,
+   "p": 8,
+   "bp": 11,
+   "bc": 21,
    "pts": 16,
-   "forme": "DDVDD"
+   "forme": "DVDDD"
   },
   {
    "pos": 13,
@@ -188,29 +188,41 @@
   {
    "pos": 16,
    "club": "Fiorentina",
-   "j": 13,
-   "g": 2,
+   "j": 14,
+   "g": 3,
    "n": 3,
    "p": 8,
-   "bp": 17,
-   "bc": 29,
-   "pts": 9,
-   "forme": "NVNDD"
+   "bp": 20,
+   "bc": 30,
+   "pts": 12,
+   "forme": "VNDDV"
   },
   {
    "pos": 17,
-   "club": "Sassuolo",
-   "j": 13,
-   "g": 2,
-   "n": 3,
-   "p": 8,
-   "bp": 16,
-   "bc": 31,
-   "pts": 9,
-   "forme": "DDDDN"
+   "club": "Venise",
+   "j": 14,
+   "g": 3,
+   "n": 1,
+   "p": 10,
+   "bp": 10,
+   "bc": 26,
+   "pts": 10,
+   "forme": "DVDNV"
   },
   {
    "pos": 18,
+   "club": "Sassuolo",
+   "j": 14,
+   "g": 2,
+   "n": 3,
+   "p": 9,
+   "bp": 17,
+   "bc": 33,
+   "pts": 9,
+   "forme": "DDDND"
+  },
+  {
+   "pos": 19,
    "club": "Udinese",
    "j": 14,
    "g": 2,
@@ -222,7 +234,7 @@
    "forme": "DDNVD"
   },
   {
-   "pos": 19,
+   "pos": 20,
    "club": "Parme",
    "j": 14,
    "g": 2,
@@ -232,18 +244,6 @@
    "bc": 26,
    "pts": 8,
    "forme": "VDDDD"
-  },
-  {
-   "pos": 20,
-   "club": "Venise",
-   "j": 13,
-   "g": 2,
-   "n": 1,
-   "p": 10,
-   "bp": 8,
-   "bc": 25,
-   "pts": 7,
-   "forme": "DDVDN"
   }
  ],
  "buteurs": [
@@ -300,6 +300,11 @@
   {
    "joueur": "Adrien Rabiot",
    "club": "Milan",
+   "buts": 6
+  },
+  {
+   "joueur": "Mateo Pellegrino",
+   "club": "Fiorentina",
    "buts": 6
   },
   {
@@ -416,7 +421,7 @@
   }
  ],
  "derniere_journee": {
-  "label": "14e journée en cours",
+  "label": "14e journée",
   "matchs": [
    {
     "dom": "Bologne",
@@ -457,6 +462,16 @@
     "dom": "Milan",
     "ext": "Parme",
     "score": "1-0"
+   },
+   {
+    "dom": "Venise",
+    "ext": "Sassuolo",
+    "score": "2-1"
+   },
+   {
+    "dom": "Fiorentina",
+    "ext": "Cagliari",
+    "score": "3-1"
    }
   ]
  },
@@ -543,6 +558,18 @@
   }
  },
  "sources": [
+  {
+   "nom": "Foot Mercato – résultats du lundi 7 décembre 2026 (Venise 2-1 Sassuolo, Fiorentina 3-1 Cagliari)",
+   "url": "https://www.footmercato.net/live/2026-12-07"
+  },
+  {
+   "nom": "Mediagol – Serie A, 14e journée : résultats, buteurs (Bowie, Adorante x2 ; Adopo, Pellegrino x2, Oulaï) et classement (7 déc. 2026)",
+   "url": "https://www.mediagol.it/serie-a/serie-a-fiorentina-e-venezia-rimontano-come-cambia-la-corsa-salvezza/"
+  },
+  {
+   "nom": "Gazzetta di Parma – Fiorentina et Venise battent Cagliari et Sassuolo, Parme dernier (7 déc. 2026)",
+   "url": "https://www.gazzettadiparma.it/parma-calcio/2026/12/07/news/doppio-adorante-il-venezia-batte-il-sassuolo-in-10-per-oltre-70-risultati-e-classifica-il-parma-e-ultimo-986273/"
+  },
   {
    "nom": "Foot Mercato – résultats du dimanche 6 décembre 2026 (Genoa 2-2 Torino, Lazio 2-2 Atalanta, Juventus 4-0 Udinese, Milan 1-0 Parme)",
    "url": "https://www.footmercato.net/live/2026-12-06"

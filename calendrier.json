@@ -1,5 +1,5 @@
 {
- "maj": "7 décembre 2026",
+ "maj": "8 décembre 2026",
  "competitions": [
   {
    "id": "ligue-1",
@@ -143,14 +143,8 @@
   {
    "id": "liga",
    "nom": "Liga",
-   "journee": "Fin de la 15e journée (7 décembre), match interrompu à terminer (9 décembre), début de la 16e journée (11-12 décembre)",
+   "journee": "Match en retard Rayo-Athletic (9 décembre) et 16e journée (11-14 décembre)",
    "matchs": [
-    {
-     "date": "2026-12-07",
-     "heure": "21:00",
-     "dom": "Séville",
-     "ext": "Malaga"
-    },
     {
      "date": "2026-12-09",
      "heure": "20:00",
@@ -186,29 +180,45 @@
      "heure": "21:00",
      "dom": "Betis",
      "ext": "Racing Santander"
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "14:00",
+     "dom": "Atlético",
+     "ext": "Valence"
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "16:15",
+     "dom": "La Corogne",
+     "ext": "Athletic Bilbao"
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "18:30",
+     "dom": "Real Sociedad",
+     "ext": "Getafe"
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "21:00",
+     "dom": "Real Madrid",
+     "ext": "Osasuna"
+    },
+    {
+     "date": "2026-12-14",
+     "heure": "21:00",
+     "dom": "Espanyol",
+     "ext": "Celta Vigo"
     }
    ],
-   "note": "Dimanche 6 décembre (15e journée) : Osasuna 2-0 Elche, Athletic Bilbao 1-1 Real Madrid, Getafe 0-3 Valence, Atlético 5-6 Betis, selon Foot Mercato. Horaires de la 16e journée selon Maxifoot, qui n'affichait que les cinq premiers matchs (programme des 13 et 14 décembre non consulté). Rayo-Athletic (8e journée), interrompu à 0-0 à la 25e minute, reprendra le 9 décembre à huis clos à Vallecas pour les 65 minutes restantes, selon Bilbao Hiria."
+   "note": "Lundi 7 décembre (fin de la 15e journée) : Séville 6-1 Malaga, selon Foot Mercato et EFE (Infobae). Programme et horaires de la 16e journée selon Maxifoot. Rayo-Athletic (8e journée), interrompu à 0-0 à la 25e minute, reprendra le 9 décembre à huis clos à Vallecas pour les 65 minutes restantes, selon Bilbao Hiria."
   },
   {
    "id": "serie-a",
    "nom": "Serie A",
-   "journee": "Fin de la 14e journée (7 décembre) et 15e journée (11-14 décembre)",
+   "journee": "15e journée (11-14 décembre)",
    "matchs": [
-    {
-     "date": "2026-12-07",
-     "heure": "18:30",
-     "dom": "Venise",
-     "ext": "Sassuolo",
-     "tv": "DAZN (Italie)"
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "20:45",
-     "dom": "Fiorentina",
-     "ext": "Cagliari",
-     "tv": "DAZN / Sky (Italie)"
-    },
     {
      "date": "2026-12-11",
      "heure": "20:45",
@@ -270,7 +280,7 @@
      "ext": "Monza"
     }
    ],
-   "note": "Dimanche 6 décembre (14e journée) : Genoa 2-2 Torino, Lazio 2-2 Atalanta, Juventus 4-0 Udinese, Milan 1-0 Parme, selon Foot Mercato. Programme de la 15e journée selon TuttoAtalanta ; diffuseurs des matchs du 7 décembre selon la Lega Serie A (via Calcio d'Angolo)."
+   "note": "Lundi 7 décembre (fin de la 14e journée) : Venise 2-1 Sassuolo, Fiorentina 3-1 Cagliari, selon Foot Mercato et Mediagol."
   },
   {
    "id": "bundesliga",
@@ -448,7 +458,7 @@
      "ext": "Lille"
     }
    ],
-   "note": "Aucune journée jouée depuis la 5e (24-25 novembre). Programme et horaires (heure de Paris) relevés sur Maxifoot (vérifié le 6 décembre) ; calendrier de la phase de ligue selon l'UEFA."
+   "note": "Aucune journée jouée depuis la 5e (24-25 novembre) ; 6e journée mardi 8 et mercredi 9 décembre. Programme et horaires (heure de Paris) relevés sur Maxifoot ; calendrier de la phase de ligue selon l'UEFA."
   },
   {
    "id": "ligue-europa",
@@ -687,13 +697,25 @@
    "nom": "Sélections nationales",
    "journee": "Aucun match des Bleus avant mars 2027",
    "matchs": [],
-   "note": "Le tirage au sort des qualifications de l'Euro 2028 était programmé le dimanche 6 décembre 2026 à 18 h (heure de Paris) à Belfast, selon l'UEFA ; matchs entre mars et novembre 2027 selon la FFF. Rassemblements des Bleus prévus en mars et juin 2027 (dates non fixées), selon 90min."
+   "note": "Tirage des qualifications de l'Euro 2028 effectué le dimanche 6 décembre à Belfast : la France sera versée dans le groupe A (Tchéquie, Pologne, îles Féroé) ou dans le groupe B (Irlande, Macédoine du Nord, Arménie) selon l'issue de son quart de finale de Ligue des nations contre l'Espagne (25 mars à Madrid, 28 mars au Stade de France), selon Flashscore et l'AFP. Matchs de qualification entre mars et novembre 2027 selon la FFF."
   }
  ],
  "sources": [
   {
-   "nom": "Foot Mercato – résultats du dimanche 6 décembre 2026",
-   "url": "https://www.footmercato.net/live/2026-12-06"
+   "nom": "Foot Mercato – résultats du lundi 7 décembre 2026",
+   "url": "https://www.footmercato.net/live/2026-12-07"
+  },
+  {
+   "nom": "Mediagol – Serie A, 14e journée : résultats et classement (7 déc. 2026)",
+   "url": "https://www.mediagol.it/serie-a/serie-a-fiorentina-e-venezia-rimontano-come-cambia-la-corsa-salvezza/"
+  },
+  {
+   "nom": "Flashscore – Tirage des qualifications de l'Euro 2028 : la France dans le groupe de la Tchéquie ou de l'Irlande",
+   "url": "https://www.flashscore.fr/actualites/tirage-au-sort-des-qualifications-de-l-euro-2028-la-france-dans-le-groupe-de-la-tchequie-ou-de-l-irlande/bqGmVVIb/"
+  },
+  {
+   "nom": "Bourse Direct (AFP) – Qualifications de l'Euro-2028 : la France dans le groupe de la Tchéquie ou de l'Irlande",
+   "url": "https://www.boursedirect.fr/fr/actualites/categorie/a-la-une/qualifications-de-l-euro-2028-la-france-dans-le-groupe-de-la-tchequie-ou-de-l-irlande-afp-01c238c9e8e6d98672efbb9ba06f3a7f83c5fb74"
   },
   {
    "nom": "TuttoAtalanta – Serie A, programme de la 15e journée (6 déc. 2026)",
