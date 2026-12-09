@@ -1,5 +1,5 @@
 {
- "maj": "8 décembre 2026",
+ "maj": "9 décembre 2026",
  "competitions": [
   {
    "id": "ligue-1",
@@ -347,62 +347,8 @@
   {
    "id": "ligue-des-champions",
    "nom": "Ligue des champions",
-   "journee": "6e journée (phase de ligue, 8-9 décembre)",
+   "journee": "6e journée, suite (phase de ligue, mercredi 9 décembre)",
    "matchs": [
-    {
-     "date": "2026-12-08",
-     "heure": "18:45",
-     "dom": "Villarreal",
-     "ext": "Sabah"
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "18:45",
-     "dom": "Viking",
-     "ext": "Feyenoord"
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "21:00",
-     "dom": "Naples",
-     "ext": "Club Bruges"
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "21:00",
-     "dom": "Man United",
-     "ext": "Leipzig"
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "21:00",
-     "dom": "Aston Villa",
-     "ext": "PSG"
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "21:00",
-     "dom": "Roma",
-     "ext": "Sporting CP"
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "21:00",
-     "dom": "AEK Athènes",
-     "ext": "Galatasaray"
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "21:00",
-     "dom": "Bayern",
-     "ext": "Slavia Prague"
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "21:00",
-     "dom": "Barça",
-     "ext": "Man City"
-    },
     {
      "date": "2026-12-09",
      "heure": "18:45",
@@ -458,7 +404,7 @@
      "ext": "Lille"
     }
    ],
-   "note": "Aucune journée jouée depuis la 5e (24-25 novembre) ; 6e journée mardi 8 et mercredi 9 décembre. Programme et horaires (heure de Paris) relevés sur Maxifoot ; calendrier de la phase de ligue selon l'UEFA."
+   "note": "Mardi 8 décembre (1re partie de la 6e journée) : Barcelone 2-1 Man City, Aston Villa 1-1 PSG, Bayern 3-5 Slavia Prague, Man United 1-1 Leipzig, Naples 2-1 Club Bruges, AEK 3-3 Galatasaray, Roma 0-0 Sporting, Viking 3-2 Feyenoord, Villarreal 4-2 Sabah, selon l'UEFA et CBS Sports. Programme et horaires (heure de Paris) du mercredi relevés sur Maxifoot ; calendrier de la phase de ligue selon l'UEFA."
   },
   {
    "id": "ligue-europa",
@@ -796,6 +742,10 @@
   {
    "nom": "Maxifoot – Bundesliga 2026-2027, 13e journée",
    "url": "https://www.maxifoot.fr/resultat-bundesliga-allemagne.htm"
+  },
+  {
+   "nom": "UEFA – résumé de la soirée de Ligue des champions du 8 décembre 2026",
+   "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2242b030ab60-4f125932b336-1000--champions-league-highlights-and-round-up-slavia-praha-stun-/"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
-  "maj": "8 décembre 2026 – Classement ATP officiel du 7 décembre 2026 (atptour.com) : top 20 identique à celui du 30 novembre, Français du top 100 inchangés (Fils 6e, Van Assche 33e, Humbert 38e, Halys 45e, Géa 48e, Rinderknech 57e, Mannarino 59e, Atmane 75e, Droguet 80e, Jacquet 86e, Bonzi 93e). Top 20 WTA revérifié sur wtatennis.com le 7 décembre (seul changement : Chwalińska 2 987 points) ; Françaises du top 100 : Parry (34e) confirmée, Jeanjean et Ferro non revérifiées. Clara Burel, titrée à Angers, est 124e mondiale selon la FFT ; Thomas Faurel monte au 237e rang ATP. Interclubs de Pro A : Boulogne-sur-Mer (messieurs) et Boulogne-Billancourt (dames) titrés à Grenoble, selon la FFT (scores non précisés). Calendrier : exhibition Alcaraz-Fonseca à São Paulo le 12 décembre ; ATP Awards à partir du 14 décembre ; Six Kings Slam reporté à fin décembre (dates non précisées) ; puis United Cup et Open d'Australie.",
+  "maj": "9 décembre 2026 – Pas de nouveau classement depuis celui du 7 décembre (atptour.com) : top 20 ATP et Français du top 100 inchangés (Fils 6e, Van Assche 33e, Humbert 38e, Halys 45e, Géa 48e, Rinderknech 57e, Mannarino 59e, Atmane 75e, Droguet 80e, Jacquet 86e, Bonzi 93e). Top 20 WTA tel que consulté sur wtatennis.com le 7 décembre ; Françaises du top 100 : Parry (34e) confirmée, Jeanjean et Ferro non revérifiées. Six Kings Slam : 27, 28 et 30 décembre à Riyad, sans Jannik Sinner (opéré du genou), remplacé par Daniil Medvedev, selon Tennis Uptodate (29 nov.) et A Digital Boom (5 déc.). Calendrier : exhibition Alcaraz-Fonseca à São Paulo le 12 décembre ; ATP Awards à partir du 14 décembre ; puis United Cup et Open d'Australie.",
   "atp": {
     "date": "7 décembre 2026 (classement officiel ATP)",
     "top": [
@@ -426,9 +426,9 @@
       "type": "ATP Awards"
     },
     {
-      "dates": "fin décembre 2026 (dates non précisées)",
-      "nom": "Six Kings Slam (retour annoncé de Jannik Sinner)",
-      "lieu": "Arabie saoudite",
+      "dates": "27, 28 et 30 décembre 2026",
+      "nom": "Six Kings Slam (Alcaraz, Djokovic, Zverev, Fritz, De Minaur, Medvedev ; Sinner forfait)",
+      "lieu": "Riyad (Arabie saoudite)",
       "type": "Exhibition"
     },
     {
@@ -478,11 +478,11 @@
       }
     },
     {
-      "titre": "Exhibitions : Alcaraz à São Paulo, Sinner vise le Six Kings Slam",
-      "texte": "Carlos Alcaraz affrontera le Brésilien João Fonseca le 12 décembre à São Paulo lors d'un match exhibition, selon Yardbarker. Jannik Sinner, blessé au genou, prévoit de faire son retour au Six Kings Slam, reporté à fin décembre en Arabie saoudite en raison du conflit au Moyen-Orient, rapporte ESPN, qui ne précise pas les dates.",
+      "titre": "Exhibitions : Alcaraz à São Paulo, Medvedev remplace Sinner à Riyad",
+      "texte": "Carlos Alcaraz affrontera le Brésilien João Fonseca le 12 décembre à São Paulo lors d'un match exhibition, selon Yardbarker. Le Six Kings Slam, reporté d'octobre en raison du conflit au Moyen-Orient, se jouera les 27, 28 et 30 décembre à Riyad sans Jannik Sinner, forfait après une opération du genou et remplacé par Daniil Medvedev, selon Tennis Uptodate. Alcaraz, Novak Djokovic, Alexander Zverev, Taylor Fritz et Alex de Minaur complètent le plateau, selon la même source.",
       "source": {
-        "nom": "ESPN – Sinner prévoit son retour au Six Kings Slam (nov. 2026)",
-        "url": "https://www.espn.com/tennis/story/_/id/50441535/jannik-sinner-knee-plans-return-saudi-exhibition"
+        "nom": "Tennis Uptodate – Medvedev remplace Sinner au Six Kings Slam reporté (29 nov. 2026)",
+        "url": "https://tennisuptodate.com/atp/daniil-medvedev-confirmed-as-jannik-sinners-replacement-at-delayed-six-kings-slam"
       }
     },
     {
@@ -631,6 +631,14 @@
     }
   ],
   "sources": [
+    {
+      "nom": "Tennis Uptodate – Medvedev remplace Sinner au Six Kings Slam reporté (29 nov. 2026)",
+      "url": "https://tennisuptodate.com/atp/daniil-medvedev-confirmed-as-jannik-sinners-replacement-at-delayed-six-kings-slam"
+    },
+    {
+      "nom": "A Digital Boom – Six Kings Slam 2026 : dates et joueurs (5 déc. 2026)",
+      "url": "https://adigitalboom.com/news/six-kings-slam-2026-netflix-time-players/"
+    },
     {
       "nom": "FFT – Une semaine en bleu : Faurel, Burel, Interclubs de Pro A (7 déc. 2026)",
       "url": "https://www.fft.fr/actualites/semaine-bleu-faurel-challenger-burel-wta-pro-a-gianotti-beach-efremova-jade"

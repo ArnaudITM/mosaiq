@@ -1,5 +1,5 @@
 {
- "maj": "clôture du lundi 7 décembre 2026 pour le CAC 40, le S&P 500 et le Nasdaq Composite ; EUR/USD : cours de référence BCE du 7 décembre (fichier quotidien de la BCE)",
+ "maj": "clôture du mardi 8 décembre 2026 pour le CAC 40, le S&P 500 et le Nasdaq Composite ; EUR/USD : cours de référence BCE du 8 décembre (page du cours de référence USD de la BCE)",
  "frequence": "quotidienne",
  "series": [
   {
@@ -7,10 +7,6 @@
    "nom": "CAC 40",
    "unite": "pts",
    "points": [
-    [
-     "2026-11-09",
-     8233.3
-    ],
     [
      "2026-11-10",
      8278.59
@@ -90,6 +86,10 @@
     [
      "2026-12-07",
      8346.75
+    ],
+    [
+     "2026-12-08",
+     8310.46
     ]
    ]
   },
@@ -98,10 +98,6 @@
    "nom": "S&P 500",
    "unite": "pts",
    "points": [
-    [
-     "2026-11-09",
-     7549.94
-    ],
     [
      "2026-11-10",
      7520.93
@@ -177,6 +173,10 @@
     [
      "2026-12-07",
      7222.54
+    ],
+    [
+     "2026-12-08",
+     7257.08
     ]
    ]
   },
@@ -185,10 +185,6 @@
    "nom": "Nasdaq Composite",
    "unite": "pts",
    "points": [
-    [
-     "2026-11-09",
-     25253.14
-    ],
     [
      "2026-11-10",
      25065.88
@@ -264,6 +260,10 @@
     [
      "2026-12-07",
      23826.04
+    ],
+    [
+     "2026-12-08",
+     24026.11
     ]
    ]
   },
@@ -273,10 +273,6 @@
    "unite": "USD pour 1 EUR",
    "note": "Cours de référence quotidien de la BCE (fixing vers 14h15 CET), et non cours de clôture de marché.",
    "points": [
-    [
-     "2026-11-09",
-     1.1193
-    ],
     [
      "2026-11-10",
      1.1214
@@ -356,11 +352,15 @@
     [
      "2026-12-07",
      1.0865
+    ],
+    [
+     "2026-12-08",
+     1.0846
     ]
    ]
   }
  ],
- "absent": "Séance du 7/12 : CAC 40 −0,01 % à 8 346,75 points, après avoir effacé un rebond en début de séance (Reuters/Boursorama ; BFM Bourse) ; S&P 500 −1 % à 7 222,54 (−74,53 points), Nasdaq Composite −1,5 % à 23 826,04 (−360,74), Dow Jones −0,7 % à 50 420,61 (−340,18), selon l'agence AP reprise par KRMG, sur fond de chute de Tesla (environ −10 %) après l'abandon des négociations de fusion avec SpaceX et de nouveau recul de Nvidia (−5,8 %), avant la décision de la Fed du 9/12. EUR/USD BCE du 7/12 : 1,0865 (fichier quotidien de la BCE), soit le même niveau que celui indiqué par Reuters/Boursorama et BFM Bourse en fin de séance européenne (+0,36 à +0,4 %). La valeur du 3/12 (1,0827) reste déduite du cours inverse publié par Euro-rates.info. Fenêtre glissante depuis le 9/11 pour toutes les séries (21 séances pour le CAC 40 et l'EUR/USD, 20 pour le S&P 500 et le Nasdaq, Wall Street ayant été fermée le 26/11 pour Thanksgiving) ; points du 4 au 6/11 retirés le 8/12. Brent non fourni en série quotidienne (voir afrique_marches.json).",
+ "absent": "Séance du 8/12 : CAC 40 −0,43 % (−36,29 points) à 8 310,46 points, dans un marché calme avant la décision de la Fed, selon l'AFP reprise par Boursorama ; Trading Economics cite le recul du luxe (LVMH −1 %, Hermès −0,9 %) et de Stellantis (−6 %). S&P 500 +0,48 % à 7 257,08 (+34,54 points), Nasdaq Composite +0,84 % à 24 026,11 (+200,07), Dow Jones +0,63 % à 50 738,80 (+318,19), selon Vista Partners et Motley Fool (rebond de la tech, Microsoft +4 %), à la veille de la décision de la Fed du 9/12. EUR/USD BCE du 8/12 : 1,0846 (contre 1,0865 le 7/12), selon la page des cours de référence de la BCE. La valeur du 3/12 (1,0827) reste déduite du cours inverse publié par Euro-rates.info. Fenêtre glissante depuis le 10/11 pour toutes les séries (21 séances pour le CAC 40 et l'EUR/USD, 20 pour le S&P 500 et le Nasdaq, Wall Street ayant été fermée le 26/11 pour Thanksgiving) ; points du 9/11 retirés le 9/12. Brent non fourni en série quotidienne (voir afrique_marches.json).",
  "sources": [
   {
    "nom": "Boursorama – historique CAC 40",
@@ -645,6 +645,26 @@
   {
    "nom": "BCE – cours de référence du 7/12/2026",
    "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "AFP via Boursorama – La Bourse de Paris termine en légère baisse avant la Fed (8/12/2026)",
+   "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-legere-baisse-avant-la-fed-09a45cc144b8402988d190cada844969"
+  },
+  {
+   "nom": "Trading Economics – CAC 40 (clôture du 8/12/2026)",
+   "url": "https://tradingeconomics.com/france/stock-market"
+  },
+  {
+   "nom": "Vista Partners – Daily Market Summary, December 8, 2026",
+   "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+  },
+  {
+   "nom": "Motley Fool – Stock Market Today, Dec. 8, 2026",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/"
+  },
+  {
+   "nom": "BCE – cours de référence USD (8/12/2026)",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
   }
  ]
 }

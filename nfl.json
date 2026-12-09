@@ -1,5 +1,5 @@
 {
- "maj": "8 décembre 2026, 5h30 – semaine 13 complète : le Monday Night Football Seahawks 36-10 Cowboys (nuit du 7 au 8 décembre) est intégré. Bilans et ordre dans les divisions selon le fil de données Sportradar consulté le 8 décembre ; égalités (Steelers-Bengals et Broncos-Chiefs à 8-4/9-3, Lions-Vikings à 9-3, Seahawks-Rams à 7-5, Falcons-Saints à 3-9) départagées selon le rang Sportradar. Chargers, Dolphins et Titans sont éliminés de la course aux play-offs selon Sportradar. Leaders statistiques selon ESPN (chiffres relevés le 30 novembre, non revérifiés). Programme de la semaine 14 (10 au 15 décembre) selon Sportradar, Monday Night Jaguars-Steelers compris ; Cowboys et Cardinals, absents de ce programme, sont présumés exempts (non confirmé par une source officielle). Heure de Paris = heure de l'Est + 6 h.",
+ "maj": "9 décembre 2026, 5h30 – aucun match depuis le Monday Night Football Seahawks 36-10 Cowboys (nuit du 7 au 8 décembre), qui clôturait la semaine 13 (3 au 7 décembre ; la semaine du 10 au 14 décembre est la semaine 14 selon ESPN). Bilans et scores de la semaine 13 confirmés par le tableau des scores ESPN ; ordre dans les divisions selon le fil de données Sportradar consulté le 8 décembre ; égalités (Steelers-Bengals et Broncos-Chiefs à 8-4/9-3, Lions-Vikings à 9-3, Seahawks-Rams à 7-5, Falcons-Saints à 3-9) départagées selon le rang Sportradar. Chargers, Dolphins et Titans sont éliminés de la course aux play-offs selon Sportradar. Leaders statistiques selon ESPN (chiffres relevés le 30 novembre, non revérifiés). Programme de la semaine 14 (10 au 14 décembre, heure de l'Est) et diffuseurs selon ESPN ; Cowboys et Cardinals exempts selon ESPN. Heure de Paris = heure de l'Est + 6 h.",
  "divisions": [
   {
    "nom": "AFC Est",
@@ -466,112 +466,112 @@
   }
  ],
  "a_venir": {
-  "semaine": "Semaine 14 (10 au 15 décembre) – dates et heures de Paris",
+  "semaine": "Semaine 14 (10 au 14 décembre, heure de l'Est ; 11 au 15 décembre, heure de Paris) – dates et heures de Paris",
   "matchs": [
    {
     "date": "2026-12-11",
     "heure_paris": "02:15",
     "dom": "Patriots",
     "ext": "Vikings",
-    "tv_us": "TNF"
+    "tv_us": "Prime Video (TNF)"
    },
    {
     "date": "2026-12-13",
     "heure_paris": "19:00",
     "dom": "Ravens",
     "ext": "Buccaneers",
-    "tv_us": "–"
+    "tv_us": "Fox"
    },
    {
     "date": "2026-12-13",
     "heure_paris": "19:00",
     "dom": "Bengals",
     "ext": "Chiefs",
-    "tv_us": "–"
+    "tv_us": "Fox"
    },
    {
     "date": "2026-12-13",
     "heure_paris": "19:00",
     "dom": "Commanders",
     "ext": "Texans",
-    "tv_us": "–"
+    "tv_us": "CBS"
    },
    {
     "date": "2026-12-13",
     "heure_paris": "19:00",
     "dom": "Browns",
     "ext": "Falcons",
-    "tv_us": "–"
+    "tv_us": "CBS"
    },
    {
     "date": "2026-12-13",
     "heure_paris": "19:00",
     "dom": "Jets",
     "ext": "Broncos",
-    "tv_us": "–"
+    "tv_us": "CBS"
    },
    {
     "date": "2026-12-13",
     "heure_paris": "19:00",
     "dom": "Dolphins",
     "ext": "Bears",
-    "tv_us": "–"
+    "tv_us": "CBS"
    },
    {
     "date": "2026-12-13",
     "heure_paris": "19:00",
     "dom": "Eagles",
     "ext": "Colts",
-    "tv_us": "–"
+    "tv_us": "Fox"
    },
    {
     "date": "2026-12-13",
     "heure_paris": "19:00",
     "dom": "Panthers",
     "ext": "Saints",
-    "tv_us": "–"
+    "tv_us": "CBS"
    },
    {
     "date": "2026-12-13",
     "heure_paris": "19:00",
     "dom": "Lions",
     "ext": "Titans",
-    "tv_us": "–"
+    "tv_us": "Fox"
    },
    {
     "date": "2026-12-13",
     "heure_paris": "22:05",
     "dom": "Raiders",
     "ext": "Chargers",
-    "tv_us": "–"
+    "tv_us": "CBS"
    },
    {
     "date": "2026-12-13",
     "heure_paris": "22:25",
     "dom": "Seahawks",
     "ext": "Giants",
-    "tv_us": "–"
+    "tv_us": "Fox"
    },
    {
     "date": "2026-12-13",
     "heure_paris": "22:25",
     "dom": "49ers",
     "ext": "Rams",
-    "tv_us": "–"
+    "tv_us": "Fox"
    },
    {
     "date": "2026-12-14",
     "heure_paris": "02:20",
     "dom": "Packers",
     "ext": "Bills",
-    "tv_us": "SNF"
+    "tv_us": "NBC (SNF)"
    },
    {
     "date": "2026-12-15",
     "heure_paris": "02:15",
     "dom": "Jaguars",
     "ext": "Steelers",
-    "tv_us": "MNF"
+    "tv_us": "ESPN (MNF)"
    }
   ],
   "exempts": [
@@ -630,10 +630,10 @@
   },
   {
    "titre": "Semaine 14 : Patriots-Vikings en ouverture jeudi",
-   "texte": "La semaine 14 s'ouvre avec Patriots-Vikings dans la nuit de jeudi à vendredi (2h15, heure de Paris), selon Sportradar. Dimanche 13 décembre, Packers-Bills est programmé au Sunday Night Football (2h20 dans la nuit de dimanche à lundi), et Jaguars-Steelers clôturera la semaine au Monday Night Football (2h15 dans la nuit du 14 au 15 décembre). Cowboys et Cardinals ne figurent pas au programme.",
+   "texte": "La semaine 14 s'ouvre avec Patriots-Vikings dans la nuit de jeudi à vendredi (2h15, heure de Paris, sur Prime Video), selon ESPN. Dimanche 13 décembre, Packers-Bills est programmé au Sunday Night Football sur NBC (2h20 dans la nuit de dimanche à lundi), et Jaguars-Steelers clôturera la semaine au Monday Night Football sur ESPN (2h15 dans la nuit du 14 au 15 décembre). Cowboys et Cardinals sont exempts, selon ESPN.",
    "source": {
-    "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 8 déc. 2026)",
-    "url": "https://www.nfl.com/standings/league/2026/reg"
+    "nom": "ESPN – Programme NFL 2026, semaine 14",
+    "url": "https://www.espn.com/nfl/schedule?week=14"
    }
   },
   {
@@ -646,6 +646,14 @@
   }
  ],
  "sources": [
+  {
+   "nom": "ESPN – Tableau des scores NFL 2026, semaine 13",
+   "url": "https://www.espn.co.uk/nfl/scoreboard/_/week/13"
+  },
+  {
+   "nom": "ESPN – Programme NFL 2026, semaine 14",
+   "url": "https://www.espn.com/nfl/schedule?week=14"
+  },
   {
    "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 8 déc. 2026)",
    "url": "https://www.nfl.com/standings/league/2026/reg"

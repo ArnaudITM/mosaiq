@@ -1,5 +1,49 @@
 {
  "editions": {
+  "2026-12-09": {
+   "fichier": "2026-12-09.mp3",
+   "duree": "4 min 22",
+   "secondes": 262,
+   "voix": "Romain (ElevenLabs)",
+   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le mercredi 9 décembre. Au sommaire ce matin… L'AfD prend la Saxe-Anhalt, une première pour l'extrême droite allemande depuis la Seconde Guerre mondiale. Premier 49-3 de Sébastien Lecornu, sur le budget de la Sécurité sociale. Et Donald Trump menace l'aide à Kyiv.\n\nEn Allemagne, Ulrich Siegmund, de l'AfD, l'Alternative pour l'Allemagne, a été élu mardi ministre-président de la Saxe-Anhalt. 44 voix sur 83, à bulletin secret. Son parti ne compte que 39 sièges… au moins 5 élus d'autres groupes ont donc voté pour lui. Et les lectures divergent. À Berlin, le chancelier Friedrich Merz parle d'une « profonde rupture ». Dans le camp AfD, Alice Weidel salue un « jour historique » et une « victoire de la démocratie ». Pour Josef Schuster, président du Conseil central des Juifs, les députés qui ont voté pour Ulrich Siegmund portent une responsabilité historique. Ailleurs dans le monde… Donald Trump menace de retirer des troupes d'Europe et de suspendre toute aide étrangère, « y compris à l'Ukraine », si le Congrès ne vote pas de budget avant le 11 décembre. Et le Trésor américain sanctionne un nouveau réseau pétrolier lié aux Gardiens de la révolution iraniens. Téhéran dénonce un « terrorisme économique ».\n\nSébastien Lecornu a engagé la responsabilité du gouvernement sur le budget de la Sécurité sociale pour 2027. C'est son premier 49-3. La France insoumise et ses alliés, puis le Parti socialiste, ont déposé 2 motions de censure, débattues vendredi 11 décembre. Il faut 289 voix pour renverser le gouvernement. Au Sénat, ce mercredi, vote solennel sur l'ensemble du budget de l'État pour 2027, à partir de 16 heures 30.\n\nAu Kenya, la Haute Cour annule l'accord de santé conclu avec Washington, faute de transparence et de participation du public. En République démocratique du Congo, 13 des 15 anciens militaires français arrêtés à Kolwezi sont rentrés à Paris, selon RFI et l'AFP. 2 restent détenus à Kinshasa. Au Ghana, les évêques catholiques s'opposent à un troisième mandat du président John Mahama. En Afrique du Sud, Johannesburg ne dispose que de 8 jours de trésorerie… son maire lance un plan de redressement de 100 jours.\n\nDans les Outre-mer… En Guadeloupe, l'aide de 20 millions d'euros votée au Sénat pour l'eau est contestée : elle exige une contribution au moins égale des collectivités. À La Réunion, le cyclone intense Bertrand est surveillé, à 3 050 kilomètres, sans menace pour l'île.\n\nCôté économie, le CAC 40 a reculé mardi de 0,43 %. Stellantis a chuté de près de 6 %, à son plus bas historique. À New York, le Nasdaq a gagné 0,84 %. La Réserve fédérale américaine se prononce ce soir : une hausse de taux est largement attendue. En tech et sciences, Bruxelles soumet les clouds d'Amazon et de Microsoft au règlement européen sur les marchés numériques… Amazon annonce un recours. Et à Paris, une clinique annule ses opérations après une cyberattaque.\n\nAu cinéma ce mercredi, Jean-Pierre Jeunet adapte Valérie Perrin avec « Changer l'eau des fleurs ». Christophe Honoré filme une noce nantaise dans « Mariage au goût d'orange ». Et Dakar accueillera en 2027 une exposition mondiale sur l'esclavage, au Musée des civilisations noires.\n\nPour finir, le sport. En Ligue des champions, Barcelone bat Manchester City 2 à 1 et passe en tête. Le PSG concède le nul 1 à 1 à Aston Villa. Le Bayern Munich chute 3 à 5 à domicile contre le Slavia Prague. En basket, Boston bat Atlanta 111 à 97 et rejoint la finale de la NBA Cup.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
+   "chapitres": [
+    {
+     "id": "monde",
+     "debut": 26.01,
+     "fin": 84.29
+    },
+    {
+     "id": "france",
+     "debut": 84.39,
+     "fin": 115.87
+    },
+    {
+     "id": "afrique",
+     "debut": 115.97,
+     "fin": 150.97
+    },
+    {
+     "id": "outremer",
+     "debut": 151.07,
+     "fin": 170.39
+    },
+    {
+     "id": "eco",
+     "debut": 170.49,
+     "fin": 204.37
+    },
+    {
+     "id": "culture",
+     "debut": 204.47,
+     "fin": 222.99
+    },
+    {
+     "id": "sport",
+     "debut": 223.09,
+     "fin": 245.77
+    }
+   ]
+  },
   "2026-12-08": {
    "fichier": "2026-12-08.mp3",
    "duree": "4 min 46",
@@ -263,51 +307,7 @@
      "fin": 260.81
     }
    ]
-  },
-  "2026-12-02": {
-   "fichier": "2026-12-02.mp3",
-   "duree": "4 min 42",
-   "secondes": 282,
-   "voix": "Romain (ElevenLabs)",
-   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le mercredi 2 décembre.\nAu sommaire ce matin… Kim Jong Un reçu en visite d'État par Xi Jinping à Pékin, sans aucune mention de la dénucléarisation. Donald Trump annonce l'abandon des S-400 russes par la Turquie, en échange de F-35. Et dans le Golfe, Riyad et Doha signent un pacte de défense.\n\nOn commence par la Turquie. Donald Trump affirme qu'Ankara a accepté de se défaire de ses systèmes antiaériens russes S-400. Cela ouvrirait la voie à la vente de chasseurs américains F-35. La Turquie, exclue du programme depuis 2019, n'a pas confirmé officiellement l'accord.\nEt les lectures divergent. À Washington, Donald Trump résume : « nous ne pouvons pas le faire s'ils ont les 400 ». À Ankara, le ministre de la Défense, Yaşar Güler, se dit prêt à renoncer à la propriété des S-400 : « je crois que nous allons régler cela bientôt ». Et en Grèce, qui a commandé 20 F-35, la perspective d'un achat turc inquiète de longue date.\nAilleurs dans le monde… à Pékin, Kim Jong Un effectue la première visite d'État d'un dirigeant nord-coréen en Chine depuis 1982. Le programme nucléaire nord-coréen n'a pas été évoqué.\nEt dans le Golfe, l'Arabie saoudite et le Qatar ont signé un pacte de défense. Donald Trump, lui, assure ne chercher « aucun accord » avec l'Iran.\n\nEn France, le Sénat a voté mardi, contre l'avis du gouvernement, le non-remplacement d'un fonctionnaire sur deux partant à la retraite, dans le budget 2027. Les sénateurs ont aussi voté 3 jours de carence pour les agents publics.\nPrésidentielle : la droite reste sans accord. Un dîner chez Gérard Larcher n'a pas permis aux 4 candidats de la droite et du centre de s'entendre sur une méthode de départage. À gauche, les Écologistes ont publié un accord pour soutenir Jean-Luc Mélenchon.\n\nEn Afrique… en Mauritanie, une pirogue de migrants partie de Bargny, près de Dakar, a fait naufrage au large de Nouadhibou. Au moins 100 morts selon Reuters, 224 selon un responsable municipal cité par la BBC. Le bilan n'est pas officiel.\nEn République démocratique du Congo, les rebelles du Front pour la refondation de la nation, dirigé par Joseph Kabila, avancent vers Uvira. Des milliers de civils ont fui vers le Burundi.\nEt en Afrique du Sud, la croissance repart : plus 0,4 % au troisième trimestre, après une contraction de 0,1 %.\n\nDans les Outre-mer… l'Assemblée nationale a adopté définitivement l'indemnisation élargie des victimes des essais nucléaires en Polynésie, par 203 voix pour et aucune contre.\nEt en Nouvelle-Calédonie, 40 millions de francs de plus contre le scarabée rhinocéros. Le ravageur est présent dans 17 des 33 communes.\n\nCôté économie, les Bourses débutent décembre en hausse. Le Nasdaq a gagné 1,31 % mardi, et le CAC 40 0,83 %, à 8 217 points. Le pétrole s'envole : plus 4,81 % pour le Brent. Dans la zone euro, l'inflation ralentit à 3,7 % en novembre, contre 4 % en octobre.\nEn tech et sciences, la sonde Europa Clipper, de la NASA, frôle la Terre jeudi, à environ 3 200 kilomètres au-dessus de l'Atlantique, en route vers Jupiter.\n\nEn culture, « Fatherland », le film du Polonais Paweł Pawlikowski, sort en salles ce mercredi. Il suit Thomas Mann dans l'Allemagne de 1949. Le film a reçu, ex aequo, le prix de la mise en scène à Cannes.\nEt à Rennes, la 48e édition des Trans Musicales s'ouvre ce soir, avec 74 artistes, jusqu'au 6 décembre.\n\nPour finir, le sport. En Premier League, Coventry a battu Ipswich 2 à 0, grâce à un doublé de Brandon Thomas-Asante.\nEn NBA, Houston a battu Toronto 119 à 114 et partage la tête de l'Ouest avec San Antonio.\nEt Chicago a battu New York 123 à 117, avec 11 points du Français Noa Essengue.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
-   "chapitres": [
-    {
-     "id": "monde",
-     "debut": 28.33,
-     "fin": 90.21
-    },
-    {
-     "id": "france",
-     "debut": 90.31,
-     "fin": 123.31
-    },
-    {
-     "id": "afrique",
-     "debut": 123.41,
-     "fin": 161.77
-    },
-    {
-     "id": "outremer",
-     "debut": 161.87,
-     "fin": 184.63
-    },
-    {
-     "id": "eco",
-     "debut": 184.73,
-     "fin": 219.17
-    },
-    {
-     "id": "culture",
-     "debut": 219.27,
-     "fin": 241.95
-    },
-    {
-     "id": "sport",
-     "debut": 242.05,
-     "fin": 265.69
-    }
-   ]
   }
  },
- "maj": "2026-12-08"
+ "maj": "2026-12-09"
 }

@@ -1,5 +1,5 @@
 {
- "maj": "au 8 décembre 2026, 5h30 (heure de Paris) – classements selon les bilans et rangs de conférence du fil de données Sportradar (consultés le 8 décembre), qui intègrent les quatre matchs de la nuit du 7 au 8 décembre ; écarts et séries recalculés par Mosaiq. Denver-Sacramento (6 décembre) : le tableau des scores Sportradar affiche toujours 115-102, alors que les statistiques d'équipe donnent 118-102 ; score retenu 118-102, à vérifier. Leaders et moyennes des Français selon Basketball-Reference (page révisée le 1er décembre, non revérifiés : n'intègrent pas les matchs récents, dont les 54 points de Scottie Barnes). Programme selon Sportradar : demi-finales de NBA Cup dans la nuit du 8 au 9 décembre, aucun match prévu dans la nuit du 9 au 10, reprise du championnat dans la nuit du 10 au 11 ; heure de Paris = heure de l'Est + 6 h.",
+ "maj": "au 9 décembre 2026, 5h30 (heure de Paris) – classements : bilans Sportradar du 8 décembre, mis à jour par Mosaiq avec la demi-finale de NBA Cup Celtics-Hawks (111-97, ESPN), qui compte au classement ; écarts et séries recalculés par Mosaiq. Demi-finale Grizzlies-Spurs (coup d'envoi 3h30, heure de Paris) : résultat non disponible à l'heure de publication, bilans de Memphis (16-8) et San Antonio (19-5) avant ce match – à vérifier. Leaders et moyennes des Français selon Basketball-Reference (page révisée le 8 décembre, avant les demi-finales). Programme : aucun match dans la nuit du 9 au 10 décembre, reprise du championnat dans la nuit du 10 au 11 (programme Sportradar) ; finale de la NBA Cup le vendredi 11 décembre à Indianapolis (Hinkle Fieldhouse), selon NBA.com et CBS Sports. Heure de Paris = heure de l'Est + 6 h.",
  "est": [
   {
    "pos": 1,
@@ -15,11 +15,11 @@
    "pos": 2,
    "equipe": "Celtics",
    "ville": "Boston",
-   "v": 15,
+   "v": 16,
    "d": 8,
-   "pct": ".652",
-   "ecart": "2.5",
-   "serie": "V3"
+   "pct": ".667",
+   "ecart": "2",
+   "serie": "V4"
   },
   {
    "pos": 3,
@@ -46,10 +46,10 @@
    "equipe": "Hawks",
    "ville": "Atlanta",
    "v": 14,
-   "d": 8,
-   "pct": ".636",
-   "ecart": "3",
-   "serie": "V1"
+   "d": 9,
+   "pct": ".609",
+   "ecart": "3.5",
+   "serie": "D1"
   },
   {
    "pos": 6,
@@ -309,17 +309,32 @@
    {
     "joueur": "Luka Dončić",
     "equipe": "Lakers",
-    "valeur": 35.8
+    "valeur": 35.9
+   },
+   {
+    "joueur": "Anthony Edwards",
+    "equipe": "Timberwolves",
+    "valeur": 33.3
    },
    {
     "joueur": "Shai Gilgeous-Alexander",
     "equipe": "Thunder",
-    "valeur": 32.0
+    "valeur": 31.6
    },
    {
     "joueur": "Victor Wembanyama",
     "equipe": "Spurs",
-    "valeur": 30.9
+    "valeur": 31.4
+   },
+   {
+    "joueur": "Stephen Curry",
+    "equipe": "Warriors",
+    "valeur": 29.5
+   },
+   {
+    "joueur": "Scottie Barnes",
+    "equipe": "Raptors",
+    "valeur": 29.1
    },
    {
     "joueur": "Giannis Antetokounmpo",
@@ -327,24 +342,9 @@
     "valeur": 28.5
    },
    {
-    "joueur": "Scottie Barnes",
-    "equipe": "Raptors",
-    "valeur": 26.6
-   },
-   {
-    "joueur": "Jayson Tatum",
-    "equipe": "Celtics",
-    "valeur": 26.4
-   },
-   {
-    "joueur": "Jalen Brunson",
-    "equipe": "Knicks",
-    "valeur": 25.9
-   },
-   {
     "joueur": "Jamal Murray",
     "equipe": "Nuggets",
-    "valeur": 25.9
+    "valeur": 26.1
    }
   ],
   "rebonds": [
@@ -356,22 +356,22 @@
    {
     "joueur": "Domantas Sabonis",
     "equipe": "Kings",
-    "valeur": 13.3
+    "valeur": 13.1
    },
    {
     "joueur": "Giannis Antetokounmpo",
     "equipe": "Heat",
-    "valeur": 13.1
+    "valeur": 12.9
    },
    {
     "joueur": "Victor Wembanyama",
     "equipe": "Spurs",
-    "valeur": 12.6
+    "valeur": 12.2
    },
    {
-    "joueur": "Donovan Clingan",
-    "equipe": "Trail Blazers",
-    "valeur": 11.3
+    "joueur": "Nikola Jokić",
+    "equipe": "Nuggets",
+    "valeur": 11.2
    }
   ],
   "passes": [
@@ -381,14 +381,14 @@
     "valeur": 9.2
    },
    {
-    "joueur": "Trae Young",
-    "equipe": "Wizards",
-    "valeur": 8.8
+    "joueur": "Nikola Jokić",
+    "equipe": "Nuggets",
+    "valeur": 9.0
    },
    {
-    "joueur": "Davion Mitchell",
-    "equipe": "Heat",
-    "valeur": 8.7
+    "joueur": "Trae Young",
+    "equipe": "Wizards",
+    "valeur": 9.0
    },
    {
     "joueur": "Cade Cunningham",
@@ -396,9 +396,9 @@
     "valeur": 8.3
    },
    {
-    "joueur": "Luka Dončić",
-    "equipe": "Lakers",
-    "valeur": 7.7
+    "joueur": "Tyrese Haliburton",
+    "equipe": "Pacers",
+    "valeur": 8.0
    }
   ]
  },
@@ -406,37 +406,37 @@
   {
    "joueur": "Victor Wembanyama",
    "equipe": "Spurs",
-   "stats": "30,9 pts, 12,6 rbd, 3,9 contres (20 matchs)",
-   "texte": "Pas de match dans la nuit de lundi à mardi. San Antonio (19-5, 1er de l'Ouest) affronte Memphis en demi-finale de la NBA Cup dans la nuit de mardi à mercredi (3h30, heure de Paris), selon Sportradar, qui donne 76 % de chances de victoire aux Spurs. Vendredi, il avait marqué 40 points en quart de finale à Dallas."
+   "stats": "31,4 pts, 12,2 rbd, 3,7 contres (22 matchs)",
+   "texte": "San Antonio (19-5, 1er de l'Ouest) affrontait Memphis en demi-finale de la NBA Cup dans la nuit de mardi à mercredi (3h30, heure de Paris) ; le résultat n'était pas disponible à l'heure de publication. Le vainqueur affrontera Boston en finale vendredi à Indianapolis, selon CBS Sports. Vendredi dernier, Wembanyama avait marqué 40 points en quart de finale contre Dallas."
   },
   {
    "joueur": "Noa Essengue",
    "equipe": "Bulls",
-   "stats": "5,3 pts, 2,9 rbd (18 matchs)",
+   "stats": "5,8 pts, 3,0 rbd (21 matchs)",
    "texte": "6 points (2 sur 6 au tir, 2 sur 4 à trois points), 3 rebonds, 1 passe décisive et 3 balles perdues dans la défaite 91-118 de Chicago contre Brooklyn dans la nuit de lundi à mardi, selon les données Sportradar. Les Bulls (8-14) concèdent une deuxième défaite de suite."
   },
   {
    "joueur": "Mohamed Diawara",
    "equipe": "Knicks",
-   "stats": "moyennes non relevées",
+   "stats": "3,4 pts, 1,9 rbd, 1,2 pd (13 matchs)",
    "texte": "5 points (2 sur 6 au tir, 1 sur 4 à trois points), 2 rebonds, 1 interception et 1 contre dans la défaite 112-115 des Knicks contre Washington dans la nuit de dimanche à lundi, selon les données Sportradar. New York (12-11) enchaîne une cinquième défaite."
   },
   {
    "joueur": "Rudy Gobert",
    "equipe": "Timberwolves",
-   "stats": "8,3 pts, 10,2 rbd, 1,0 contre (20 matchs)",
+   "stats": "8,5 pts, 10,1 rbd, 1,0 contre (22 matchs)",
    "texte": "9 points (4 sur 5 au tir) et 7 rebonds dans la victoire 105-104 de Minnesota contre les Clippers dans la nuit de dimanche à lundi, selon les données Sportradar. Les Timberwolves (18-6) signent une quatrième victoire de suite."
   },
   {
    "joueur": "Joan Beringer",
    "equipe": "Timberwolves",
-   "stats": "4,5 pts, 6,0 rbd, 1,4 contre (21 matchs)",
+   "stats": "5,5 pts, 6,4 rbd, 1,5 contre (24 matchs)",
    "texte": "8 points (3 sur 4 au tir, 2 sur 2 aux lancers francs), 8 rebonds dont 5 offensifs et 1 contre en sortie de banc dans la victoire 105-104 de Minnesota contre les Clippers, selon les données Sportradar."
   },
   {
    "joueur": "Sidy Cissoko",
    "equipe": "Trail Blazers",
-   "stats": "8,6 pts, 3,8 rbd, 1,8 pd (20 matchs)",
+   "stats": "7,8 pts, 3,8 rbd, 1,8 pd (23 matchs)",
    "texte": "2 points (1 sur 8 au tir), 4 rebonds et 3 passes décisives dans la défaite 88-102 de Portland contre Memphis en quart de finale de la NBA Cup, dans la nuit de samedi à dimanche, selon les données Sportradar. Les Trail Blazers (15-8) sont éliminés."
   },
   {
@@ -448,37 +448,37 @@
   {
    "joueur": "Alex Sarr",
    "equipe": "Wizards",
-   "stats": "10,8 pts, 6,4 rbd, 1,2 contre (20 matchs)",
+   "stats": "10,1 pts, 6,3 rbd, 1,5 pd (22 matchs)",
    "texte": "2 points (1 sur 4 au tir), 5 rebonds et 2 passes décisives dans la victoire 115-112 de Washington à New York dans la nuit de dimanche à lundi, selon les données Sportradar. Les Wizards (8-15) mettent fin à une série de quatre défaites."
   },
   {
    "joueur": "Bilal Coulibaly",
    "equipe": "Wizards",
-   "stats": "7,2 pts, 4,2 rbd, 0,8 pd (20 matchs)",
+   "stats": "6,8 pts, 4,0 rbd, 0,8 pd (22 matchs)",
    "texte": "7 points (3 sur 4 au tir), 3 rebonds, 1 interception et 1 contre, avec six fautes, dans la victoire 115-112 des Wizards à New York, selon les données Sportradar."
   },
   {
    "joueur": "Zaccharie Risacher",
    "equipe": "Mavericks",
-   "stats": "8,9 pts, 5,0 rbd, 1,2 pd (20 matchs)",
+   "stats": "8,6 pts, 4,8 rbd, 1,2 pd (22 matchs)",
    "texte": "Pas de match depuis l'élimination de Dallas en quart de finale de la NBA Cup. Les Mavericks (12-10) reçoivent Portland dans la nuit de jeudi à vendredi (2h, heure de Paris), selon Sportradar."
   },
   {
    "joueur": "Tidjane Salaün",
    "equipe": "Hornets",
-   "stats": "4,8 pts, 3,2 rbd (17 matchs)",
+   "stats": "4,7 pts, 3,1 rbd (19 matchs)",
    "texte": "2 points (2 sur 2 aux lancers francs, aucun tir tenté) et 2 rebonds dans la défaite 111-117 de Charlotte à Toronto dans la nuit de lundi à mardi, selon les données Sportradar. Les Hornets (5-16) enchaînent une deuxième défaite."
   },
   {
    "joueur": "Moussa Diabaté",
    "equipe": "Hornets",
-   "stats": "moyennes non relevées",
+   "stats": "10,3 pts, 10,5 rbd, 2,3 pd (18 matchs)",
    "texte": "19 points (5 sur 10 au tir, 9 sur 12 aux lancers francs), 11 rebonds dont 8 offensifs et 2 interceptions dans la défaite 111-117 de Charlotte à Toronto dans la nuit de lundi à mardi, selon les données Sportradar."
   },
   {
    "joueur": "Ousmane Dieng",
    "equipe": "Bucks",
-   "stats": "moyennes non relevées",
+   "stats": "6,1 pts, 2,6 rbd, 2,6 pd (14 matchs)",
    "texte": "9 points (3 sur 9 au tir), 6 rebonds et 6 passes décisives dans la défaite 109-136 de Milwaukee à Utah dans la nuit de dimanche à lundi, selon les données Sportradar. Les Bucks (5-19) restent derniers de l'Est."
   },
   {
@@ -489,6 +489,13 @@
   }
  ],
  "derniers": [
+  {
+   "date": "2026-12-08",
+   "dom": "Hawks",
+   "ext": "Celtics",
+   "score_dom": 97,
+   "score_ext": 111
+  },
   {
    "date": "2026-12-07",
    "dom": "Bulls",
@@ -572,28 +579,9 @@
    "ext": "Grizzlies",
    "score_dom": 88,
    "score_ext": 102
-  },
-  {
-   "date": "2026-12-05",
-   "dom": "Pistons",
-   "ext": "Celtics",
-   "score_dom": 103,
-   "score_ext": 117
   }
  ],
  "a_venir": [
-  {
-   "date": "2026-12-09",
-   "heure_paris": "01:00",
-   "dom": "Hawks",
-   "ext": "Celtics"
-  },
-  {
-   "date": "2026-12-09",
-   "heure_paris": "03:30",
-   "dom": "Grizzlies",
-   "ext": "Spurs"
-  },
   {
    "date": "2026-12-11",
    "heure_paris": "01:00",
@@ -675,6 +663,22 @@
  ],
  "infos": [
   {
+   "titre": "NBA Cup : Boston bat Atlanta et file en finale",
+   "texte": "Les Celtics ont battu les Hawks 111-97 à Atlanta en demi-finale de la NBA Cup dans la nuit de mardi à mercredi, selon ESPN. Jayson Tatum a marqué 33 points avec 10 rebonds et 7 tirs à trois points, et Payton Pritchard 20 points, dont 11 dans le dernier quart-temps, rapporte CBS Sports. Pour Atlanta, Nickeil Alexander-Walker a inscrit 20 points et Onyeka Okongwu 19 points et 14 rebonds ; les Hawks ont tiré à 36 % de réussite, dont 28 % à trois points, selon CBS Sports. Boston (16-8) enchaîne une quatrième victoire, Atlanta tombe à 14-9.",
+   "source": {
+    "nom": "ESPN – Celtics 111-97 Hawks, demi-finale de NBA Cup (8 déc. 2026)",
+    "url": "https://www.espn.com/nba/game?gameId=401937079"
+   }
+  },
+  {
+   "titre": "NBA Cup : finale vendredi à Indianapolis",
+   "texte": "La finale de la NBA Cup se jouera le vendredi 11 décembre à Hinkle Fieldhouse, à Indianapolis, selon NBA.com, entre Boston et le vainqueur de Memphis-San Antonio, dont le résultat n'était pas connu à l'heure de publication. Les Spurs étaient donnés favoris par les bookmakers (écart attendu de 9,5 points), selon Yahoo Sports ; Memphis était privé de Ty Jerome et Cameron Boozer, selon ESPN. Aucun match n'est prévu dans la nuit de mercredi à jeudi ; le championnat reprend dans la nuit de jeudi à vendredi avec treize rencontres.",
+   "source": {
+    "nom": "NBA.com – Emirates NBA Cup (finale le 11 décembre à Hinkle Fieldhouse)",
+    "url": "https://www.nba.com/emirates-nba-cup"
+   }
+  },
+  {
    "titre": "Scottie Barnes marque 54 points, Toronto bat Charlotte",
    "texte": "Scottie Barnes a inscrit 54 points (23 sur 38 au tir, 7 sur 10 aux lancers francs), avec 7 rebonds et 7 passes décisives, dans la victoire 117-111 des Raptors contre les Hornets dans la nuit de lundi à mardi, selon les données Sportradar. Jakob Poeltl a ajouté 18 points et 10 rebonds. Pour Charlotte, Naz Reid a marqué 24 points avec 14 rebonds, Coby White 20 points et Moussa Diabaté 19 points et 11 rebonds. Toronto (9-13) met fin à une série de deux défaites ; Charlotte tombe à 5-16.",
    "source": {
@@ -705,31 +709,35 @@
     "nom": "Sportradar – fil de données NBA (scores, bilans, feuilles de match et programme, consultés le 8 déc. 2026)",
     "url": "https://www.cbssports.com/nba/schedule/"
    }
-  },
-  {
-   "titre": "NBA Cup : place aux demi-finales",
-   "texte": "Les demi-finales de la NBA Cup se jouent dans la nuit de mardi à mercredi, selon Sportradar : Atlanta-Boston à 1h, puis Memphis-San Antonio à 3h30 (heure de Paris). Le fil de données Sportradar donne Boston (65,6 %) et San Antonio (76 %) favoris. Atlanta avait éliminé Philadelphie (107-98), Boston Detroit (117-103), Memphis Portland (102-88) et San Antonio Dallas (129-122) en quarts de finale. Aucun match n'est prévu la nuit suivante ; le championnat reprend dans la nuit de jeudi à vendredi avec treize rencontres.",
-   "source": {
-    "nom": "Sportradar – fil de données NBA (scores, bilans, feuilles de match et programme, consultés le 8 déc. 2026)",
-    "url": "https://www.cbssports.com/nba/schedule/"
-   }
-  },
-  {
-   "titre": "Les Lakers s'imposent à Oklahoma City",
-   "texte": "Les Lakers ont battu le Thunder 117-113 dans la nuit de dimanche à lundi, en remportant le dernier quart-temps 33-27, selon les données Sportradar. Luka Dončić a réussi un double-double (27 points, 10 rebonds, 8 passes décisives), Austin Reaves a marqué 26 points et Ziaire Williams 17 (5 sur 7 à trois points). Shai Gilgeous-Alexander a compté 23 points et 13 passes décisives, Jared McCain 21 points. Les Lakers (18-5) sont 3es de l'Ouest, Oklahoma City (11-12) recule au 10e rang.",
-   "source": {
-    "nom": "Sportradar – fil de données NBA (scores, bilans, feuilles de match et programme, consultés le 7 déc. 2026)",
-    "url": "https://www.cbssports.com/nba/schedule/"
-   }
   }
  ],
  "sources": [
+  {
+   "nom": "ESPN – Celtics 111-97 Hawks, demi-finale de NBA Cup (8 déc. 2026)",
+   "url": "https://www.espn.com/nba/game?gameId=401937079"
+  },
+  {
+   "nom": "CBS Sports – NBA Cup, demi-finales : gagnants et perdants (8 déc. 2026)",
+   "url": "https://www.cbssports.com/nba/news/nba-cup-semifinals-winners-losers-celtics-hawks-spurs-grizzlies/"
+  },
+  {
+   "nom": "NBA.com – Emirates NBA Cup (finale le 11 décembre à Hinkle Fieldhouse)",
+   "url": "https://www.nba.com/emirates-nba-cup"
+  },
+  {
+   "nom": "Yahoo Sports – Spurs-Grizzlies, direct d'avant-match (9 déc. 2026)",
+   "url": "https://sports.yahoo.com/nba/live/grizzlies-spurs-nba-cup-live-updates-score-quarterfinals-stats-box-score-highlights-014217672.html"
+  },
+  {
+   "nom": "ESPN – NBA Cup, demi-finales : avant-match (8 déc. 2026)",
+   "url": "https://www.espn.com/nba/story/_/id/50717440/nba-cup-semifinals-live-updates-highlights"
+  },
   {
    "nom": "Sportradar – fil de données NBA (scores, bilans, feuilles de match et programme, consultés le 8 déc. 2026)",
    "url": "https://www.cbssports.com/nba/schedule/"
   },
   {
-   "nom": "Basketball-Reference – statistiques par match 2026-27 (révisée le 1er déc. 2026)",
+   "nom": "Basketball-Reference – statistiques par match 2026-27 (révisée le 8 déc. 2026)",
    "url": "https://www.basketball-reference.com/leagues/NBA_2027_per_game.html"
   },
   {
