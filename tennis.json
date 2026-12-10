@@ -1,943 +1,965 @@
 {
-  "maj": "9 décembre 2026 – Pas de nouveau classement depuis celui du 7 décembre (atptour.com) : top 20 ATP et Français du top 100 inchangés (Fils 6e, Van Assche 33e, Humbert 38e, Halys 45e, Géa 48e, Rinderknech 57e, Mannarino 59e, Atmane 75e, Droguet 80e, Jacquet 86e, Bonzi 93e). Top 20 WTA tel que consulté sur wtatennis.com le 7 décembre ; Françaises du top 100 : Parry (34e) confirmée, Jeanjean et Ferro non revérifiées. Six Kings Slam : 27, 28 et 30 décembre à Riyad, sans Jannik Sinner (opéré du genou), remplacé par Daniil Medvedev, selon Tennis Uptodate (29 nov.) et A Digital Boom (5 déc.). Calendrier : exhibition Alcaraz-Fonseca à São Paulo le 12 décembre ; ATP Awards à partir du 14 décembre ; puis United Cup et Open d'Australie.",
-  "atp": {
-    "date": "7 décembre 2026 (classement officiel ATP)",
-    "top": [
-      {
-        "rang": 1,
-        "joueur": "Alexander Zverev",
-        "pays": "GER",
-        "points": 10350
-      },
-      {
-        "rang": 2,
-        "joueur": "Jannik Sinner",
-        "pays": "ITA",
-        "points": 7950
-      },
-      {
-        "rang": 3,
-        "joueur": "Carlos Alcaraz",
-        "pays": "ESP",
-        "points": 7600
-      },
-      {
-        "rang": 4,
-        "joueur": "Ben Shelton",
-        "pays": "USA",
-        "points": 5570
-      },
-      {
-        "rang": 5,
-        "joueur": "Daniil Medvedev",
-        "pays": "RUS",
-        "points": 4220
-      },
-      {
-        "rang": 6,
-        "joueur": "Arthur Fils",
-        "pays": "FRA",
-        "points": 3825
-      },
-      {
-        "rang": 7,
-        "joueur": "Flavio Cobolli",
-        "pays": "ITA",
-        "points": 3680
-      },
-      {
-        "rang": 8,
-        "joueur": "Frances Tiafoe",
-        "pays": "USA",
-        "points": 3590
-      },
-      {
-        "rang": 9,
-        "joueur": "Taylor Fritz",
-        "pays": "USA",
-        "points": 3300
-      },
-      {
-        "rang": 10,
-        "joueur": "Rafael Jódar",
-        "pays": "ESP",
-        "points": 3234
-      },
-      {
-        "rang": 11,
-        "joueur": "Alex de Minaur",
-        "pays": "AUS",
-        "points": 3170
-      },
-      {
-        "rang": 12,
-        "joueur": "Novak Djokovic",
-        "pays": "SRB",
-        "points": 2940
-      },
-      {
-        "rang": 13,
-        "joueur": "Tommy Paul",
-        "pays": "USA",
-        "points": 2925
-      },
-      {
-        "rang": 14,
-        "joueur": "Jiří Lehečka",
-        "pays": "CZE",
-        "points": 2540
-      },
-      {
-        "rang": 15,
-        "joueur": "Jakub Menšík",
-        "pays": "CZE",
-        "points": 2500
-      },
-      {
-        "rang": 16,
-        "joueur": "Alejandro Davidovich Fokina",
-        "pays": "ESP",
-        "points": 2500
-      },
-      {
-        "rang": 17,
-        "joueur": "Félix Auger-Aliassime",
-        "pays": "CAN",
-        "points": 2465
-      },
-      {
-        "rang": 18,
-        "joueur": "Casper Ruud",
-        "pays": "NOR",
-        "points": 2435
-      },
-      {
-        "rang": 19,
-        "joueur": "Brandon Nakashima",
-        "pays": "USA",
-        "points": 2360
-      },
-      {
-        "rang": 20,
-        "joueur": "Francisco Cerúndolo",
-        "pays": "ARG",
-        "points": 2220
-      }
-    ]
-  },
-  "wta": {
-    "date": "classement en vigueur sur wtatennis.com, consulté le 7 décembre 2026",
-    "top": [
-      {
-        "rang": 1,
-        "joueur": "Elena Rybakina",
-        "pays": "KAZ",
-        "points": 8099
-      },
-      {
-        "rang": 2,
-        "joueur": "Mirra Andreeva",
-        "pays": "RUS",
-        "points": 7806
-      },
-      {
-        "rang": 3,
-        "joueur": "Aryna Sabalenka",
-        "pays": "BLR",
-        "points": 6685
-      },
-      {
-        "rang": 4,
-        "joueur": "Coco Gauff",
-        "pays": "USA",
-        "points": 6163
-      },
-      {
-        "rang": 5,
-        "joueur": "Jessica Pegula",
-        "pays": "USA",
-        "points": 6160
-      },
-      {
-        "rang": 6,
-        "joueur": "Elina Svitolina",
-        "pays": "UKR",
-        "points": 5921
-      },
-      {
-        "rang": 7,
-        "joueur": "Linda Nosková",
-        "pays": "CZE",
-        "points": 4743
-      },
-      {
-        "rang": 8,
-        "joueur": "Karolína Muchová",
-        "pays": "CZE",
-        "points": 4665
-      },
-      {
-        "rang": 9,
-        "joueur": "Iga Świątek",
-        "pays": "POL",
-        "points": 4188
-      },
-      {
-        "rang": 10,
-        "joueur": "Marta Kostyuk",
-        "pays": "UKR",
-        "points": 3910
-      },
-      {
-        "rang": 11,
-        "joueur": "Diana Shnaider",
-        "pays": "RUS",
-        "points": 3238
-      },
-      {
-        "rang": 12,
-        "joueur": "Maja Chwalińska",
-        "pays": "POL",
-        "points": 2987
-      },
-      {
-        "rang": 13,
-        "joueur": "Iva Jovic",
-        "pays": "USA",
-        "points": 2941
-      },
-      {
-        "rang": 14,
-        "joueur": "Elise Mertens",
-        "pays": "BEL",
-        "points": 2540
-      },
-      {
-        "rang": 15,
-        "joueur": "Alexandra Eala",
-        "pays": "PHI",
-        "points": 2392
-      },
-      {
-        "rang": 16,
-        "joueur": "Sorana Cîrstea",
-        "pays": "ROU",
-        "points": 2386
-      },
-      {
-        "rang": 17,
-        "joueur": "Naomi Osaka",
-        "pays": "JPN",
-        "points": 2315
-      },
-      {
-        "rang": 18,
-        "joueur": "Leylah Fernandez",
-        "pays": "CAN",
-        "points": 2201
-      },
-      {
-        "rang": 19,
-        "joueur": "Madison Keys",
-        "pays": "USA",
-        "points": 2175
-      },
-      {
-        "rang": 20,
-        "joueur": "Belinda Bencic",
-        "pays": "SUI",
-        "points": 2168
-      }
-    ]
-  },
-  "francais": {
-    "atp": [
-      {
-        "rang": 6,
-        "joueur": "Arthur Fils",
-        "points": 3825
-      },
-      {
-        "rang": 33,
-        "joueur": "Luca Van Assche",
-        "points": 1492
-      },
-      {
-        "rang": 38,
-        "joueur": "Ugo Humbert",
-        "points": 1320
-      },
-      {
-        "rang": 45,
-        "joueur": "Quentin Halys",
-        "points": 1214
-      },
-      {
-        "rang": 48,
-        "joueur": "Arthur Géa",
-        "points": 1146
-      },
-      {
-        "rang": 57,
-        "joueur": "Arthur Rinderknech",
-        "points": 920
-      },
-      {
-        "rang": 59,
-        "joueur": "Adrian Mannarino",
-        "points": 898
-      },
-      {
-        "rang": 75,
-        "joueur": "Terence Atmane",
-        "points": 787
-      },
-      {
-        "rang": 80,
-        "joueur": "Titouan Droguet",
-        "points": 732
-      },
-      {
-        "rang": 86,
-        "joueur": "Kyrian Jacquet",
-        "points": 688
-      },
-      {
-        "rang": 93,
-        "joueur": "Benjamin Bonzi",
-        "points": 657
-      }
-    ],
-    "wta": [
-      {
-        "rang": 34,
-        "joueur": "Diane Parry",
-        "points": 1521
-      },
-      {
-        "rang": 89,
-        "joueur": "Léolia Jeanjean",
-        "points": 841
-      },
-      {
-        "rang": 98,
-        "joueur": "Fiona Ferro",
-        "points": 795
-      }
-    ]
-  },
-  "evenement": {
-    "nom": "Coupe Davis – Final 8",
-    "lieu": "Bologne (Italie)",
-    "dates": "24-29 novembre 2026",
-    "groupes": [
-      {
-        "nom": "Haut de tableau",
-        "joueurs": [
-          "Tchéquie",
-          "Canada",
-          "Italie",
-          "Corée du Sud"
-        ]
-      },
-      {
-        "nom": "Bas de tableau",
-        "joueurs": [
-          "Grande-Bretagne",
-          "Allemagne",
-          "Autriche",
-          "Espagne"
-        ]
-      }
-    ],
-    "groupes_note": "Phase finale à élimination directe entre huit nations ; demi-finales : Italie 2-1 Tchéquie (27 novembre) et Espagne 2-0 Grande-Bretagne (28 novembre) ; finale : Italie 2-1 Espagne (29 novembre), selon Univers Tennis. L'Italie conserve son titre. La France n'était pas qualifiée.",
-    "qualifies": [
-      "Tchéquie",
-      "Canada",
-      "Italie",
-      "Corée du Sud",
-      "Grande-Bretagne",
-      "Allemagne",
-      "Autriche",
-      "Espagne"
-    ],
-    "remplacants": [],
-    "programme": [
-      {
-        "date": "24 novembre",
-        "matchs": [
-          "Quart de finale : Tchéquie 2-0 Canada"
-        ]
-      },
-      {
-        "date": "25 novembre",
-        "matchs": [
-          "Quart de finale : Italie 2-1 Corée du Sud"
-        ]
-      },
-      {
-        "date": "26 novembre",
-        "matchs": [
-          "Quart de finale : Grande-Bretagne 2-1 Allemagne",
-          "Quart de finale : Espagne 2-0 Autriche"
-        ]
-      },
-      {
-        "date": "27 novembre",
-        "matchs": [
-          "Demi-finale 1 : Italie 2-1 Tchéquie"
-        ]
-      },
-      {
-        "date": "28 novembre",
-        "matchs": [
-          "Demi-finale 2 : Espagne 2-0 Grande-Bretagne"
-        ]
-      },
-      {
-        "date": "29 novembre",
-        "matchs": [
-          "Finale : Italie 2-1 Espagne"
-        ]
-      }
-    ],
-    "resultats": [
-      "29 novembre – Finale : Italie 2-1 Espagne (Musetti bat Jódar 6-7, 6-2, 6-1 ; Alcaraz bat Cobolli 6-2, 7-6 ; Musetti/Vavassori battent Alcaraz/Granollers 6-2, 7-5)",
-      "28 novembre – Demi-finale : Espagne 2-0 Grande-Bretagne (Jódar bat Norrie 6-2, 7-5 ; Alcaraz bat Fery 6-2, 6-1 ; double non joué)",
-      "27 novembre – Demi-finale : Italie 2-1 Tchéquie (Musetti bat Menšík 6-3, 6-4 ; Lehečka bat Cobolli 6-2, 1-6, 6-3 ; Musetti/Vavassori battent Lehečka/Macháč 3-6, 6-1, 7-6 (4))",
-      "26 novembre – Quart de finale : Espagne 2-0 Autriche (Mérida bat Schwärzler 6-4, 6-4 ; Jódar bat Rodionov 2-6, 6-0, 6-1 ; double non joué)",
-      "26 novembre – Quart de finale : Grande-Bretagne 2-1 Allemagne (Norrie bat Struff 6-3, 3-6, 6-2 ; Zverev bat Fery 6-3, 6-2 ; Patten/Skupski battent Krawietz/Pütz 6-2, 7-6 (6))",
-      "25 novembre – Quart de finale : Italie 2-1 Corée du Sud (Musetti bat Hong Seong-chan 6-0, 7-6 (5) ; Kwon Soon-woo bat Cobolli 3-6, 7-6 (3), 7-6 (5) ; Berrettini/Vavassori battent Chung Hyeon/Kwon Soon-woo 7-6 (2), 7-6 (11))",
-      "24 novembre – Quart de finale : Tchéquie 2-0 Canada (Macháč bat Draxl 6-2, 3-6, 6-2 ; Lehečka bat Auger-Aliassime 7-6 (4), 6-2 ; double non joué)"
-    ],
-    "texte": "L'Italie a remporté la Coupe Davis pour la quatrième année consécutive en battant l'Espagne 2-1 dimanche en finale à Bologne, selon Univers Tennis : Lorenzo Musetti a battu Rafael Jódar 6-7, 6-2, 6-1, Carlos Alcaraz a égalisé face à Flavio Cobolli (6-2, 7-6), puis Musetti et Andrea Vavassori ont gagné le double décisif 6-2, 7-5 contre Alcaraz et Marcel Granollers. Privée de Jannik Sinner, l'Italie devient la première nation depuis les États-Unis (1968-1972) à s'imposer quatre fois de suite, selon la même source ; Musetti termine la semaine invaincu en cinq matchs."
-  },
-  "calendrier": [
-    {
-      "dates": "12 décembre 2026",
-      "nom": "Exhibition Carlos Alcaraz – João Fonseca",
-      "lieu": "São Paulo (Brésil)",
-      "type": "Exhibition"
-    },
-    {
-      "dates": "à partir du 14 décembre 2026",
-      "nom": "Semaine des ATP Awards (dont le prix Stefan Edberg du fair-play)",
-      "lieu": "en ligne (ATP)",
-      "type": "ATP Awards"
-    },
-    {
-      "dates": "27, 28 et 30 décembre 2026",
-      "nom": "Six Kings Slam (Alcaraz, Djokovic, Zverev, Fritz, De Minaur, Medvedev ; Sinner forfait)",
-      "lieu": "Riyad (Arabie saoudite)",
-      "type": "Exhibition"
-    },
-    {
-      "dates": "1-10 janvier 2027",
-      "nom": "United Cup",
-      "lieu": "Perth et Sydney (Australie)",
-      "type": "United Cup"
-    },
-    {
-      "dates": "17-31 janvier 2027 (Opening Week dès le 11 janvier)",
-      "nom": "Open d'Australie",
-      "lieu": "Melbourne Park (Australie)",
-      "type": "Grand Chelem"
-    }
-  ],
-  "infos": [
-    {
-      "titre": "Interclubs : Boulogne-sur-Mer conserve son titre, Boulogne-Billancourt sacré chez les dames",
-      "texte": "Le TC Boulogne-sur-Mer a remporté un deuxième titre consécutif de champion de France de Pro A messieurs en battant le CT Clermontois, au terme d'une finale serrée disputée à Grenoble le week-end dernier, selon la FFT. Chez les dames, le TC Boulogne-Billancourt a décroché son premier titre face à son voisin du TC Paris. La fédération ne précise pas les scores.",
-      "source": {
-        "nom": "FFT – Une semaine en bleu : Faurel, Burel, Interclubs de Pro A (7 déc. 2026)",
-        "url": "https://www.fft.fr/actualites/semaine-bleu-faurel-challenger-burel-wta-pro-a-gianotti-beach-efremova-jade"
-      }
-    },
-    {
-      "titre": "Burel 124e mondiale, premier titre Challenger pour Thomas Faurel",
-      "texte": "Après son titre au WTA 125 d'Angers, son quatrième de la saison après le W35 de Nice et les WTA 125 de Valence et Lisbonne, Clara Burel pointe au 124e rang mondial dans le classement publié lundi, alors qu'elle était retombée autour de la 1 500e place en mai, selon la FFT. Thomas Faurel a remporté son premier tournoi Challenger, à Chișinău (Moldavie), et gagne 36 places pour atteindre le 237e rang, son meilleur classement ; il est le 17e Français titré en Challenger cette saison, selon la même source.",
-      "source": {
-        "nom": "FFT – Une semaine en bleu : Faurel, Burel, Interclubs de Pro A (7 déc. 2026)",
-        "url": "https://www.fft.fr/actualites/semaine-bleu-faurel-challenger-burel-wta-pro-a-gianotti-beach-efremova-jade"
-      }
-    },
-    {
-      "titre": "Sorana Cîrstea renonce à sa retraite, Kyrgios rejoue samedi",
-      "texte": "La Roumaine Sorana Cîrstea, 16e mondiale, a annoncé vendredi sur les réseaux sociaux qu'elle poursuivrait sa carrière en 2027, revenant sur sa retraite annoncée, selon The Athletic cité par Fiend at Court. Nick Kyrgios doit disputer samedi un match de la Tennis Victoria Premier League, le premier depuis une suspension d'un mois pour usage de drogue, selon ABC.",
-      "source": {
-        "nom": "Fiend at Court – Tennis Beyond the Headlines (7 déc. 2026), d'après The Athletic et ABC",
-        "url": "https://fiendatcourt.com/tennis-beyond-the-headlines-december-7-2026/"
-      }
-    },
-    {
-      "titre": "WTA 125 d'Angers : Clara Burel s'offre un deuxième titre",
-      "texte": "Clara Burel a remporté dimanche le WTA 125 d'Angers en battant la Biélorusse Aliona Falei (200e mondiale) 6-7, 7-6, 6-4 en 3 h 22, rapporte My Angers. Menée d'un set après avoir laissé filer un avantage de 4-0 dans le premier jeu décisif, la Française a remporté le second 7-2 avant de faire la différence au troisième set. Elle s'était déjà imposée à Angers en 2023 ; les 125 points gagnés devraient la faire passer de la 152e à environ la 124e place mondiale, selon la même source.",
-      "source": {
-        "nom": "My Angers – Clara Burel remporte l'Open d'Angers au terme d'une finale de plus de trois heures (6 déc. 2026)",
-        "url": "https://my-angers.info/12/06/tennis-clara-burel-remporte-lopen-dangers-au-terme-dune-finale-de-plus-de-trois-heures/203655"
-      }
-    },
-    {
-      "titre": "Exhibitions : Alcaraz à São Paulo, Medvedev remplace Sinner à Riyad",
-      "texte": "Carlos Alcaraz affrontera le Brésilien João Fonseca le 12 décembre à São Paulo lors d'un match exhibition, selon Yardbarker. Le Six Kings Slam, reporté d'octobre en raison du conflit au Moyen-Orient, se jouera les 27, 28 et 30 décembre à Riyad sans Jannik Sinner, forfait après une opération du genou et remplacé par Daniil Medvedev, selon Tennis Uptodate. Alcaraz, Novak Djokovic, Alexander Zverev, Taylor Fritz et Alex de Minaur complètent le plateau, selon la même source.",
-      "source": {
-        "nom": "Tennis Uptodate – Medvedev remplace Sinner au Six Kings Slam reporté (29 nov. 2026)",
-        "url": "https://tennisuptodate.com/atp/daniil-medvedev-confirmed-as-jannik-sinners-replacement-at-delayed-six-kings-slam"
-      }
-    },
-    {
-      "titre": "WTA 125 d'Angers : Burel en finale au bout du suspense",
-      "texte": "Clara Burel (tête de série n°8) s'est qualifiée samedi pour la finale du WTA 125 d'Angers en battant la Serbe Teodora Kostovic (150e mondiale, tête de série n°7) 5-7, 6-4, 7-6 (4), selon Tennis Actu. La Française affronte dimanche la Biélorusse Aliona Falei, qui avait éliminé Elsa Jacquemot au premier tour.",
-      "source": {
-        "nom": "Tennis Actu – WTA d'Angers : au bout du suspense, Clara Burel file en finale (5 déc. 2026)",
-        "url": "https://www.tennisactu.net/news-wta-angers-au-bout-du-suspense-clara-burel-file-en-finale-128615.html"
-      }
-    },
-    {
-      "titre": "WTA 125 d'Angers : Burel élimine Kartal et rejoint les demi-finales",
-      "texte": "Clara Burel (tête de série n°8) s'est qualifiée vendredi pour les demi-finales du WTA 125 d'Angers en éliminant la Britannique Sonay Kartal, tête de série n°1, rapporte Ouest-France. Le score et l'adversaire de la Française en demi-finale n'ont pas pu être vérifiés lors de la mise à jour.",
-      "source": {
-        "nom": "Ouest-France – Clara Burel élimine la tête de série numéro 1 et se hisse en demi-finale de l'Open d'Angers (4 déc. 2026)",
-        "url": "https://www.ouest-france.fr/sport/tennis/clara-burel/le-meilleur-match-que-je-lai-vue-faire-clara-burel-elimine-la-tete-de-serie-numero-1-et-se-hisse-en-demi-finale-de-lopen-dangers-2fdd451e-f02e-11f1-8acf-855600396791"
-      }
-    },
-    {
-      "titre": "WTA 125 d'Angers : Burel seule Française en quarts",
-      "texte": "Clara Burel (tête de série n°8) a battu l'Ukrainienne Katarina Zavatska 7-6 (11), 6-0 jeudi au WTA 125 d'Angers et affrontera en quart de finale la Britannique Sonay Kartal, tête de série n°1, selon Tennis Actu. Océane Dodin a été éliminée par l'Allemande Mina Hodzic (6-4, 6-4) et Elsa Jacquemot par la Biélorusse Aliona Falei (6-1, 6-2).",
-      "source": {
-        "nom": "Tennis Actu – WTA d'Angers : Dodin éliminée, Jacquemot balayée, Burel sauve l'honneur (3 déc. 2026)",
-        "url": "https://www.tennisactu.net/news-wta-angers-dodin-eliminee-jacquemot-balayee-burel-sauve-l-honneur-128595.html"
-      }
-    },
-    {
-      "titre": "Interclubs : finale Boulogne-sur-Mer – Clermont samedi à Grenoble",
-      "texte": "La finale du championnat de France interclubs de Pro A masculine oppose samedi 5 décembre le TC Boulogne-sur-Mer au Tennis Padel Clermontois à Grenoble, selon Tennis Actu. Boulogne compte notamment Titouan Droguet, Terence Atmane et Hugo Gaston dans son effectif, Clermont Luca Van Assche, Arthur Géa et Kyrian Jacquet ; les compositions n'étaient pas encore connues mercredi.",
-      "source": {
-        "nom": "Tennis Actu – Interclubs (H) : finale Boulogne-sur-Mer – Clermont samedi, toutes les infos (2 déc. 2026)",
-        "url": "https://www.tennisactu.net/news-interclubs-h-finale-boulogne-sur-mer-clermont-samedi-toutes-les-infos-128592.html"
-      }
-    },
-    {
-      "titre": "ATP Awards : Monfils nommé pour le prix du fair-play",
-      "texte": "Gaël Monfils figure parmi les quatre nommés pour le prix Stefan Edberg du fair-play 2026, avec Carlos Alcaraz, Casper Ruud et Stan Wawrinka, selon Tennis Actu. Le lauréat sera dévoilé pendant la semaine des ATP Awards, qui débute le 14 décembre.",
-      "source": {
-        "nom": "Tennis Actu – ATP Awards : Gaël Monfils nommé dans une catégorie avec Alcaraz et Wawrinka (3 déc. 2026)",
-        "url": "https://www.tennisactu.net/news-atp-awards-gael-monfils-nomme-dans-une-categorie-avec-alcaraz-et-wawrinka-128612.html"
-      }
-    },
-    {
-      "titre": "Fils retrouvera Tiafoe en exhibition à Melbourne",
-      "texte": "Arthur Fils affrontera Frances Tiafoe le 15 janvier sur la Rod Laver Arena lors d'un match caritatif de l'Opening Week de l'Open d'Australie, selon le programme annoncé le 1er décembre par les organisateurs et rapporté par Tennis Actu. Le Français disputera auparavant la United Cup avec Diane Parry puis le Kooyong Classic (12-14 janvier).",
-      "source": {
-        "nom": "Tennis Actu – Open d'Australie : Arthur Fils va retrouver Frances Tiafoe dès janvier (3 déc. 2026)",
-        "url": "https://www.tennisactu.net/news-open-d-australie-arthur-fils-va-retrouver-frances-tiafoe-des-janvier-128566.html"
-      }
-    },
-    {
-      "titre": "Rinderknech visé par une procédure de l'ITIA",
-      "texte": "Arthur Rinderknech (57e mondial) fait l'objet d'une procédure de l'Agence internationale pour l'intégrité du tennis (ITIA) pour un refus présumé de se soumettre à un contrôle antidopage inopiné début juin en Bretagne, rapporte Tennis Actu en citant L'Équipe. Il ne s'agit pas d'un contrôle positif ; le joueur conteste et doit être entendu en février par un tribunal indépendant, selon la même source. Son ancien entraîneur Lucas Pouille l'a dit « à 100 % innocent » sur RMC. Aucune sanction n'a été annoncée.",
-      "source": {
-        "nom": "Tennis Actu – Lucas Pouille : « Arthur Rinderknech est à 100 % innocent » (1er déc. 2026)",
-        "url": "https://www.tennisactu.net/news-dopage-lucas-pouille-l-assure-arthur-rinderknech-est-a-100-innocent-128565.html"
-      }
-    },
-    {
-      "titre": "Open d'Australie : six premières wild-cards attribuées",
-      "texte": "Les organisateurs de l'Open d'Australie ont annoncé lundi les six premières invitations pour les tableaux de simple de l'édition 2027, selon Tennis Actu : Dane Sweeny, Sho Shimabukuro et Nishesh Basavareddy chez les hommes, Emerson Jones, Shi Han et Reese Brantmeier chez les femmes. Les deux invitations de réciprocité doivent encore être désignées par la Fédération française de tennis. Le tableau principal est prévu du 17 au 31 janvier.",
-      "source": {
-        "nom": "Tennis Actu – Open d'Australie : les six premières wild-cards pour 2027 (1er déc. 2026)",
-        "url": "https://www.tennisactu.net/news-open-d-australie-les-six-premieres-wild-cards-pour-2027-deja-devoilees-128571.html"
-      }
-    },
-    {
-      "titre": "Coupe Davis : l'Italie s'impose pour la quatrième fois de suite",
-      "texte": "L'Italie a battu l'Espagne 2-1 dimanche en finale de la Coupe Davis à Bologne, selon Univers Tennis et RTS. Lorenzo Musetti (27e mondial) a renversé Rafael Jódar (10e) 6-7, 6-2, 6-1, Carlos Alcaraz a battu Flavio Cobolli 6-2, 7-6, avant la victoire de Musetti et Andrea Vavassori en double face à Alcaraz et Marcel Granollers (6-2, 7-5). Les Italiens restent sur 17 rencontres sans défaite et accueilleront le Final 8 en 2027, selon Univers Tennis.",
-      "source": {
-        "nom": "Univers Tennis – l'Italie bat l'Espagne et remporte un quatrième titre consécutif (29 nov. 2026)",
-        "url": "https://www.universtennis.com/2026/11/29/coupe-davis-litalie-bat-lespagne-et-remporte-un-quatrieme-titre-consecutif-historique/"
-      }
-    },
-    {
-      "titre": "Coupe Davis : Alcaraz et Jódar qualifient l'Espagne pour la finale",
-      "texte": "L'Espagne a battu la Grande-Bretagne 2-0 samedi en demi-finale à Bologne, selon L'Avenir : Rafael Jódar s'est imposé 6-2, 7-5 face à Cameron Norrie en 1 h 32, puis Carlos Alcaraz a battu Arthur Fery 6-2, 6-1. Les Espagnols, sans set perdu, affrontent l'Italie dimanche à 15h, selon Tennis World Italia.",
-      "source": {
-        "nom": "L'Avenir – l'Espagne élimine la Grande-Bretagne (28 nov. 2026)",
-        "url": "https://www.lavenir.net/sports/tennis/2026/11/28/coupe-davis-carlos-alcaraz-et-lespagne-eliminent-la-grande-bretagne-et-defieront-litalie-en-finale-pour-mettre-fin-a-son-regne-UVIV3UE2JBGAFP5KM3GPK7LNHE/"
-      }
-    },
-    {
-      "titre": "Coupe Davis : l'Italie en finale pour la quatrième fois de suite",
-      "texte": "L'Italie a battu la Tchéquie 2-1 vendredi en demi-finale à Bologne, selon The Sports Encounter : après la victoire de Lorenzo Musetti sur Jakub Menšík (6-3, 6-4) et celle de Jiří Lehečka sur Flavio Cobolli (6-2, 1-6, 6-3), Musetti et Andrea Vavassori ont gagné le double 3-6, 6-1, 7-6 (4) face à Lehečka et Tomáš Macháč. Il s'agit de la quatrième finale consécutive des Italiens, selon la même source.",
-      "source": {
-        "nom": "The Sports Encounter – Musetti et Vavassori qualifient l'Italie (27 nov. 2026)",
-        "url": "https://thesportsencounter.com/2026/11/27/davis-cup-final-musetti-vavassori-italy-czechia/"
-      }
-    },
-    {
-      "titre": "Coupe Davis : Jódar et Mérida qualifient l'Espagne sans Alcaraz",
-      "texte": "L'Espagne a battu l'Autriche 2-0 jeudi à Bologne sans faire jouer Carlos Alcaraz, selon ESPN : Daniel Mérida a battu Joel Schwärzler 6-4, 6-4, puis Rafael Jódar s'est imposé face à Jurij Rodionov 2-6, 6-0, 6-1, le double n'étant pas disputé. « Je suis super content d'être dans cette position », a déclaré Jódar, cité par ESPN. Les Espagnols affrontent la Grande-Bretagne samedi à 12h, selon Tennis Majors.",
-      "source": {
-        "nom": "Tennis Majors – Espagne 2-0 Autriche (26 nov. 2026)",
-        "url": "https://www.tennismajors.com/others-news/davis-cup-news/jodar-and-merida-send-spain-into-davis-cup-semi-finals-against-great-britain-867900.html"
-      }
-    },
-    {
-      "titre": "Coupe Davis : la Grande-Bretagne élimine Zverev et l'Allemagne",
-      "texte": "La Grande-Bretagne a battu l'Allemagne 2-1 jeudi en quart de finale, selon Tennis Majors : Cameron Norrie a battu Jan-Lennard Struff 6-3, 3-6, 6-2, Alexander Zverev, n°1 mondial, a égalisé face à Arthur Fery (6-3, 6-2), avant la victoire d'Henry Patten et Neal Skupski en double face à Kevin Krawietz et Tim Pütz (6-2, 7-6 (6)).",
-      "source": {
-        "nom": "Tennis Majors – Grande-Bretagne 2-1 Allemagne (26 nov. 2026)",
-        "url": "https://www.tennismajors.com/others-news/davis-cup-news/jodar-and-merida-send-spain-into-davis-cup-semi-finals-against-great-britain-867900.html"
-      }
-    },
-    {
-      "titre": "Coupe Davis : l'Italie sauvée par son double",
-      "texte": "L'Italie a battu la Corée du Sud 2-1 mercredi à Bologne et retrouvera la Tchéquie vendredi en demi-finale, selon l'ANSA. Lorenzo Musetti a ouvert le score (6-0, 7-6 (5) face à Hong Seong-chan), avant la défaite de Flavio Cobolli contre Kwon Soon-woo en trois sets ; Matteo Berrettini et Andrea Vavassori ont remporté le double décisif contre Chung Hyeon et Kwon 7-6 (2), 7-6 (11), selon Il Fogliettone.",
-      "source": {
-        "nom": "ANSA – Coupe Davis : Italie 2-1 Corée du Sud (25 nov. 2026)",
-        "url": "https://www.ansa.it/sito/notizie/sport/2026/11/25/coppa-davis-litalia-soffre-ma-supera-la-corea-e-conquista-la-semifinale_2c31863d-a5dc-40ff-beac-95d4f18be0f3.html"
-      }
-    },
-    {
-      "titre": "Coupe Davis : la Tchéquie sort le Canada",
-      "texte": "Victorieuse 2-0, la Tchéquie est la première nation qualifiée pour les demi-finales de la Final 8 à Bologne, selon CP24 : Tomáš Macháč a gagné le premier simple face à Liam Draxl (6-2, 3-6, 6-2), Jiří Lehečka le second face à Félix Auger-Aliassime (7-6 (4), 6-2). Le Canada, vainqueur en 2022, est éliminé ; l'Italie, pays hôte, entre en lice mercredi contre la Corée du Sud.",
-      "source": {
-        "nom": "CP24 (La Presse canadienne) – Tchéquie 2-0 Canada (24 nov. 2026)",
-        "url": "https://www.cp24.com/news/sports/2026/11/24/auger-aliassime-draxl-lose-as-czechia-downs-canada-in-davis-cup-final-8-quarterfinal/"
-      }
-    },
-    {
-      "titre": "Classement ATP : Zverev termine l'année n°1",
-      "texte": "Le classement ATP du 23 novembre, publié après les ATP Finals, place Alexander Zverev en tête avec 10 350 points devant Jannik Sinner (7 950) et Carlos Alcaraz (7 600), selon atptour.com ; Arthur Fils est 6e (3 825 points), meilleur Français.",
-      "source": {
-        "nom": "ATP – classement du 23 novembre 2026",
-        "url": "https://www.atptour.com/en/rankings/singles"
-      }
-    },
-    {
-      "titre": "Alcaraz remporte enfin le Masters",
-      "texte": "Carlos Alcaraz a battu Alexander Zverev 6-2, 7-6 (7) dimanche en finale des ATP Finals à Turin, son 30e titre et le sixième de 2026, selon Tennis Majors ; il mène désormais 8-6 dans leurs confrontations et revient à 350 points de Jannik Sinner pour la 2e place mondiale, selon Sky Sports.",
-      "source": {
-        "nom": "Tennis Majors – Alcaraz bat Zverev",
-        "url": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/breaking-news-alcaraz-beats-zverev-to-win-the-atp-finals-for-the-first-time-867706.html"
-      }
-    },
-    {
-      "titre": "Arribagé et Olivetti titrés en double",
-      "texte": "Les Français Théo Arribagé et Albano Olivetti ont remporté le tournoi de double des ATP Finals à Turin, selon Tennis Majors.",
-      "source": {
-        "nom": "Tennis Majors – finale des ATP Finals",
-        "url": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/breaking-news-alcaraz-beats-zverev-to-win-the-atp-finals-for-the-first-time-867706.html"
-      }
-    }
-  ],
-  "sources": [
-    {
-      "nom": "Tennis Uptodate – Medvedev remplace Sinner au Six Kings Slam reporté (29 nov. 2026)",
-      "url": "https://tennisuptodate.com/atp/daniil-medvedev-confirmed-as-jannik-sinners-replacement-at-delayed-six-kings-slam"
-    },
-    {
-      "nom": "A Digital Boom – Six Kings Slam 2026 : dates et joueurs (5 déc. 2026)",
-      "url": "https://adigitalboom.com/news/six-kings-slam-2026-netflix-time-players/"
-    },
-    {
-      "nom": "FFT – Une semaine en bleu : Faurel, Burel, Interclubs de Pro A (7 déc. 2026)",
-      "url": "https://www.fft.fr/actualites/semaine-bleu-faurel-challenger-burel-wta-pro-a-gianotti-beach-efremova-jade"
-    },
-    {
-      "nom": "Fiend at Court – Tennis Beyond the Headlines (7 déc. 2026), d'après The Athletic et ABC",
-      "url": "https://fiendatcourt.com/tennis-beyond-the-headlines-december-7-2026/"
-    },
-    {
-      "nom": "ATP Tour – classement officiel du 7 décembre 2026 (top 100)",
-      "url": "https://www.atptour.com/en/rankings/singles?rankRange=0-100&region=all&countryCode=FRA"
-    },
-    {
-      "nom": "WTA – classement en simple (consulté le 7 déc. 2026)",
-      "url": "https://www.wtatennis.com/rankings/singles"
-    },
-    {
-      "nom": "My Angers – Clara Burel remporte l'Open d'Angers au terme d'une finale de plus de trois heures (6 déc. 2026)",
-      "url": "https://my-angers.info/12/06/tennis-clara-burel-remporte-lopen-dangers-au-terme-dune-finale-de-plus-de-trois-heures/203655"
-    },
-    {
-      "nom": "Yardbarker – Alcaraz affrontera Fonseca en exhibition le 12 décembre (23 oct. 2026)",
-      "url": "https://www.yardbarker.com/tennis/articles/carlos_alcaraz_adds_another_exhibition_match_to_his_calendar_with_december_showdown_confirmed/s1_17460_44464329"
-    },
-    {
-      "nom": "ESPN – Sinner prévoit son retour au Six Kings Slam (nov. 2026)",
-      "url": "https://www.espn.com/tennis/story/_/id/50441535/jannik-sinner-knee-plans-return-saudi-exhibition"
-    },
-    {
-      "nom": "Tennis Actu – WTA d'Angers : au bout du suspense, Clara Burel file en finale (5 déc. 2026)",
-      "url": "https://www.tennisactu.net/news-wta-angers-au-bout-du-suspense-clara-burel-file-en-finale-128615.html"
-    },
-    {
-      "nom": "Ouest-France – Clara Burel élimine la tête de série numéro 1 et se hisse en demi-finale de l'Open d'Angers (4 déc. 2026)",
-      "url": "https://www.ouest-france.fr/sport/tennis/clara-burel/le-meilleur-match-que-je-lai-vue-faire-clara-burel-elimine-la-tete-de-serie-numero-1-et-se-hisse-en-demi-finale-de-lopen-dangers-2fdd451e-f02e-11f1-8acf-855600396791"
-    },
-    {
-      "nom": "Tennis Actu – WTA d'Angers : Dodin éliminée, Jacquemot balayée, Burel sauve l'honneur (3 déc. 2026)",
-      "url": "https://www.tennisactu.net/news-wta-angers-dodin-eliminee-jacquemot-balayee-burel-sauve-l-honneur-128595.html"
-    },
-    {
-      "nom": "Tennis Actu – Interclubs (H) : finale Boulogne-sur-Mer – Clermont samedi, toutes les infos (2 déc. 2026)",
-      "url": "https://www.tennisactu.net/news-interclubs-h-finale-boulogne-sur-mer-clermont-samedi-toutes-les-infos-128592.html"
-    },
-    {
-      "nom": "Tennis Actu – ATP Awards : Gaël Monfils nommé dans une catégorie avec Alcaraz et Wawrinka (3 déc. 2026)",
-      "url": "https://www.tennisactu.net/news-atp-awards-gael-monfils-nomme-dans-une-categorie-avec-alcaraz-et-wawrinka-128612.html"
-    },
-    {
-      "nom": "Tennis Actu – Open d'Australie : Arthur Fils va retrouver Frances Tiafoe dès janvier (3 déc. 2026)",
-      "url": "https://www.tennisactu.net/news-open-d-australie-arthur-fils-va-retrouver-frances-tiafoe-des-janvier-128566.html"
-    },
-    {
-      "nom": "WTA – classement en simple (consulté le 4 déc. 2026)",
-      "url": "https://www.wtatennis.com/rankings/singles"
-    },
-    {
-      "nom": "WTA – bilan du classement de fin d'année 2026 (19 nov. 2026)",
-      "url": "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more"
-    },
-    {
-      "nom": "ATP Tour – classement officiel en simple (30 nov. 2026)",
-      "url": "https://www.atptour.com/en/rankings/singles"
-    },
-    {
-      "nom": "Tennis Actu – Lucas Pouille : « Arthur Rinderknech est à 100 % innocent » (1er déc. 2026)",
-      "url": "https://www.tennisactu.net/news-dopage-lucas-pouille-l-assure-arthur-rinderknech-est-a-100-innocent-128565.html"
-    },
-    {
-      "nom": "Tennis Actu – Open d'Australie : les six premières wild-cards pour 2027 (1er déc. 2026)",
-      "url": "https://www.tennisactu.net/news-open-d-australie-les-six-premieres-wild-cards-pour-2027-deja-devoilees-128571.html"
-    },
-    {
-      "nom": "Univers Tennis – l'Italie bat l'Espagne et remporte un quatrième titre consécutif (29 nov. 2026)",
-      "url": "https://www.universtennis.com/2026/11/29/coupe-davis-litalie-bat-lespagne-et-remporte-un-quatrieme-titre-consecutif-historique/"
-    },
-    {
-      "nom": "RTS – Coupe Davis 2026 : l'Italie sacrée pour la 4e fois d'affilée (29 nov. 2026)",
-      "url": "https://www.rts.ch/sport/tennis/2026/article/coupe-davis-2026-l-italie-sacree-pour-la-4e-fois-d-affilee-29432402.html"
-    },
-    {
-      "nom": "L'Avenir – l'Espagne élimine la Grande-Bretagne (28 nov. 2026)",
-      "url": "https://www.lavenir.net/sports/tennis/2026/11/28/coupe-davis-carlos-alcaraz-et-lespagne-eliminent-la-grande-bretagne-et-defieront-litalie-en-finale-pour-mettre-fin-a-son-regne-UVIV3UE2JBGAFP5KM3GPK7LNHE/"
-    },
-    {
-      "nom": "Tennis World Italia – horaire et format de la finale (28 nov. 2026)",
-      "url": "https://www.tennisworlditalia.com/fr/tennis/news/Davis_Cup_Fed_Cup/108726/quand-litalie-joueratelle-la-finale-de-la-coupe-davis-2026-et-ou-la-regarder-a-la-television-/"
-    },
-    {
-      "nom": "Tennis Majors – Italie 2-1 Tchéquie, demi-finale (27 nov. 2026)",
-      "url": "https://www.tennismajors.com/others-news/davis-cup-news/musetti-beats-mensik-to-give-italy-the-lead-against-czechia-in-davis-cup-semi-finals-867918.html"
-    },
-    {
-      "nom": "The Sports Encounter – Musetti et Vavassori qualifient l'Italie (27 nov. 2026)",
-      "url": "https://thesportsencounter.com/2026/11/27/davis-cup-final-musetti-vavassori-italy-czechia/"
-    },
-    {
-      "nom": "Tennis Majors – Ferrer n'exclut pas Alcaraz en simple face à la Grande-Bretagne (27 nov. 2026)",
-      "url": "https://www.tennismajors.com/others-news/davis-cup-news/alcaraz-could-play-singles-against-great-britain-says-ferrer-867910.html"
-    },
-    {
-      "nom": "Tennis Majors – Espagne 2-0 Autriche, Grande-Bretagne 2-1 Allemagne (26 nov. 2026)",
-      "url": "https://www.tennismajors.com/others-news/davis-cup-news/jodar-and-merida-send-spain-into-davis-cup-semi-finals-against-great-britain-867900.html"
-    },
-    {
-      "nom": "ESPN – l'Espagne bat l'Autriche sans Alcaraz (26 nov. 2026)",
-      "url": "https://www.espn.com/tennis/story/_/id/50606263/spain-beats-austria-set-davis-cup-semifinal-vs-britain"
-    },
-    {
-      "nom": "The Sports Encounter – Grande-Bretagne 2-1 Allemagne (26 nov. 2026)",
-      "url": "https://thesportsencounter.com/2026/11/26/davis-cup-britain-germany-patten-skupski-norrie-semifinal/"
-    },
-    {
-      "nom": "ANSA – Coupe Davis : Italie 2-1 Corée du Sud (25 nov. 2026)",
-      "url": "https://www.ansa.it/sito/notizie/sport/2026/11/25/coppa-davis-litalia-soffre-ma-supera-la-corea-e-conquista-la-semifinale_2c31863d-a5dc-40ff-beac-95d4f18be0f3.html"
-    },
-    {
-      "nom": "ANSA – le double italien bat la Corée (25 nov. 2026)",
-      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/11/25/davis-il-doppio-azzurro-batte-la-corea-litalia-in-semifinale_d6b88b03-6b8a-4fd6-97cb-5796ae53c3da.html"
-    },
-    {
-      "nom": "Il Fogliettone – Italie-Corée du Sud, Coupe Davis 2026",
-      "url": "https://www.ilfogliettone.it/italia-corea-del-sud-coppa-davis-2026-semifinale/"
-    },
-    {
-      "nom": "CP24 (La Presse canadienne) – Tchéquie 2-0 Canada (24 nov. 2026)",
-      "url": "https://www.cp24.com/news/sports/2026/11/24/auger-aliassime-draxl-lose-as-czechia-downs-canada-in-davis-cup-final-8-quarterfinal/"
-    },
-    {
-      "nom": "Coupe Davis (site officiel) – Tchéquie-Canada",
-      "url": "https://www.daviscup.com/en/news/czechia-v-canada-quarterfinal"
-    },
-    {
-      "nom": "Tennis Majors – Alcaraz bat Zverev en finale (22 nov. 2026)",
-      "url": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/breaking-news-alcaraz-beats-zverev-to-win-the-atp-finals-for-the-first-time-867706.html"
-    },
-    {
-      "nom": "Sky Sports – Alcaraz remporte les ATP Finals (22 nov. 2026)",
-      "url": "https://www.skysports.com/tennis/news/13615397/atp-finals-carlos-alcaraz-beats-world-no-1-alexander-zverev-in-blockbuster-final-to-claim-title-for-first-time"
-    },
-    {
-      "nom": "Tennis365 – points et classement après les ATP Finals 2026",
-      "url": "https://www.tennis365.com/tennis-news/carlos-alcaraz-alexander-zverev-atp-finals-prize-money-ranking-points-2026"
-    },
-    {
-      "nom": "Tennis Actu – BJK Cup, France-Australie 0-4 (22 nov. 2026)",
-      "url": "https://www.tennisactu.net/news-bjk-cup-mladenovic-et-parry-battues-la-france-eliminee-par-l-australie-0-4-128453.html"
-    },
-    {
-      "nom": "Tennis Tour Talk – programme de la Final 8 de Coupe Davis 2026",
-      "url": "https://tennistourtalk.com/137708/schedule-confirmed-for-2026-davis-cup-final-8"
-    },
-    {
-      "nom": "KSAT (AP) – Alcaraz bat Shelton (21 nov. 2026)",
-      "url": "https://www.ksat.com/sports/2026/11/21/alcaraz-shakes-off-thigh-injury-to-beat-shelton-and-reach-championship-match-at-atp-finals/"
-    },
-    {
-      "nom": "Tennis Majors – Zverev bat Medvedev (21 nov. 2026)",
-      "url": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/breaking-news-zverev-beats-medvedev-to-set-up-an-atp-finals-final-against-alcaraz-867610.html"
-    },
-    {
-      "nom": "Tennis Watcher – Zverev-Alcaraz en finale",
-      "url": "https://www.tenniswatcher.com/en/news/alexander-zverev-sinks-daniil-medvedev-in-turin-and-sets-up-alcaraz-clash-in-the-final"
-    },
-    {
-      "nom": "Arab News (AP) – demi-finales des ATP Finals",
-      "url": "https://arabnews.com/tennis/atp-finals-semis-are-set-alcaraz-vs-shelton-and-zverev-vs-medvedev-3013265"
-    },
-    {
-      "nom": "ESPN – Medvedev bat Tiafoe",
-      "url": "https://www.espn.com/tennis/story/_/id/50544020/daniil-medvedev-defeats-frances-tiafoe-faces-alexander-zverev-atp-finals-semis"
-    },
-    {
-      "nom": "Tennis Majors – Fils éliminé, Shelton en demi-finales",
-      "url": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/fils-eliminated-shelton-into-the-atp-finals-semi-finals-after-zverev-takes-the-first-set-867361.html"
-    },
-    {
-      "nom": "Tennis World Italia – Zverev bat Fils",
-      "url": "https://www.tennisworlditalia.com/en/tennis/news/Atp_Tennis/108601/atp-finals-zverev-beats-fils-to-finish-the-group-unbeaten-shelton-reaches-the-semifinals"
-    },
-    {
-      "nom": "Tennis Explorer – classement ATP du 16.11.2026",
-      "url": "https://www.tennisexplorer.com/ranking/atp-men/"
-    },
-    {
-      "nom": "ESPN – classement WTA",
-      "url": "https://www.espn.com/tennis/rankings/_/type/wta"
-    },
-    {
-      "nom": "ATP Tour – Nitto ATP Finals 2026 : dates et programme",
-      "url": "https://www.atptour.com/en/news/nitto-atp-finals-2026-history-draw-schedule"
-    },
-    {
-      "nom": "Wikipedia – 2026 ATP Finals",
-      "url": "https://en.wikipedia.org/wiki/2026_ATP_Finals"
-    },
-    {
-      "nom": "Tico Times – ATP Finals sans Sinner",
-      "url": "https://ticotimes.net/2026/11/10/atp-finals-2026-turin-field-sinner-absence"
-    },
-    {
-      "nom": "Tennis Uptodate – WTA Finals 2026 : résultats (mis à jour le 14 nov.)",
-      "url": "https://tennisuptodate.com/wta/wta-finals-2026-results-schedule-draw-field-prize-money-history-and-format"
-    },
-    {
-      "nom": "Univers Tennis – WTA Finals",
-      "url": "https://www.universtennis.com/2026/11/12/wta-finals-2026-andreeva-humilie-sabalenka-et-file-en-demi-finales-svitolina-elimine-muchova/"
-    },
-    {
-      "nom": "Tennis TourTalk – United Cup 2027",
-      "url": "https://tennistourtalk.com/?p=138801"
-    },
-    {
-      "nom": "Ministry of Sport – dates Open d'Australie 2027",
-      "url": "https://ministryofsport.com/australian-open-2027-dates-confirmed-following-record-breaking-2026/"
-    },
-    {
-      "nom": "Tennis Majors – tirage au sort des ATP Finals",
-      "url": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/atp-finals-draw-zverev-gets-us-open-final-rematch-with-shelton-alcaraz-drawn-with-medvedev-866813.html"
-    },
-    {
-      "nom": "ATP Tour – groupes et face-à-face des ATP Finals",
-      "url": "https://www.atptour.com/en/news/nitto-atp-finals-2026-draw-resource-page"
-    },
-    {
-      "nom": "Tennis 365 – tirage des ATP Finals",
-      "url": "https://www.tennis365.com/tennis-news/atp-finals-draw-alexander-zverev-ben-shelton-carlos-alcaraz-daniil-medvedev"
-    },
-    {
-      "nom": "Tennis Majors – finale Paris Masters",
-      "url": "https://www.tennismajors.com/atp/breaking-news-rolex-paris-masters-alcaraz-lifts-the-trophy-866414.html"
-    },
-    {
-      "nom": "WTA – Andreeva bat Svitolina en phase de groupes",
-      "url": "https://wtatennis.com/news/4607100/andreeva-wins-final-seven-games-to-beat-svitolina-in-fage-wta-finals-debut"
-    },
-    {
-      "nom": "ATP Tour – Shelton bat Fils (15 nov. 2026)",
-      "url": "https://www.atptour.com/en/news/shelton-fils-nitto-atp-finals-2026-sunday"
-    },
-    {
-      "nom": "The Tribune – Zverev bat Jódar (16 nov. 2026)",
-      "url": "https://www.tribuneindia.com/news/alexander-zverev/atp-finals-2026-zverev-opens-campaign-with-straight-sets-win-over-jodar-in-turin"
-    },
-    {
-      "nom": "Critical Report – Andreeva, WTA Finals 2026",
-      "url": "https://criticalreport.substack.com/p/mirra-andreeva-2026-wta-finals"
-    },
-    {
-      "nom": "Sofascore – finale des WTA Finals",
-      "url": "https://www.sofascore.com/news/wta-finals-mirra-andreeva-defeats-elina-svitolina-7-5-6-3"
-    },
-    {
-      "nom": "Tennis Explorer – classement WTA du 16.11.2026",
-      "url": "https://www.tennisexplorer.com/ranking/wta-women/"
-    },
-    {
-      "nom": "Field Level Media – Alcaraz et Medvedev (16 nov. 2026)",
-      "url": "https://fieldlevelmedia.com/atp-tour/carlos-alcaraz-daniil-medvedev-sweep-openers-at-nitto-atp-finals/"
-    },
-    {
-      "nom": "Nitto ATP Finals – Alcaraz bat Tiafoe",
-      "url": "https://www.nittoatpfinals.com/en/news/alcaraz-tiafoe-nitto-atp-finals-2026-monday"
-    },
-    {
-      "nom": "Univers Tennis – groupe Lendl après la 1re journée",
-      "url": "https://www.universtennis.com/2026/11/16/atp-finals-carlos-alcaraz-et-daniil-medvedev-frappent-dentree-le-classement-du-groupe-lendl/"
-    },
-    {
-      "nom": "Sky Sports – Zverev bat Shelton, Fils bat Jódar (17 nov. 2026)",
-      "url": "https://www.skysports.com/tennis/news/13613313/atp-finals-alexander-zverev-books-place-in-semi-finals-after-brushing-aside-ben-shelton-arthur-fils-beats-rafael-jodar"
-    },
-    {
-      "nom": "ATP Tour – Résultats des Nitto ATP Finals 2026",
-      "url": "https://www.atptour.com/en/news/nitto-atp-finals-2026-results"
-    },
-    {
-      "nom": "Tennis Majors – Shelton bat Fils (15 nov. 2026)",
-      "url": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/shelton-holds-off-fils-fightback-to-join-zverev-on-top-of-the-john-mcenroe-group-867094.html"
-    },
-    {
-      "nom": "ATP Tour – Alcaraz bat Medvedev (18 nov. 2026)",
-      "url": "https://www.atptour.com/en/news/alcaraz-medvedev-nitto-atp-finals-2026-wednesday"
-    },
-    {
-      "nom": "Tennis Majors – Tiafoe bat Cobolli (18 nov. 2026)",
-      "url": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/tiafoe-crushes-cobolli-in-front-on-italian-crowd-alcaraz-qualified-as-group-winner-at-the-atp-finals-867257.html"
-    },
-    {
-      "nom": "ATP Tour – programme des Nitto ATP Finals (19 nov.)",
-      "url": "https://www.atptour.com/en/news/nitto-atp-finals-2026-schedule"
-    },
-    {
-      "nom": "FFT – barrage de BJK Cup au Portel",
-      "url": "https://www.fft.fr/actualites/billie-jean-king-cup-barrage-equipe-de-france-ville-hote-novembre-australie-le-portel"
-    },
-    {
-      "nom": "Tennis Actu – sélection d'Alizé Cornet",
-      "url": "https://www.tennisactu.net/news-bjk-cup-alize-cornet-a-annonce-ses-bleues-pour-defier-l-australie-en-novembre-127742.html"
-    }
+ "maj": "10 décembre 2026 – Pas de nouveau classement depuis celui du 7 décembre (atptour.com) : top 20 ATP et Français du top 100 inchangés (Fils 6e, Van Assche 33e, Humbert 38e, Halys 45e, Géa 48e, Rinderknech 57e, Mannarino 59e, Atmane 75e, Droguet 80e, Jacquet 86e, Bonzi 93e). Top 20 WTA tel que consulté sur wtatennis.com le 7 décembre ; Françaises du top 100 : Parry (34e) confirmée, Jeanjean et Ferro non revérifiées. Next Gen ATP Finals du 9 au 13 décembre à Reggio de Calabre (Last Word on Tennis), avec le Français Moïse Kouamé, vainqueur de son premier match (ATP). Six Kings Slam : 27, 28 et 30 décembre à Riyad, sans Jannik Sinner (opéré du genou), remplacé par Daniil Medvedev, selon Tennis Uptodate (29 nov.) et A Digital Boom (5 déc.). Calendrier : exhibition Alcaraz-Fonseca à São Paulo le 12 décembre ; ATP Awards à partir du 14 décembre ; puis United Cup et Open d'Australie.",
+ "atp": {
+  "date": "7 décembre 2026 (classement officiel ATP)",
+  "top": [
+   {
+    "rang": 1,
+    "joueur": "Alexander Zverev",
+    "pays": "GER",
+    "points": 10350
+   },
+   {
+    "rang": 2,
+    "joueur": "Jannik Sinner",
+    "pays": "ITA",
+    "points": 7950
+   },
+   {
+    "rang": 3,
+    "joueur": "Carlos Alcaraz",
+    "pays": "ESP",
+    "points": 7600
+   },
+   {
+    "rang": 4,
+    "joueur": "Ben Shelton",
+    "pays": "USA",
+    "points": 5570
+   },
+   {
+    "rang": 5,
+    "joueur": "Daniil Medvedev",
+    "pays": "RUS",
+    "points": 4220
+   },
+   {
+    "rang": 6,
+    "joueur": "Arthur Fils",
+    "pays": "FRA",
+    "points": 3825
+   },
+   {
+    "rang": 7,
+    "joueur": "Flavio Cobolli",
+    "pays": "ITA",
+    "points": 3680
+   },
+   {
+    "rang": 8,
+    "joueur": "Frances Tiafoe",
+    "pays": "USA",
+    "points": 3590
+   },
+   {
+    "rang": 9,
+    "joueur": "Taylor Fritz",
+    "pays": "USA",
+    "points": 3300
+   },
+   {
+    "rang": 10,
+    "joueur": "Rafael Jódar",
+    "pays": "ESP",
+    "points": 3234
+   },
+   {
+    "rang": 11,
+    "joueur": "Alex de Minaur",
+    "pays": "AUS",
+    "points": 3170
+   },
+   {
+    "rang": 12,
+    "joueur": "Novak Djokovic",
+    "pays": "SRB",
+    "points": 2940
+   },
+   {
+    "rang": 13,
+    "joueur": "Tommy Paul",
+    "pays": "USA",
+    "points": 2925
+   },
+   {
+    "rang": 14,
+    "joueur": "Jiří Lehečka",
+    "pays": "CZE",
+    "points": 2540
+   },
+   {
+    "rang": 15,
+    "joueur": "Jakub Menšík",
+    "pays": "CZE",
+    "points": 2500
+   },
+   {
+    "rang": 16,
+    "joueur": "Alejandro Davidovich Fokina",
+    "pays": "ESP",
+    "points": 2500
+   },
+   {
+    "rang": 17,
+    "joueur": "Félix Auger-Aliassime",
+    "pays": "CAN",
+    "points": 2465
+   },
+   {
+    "rang": 18,
+    "joueur": "Casper Ruud",
+    "pays": "NOR",
+    "points": 2435
+   },
+   {
+    "rang": 19,
+    "joueur": "Brandon Nakashima",
+    "pays": "USA",
+    "points": 2360
+   },
+   {
+    "rang": 20,
+    "joueur": "Francisco Cerúndolo",
+    "pays": "ARG",
+    "points": 2220
+   }
   ]
+ },
+ "wta": {
+  "date": "classement en vigueur sur wtatennis.com, consulté le 7 décembre 2026",
+  "top": [
+   {
+    "rang": 1,
+    "joueur": "Elena Rybakina",
+    "pays": "KAZ",
+    "points": 8099
+   },
+   {
+    "rang": 2,
+    "joueur": "Mirra Andreeva",
+    "pays": "RUS",
+    "points": 7806
+   },
+   {
+    "rang": 3,
+    "joueur": "Aryna Sabalenka",
+    "pays": "BLR",
+    "points": 6685
+   },
+   {
+    "rang": 4,
+    "joueur": "Coco Gauff",
+    "pays": "USA",
+    "points": 6163
+   },
+   {
+    "rang": 5,
+    "joueur": "Jessica Pegula",
+    "pays": "USA",
+    "points": 6160
+   },
+   {
+    "rang": 6,
+    "joueur": "Elina Svitolina",
+    "pays": "UKR",
+    "points": 5921
+   },
+   {
+    "rang": 7,
+    "joueur": "Linda Nosková",
+    "pays": "CZE",
+    "points": 4743
+   },
+   {
+    "rang": 8,
+    "joueur": "Karolína Muchová",
+    "pays": "CZE",
+    "points": 4665
+   },
+   {
+    "rang": 9,
+    "joueur": "Iga Świątek",
+    "pays": "POL",
+    "points": 4188
+   },
+   {
+    "rang": 10,
+    "joueur": "Marta Kostyuk",
+    "pays": "UKR",
+    "points": 3910
+   },
+   {
+    "rang": 11,
+    "joueur": "Diana Shnaider",
+    "pays": "RUS",
+    "points": 3238
+   },
+   {
+    "rang": 12,
+    "joueur": "Maja Chwalińska",
+    "pays": "POL",
+    "points": 2987
+   },
+   {
+    "rang": 13,
+    "joueur": "Iva Jovic",
+    "pays": "USA",
+    "points": 2941
+   },
+   {
+    "rang": 14,
+    "joueur": "Elise Mertens",
+    "pays": "BEL",
+    "points": 2540
+   },
+   {
+    "rang": 15,
+    "joueur": "Alexandra Eala",
+    "pays": "PHI",
+    "points": 2392
+   },
+   {
+    "rang": 16,
+    "joueur": "Sorana Cîrstea",
+    "pays": "ROU",
+    "points": 2386
+   },
+   {
+    "rang": 17,
+    "joueur": "Naomi Osaka",
+    "pays": "JPN",
+    "points": 2315
+   },
+   {
+    "rang": 18,
+    "joueur": "Leylah Fernandez",
+    "pays": "CAN",
+    "points": 2201
+   },
+   {
+    "rang": 19,
+    "joueur": "Madison Keys",
+    "pays": "USA",
+    "points": 2175
+   },
+   {
+    "rang": 20,
+    "joueur": "Belinda Bencic",
+    "pays": "SUI",
+    "points": 2168
+   }
+  ]
+ },
+ "francais": {
+  "atp": [
+   {
+    "rang": 6,
+    "joueur": "Arthur Fils",
+    "points": 3825
+   },
+   {
+    "rang": 33,
+    "joueur": "Luca Van Assche",
+    "points": 1492
+   },
+   {
+    "rang": 38,
+    "joueur": "Ugo Humbert",
+    "points": 1320
+   },
+   {
+    "rang": 45,
+    "joueur": "Quentin Halys",
+    "points": 1214
+   },
+   {
+    "rang": 48,
+    "joueur": "Arthur Géa",
+    "points": 1146
+   },
+   {
+    "rang": 57,
+    "joueur": "Arthur Rinderknech",
+    "points": 920
+   },
+   {
+    "rang": 59,
+    "joueur": "Adrian Mannarino",
+    "points": 898
+   },
+   {
+    "rang": 75,
+    "joueur": "Terence Atmane",
+    "points": 787
+   },
+   {
+    "rang": 80,
+    "joueur": "Titouan Droguet",
+    "points": 732
+   },
+   {
+    "rang": 86,
+    "joueur": "Kyrian Jacquet",
+    "points": 688
+   },
+   {
+    "rang": 93,
+    "joueur": "Benjamin Bonzi",
+    "points": 657
+   }
+  ],
+  "wta": [
+   {
+    "rang": 34,
+    "joueur": "Diane Parry",
+    "points": 1521
+   },
+   {
+    "rang": 89,
+    "joueur": "Léolia Jeanjean",
+    "points": 841
+   },
+   {
+    "rang": 98,
+    "joueur": "Fiona Ferro",
+    "points": 795
+   }
+  ]
+ },
+ "evenement": {
+  "nom": "Coupe Davis – Final 8",
+  "lieu": "Bologne (Italie)",
+  "dates": "24-29 novembre 2026",
+  "groupes": [
+   {
+    "nom": "Haut de tableau",
+    "joueurs": [
+     "Tchéquie",
+     "Canada",
+     "Italie",
+     "Corée du Sud"
+    ]
+   },
+   {
+    "nom": "Bas de tableau",
+    "joueurs": [
+     "Grande-Bretagne",
+     "Allemagne",
+     "Autriche",
+     "Espagne"
+    ]
+   }
+  ],
+  "groupes_note": "Phase finale à élimination directe entre huit nations ; demi-finales : Italie 2-1 Tchéquie (27 novembre) et Espagne 2-0 Grande-Bretagne (28 novembre) ; finale : Italie 2-1 Espagne (29 novembre), selon Univers Tennis. L'Italie conserve son titre. La France n'était pas qualifiée.",
+  "qualifies": [
+   "Tchéquie",
+   "Canada",
+   "Italie",
+   "Corée du Sud",
+   "Grande-Bretagne",
+   "Allemagne",
+   "Autriche",
+   "Espagne"
+  ],
+  "remplacants": [],
+  "programme": [
+   {
+    "date": "24 novembre",
+    "matchs": [
+     "Quart de finale : Tchéquie 2-0 Canada"
+    ]
+   },
+   {
+    "date": "25 novembre",
+    "matchs": [
+     "Quart de finale : Italie 2-1 Corée du Sud"
+    ]
+   },
+   {
+    "date": "26 novembre",
+    "matchs": [
+     "Quart de finale : Grande-Bretagne 2-1 Allemagne",
+     "Quart de finale : Espagne 2-0 Autriche"
+    ]
+   },
+   {
+    "date": "27 novembre",
+    "matchs": [
+     "Demi-finale 1 : Italie 2-1 Tchéquie"
+    ]
+   },
+   {
+    "date": "28 novembre",
+    "matchs": [
+     "Demi-finale 2 : Espagne 2-0 Grande-Bretagne"
+    ]
+   },
+   {
+    "date": "29 novembre",
+    "matchs": [
+     "Finale : Italie 2-1 Espagne"
+    ]
+   }
+  ],
+  "resultats": [
+   "29 novembre – Finale : Italie 2-1 Espagne (Musetti bat Jódar 6-7, 6-2, 6-1 ; Alcaraz bat Cobolli 6-2, 7-6 ; Musetti/Vavassori battent Alcaraz/Granollers 6-2, 7-5)",
+   "28 novembre – Demi-finale : Espagne 2-0 Grande-Bretagne (Jódar bat Norrie 6-2, 7-5 ; Alcaraz bat Fery 6-2, 6-1 ; double non joué)",
+   "27 novembre – Demi-finale : Italie 2-1 Tchéquie (Musetti bat Menšík 6-3, 6-4 ; Lehečka bat Cobolli 6-2, 1-6, 6-3 ; Musetti/Vavassori battent Lehečka/Macháč 3-6, 6-1, 7-6 (4))",
+   "26 novembre – Quart de finale : Espagne 2-0 Autriche (Mérida bat Schwärzler 6-4, 6-4 ; Jódar bat Rodionov 2-6, 6-0, 6-1 ; double non joué)",
+   "26 novembre – Quart de finale : Grande-Bretagne 2-1 Allemagne (Norrie bat Struff 6-3, 3-6, 6-2 ; Zverev bat Fery 6-3, 6-2 ; Patten/Skupski battent Krawietz/Pütz 6-2, 7-6 (6))",
+   "25 novembre – Quart de finale : Italie 2-1 Corée du Sud (Musetti bat Hong Seong-chan 6-0, 7-6 (5) ; Kwon Soon-woo bat Cobolli 3-6, 7-6 (3), 7-6 (5) ; Berrettini/Vavassori battent Chung Hyeon/Kwon Soon-woo 7-6 (2), 7-6 (11))",
+   "24 novembre – Quart de finale : Tchéquie 2-0 Canada (Macháč bat Draxl 6-2, 3-6, 6-2 ; Lehečka bat Auger-Aliassime 7-6 (4), 6-2 ; double non joué)"
+  ],
+  "texte": "L'Italie a remporté la Coupe Davis pour la quatrième année consécutive en battant l'Espagne 2-1 dimanche en finale à Bologne, selon Univers Tennis : Lorenzo Musetti a battu Rafael Jódar 6-7, 6-2, 6-1, Carlos Alcaraz a égalisé face à Flavio Cobolli (6-2, 7-6), puis Musetti et Andrea Vavassori ont gagné le double décisif 6-2, 7-5 contre Alcaraz et Marcel Granollers. Privée de Jannik Sinner, l'Italie devient la première nation depuis les États-Unis (1968-1972) à s'imposer quatre fois de suite, selon la même source ; Musetti termine la semaine invaincu en cinq matchs."
+ },
+ "calendrier": [
+  {
+   "dates": "9-13 décembre 2026",
+   "nom": "Next Gen ATP Finals (huit joueurs de 20 ans et moins, dont Moïse Kouamé)",
+   "lieu": "Reggio de Calabre (Italie)",
+   "type": "Next Gen ATP Finals"
+  },
+  {
+   "dates": "12 décembre 2026",
+   "nom": "Exhibition Carlos Alcaraz – João Fonseca",
+   "lieu": "São Paulo (Brésil)",
+   "type": "Exhibition"
+  },
+  {
+   "dates": "à partir du 14 décembre 2026",
+   "nom": "Semaine des ATP Awards (dont le prix Stefan Edberg du fair-play)",
+   "lieu": "en ligne (ATP)",
+   "type": "ATP Awards"
+  },
+  {
+   "dates": "27, 28 et 30 décembre 2026",
+   "nom": "Six Kings Slam (Alcaraz, Djokovic, Zverev, Fritz, De Minaur, Medvedev ; Sinner forfait)",
+   "lieu": "Riyad (Arabie saoudite)",
+   "type": "Exhibition"
+  },
+  {
+   "dates": "1-10 janvier 2027",
+   "nom": "United Cup",
+   "lieu": "Perth et Sydney (Australie)",
+   "type": "United Cup"
+  },
+  {
+   "dates": "17-31 janvier 2027 (Opening Week dès le 11 janvier)",
+   "nom": "Open d'Australie",
+   "lieu": "Melbourne Park (Australie)",
+   "type": "Grand Chelem"
+  }
+ ],
+ "infos": [
+  {
+   "titre": "Next Gen ATP Finals : Kouamé sauve huit balles de match pour son entrée",
+   "texte": "Moïse Kouamé a battu l'Italien Pierluigi Basile 2-4, 2-4, 4-1, 4-3 (9), 4-3 (7) mercredi à Reggio de Calabre, lors de la première journée des Next Gen ATP Finals, après avoir sauvé huit balles de match, un record sur le circuit cette saison, selon l'ATP. Le Français de 17 ans, 135e mondial et entraîné par Richard Gasquet, est le plus jeune qualifié de l'histoire de l'épreuve, selon la même source. Dans le même groupe, le Tchèque Jan Kumstat a battu le Japonais Rei Sakamoto 4-1, 4-1, 4-1. Le tournoi, réservé aux huit meilleurs joueurs de 20 ans et moins, se dispute jusqu'au 13 décembre en sets de quatre jeux, selon Last Word on Tennis.",
+   "source": {
+    "nom": "ATP – Kouamé sauve huit balles de match à la Next Gen ATP Finals (9 déc. 2026)",
+    "url": "https://www.atptour.com/en/news/kouame-basile-sakamoto-kumstat-next-gen-atp-finals-2026-wednesday"
+   }
+  },
+  {
+   "titre": "Interclubs : Boulogne-sur-Mer conserve son titre, Boulogne-Billancourt sacré chez les dames",
+   "texte": "Le TC Boulogne-sur-Mer a remporté un deuxième titre consécutif de champion de France de Pro A messieurs en battant le CT Clermontois, au terme d'une finale serrée disputée à Grenoble le week-end dernier, selon la FFT. Chez les dames, le TC Boulogne-Billancourt a décroché son premier titre face à son voisin du TC Paris. La fédération ne précise pas les scores.",
+   "source": {
+    "nom": "FFT – Une semaine en bleu : Faurel, Burel, Interclubs de Pro A (7 déc. 2026)",
+    "url": "https://www.fft.fr/actualites/semaine-bleu-faurel-challenger-burel-wta-pro-a-gianotti-beach-efremova-jade"
+   }
+  },
+  {
+   "titre": "Burel 124e mondiale, premier titre Challenger pour Thomas Faurel",
+   "texte": "Après son titre au WTA 125 d'Angers, son quatrième de la saison après le W35 de Nice et les WTA 125 de Valence et Lisbonne, Clara Burel pointe au 124e rang mondial dans le classement publié lundi, alors qu'elle était retombée autour de la 1 500e place en mai, selon la FFT. Thomas Faurel a remporté son premier tournoi Challenger, à Chișinău (Moldavie), et gagne 36 places pour atteindre le 237e rang, son meilleur classement ; il est le 17e Français titré en Challenger cette saison, selon la même source.",
+   "source": {
+    "nom": "FFT – Une semaine en bleu : Faurel, Burel, Interclubs de Pro A (7 déc. 2026)",
+    "url": "https://www.fft.fr/actualites/semaine-bleu-faurel-challenger-burel-wta-pro-a-gianotti-beach-efremova-jade"
+   }
+  },
+  {
+   "titre": "Sorana Cîrstea renonce à sa retraite, Kyrgios rejoue samedi",
+   "texte": "La Roumaine Sorana Cîrstea, 16e mondiale, a annoncé vendredi sur les réseaux sociaux qu'elle poursuivrait sa carrière en 2027, revenant sur sa retraite annoncée, selon The Athletic cité par Fiend at Court. Nick Kyrgios doit disputer samedi un match de la Tennis Victoria Premier League, le premier depuis une suspension d'un mois pour usage de drogue, selon ABC.",
+   "source": {
+    "nom": "Fiend at Court – Tennis Beyond the Headlines (7 déc. 2026), d'après The Athletic et ABC",
+    "url": "https://fiendatcourt.com/tennis-beyond-the-headlines-december-7-2026/"
+   }
+  },
+  {
+   "titre": "WTA 125 d'Angers : Clara Burel s'offre un deuxième titre",
+   "texte": "Clara Burel a remporté dimanche le WTA 125 d'Angers en battant la Biélorusse Aliona Falei (200e mondiale) 6-7, 7-6, 6-4 en 3 h 22, rapporte My Angers. Menée d'un set après avoir laissé filer un avantage de 4-0 dans le premier jeu décisif, la Française a remporté le second 7-2 avant de faire la différence au troisième set. Elle s'était déjà imposée à Angers en 2023 ; les 125 points gagnés devraient la faire passer de la 152e à environ la 124e place mondiale, selon la même source.",
+   "source": {
+    "nom": "My Angers – Clara Burel remporte l'Open d'Angers au terme d'une finale de plus de trois heures (6 déc. 2026)",
+    "url": "https://my-angers.info/12/06/tennis-clara-burel-remporte-lopen-dangers-au-terme-dune-finale-de-plus-de-trois-heures/203655"
+   }
+  },
+  {
+   "titre": "Exhibitions : Alcaraz à São Paulo, Medvedev remplace Sinner à Riyad",
+   "texte": "Carlos Alcaraz affrontera le Brésilien João Fonseca le 12 décembre à São Paulo lors d'un match exhibition, selon Yardbarker. Le Six Kings Slam, reporté d'octobre en raison du conflit au Moyen-Orient, se jouera les 27, 28 et 30 décembre à Riyad sans Jannik Sinner, forfait après une opération du genou et remplacé par Daniil Medvedev, selon Tennis Uptodate. Alcaraz, Novak Djokovic, Alexander Zverev, Taylor Fritz et Alex de Minaur complètent le plateau, selon la même source.",
+   "source": {
+    "nom": "Tennis Uptodate – Medvedev remplace Sinner au Six Kings Slam reporté (29 nov. 2026)",
+    "url": "https://tennisuptodate.com/atp/daniil-medvedev-confirmed-as-jannik-sinners-replacement-at-delayed-six-kings-slam"
+   }
+  },
+  {
+   "titre": "WTA 125 d'Angers : Burel en finale au bout du suspense",
+   "texte": "Clara Burel (tête de série n°8) s'est qualifiée samedi pour la finale du WTA 125 d'Angers en battant la Serbe Teodora Kostovic (150e mondiale, tête de série n°7) 5-7, 6-4, 7-6 (4), selon Tennis Actu. La Française affronte dimanche la Biélorusse Aliona Falei, qui avait éliminé Elsa Jacquemot au premier tour.",
+   "source": {
+    "nom": "Tennis Actu – WTA d'Angers : au bout du suspense, Clara Burel file en finale (5 déc. 2026)",
+    "url": "https://www.tennisactu.net/news-wta-angers-au-bout-du-suspense-clara-burel-file-en-finale-128615.html"
+   }
+  },
+  {
+   "titre": "WTA 125 d'Angers : Burel élimine Kartal et rejoint les demi-finales",
+   "texte": "Clara Burel (tête de série n°8) s'est qualifiée vendredi pour les demi-finales du WTA 125 d'Angers en éliminant la Britannique Sonay Kartal, tête de série n°1, rapporte Ouest-France. Le score et l'adversaire de la Française en demi-finale n'ont pas pu être vérifiés lors de la mise à jour.",
+   "source": {
+    "nom": "Ouest-France – Clara Burel élimine la tête de série numéro 1 et se hisse en demi-finale de l'Open d'Angers (4 déc. 2026)",
+    "url": "https://www.ouest-france.fr/sport/tennis/clara-burel/le-meilleur-match-que-je-lai-vue-faire-clara-burel-elimine-la-tete-de-serie-numero-1-et-se-hisse-en-demi-finale-de-lopen-dangers-2fdd451e-f02e-11f1-8acf-855600396791"
+   }
+  },
+  {
+   "titre": "WTA 125 d'Angers : Burel seule Française en quarts",
+   "texte": "Clara Burel (tête de série n°8) a battu l'Ukrainienne Katarina Zavatska 7-6 (11), 6-0 jeudi au WTA 125 d'Angers et affrontera en quart de finale la Britannique Sonay Kartal, tête de série n°1, selon Tennis Actu. Océane Dodin a été éliminée par l'Allemande Mina Hodzic (6-4, 6-4) et Elsa Jacquemot par la Biélorusse Aliona Falei (6-1, 6-2).",
+   "source": {
+    "nom": "Tennis Actu – WTA d'Angers : Dodin éliminée, Jacquemot balayée, Burel sauve l'honneur (3 déc. 2026)",
+    "url": "https://www.tennisactu.net/news-wta-angers-dodin-eliminee-jacquemot-balayee-burel-sauve-l-honneur-128595.html"
+   }
+  },
+  {
+   "titre": "Interclubs : finale Boulogne-sur-Mer – Clermont samedi à Grenoble",
+   "texte": "La finale du championnat de France interclubs de Pro A masculine oppose samedi 5 décembre le TC Boulogne-sur-Mer au Tennis Padel Clermontois à Grenoble, selon Tennis Actu. Boulogne compte notamment Titouan Droguet, Terence Atmane et Hugo Gaston dans son effectif, Clermont Luca Van Assche, Arthur Géa et Kyrian Jacquet ; les compositions n'étaient pas encore connues mercredi.",
+   "source": {
+    "nom": "Tennis Actu – Interclubs (H) : finale Boulogne-sur-Mer – Clermont samedi, toutes les infos (2 déc. 2026)",
+    "url": "https://www.tennisactu.net/news-interclubs-h-finale-boulogne-sur-mer-clermont-samedi-toutes-les-infos-128592.html"
+   }
+  },
+  {
+   "titre": "ATP Awards : Monfils nommé pour le prix du fair-play",
+   "texte": "Gaël Monfils figure parmi les quatre nommés pour le prix Stefan Edberg du fair-play 2026, avec Carlos Alcaraz, Casper Ruud et Stan Wawrinka, selon Tennis Actu. Le lauréat sera dévoilé pendant la semaine des ATP Awards, qui débute le 14 décembre.",
+   "source": {
+    "nom": "Tennis Actu – ATP Awards : Gaël Monfils nommé dans une catégorie avec Alcaraz et Wawrinka (3 déc. 2026)",
+    "url": "https://www.tennisactu.net/news-atp-awards-gael-monfils-nomme-dans-une-categorie-avec-alcaraz-et-wawrinka-128612.html"
+   }
+  },
+  {
+   "titre": "Fils retrouvera Tiafoe en exhibition à Melbourne",
+   "texte": "Arthur Fils affrontera Frances Tiafoe le 15 janvier sur la Rod Laver Arena lors d'un match caritatif de l'Opening Week de l'Open d'Australie, selon le programme annoncé le 1er décembre par les organisateurs et rapporté par Tennis Actu. Le Français disputera auparavant la United Cup avec Diane Parry puis le Kooyong Classic (12-14 janvier).",
+   "source": {
+    "nom": "Tennis Actu – Open d'Australie : Arthur Fils va retrouver Frances Tiafoe dès janvier (3 déc. 2026)",
+    "url": "https://www.tennisactu.net/news-open-d-australie-arthur-fils-va-retrouver-frances-tiafoe-des-janvier-128566.html"
+   }
+  },
+  {
+   "titre": "Rinderknech visé par une procédure de l'ITIA",
+   "texte": "Arthur Rinderknech (57e mondial) fait l'objet d'une procédure de l'Agence internationale pour l'intégrité du tennis (ITIA) pour un refus présumé de se soumettre à un contrôle antidopage inopiné début juin en Bretagne, rapporte Tennis Actu en citant L'Équipe. Il ne s'agit pas d'un contrôle positif ; le joueur conteste et doit être entendu en février par un tribunal indépendant, selon la même source. Son ancien entraîneur Lucas Pouille l'a dit « à 100 % innocent » sur RMC. Aucune sanction n'a été annoncée.",
+   "source": {
+    "nom": "Tennis Actu – Lucas Pouille : « Arthur Rinderknech est à 100 % innocent » (1er déc. 2026)",
+    "url": "https://www.tennisactu.net/news-dopage-lucas-pouille-l-assure-arthur-rinderknech-est-a-100-innocent-128565.html"
+   }
+  },
+  {
+   "titre": "Open d'Australie : six premières wild-cards attribuées",
+   "texte": "Les organisateurs de l'Open d'Australie ont annoncé lundi les six premières invitations pour les tableaux de simple de l'édition 2027, selon Tennis Actu : Dane Sweeny, Sho Shimabukuro et Nishesh Basavareddy chez les hommes, Emerson Jones, Shi Han et Reese Brantmeier chez les femmes. Les deux invitations de réciprocité doivent encore être désignées par la Fédération française de tennis. Le tableau principal est prévu du 17 au 31 janvier.",
+   "source": {
+    "nom": "Tennis Actu – Open d'Australie : les six premières wild-cards pour 2027 (1er déc. 2026)",
+    "url": "https://www.tennisactu.net/news-open-d-australie-les-six-premieres-wild-cards-pour-2027-deja-devoilees-128571.html"
+   }
+  },
+  {
+   "titre": "Coupe Davis : l'Italie s'impose pour la quatrième fois de suite",
+   "texte": "L'Italie a battu l'Espagne 2-1 dimanche en finale de la Coupe Davis à Bologne, selon Univers Tennis et RTS. Lorenzo Musetti (27e mondial) a renversé Rafael Jódar (10e) 6-7, 6-2, 6-1, Carlos Alcaraz a battu Flavio Cobolli 6-2, 7-6, avant la victoire de Musetti et Andrea Vavassori en double face à Alcaraz et Marcel Granollers (6-2, 7-5). Les Italiens restent sur 17 rencontres sans défaite et accueilleront le Final 8 en 2027, selon Univers Tennis.",
+   "source": {
+    "nom": "Univers Tennis – l'Italie bat l'Espagne et remporte un quatrième titre consécutif (29 nov. 2026)",
+    "url": "https://www.universtennis.com/2026/11/29/coupe-davis-litalie-bat-lespagne-et-remporte-un-quatrieme-titre-consecutif-historique/"
+   }
+  },
+  {
+   "titre": "Coupe Davis : Alcaraz et Jódar qualifient l'Espagne pour la finale",
+   "texte": "L'Espagne a battu la Grande-Bretagne 2-0 samedi en demi-finale à Bologne, selon L'Avenir : Rafael Jódar s'est imposé 6-2, 7-5 face à Cameron Norrie en 1 h 32, puis Carlos Alcaraz a battu Arthur Fery 6-2, 6-1. Les Espagnols, sans set perdu, affrontent l'Italie dimanche à 15h, selon Tennis World Italia.",
+   "source": {
+    "nom": "L'Avenir – l'Espagne élimine la Grande-Bretagne (28 nov. 2026)",
+    "url": "https://www.lavenir.net/sports/tennis/2026/11/28/coupe-davis-carlos-alcaraz-et-lespagne-eliminent-la-grande-bretagne-et-defieront-litalie-en-finale-pour-mettre-fin-a-son-regne-UVIV3UE2JBGAFP5KM3GPK7LNHE/"
+   }
+  },
+  {
+   "titre": "Coupe Davis : l'Italie en finale pour la quatrième fois de suite",
+   "texte": "L'Italie a battu la Tchéquie 2-1 vendredi en demi-finale à Bologne, selon The Sports Encounter : après la victoire de Lorenzo Musetti sur Jakub Menšík (6-3, 6-4) et celle de Jiří Lehečka sur Flavio Cobolli (6-2, 1-6, 6-3), Musetti et Andrea Vavassori ont gagné le double 3-6, 6-1, 7-6 (4) face à Lehečka et Tomáš Macháč. Il s'agit de la quatrième finale consécutive des Italiens, selon la même source.",
+   "source": {
+    "nom": "The Sports Encounter – Musetti et Vavassori qualifient l'Italie (27 nov. 2026)",
+    "url": "https://thesportsencounter.com/2026/11/27/davis-cup-final-musetti-vavassori-italy-czechia/"
+   }
+  },
+  {
+   "titre": "Coupe Davis : Jódar et Mérida qualifient l'Espagne sans Alcaraz",
+   "texte": "L'Espagne a battu l'Autriche 2-0 jeudi à Bologne sans faire jouer Carlos Alcaraz, selon ESPN : Daniel Mérida a battu Joel Schwärzler 6-4, 6-4, puis Rafael Jódar s'est imposé face à Jurij Rodionov 2-6, 6-0, 6-1, le double n'étant pas disputé. « Je suis super content d'être dans cette position », a déclaré Jódar, cité par ESPN. Les Espagnols affrontent la Grande-Bretagne samedi à 12h, selon Tennis Majors.",
+   "source": {
+    "nom": "Tennis Majors – Espagne 2-0 Autriche (26 nov. 2026)",
+    "url": "https://www.tennismajors.com/others-news/davis-cup-news/jodar-and-merida-send-spain-into-davis-cup-semi-finals-against-great-britain-867900.html"
+   }
+  },
+  {
+   "titre": "Coupe Davis : la Grande-Bretagne élimine Zverev et l'Allemagne",
+   "texte": "La Grande-Bretagne a battu l'Allemagne 2-1 jeudi en quart de finale, selon Tennis Majors : Cameron Norrie a battu Jan-Lennard Struff 6-3, 3-6, 6-2, Alexander Zverev, n°1 mondial, a égalisé face à Arthur Fery (6-3, 6-2), avant la victoire d'Henry Patten et Neal Skupski en double face à Kevin Krawietz et Tim Pütz (6-2, 7-6 (6)).",
+   "source": {
+    "nom": "Tennis Majors – Grande-Bretagne 2-1 Allemagne (26 nov. 2026)",
+    "url": "https://www.tennismajors.com/others-news/davis-cup-news/jodar-and-merida-send-spain-into-davis-cup-semi-finals-against-great-britain-867900.html"
+   }
+  },
+  {
+   "titre": "Coupe Davis : l'Italie sauvée par son double",
+   "texte": "L'Italie a battu la Corée du Sud 2-1 mercredi à Bologne et retrouvera la Tchéquie vendredi en demi-finale, selon l'ANSA. Lorenzo Musetti a ouvert le score (6-0, 7-6 (5) face à Hong Seong-chan), avant la défaite de Flavio Cobolli contre Kwon Soon-woo en trois sets ; Matteo Berrettini et Andrea Vavassori ont remporté le double décisif contre Chung Hyeon et Kwon 7-6 (2), 7-6 (11), selon Il Fogliettone.",
+   "source": {
+    "nom": "ANSA – Coupe Davis : Italie 2-1 Corée du Sud (25 nov. 2026)",
+    "url": "https://www.ansa.it/sito/notizie/sport/2026/11/25/coppa-davis-litalia-soffre-ma-supera-la-corea-e-conquista-la-semifinale_2c31863d-a5dc-40ff-beac-95d4f18be0f3.html"
+   }
+  },
+  {
+   "titre": "Coupe Davis : la Tchéquie sort le Canada",
+   "texte": "Victorieuse 2-0, la Tchéquie est la première nation qualifiée pour les demi-finales de la Final 8 à Bologne, selon CP24 : Tomáš Macháč a gagné le premier simple face à Liam Draxl (6-2, 3-6, 6-2), Jiří Lehečka le second face à Félix Auger-Aliassime (7-6 (4), 6-2). Le Canada, vainqueur en 2022, est éliminé ; l'Italie, pays hôte, entre en lice mercredi contre la Corée du Sud.",
+   "source": {
+    "nom": "CP24 (La Presse canadienne) – Tchéquie 2-0 Canada (24 nov. 2026)",
+    "url": "https://www.cp24.com/news/sports/2026/11/24/auger-aliassime-draxl-lose-as-czechia-downs-canada-in-davis-cup-final-8-quarterfinal/"
+   }
+  },
+  {
+   "titre": "Classement ATP : Zverev termine l'année n°1",
+   "texte": "Le classement ATP du 23 novembre, publié après les ATP Finals, place Alexander Zverev en tête avec 10 350 points devant Jannik Sinner (7 950) et Carlos Alcaraz (7 600), selon atptour.com ; Arthur Fils est 6e (3 825 points), meilleur Français.",
+   "source": {
+    "nom": "ATP – classement du 23 novembre 2026",
+    "url": "https://www.atptour.com/en/rankings/singles"
+   }
+  },
+  {
+   "titre": "Alcaraz remporte enfin le Masters",
+   "texte": "Carlos Alcaraz a battu Alexander Zverev 6-2, 7-6 (7) dimanche en finale des ATP Finals à Turin, son 30e titre et le sixième de 2026, selon Tennis Majors ; il mène désormais 8-6 dans leurs confrontations et revient à 350 points de Jannik Sinner pour la 2e place mondiale, selon Sky Sports.",
+   "source": {
+    "nom": "Tennis Majors – Alcaraz bat Zverev",
+    "url": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/breaking-news-alcaraz-beats-zverev-to-win-the-atp-finals-for-the-first-time-867706.html"
+   }
+  },
+  {
+   "titre": "Arribagé et Olivetti titrés en double",
+   "texte": "Les Français Théo Arribagé et Albano Olivetti ont remporté le tournoi de double des ATP Finals à Turin, selon Tennis Majors.",
+   "source": {
+    "nom": "Tennis Majors – finale des ATP Finals",
+    "url": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/breaking-news-alcaraz-beats-zverev-to-win-the-atp-finals-for-the-first-time-867706.html"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "nom": "ATP – Kouamé sauve huit balles de match à la Next Gen ATP Finals (9 déc. 2026)",
+   "url": "https://www.atptour.com/en/news/kouame-basile-sakamoto-kumstat-next-gen-atp-finals-2026-wednesday"
+  },
+  {
+   "nom": "Last Word on Tennis – Next Gen ATP Finals 2026 : présentation (8 déc. 2026)",
+   "url": "https://lastwordonsports.com/tennis/2026/12/08/2026-atp-next-gen-preview"
+  },
+  {
+   "nom": "Tennis Uptodate – Medvedev remplace Sinner au Six Kings Slam reporté (29 nov. 2026)",
+   "url": "https://tennisuptodate.com/atp/daniil-medvedev-confirmed-as-jannik-sinners-replacement-at-delayed-six-kings-slam"
+  },
+  {
+   "nom": "A Digital Boom – Six Kings Slam 2026 : dates et joueurs (5 déc. 2026)",
+   "url": "https://adigitalboom.com/news/six-kings-slam-2026-netflix-time-players/"
+  },
+  {
+   "nom": "FFT – Une semaine en bleu : Faurel, Burel, Interclubs de Pro A (7 déc. 2026)",
+   "url": "https://www.fft.fr/actualites/semaine-bleu-faurel-challenger-burel-wta-pro-a-gianotti-beach-efremova-jade"
+  },
+  {
+   "nom": "Fiend at Court – Tennis Beyond the Headlines (7 déc. 2026), d'après The Athletic et ABC",
+   "url": "https://fiendatcourt.com/tennis-beyond-the-headlines-december-7-2026/"
+  },
+  {
+   "nom": "ATP Tour – classement officiel du 7 décembre 2026 (top 100)",
+   "url": "https://www.atptour.com/en/rankings/singles?rankRange=0-100&region=all&countryCode=FRA"
+  },
+  {
+   "nom": "WTA – classement en simple (consulté le 7 déc. 2026)",
+   "url": "https://www.wtatennis.com/rankings/singles"
+  },
+  {
+   "nom": "My Angers – Clara Burel remporte l'Open d'Angers au terme d'une finale de plus de trois heures (6 déc. 2026)",
+   "url": "https://my-angers.info/12/06/tennis-clara-burel-remporte-lopen-dangers-au-terme-dune-finale-de-plus-de-trois-heures/203655"
+  },
+  {
+   "nom": "Yardbarker – Alcaraz affrontera Fonseca en exhibition le 12 décembre (23 oct. 2026)",
+   "url": "https://www.yardbarker.com/tennis/articles/carlos_alcaraz_adds_another_exhibition_match_to_his_calendar_with_december_showdown_confirmed/s1_17460_44464329"
+  },
+  {
+   "nom": "ESPN – Sinner prévoit son retour au Six Kings Slam (nov. 2026)",
+   "url": "https://www.espn.com/tennis/story/_/id/50441535/jannik-sinner-knee-plans-return-saudi-exhibition"
+  },
+  {
+   "nom": "Tennis Actu – WTA d'Angers : au bout du suspense, Clara Burel file en finale (5 déc. 2026)",
+   "url": "https://www.tennisactu.net/news-wta-angers-au-bout-du-suspense-clara-burel-file-en-finale-128615.html"
+  },
+  {
+   "nom": "Ouest-France – Clara Burel élimine la tête de série numéro 1 et se hisse en demi-finale de l'Open d'Angers (4 déc. 2026)",
+   "url": "https://www.ouest-france.fr/sport/tennis/clara-burel/le-meilleur-match-que-je-lai-vue-faire-clara-burel-elimine-la-tete-de-serie-numero-1-et-se-hisse-en-demi-finale-de-lopen-dangers-2fdd451e-f02e-11f1-8acf-855600396791"
+  },
+  {
+   "nom": "Tennis Actu – WTA d'Angers : Dodin éliminée, Jacquemot balayée, Burel sauve l'honneur (3 déc. 2026)",
+   "url": "https://www.tennisactu.net/news-wta-angers-dodin-eliminee-jacquemot-balayee-burel-sauve-l-honneur-128595.html"
+  },
+  {
+   "nom": "Tennis Actu – Interclubs (H) : finale Boulogne-sur-Mer – Clermont samedi, toutes les infos (2 déc. 2026)",
+   "url": "https://www.tennisactu.net/news-interclubs-h-finale-boulogne-sur-mer-clermont-samedi-toutes-les-infos-128592.html"
+  },
+  {
+   "nom": "Tennis Actu – ATP Awards : Gaël Monfils nommé dans une catégorie avec Alcaraz et Wawrinka (3 déc. 2026)",
+   "url": "https://www.tennisactu.net/news-atp-awards-gael-monfils-nomme-dans-une-categorie-avec-alcaraz-et-wawrinka-128612.html"
+  },
+  {
+   "nom": "Tennis Actu – Open d'Australie : Arthur Fils va retrouver Frances Tiafoe dès janvier (3 déc. 2026)",
+   "url": "https://www.tennisactu.net/news-open-d-australie-arthur-fils-va-retrouver-frances-tiafoe-des-janvier-128566.html"
+  },
+  {
+   "nom": "WTA – classement en simple (consulté le 4 déc. 2026)",
+   "url": "https://www.wtatennis.com/rankings/singles"
+  },
+  {
+   "nom": "WTA – bilan du classement de fin d'année 2026 (19 nov. 2026)",
+   "url": "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more"
+  },
+  {
+   "nom": "ATP Tour – classement officiel en simple (30 nov. 2026)",
+   "url": "https://www.atptour.com/en/rankings/singles"
+  },
+  {
+   "nom": "Tennis Actu – Lucas Pouille : « Arthur Rinderknech est à 100 % innocent » (1er déc. 2026)",
+   "url": "https://www.tennisactu.net/news-dopage-lucas-pouille-l-assure-arthur-rinderknech-est-a-100-innocent-128565.html"
+  },
+  {
+   "nom": "Tennis Actu – Open d'Australie : les six premières wild-cards pour 2027 (1er déc. 2026)",
+   "url": "https://www.tennisactu.net/news-open-d-australie-les-six-premieres-wild-cards-pour-2027-deja-devoilees-128571.html"
+  },
+  {
+   "nom": "Univers Tennis – l'Italie bat l'Espagne et remporte un quatrième titre consécutif (29 nov. 2026)",
+   "url": "https://www.universtennis.com/2026/11/29/coupe-davis-litalie-bat-lespagne-et-remporte-un-quatrieme-titre-consecutif-historique/"
+  },
+  {
+   "nom": "RTS – Coupe Davis 2026 : l'Italie sacrée pour la 4e fois d'affilée (29 nov. 2026)",
+   "url": "https://www.rts.ch/sport/tennis/2026/article/coupe-davis-2026-l-italie-sacree-pour-la-4e-fois-d-affilee-29432402.html"
+  },
+  {
+   "nom": "L'Avenir – l'Espagne élimine la Grande-Bretagne (28 nov. 2026)",
+   "url": "https://www.lavenir.net/sports/tennis/2026/11/28/coupe-davis-carlos-alcaraz-et-lespagne-eliminent-la-grande-bretagne-et-defieront-litalie-en-finale-pour-mettre-fin-a-son-regne-UVIV3UE2JBGAFP5KM3GPK7LNHE/"
+  },
+  {
+   "nom": "Tennis World Italia – horaire et format de la finale (28 nov. 2026)",
+   "url": "https://www.tennisworlditalia.com/fr/tennis/news/Davis_Cup_Fed_Cup/108726/quand-litalie-joueratelle-la-finale-de-la-coupe-davis-2026-et-ou-la-regarder-a-la-television-/"
+  },
+  {
+   "nom": "Tennis Majors – Italie 2-1 Tchéquie, demi-finale (27 nov. 2026)",
+   "url": "https://www.tennismajors.com/others-news/davis-cup-news/musetti-beats-mensik-to-give-italy-the-lead-against-czechia-in-davis-cup-semi-finals-867918.html"
+  },
+  {
+   "nom": "The Sports Encounter – Musetti et Vavassori qualifient l'Italie (27 nov. 2026)",
+   "url": "https://thesportsencounter.com/2026/11/27/davis-cup-final-musetti-vavassori-italy-czechia/"
+  },
+  {
+   "nom": "Tennis Majors – Ferrer n'exclut pas Alcaraz en simple face à la Grande-Bretagne (27 nov. 2026)",
+   "url": "https://www.tennismajors.com/others-news/davis-cup-news/alcaraz-could-play-singles-against-great-britain-says-ferrer-867910.html"
+  },
+  {
+   "nom": "Tennis Majors – Espagne 2-0 Autriche, Grande-Bretagne 2-1 Allemagne (26 nov. 2026)",
+   "url": "https://www.tennismajors.com/others-news/davis-cup-news/jodar-and-merida-send-spain-into-davis-cup-semi-finals-against-great-britain-867900.html"
+  },
+  {
+   "nom": "ESPN – l'Espagne bat l'Autriche sans Alcaraz (26 nov. 2026)",
+   "url": "https://www.espn.com/tennis/story/_/id/50606263/spain-beats-austria-set-davis-cup-semifinal-vs-britain"
+  },
+  {
+   "nom": "The Sports Encounter – Grande-Bretagne 2-1 Allemagne (26 nov. 2026)",
+   "url": "https://thesportsencounter.com/2026/11/26/davis-cup-britain-germany-patten-skupski-norrie-semifinal/"
+  },
+  {
+   "nom": "ANSA – Coupe Davis : Italie 2-1 Corée du Sud (25 nov. 2026)",
+   "url": "https://www.ansa.it/sito/notizie/sport/2026/11/25/coppa-davis-litalia-soffre-ma-supera-la-corea-e-conquista-la-semifinale_2c31863d-a5dc-40ff-beac-95d4f18be0f3.html"
+  },
+  {
+   "nom": "ANSA – le double italien bat la Corée (25 nov. 2026)",
+   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/11/25/davis-il-doppio-azzurro-batte-la-corea-litalia-in-semifinale_d6b88b03-6b8a-4fd6-97cb-5796ae53c3da.html"
+  },
+  {
+   "nom": "Il Fogliettone – Italie-Corée du Sud, Coupe Davis 2026",
+   "url": "https://www.ilfogliettone.it/italia-corea-del-sud-coppa-davis-2026-semifinale/"
+  },
+  {
+   "nom": "CP24 (La Presse canadienne) – Tchéquie 2-0 Canada (24 nov. 2026)",
+   "url": "https://www.cp24.com/news/sports/2026/11/24/auger-aliassime-draxl-lose-as-czechia-downs-canada-in-davis-cup-final-8-quarterfinal/"
+  },
+  {
+   "nom": "Coupe Davis (site officiel) – Tchéquie-Canada",
+   "url": "https://www.daviscup.com/en/news/czechia-v-canada-quarterfinal"
+  },
+  {
+   "nom": "Tennis Majors – Alcaraz bat Zverev en finale (22 nov. 2026)",
+   "url": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/breaking-news-alcaraz-beats-zverev-to-win-the-atp-finals-for-the-first-time-867706.html"
+  },
+  {
+   "nom": "Sky Sports – Alcaraz remporte les ATP Finals (22 nov. 2026)",
+   "url": "https://www.skysports.com/tennis/news/13615397/atp-finals-carlos-alcaraz-beats-world-no-1-alexander-zverev-in-blockbuster-final-to-claim-title-for-first-time"
+  },
+  {
+   "nom": "Tennis365 – points et classement après les ATP Finals 2026",
+   "url": "https://www.tennis365.com/tennis-news/carlos-alcaraz-alexander-zverev-atp-finals-prize-money-ranking-points-2026"
+  },
+  {
+   "nom": "Tennis Actu – BJK Cup, France-Australie 0-4 (22 nov. 2026)",
+   "url": "https://www.tennisactu.net/news-bjk-cup-mladenovic-et-parry-battues-la-france-eliminee-par-l-australie-0-4-128453.html"
+  },
+  {
+   "nom": "Tennis Tour Talk – programme de la Final 8 de Coupe Davis 2026",
+   "url": "https://tennistourtalk.com/137708/schedule-confirmed-for-2026-davis-cup-final-8"
+  },
+  {
+   "nom": "KSAT (AP) – Alcaraz bat Shelton (21 nov. 2026)",
+   "url": "https://www.ksat.com/sports/2026/11/21/alcaraz-shakes-off-thigh-injury-to-beat-shelton-and-reach-championship-match-at-atp-finals/"
+  },
+  {
+   "nom": "Tennis Majors – Zverev bat Medvedev (21 nov. 2026)",
+   "url": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/breaking-news-zverev-beats-medvedev-to-set-up-an-atp-finals-final-against-alcaraz-867610.html"
+  },
+  {
+   "nom": "Tennis Watcher – Zverev-Alcaraz en finale",
+   "url": "https://www.tenniswatcher.com/en/news/alexander-zverev-sinks-daniil-medvedev-in-turin-and-sets-up-alcaraz-clash-in-the-final"
+  },
+  {
+   "nom": "Arab News (AP) – demi-finales des ATP Finals",
+   "url": "https://arabnews.com/tennis/atp-finals-semis-are-set-alcaraz-vs-shelton-and-zverev-vs-medvedev-3013265"
+  },
+  {
+   "nom": "ESPN – Medvedev bat Tiafoe",
+   "url": "https://www.espn.com/tennis/story/_/id/50544020/daniil-medvedev-defeats-frances-tiafoe-faces-alexander-zverev-atp-finals-semis"
+  },
+  {
+   "nom": "Tennis Majors – Fils éliminé, Shelton en demi-finales",
+   "url": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/fils-eliminated-shelton-into-the-atp-finals-semi-finals-after-zverev-takes-the-first-set-867361.html"
+  },
+  {
+   "nom": "Tennis World Italia – Zverev bat Fils",
+   "url": "https://www.tennisworlditalia.com/en/tennis/news/Atp_Tennis/108601/atp-finals-zverev-beats-fils-to-finish-the-group-unbeaten-shelton-reaches-the-semifinals"
+  },
+  {
+   "nom": "Tennis Explorer – classement ATP du 16.11.2026",
+   "url": "https://www.tennisexplorer.com/ranking/atp-men/"
+  },
+  {
+   "nom": "ESPN – classement WTA",
+   "url": "https://www.espn.com/tennis/rankings/_/type/wta"
+  },
+  {
+   "nom": "ATP Tour – Nitto ATP Finals 2026 : dates et programme",
+   "url": "https://www.atptour.com/en/news/nitto-atp-finals-2026-history-draw-schedule"
+  },
+  {
+   "nom": "Wikipedia – 2026 ATP Finals",
+   "url": "https://en.wikipedia.org/wiki/2026_ATP_Finals"
+  },
+  {
+   "nom": "Tico Times – ATP Finals sans Sinner",
+   "url": "https://ticotimes.net/2026/11/10/atp-finals-2026-turin-field-sinner-absence"
+  },
+  {
+   "nom": "Tennis Uptodate – WTA Finals 2026 : résultats (mis à jour le 14 nov.)",
+   "url": "https://tennisuptodate.com/wta/wta-finals-2026-results-schedule-draw-field-prize-money-history-and-format"
+  },
+  {
+   "nom": "Univers Tennis – WTA Finals",
+   "url": "https://www.universtennis.com/2026/11/12/wta-finals-2026-andreeva-humilie-sabalenka-et-file-en-demi-finales-svitolina-elimine-muchova/"
+  },
+  {
+   "nom": "Tennis TourTalk – United Cup 2027",
+   "url": "https://tennistourtalk.com/?p=138801"
+  },
+  {
+   "nom": "Ministry of Sport – dates Open d'Australie 2027",
+   "url": "https://ministryofsport.com/australian-open-2027-dates-confirmed-following-record-breaking-2026/"
+  },
+  {
+   "nom": "Tennis Majors – tirage au sort des ATP Finals",
+   "url": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/atp-finals-draw-zverev-gets-us-open-final-rematch-with-shelton-alcaraz-drawn-with-medvedev-866813.html"
+  },
+  {
+   "nom": "ATP Tour – groupes et face-à-face des ATP Finals",
+   "url": "https://www.atptour.com/en/news/nitto-atp-finals-2026-draw-resource-page"
+  },
+  {
+   "nom": "Tennis 365 – tirage des ATP Finals",
+   "url": "https://www.tennis365.com/tennis-news/atp-finals-draw-alexander-zverev-ben-shelton-carlos-alcaraz-daniil-medvedev"
+  },
+  {
+   "nom": "Tennis Majors – finale Paris Masters",
+   "url": "https://www.tennismajors.com/atp/breaking-news-rolex-paris-masters-alcaraz-lifts-the-trophy-866414.html"
+  },
+  {
+   "nom": "WTA – Andreeva bat Svitolina en phase de groupes",
+   "url": "https://wtatennis.com/news/4607100/andreeva-wins-final-seven-games-to-beat-svitolina-in-fage-wta-finals-debut"
+  },
+  {
+   "nom": "ATP Tour – Shelton bat Fils (15 nov. 2026)",
+   "url": "https://www.atptour.com/en/news/shelton-fils-nitto-atp-finals-2026-sunday"
+  },
+  {
+   "nom": "The Tribune – Zverev bat Jódar (16 nov. 2026)",
+   "url": "https://www.tribuneindia.com/news/alexander-zverev/atp-finals-2026-zverev-opens-campaign-with-straight-sets-win-over-jodar-in-turin"
+  },
+  {
+   "nom": "Critical Report – Andreeva, WTA Finals 2026",
+   "url": "https://criticalreport.substack.com/p/mirra-andreeva-2026-wta-finals"
+  },
+  {
+   "nom": "Sofascore – finale des WTA Finals",
+   "url": "https://www.sofascore.com/news/wta-finals-mirra-andreeva-defeats-elina-svitolina-7-5-6-3"
+  },
+  {
+   "nom": "Tennis Explorer – classement WTA du 16.11.2026",
+   "url": "https://www.tennisexplorer.com/ranking/wta-women/"
+  },
+  {
+   "nom": "Field Level Media – Alcaraz et Medvedev (16 nov. 2026)",
+   "url": "https://fieldlevelmedia.com/atp-tour/carlos-alcaraz-daniil-medvedev-sweep-openers-at-nitto-atp-finals/"
+  },
+  {
+   "nom": "Nitto ATP Finals – Alcaraz bat Tiafoe",
+   "url": "https://www.nittoatpfinals.com/en/news/alcaraz-tiafoe-nitto-atp-finals-2026-monday"
+  },
+  {
+   "nom": "Univers Tennis – groupe Lendl après la 1re journée",
+   "url": "https://www.universtennis.com/2026/11/16/atp-finals-carlos-alcaraz-et-daniil-medvedev-frappent-dentree-le-classement-du-groupe-lendl/"
+  },
+  {
+   "nom": "Sky Sports – Zverev bat Shelton, Fils bat Jódar (17 nov. 2026)",
+   "url": "https://www.skysports.com/tennis/news/13613313/atp-finals-alexander-zverev-books-place-in-semi-finals-after-brushing-aside-ben-shelton-arthur-fils-beats-rafael-jodar"
+  },
+  {
+   "nom": "ATP Tour – Résultats des Nitto ATP Finals 2026",
+   "url": "https://www.atptour.com/en/news/nitto-atp-finals-2026-results"
+  },
+  {
+   "nom": "Tennis Majors – Shelton bat Fils (15 nov. 2026)",
+   "url": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/shelton-holds-off-fils-fightback-to-join-zverev-on-top-of-the-john-mcenroe-group-867094.html"
+  },
+  {
+   "nom": "ATP Tour – Alcaraz bat Medvedev (18 nov. 2026)",
+   "url": "https://www.atptour.com/en/news/alcaraz-medvedev-nitto-atp-finals-2026-wednesday"
+  },
+  {
+   "nom": "Tennis Majors – Tiafoe bat Cobolli (18 nov. 2026)",
+   "url": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/tiafoe-crushes-cobolli-in-front-on-italian-crowd-alcaraz-qualified-as-group-winner-at-the-atp-finals-867257.html"
+  },
+  {
+   "nom": "ATP Tour – programme des Nitto ATP Finals (19 nov.)",
+   "url": "https://www.atptour.com/en/news/nitto-atp-finals-2026-schedule"
+  },
+  {
+   "nom": "FFT – barrage de BJK Cup au Portel",
+   "url": "https://www.fft.fr/actualites/billie-jean-king-cup-barrage-equipe-de-france-ville-hote-novembre-australie-le-portel"
+  },
+  {
+   "nom": "Tennis Actu – sélection d'Alizé Cornet",
+   "url": "https://www.tennisactu.net/news-bjk-cup-alize-cornet-a-annonce-ses-bleues-pour-defier-l-australie-en-novembre-127742.html"
+  }
+ ]
 }

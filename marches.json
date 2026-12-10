@@ -1,5 +1,5 @@
 {
- "maj": "clôture du mardi 8 décembre 2026 pour le CAC 40, le S&P 500 et le Nasdaq Composite ; EUR/USD : cours de référence BCE du 8 décembre (page du cours de référence USD de la BCE)",
+ "maj": "clôture du mercredi 9 décembre 2026 pour le CAC 40, le S&P 500 et le Nasdaq Composite ; EUR/USD : cours de référence BCE du 9 décembre",
  "frequence": "quotidienne",
  "series": [
   {
@@ -7,10 +7,6 @@
    "nom": "CAC 40",
    "unite": "pts",
    "points": [
-    [
-     "2026-11-10",
-     8278.59
-    ],
     [
      "2026-11-11",
      8332.87
@@ -90,6 +86,10 @@
     [
      "2026-12-08",
      8310.46
+    ],
+    [
+     "2026-12-09",
+     8375.78
     ]
    ]
   },
@@ -98,10 +98,6 @@
    "nom": "S&P 500",
    "unite": "pts",
    "points": [
-    [
-     "2026-11-10",
-     7520.93
-    ],
     [
      "2026-11-11",
      7619.38
@@ -177,6 +173,10 @@
     [
      "2026-12-08",
      7257.08
+    ],
+    [
+     "2026-12-09",
+     7258.07
     ]
    ]
   },
@@ -185,10 +185,6 @@
    "nom": "Nasdaq Composite",
    "unite": "pts",
    "points": [
-    [
-     "2026-11-10",
-     25065.88
-    ],
     [
      "2026-11-11",
      25466.19
@@ -264,6 +260,10 @@
     [
      "2026-12-08",
      24026.11
+    ],
+    [
+     "2026-12-09",
+     24063.38
     ]
    ]
   },
@@ -273,10 +273,6 @@
    "unite": "USD pour 1 EUR",
    "note": "Cours de référence quotidien de la BCE (fixing vers 14h15 CET), et non cours de clôture de marché.",
    "points": [
-    [
-     "2026-11-10",
-     1.1214
-    ],
     [
      "2026-11-11",
      1.1127
@@ -356,11 +352,15 @@
     [
      "2026-12-08",
      1.0846
+    ],
+    [
+     "2026-12-09",
+     1.088
     ]
    ]
   }
  ],
- "absent": "Séance du 8/12 : CAC 40 −0,43 % (−36,29 points) à 8 310,46 points, dans un marché calme avant la décision de la Fed, selon l'AFP reprise par Boursorama ; Trading Economics cite le recul du luxe (LVMH −1 %, Hermès −0,9 %) et de Stellantis (−6 %). S&P 500 +0,48 % à 7 257,08 (+34,54 points), Nasdaq Composite +0,84 % à 24 026,11 (+200,07), Dow Jones +0,63 % à 50 738,80 (+318,19), selon Vista Partners et Motley Fool (rebond de la tech, Microsoft +4 %), à la veille de la décision de la Fed du 9/12. EUR/USD BCE du 8/12 : 1,0846 (contre 1,0865 le 7/12), selon la page des cours de référence de la BCE. La valeur du 3/12 (1,0827) reste déduite du cours inverse publié par Euro-rates.info. Fenêtre glissante depuis le 10/11 pour toutes les séries (21 séances pour le CAC 40 et l'EUR/USD, 20 pour le S&P 500 et le Nasdaq, Wall Street ayant été fermée le 26/11 pour Thanksgiving) ; points du 9/11 retirés le 9/12. Brent non fourni en série quotidienne (voir afrique_marches.json).",
+ "absent": "Séance du 9/12 : CAC 40 +0,79 % (+65,32 points) à 8 375,78 points, fin de trois séances de baisse, porté par Safran et Airbus avant la décision de la Fed, selon l'AFP reprise par Boursorama et Zonebourse ; Nexans −20,61 %. S&P 500 +0,01 % à 7 258,07 (+0,99 point), Nasdaq Composite +0,16 % à 24 063,38 (+37,28), Dow Jones −0,01 % à 50 735,17 (−3,63), selon AP via Yahoo Finance, le jour où la Fed a relevé ses taux à 4 %-4,25 %. EUR/USD BCE du 9/12 : 1,0880 (contre 1,0846 le 8/12). La valeur du 3/12 (1,0827) reste déduite du cours inverse publié par Euro-rates.info. Fenêtre glissante depuis le 11/11 pour toutes les séries (21 séances pour le CAC 40 et l'EUR/USD, 20 pour le S&P 500 et le Nasdaq, Wall Street ayant été fermée le 26/11 pour Thanksgiving) ; points du 10/11 retirés le 10/12. Brent non fourni en série quotidienne (voir afrique_marches.json).",
  "sources": [
   {
    "nom": "Boursorama – historique CAC 40",
@@ -665,6 +665,22 @@
   {
    "nom": "BCE – cours de référence USD (8/12/2026)",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+  },
+  {
+   "nom": "AFP via Boursorama – La Bourse de Paris termine en hausse avant la Fed (09/12/2026)",
+   "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-la-fed-2a219add4a0e8f31fe49d098bf723355"
+  },
+  {
+   "nom": "Zonebourse – CAC 40 : la Bourse de Paris clôture dans le vert, Nexans plonge (09/12/2026)",
+   "url": "https://www.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-cloture-dans-le-vert-nexans-plonge-ce7850dbdb8cff2c"
+  },
+  {
+   "nom": "AP via Yahoo Finance – How major US stock indexes fared Wednesday 12/9/2026",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html"
+  },
+  {
+   "nom": "BCE – cours de référence du 9/12/2026",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
   }
  ]
 }

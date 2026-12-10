@@ -1,5 +1,49 @@
 {
  "editions": {
+  "2026-12-10": {
+   "fichier": "2026-12-10.mp3",
+   "duree": "4 min 47",
+   "secondes": 287,
+   "voix": "Romain (ElevenLabs)",
+   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le jeudi 10 décembre. Au sommaire ce matin… Les Houthis frappent la Kingdom Tower de Riyad, troisième tour touchée en une semaine. Bruxelles dévoile « DiversifyEU » et un « kill switch » commercial… Pékin dénonce le protectionnisme. Et Kaboul revendique des frappes au Baloutchistan… Islamabad dément.\n\nLa Commission européenne a présenté mercredi un paquet commercial pour réduire les dépendances de l'Union, principalement envers la Chine. Avec un outil de riposte rapide, surnommé « kill switch ». Les aimants permanents et les onduleurs seront les premières cibles, selon Reuters. Et les lectures divergent. À Bruxelles, Stéphane Séjourné veut que l'Union sache « parler le langage de la puissance ». À Pékin, la porte-parole de la diplomatie, Mao Ning, estime que « le protectionnisme n'améliore en rien la compétitivité de l'Europe ». Chez les économistes européens, le chercheur Tobias Gehrke juge que tout outil « ne vaut que par l'unité » des dirigeants européens. Ailleurs dans le monde… Un projectile tiré par les Houthis a touché mercredi la base de la Kingdom Tower, à Riyad, blessant 13 personnes selon la Défense civile saoudienne. Et le gouvernement taliban affirme avoir frappé un site lié aux services de renseignement pakistanais à Nushki, au Baloutchistan. Islamabad parle d'un drone abattu, sans victime.\n\nLe Sénat a adopté mercredi le projet de loi de finances pour 2027, par 188 voix contre 123. La commission mixte paritaire a échoué en une heure environ. Le texte revient à l'Assemblée, où un nouveau 49-3 est attendu vendredi. Sur le budget de la Sécurité sociale, le Rassemblement national ne votera pas les 2 motions de censure de la gauche, examinées vendredi 11 décembre. Il conteste toutefois le plafonnement de l'abattement fiscal des retraités, et n'exclut pas une censure ultérieure.\n\nEn République démocratique du Congo, un projet de loi de programmation militaire prévoit 160 000 nouvelles recrues sur 4 ans, dont au moins 64 000 dès 2027. Au Cameroun, la candidature de l'opposant Maurice Kamto aux législatives du 7 février 2027 a été validée dans le Mfoundi, à Yaoundé. Le Bénin, la Côte d'Ivoire et la Guinée réclament des objets du musée du quai Branly… les premières demandes depuis la loi-cadre de mai 2026.\n\nDans les Outre-mer… À l'ONU, la résolution annuelle sur la Nouvelle-Calédonie a été adoptée lundi par un vote : 172 voix pour, 2 contre et 2 abstentions. Une première depuis 1987… les États-Unis ont rompu le consensus. À Mayotte, le Comité consultatif national d'éthique relève 76 médecins pour 100 000 habitants, contre plus de 330 dans l'Hexagone.\n\nCôté économie, la Réserve fédérale américaine a relevé ses taux d'un quart de point, dans une fourchette de 4 à 4,25 %. Ses responsables tablent sur au moins 2 hausses supplémentaires en 2027. À Paris, le CAC 40 a gagné 0,79 % mercredi, à 8 375,78 points. Nexans a chuté de 20,61 %, après le rachat de Viakable pour 4,4 milliards de dollars. En tech et sciences, le constructeur finlandais de satellites ICEYE a déposé son offre de 2,05 milliards d'euros sur Avio, le fabricant du lanceur Vega C.\n\nLe dessinateur et scénariste américain Frank Miller, auteur de « Sin City » et de « The Dark Knight Returns », est mort le 6 décembre à New York, à 69 ans. Et au Grand Palais, à Paris, l'exposition « Girls. Adolescence, mode et rébellion » a ouvert le 9 décembre, jusqu'au 21 mars 2027.\n\nPour finir, le sport. En Ligue des champions, le Real Madrid s'impose 4 à 2 à Arsenal, avec un doublé de Kylian Mbappé. En basket, San Antonio bat Memphis 109 à 91, avec 35 points de Victor Wembanyama, et rejoint Boston en finale de la NBA Cup. En tennis, Moïse Kouamé, 17 ans, sauve 8 balles de match pour son entrée aux Next Gen ATP Finals.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
+   "chapitres": [
+    {
+     "id": "monde",
+     "debut": 28.17,
+     "fin": 88.69
+    },
+    {
+     "id": "france",
+     "debut": 88.79,
+     "fin": 121.63
+    },
+    {
+     "id": "afrique",
+     "debut": 121.73,
+     "fin": 152.97
+    },
+    {
+     "id": "outremer",
+     "debut": 153.07,
+     "fin": 181.51
+    },
+    {
+     "id": "eco",
+     "debut": 181.61,
+     "fin": 222.45
+    },
+    {
+     "id": "culture",
+     "debut": 222.55,
+     "fin": 244.11
+    },
+    {
+     "id": "sport",
+     "debut": 244.21,
+     "fin": 271.13
+    }
+   ]
+  },
   "2026-12-09": {
    "fichier": "2026-12-09.mp3",
    "duree": "4 min 22",
@@ -263,51 +307,7 @@
      "fin": 276.81
     }
    ]
-  },
-  "2026-12-03": {
-   "fichier": "2026-12-03.mp3",
-   "duree": "4 min 37",
-   "secondes": 277,
-   "voix": "Romain (ElevenLabs)",
-   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le jeudi 3 décembre 2026. Au sommaire ce matin… Iran et États-Unis : Trump renonce à un accord, Téhéran menace les exportations pétrolières du Golfe. En Ukraine, frappes meurtrières à Kharkiv et Kyiv, l'Otan divisée sur le risque de débordement. Et en France, budget 2027 : Lecornu prêt au 49-3, un remaniement envisagé en janvier.\n\nDonald Trump a déclaré que Washington ne cherchait plus d'accord pour mettre fin à la guerre avec l'Iran. Le blocus naval des ports iraniens sera maintenu « aussi longtemps que nécessaire ». Téhéran menace d'empêcher toute exportation de pétrole du Golfe. Mercredi, de nouveaux navires ont été touchés dans le détroit d'Ormuz. Et les lectures divergent. À Washington, l'administration présente le blocus comme un moyen de pression efficace. À Téhéran, il est qualifié d'« acte d'agression ». Dans le Golfe, le Qatar maintient sa médiation, « un chemin long, ardu et difficile ». Ailleurs dans le monde… En Ukraine, au moins 17 personnes ont été tuées mercredi dans des attaques russes, dont 6 dans une gare routière de Kharkiv. À Bruxelles, les ministres de l'Otan ont débattu du risque d'extension du conflit.\n\nEn France, le Premier ministre Sébastien Lecornu s'est dit prêt à recourir au 49-3 pour faire adopter le budget 2027 « avant Noël », rapporte Public Sénat. Selon l'Agence France-Presse, il envisage aussi un remaniement début janvier… une information non confirmée par Matignon. Au Sénat, les aides au logement des étudiants, les APL, sont indexées sur le revenu parental. Les sénateurs ont voté une baisse progressive pour les étudiants rattachés aux 20 % de foyers les plus aisés, contre l'avis du gouvernement.\n\nAu Soudan, les Émirats arabes unis quittent le groupe de médiation « Quad », formé avec les États-Unis, l'Arabie saoudite et l'Égypte. Au Kenya, le pétrole du Turkana entre en production commerciale, 14 ans après la découverte des gisements. En Gambie, la campagne s'achève ce jeudi, avant la présidentielle du samedi 5 décembre. Le président Adama Barrow brigue un troisième mandat. Au Zimbabwe, le gouvernement a approuvé les principes d'un projet de loi contre l'enrôlement dans les guerres étrangères, qui vise surtout les départs vers l'armée russe.\n\nDans les Outre-mer… À Mayotte, le tribunal administratif a réexaminé l'autorisation de l'usine de dessalement d'Ironi Bé, à l'arrêt depuis fin juillet. Le rapporteur public préconise son annulation, assortie d'une autorisation provisoire d'un an. À Saint-Denis, la première Conférence internationale des femmes de l'océan Indien a adopté une déclaration commune contre le recul des droits des femmes.\n\nCôté économie, le CAC 40 a bondi de 1,72 % mercredi, à 8 359,09 points, porté par Airbus. L'action Airbus a gagné 6,40 %. À New York, le Dow Jones a progressé de 0,63 %, tandis que le Nasdaq a reculé de 0,45 %. En tech et sciences, l'Union européenne interdit depuis le 2 décembre les applications d'intelligence artificielle de « dénudage ». Et le patron de Nvidia, Jensen Huang, a admis devant le Congrès américain que certaines puces du groupe avaient été détournées vers la Chine, selon des élus.\n\nÀ Abidjan, la Biennale internationale des arts s'est ouverte mercredi, sur la route du cacao. Une cinquantaine de plasticiens de 15 pays y sont réunis jusqu'au 20 décembre. Et à l'Unesco, l'oud et le semba angolais sont inscrits au patrimoine culturel immatériel.\n\nPour finir, le sport. En Premier League, Arsenal a été accroché à Brentford, 1 à 1, et ne compte plus que 4 points d'avance sur Manchester City, vainqueur de Leeds 2 à 0. En NBA, San Antonio reprend seul la tête de l'Ouest, après sa victoire 120 à 109 contre Toronto, avec 34 points et 11 rebonds de Victor Wembanyama. Et Brooklyn s'est imposé à Oklahoma City, 119 à 111.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
-   "chapitres": [
-    {
-     "id": "monde",
-     "debut": 32.41,
-     "fin": 81.01
-    },
-    {
-     "id": "france",
-     "debut": 81.11,
-     "fin": 114.51
-    },
-    {
-     "id": "afrique",
-     "debut": 114.61,
-     "fin": 149.53
-    },
-    {
-     "id": "outremer",
-     "debut": 149.63,
-     "fin": 175.99
-    },
-    {
-     "id": "eco",
-     "debut": 176.09,
-     "fin": 214.61
-    },
-    {
-     "id": "culture",
-     "debut": 214.71,
-     "fin": 232.91
-    },
-    {
-     "id": "sport",
-     "debut": 233.01,
-     "fin": 260.81
-    }
-   ]
   }
  },
- "maj": "2026-12-09"
+ "maj": "2026-12-10"
 }

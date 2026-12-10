@@ -1,5 +1,5 @@
 {
- "maj": "9 décembre 2026, 5h30 – aucun match depuis le Monday Night Football Seahawks 36-10 Cowboys (nuit du 7 au 8 décembre), qui clôturait la semaine 13 (3 au 7 décembre ; la semaine du 10 au 14 décembre est la semaine 14 selon ESPN). Bilans et scores de la semaine 13 confirmés par le tableau des scores ESPN ; ordre dans les divisions selon le fil de données Sportradar consulté le 8 décembre ; égalités (Steelers-Bengals et Broncos-Chiefs à 8-4/9-3, Lions-Vikings à 9-3, Seahawks-Rams à 7-5, Falcons-Saints à 3-9) départagées selon le rang Sportradar. Chargers, Dolphins et Titans sont éliminés de la course aux play-offs selon Sportradar. Leaders statistiques selon ESPN (chiffres relevés le 30 novembre, non revérifiés). Programme de la semaine 14 (10 au 14 décembre, heure de l'Est) et diffuseurs selon ESPN ; Cowboys et Cardinals exempts selon ESPN. Heure de Paris = heure de l'Est + 6 h.",
+ "maj": "10 décembre 2026, 5h30 – aucun match depuis le Monday Night Football Seahawks 36-10 Cowboys (nuit du 7 au 8 décembre), qui clôturait la semaine 13 (3 au 7 décembre ; la semaine du 10 au 14 décembre est la semaine 14 selon ESPN et Sportradar, et non la semaine 15). Programme et absences du Thursday Night Football vérifiés le 10 décembre (Sportradar, Patriots.com). Bilans et scores de la semaine 13 confirmés par le tableau des scores ESPN ; ordre dans les divisions selon le fil de données Sportradar consulté le 8 décembre ; égalités (Steelers-Bengals et Broncos-Chiefs à 8-4/9-3, Lions-Vikings à 9-3, Seahawks-Rams à 7-5, Falcons-Saints à 3-9) départagées selon le rang Sportradar. Chargers, Dolphins et Titans sont éliminés de la course aux play-offs selon Sportradar. Leaders statistiques selon ESPN (chiffres relevés le 30 novembre, non revérifiés). Programme de la semaine 14 (10 au 14 décembre, heure de l'Est) et diffuseurs selon ESPN ; Cowboys et Cardinals exempts selon ESPN. Heure de Paris = heure de l'Est + 6 h.",
  "divisions": [
   {
    "nom": "AFC Est",
@@ -581,6 +581,14 @@
  },
  "infos": [
   {
+   "titre": "TNF : New England sans Drake Maye face à Minnesota",
+   "texte": "Les Patriots recevront les Vikings sans leur quarterback Drake Maye (fibula), forfait pour un troisième match de suite, dans la nuit de jeudi à vendredi (2h15, heure de Paris) en ouverture de la semaine 14, selon Patriots.com ; Tommy DeVito sera titulaire. Le cornerback Carlton Davis III et le défenseur Christian Barmore doivent faire leur retour. Côté Vikings, le defensive end Andrew Van Ginkel, meilleur sacker de l'équipe (10 sacks), est forfait pour le reste de la saison, et le retourneur Myles Price est forfait, selon la même source. Minnesota, mené par Kirk Cousins, arrivé à la date limite des échanges, est favori selon les probabilités Sportradar (67,6 %).",
+   "source": {
+    "nom": "Patriots.com – Rapport des blessures avant Patriots-Vikings (9 déc. 2026)",
+    "url": "https://www.patriots.com/news/injury-report-analysis-cb-carlton-davis-iii-dt-christian-barmore-expected-to-return-for-thursday-night-football-vs-the-vikings"
+   }
+  },
+  {
    "titre": "Seattle corrige Dallas au Monday Night Football",
    "texte": "Les Seahawks ont battu les Cowboys 36-10 lundi soir à Seattle, selon les données Sportradar. Menés 0-7 après une passe de touchdown de 67 yards de Dak Prescott pour CeeDee Lamb, puis 7-10, ils ont inscrit les 29 derniers points du match : Zach Charbonnet (23 courses, 111 yards) et le tight end AJ Barner ont marqué chacun deux touchdowns à la course, et Jason Myers a réussi trois field goals. Sam Darnold a complété 10 passes sur 14 pour 137 yards. La défense de Seattle a provoqué trois pertes de balle (interceptions d'Uchenna Nwosu et Devon Witherspoon, fumble de Prescott forcé par Dante Fowler Jr.). Les Seahawks (7-5) passent devant les Rams au 2e rang de la NFC Ouest ; Dallas tombe à 5-8.",
    "source": {
@@ -646,6 +654,10 @@
   }
  ],
  "sources": [
+  {
+   "nom": "Patriots.com – Rapport des blessures avant Patriots-Vikings (9 déc. 2026)",
+   "url": "https://www.patriots.com/news/injury-report-analysis-cb-carlton-davis-iii-dt-christian-barmore-expected-to-return-for-thursday-night-football-vs-the-vikings"
+  },
   {
    "nom": "ESPN – Tableau des scores NFL 2026, semaine 13",
    "url": "https://www.espn.co.uk/nfl/scoreboard/_/week/13"

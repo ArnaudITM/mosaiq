@@ -1,1 +1,1136 @@
-{"maj": "Mise à jour du mercredi 9 décembre 2026 (Paris), séance du mardi 8/12. Cours : Brent et or au 8/12 (déduits de Trading Economics ; Comex de l'or selon Motley Fool et Vista Partners) ; cuivre, cacao et café arabica au 8/12 (Trading Economics) ; cobalt au 3/12 (cotation inchangée depuis) ; rand au 8/12 (Trading Economics) et franc CFA au 8/12 (cours de référence BCE) ; cedi, shilling kényan et livre égyptienne au 8/12 (Trading Economics, cours en séance) ; dirham au 8/12 (Bank Al-Maghrib) ; naira (NFEM selon Business Post) au 4/12, non actualisé faute de clôture officielle lue depuis ; birr et shilling tanzanien au 10/11 et au 6/11 (non actualisés). Taux directeurs inchangés depuis la dernière vérification : BCEAO 3 % et 5 % (maintien du 2/12), CBN 23 % (24/11), SARB 7,25 % (19/11), Banque du Ghana 11 % (18/11) ; la CBK (Kenya) se réunit ce 9/12 (décision non connue à l'heure de la mise à jour), Bank Al-Maghrib le 15/12 et la Banque centrale d'Égypte le 17/12. La suspension des exportations congolaises de cobalt est en vigueur depuis le 30/11.", "convention": "Cours en unités de monnaie locale pour 1 dollar. La variation sur un mois est négative quand la monnaie locale s'est affaiblie face au dollar.", "devises": [{"code": "NGN", "nom": "naira nigérian", "pays": "Nigeria", "usd": 1385.07, "date": "2026-12-04", "var_1m": "-3,8 %", "note": "Clôture du marché officiel (NFEM) du vendredi 4/12 selon Business Post (1 385,07 nairas, −51 kobos sur la séance, contre 1 384,56 le 3/12) ; WithinNigeria indique 1 385,57 nairas pour la même séance (et 1 391 dans un autre tableau), écart non expliqué. Non actualisé faute de clôture NFEM lue pour le 7 ou le 8/12 ; Trading Economics affichait 1 362,97 nairas le 9/12 au matin (−0,22 %), un niveau qui ne concorde pas avec les cours NFEM cités par la presse nigériane, à considérer avec prudence. Marché parallèle entre 1 451 et 1 471 nairas le lundi 7/12 selon WithinNigeria. Variation calculée par rapport à la clôture NFEM du 9 octobre (1 332,49), soit sur environ huit semaines."}, {"code": "ZAR", "nom": "rand sud-africain", "pays": "Afrique du Sud", "usd": 17.41, "date": "2026-12-08", "var_1m": "-5,5 %", "note": "Clôture du mardi 8/12 indiquée par Trading Economics (17,41 rands pour 1 dollar, quasi inchangé par rapport au 7/12, où le calcul à partir des cours BCE donnait 17,396) ; le site affichait 17,42 le 9/12 au matin et un affaiblissement du rand de 5,47 % sur un mois et de 2,98 % sur un an. Le rand évolue près de ses plus bas depuis octobre-novembre 2025, pénalisé par la vigueur du dollar et les anticipations d'une hausse des taux de la Fed le 9/12."}, {"code": "GHS", "nom": "cedi ghanéen", "pays": "Ghana", "usd": 11.93, "date": "2026-12-08", "var_1m": "-2,2 %", "note": "Cours indiqué par Trading Economics le mardi 8/12 en cours de séance (11,93 cedis pour 1 dollar, +0,10 %) ; le cedi a perdu 2,21 % sur un mois et 4,19 % sur un an selon le même site. Le chiffre n'est pas une clôture officielle de la Banque du Ghana."}, {"code": "KES", "nom": "shilling kényan", "pays": "Kenya", "usd": 130.1, "date": "2026-12-08", "var_1m": "-0,2 %", "note": "Cours de marché indiqué par Trading Economics au 8/12 (130,10 shillings pour 1 dollar, −0,08 %) ; affaiblissement de 0,15 % sur un mois selon le même site. Réunion du comité de politique monétaire de la CBK le 9/12 (taux à 8,75 % depuis le maintien du 7 octobre)."}, {"code": "EGP", "nom": "livre égyptienne", "pays": "Égypte", "usd": 53.95, "date": "2026-12-08", "var_1m": "-0,1 %", "note": "Cours indiqué par Trading Economics le mardi 8/12 en cours de séance (53,95 livres pour 1 dollar, −0,09 % sur la séance, contre 54,00 le 7/12) ; la livre s'affaiblit de 0,13 % sur un mois selon le même site. Inflation de novembre attendue le 10/12 ; réunion de la Banque centrale d'Égypte le 17/12."}, {"code": "MAD", "nom": "dirham marocain", "pays": "Maroc", "usd": 10.16, "date": "2026-12-08", "var_1m": null, "note": "Cours de virement moyen de Bank Al-Maghrib du mardi 8/12 (10,1600 dirhams pour 1 dollar, contre 10,1520 le 7/12 et 10,1470 le 3/12). L'euro s'échangeait à 11,0222 dirhams. Le dirham est rattaché à un panier euro/dollar. Réunion du Conseil de Bank Al-Maghrib le 15/12."}, {"code": "XOF", "nom": "franc CFA (UEMOA)", "pays": "Bénin, Burkina Faso, Côte d'Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo", "usd": 604.79, "date": "2026-12-08", "var_1m": "-3,1 %", "note": "Calculé à partir de la parité fixe de 655,957 FCFA pour 1 euro et du cours de référence BCE du 8/12 (1,0846 dollar pour 1 euro, contre 1,0865 le 7/12). Variation calculée par rapport au cours BCE du 9/11 (1,1193, soit 586,04 FCFA). Le franc CFA suit mécaniquement l'euro face au dollar. La BCEAO a maintenu ses taux le 2/12."}, {"code": "ETB", "nom": "birr éthiopien", "pays": "Éthiopie", "usd": 159.71, "date": "2026-11-10", "var_1m": "-0,6 %", "note": "Taux moyen pondéré de l'enchère de change n° 32 de la NBE. La variation compare les taux marginaux (158,17 le 13/10, 159,19 le 10/11), seule comparaison disponible. Non actualisé au 4/12."}, {"code": "TZS", "nom": "shilling tanzanien", "pays": "Tanzanie", "usd": 2640.44, "date": "2026-11-06", "var_1m": null, "note": "Rapport hebdomadaire de la Banque de Tanzanie : cours quasi stable sur une semaine (2 640,73 auparavant). Pas de variation sur un mois sourcée. Non actualisé au 4/12."}], "matieres": [{"nom": "Cacao", "unite": "USD/t", "valeur": 5441, "date": "2026-12-08", "var_1m": "+6,3 %", "enjeu": "Premier produit d'exportation de la Côte d'Ivoire et du Ghana, qui fournissent ensemble plus de 60 % du cacao mondial selon Trading Economics (le prix bord-champ ivoirien est fixé à 1 200 FCFA/kg). Après un plus haut de cinq semaines à 5 586 dollars la tonne le 7/12, le cacao a reculé à 5 441 dollars le mardi 8/12 (−1,68 %), soit +6,27 % sur un mois et −6,66 % sur un an, selon Trading Economics, qui n'avance pas d'explication à ce repli. La sécheresse liée à El Niño pourrait réduire la production ivoirienne de 25 à 30 % et celle du Ghana d'au moins 16 % ; StoneX prévoit une baisse de 9,6 % de la production mondiale 2026-2027 (4,74 millions de tonnes), qui ferait passer le marché d'un excédent à un déficit de 64 000 tonnes. Les stocks ICE, au plus haut depuis deux ans et demi (3 955 994 sacs le 4/12), limitent la hausse."}, {"nom": "Or", "unite": "USD/once", "valeur": 3759, "date": "2026-12-08", "var_1m": "-6,3 %", "enjeu": "Ressource clé du Ghana, du Mali, du Burkina Faso, de l'Afrique du Sud et du Soudan. Valeur du 8/12 déduite de Trading Economics, qui affichait l'once à 3 777,53 dollars le 9/12 au matin, en hausse de 18,20 dollars, soit une clôture d'environ 3 759 dollars la veille (contre environ 3 781 dollars le 7/12), et une baisse de 6,32 % sur un mois ; le contrat Comex a fini vers 3 783 dollars (−0,03 % à −0,05 %), selon Motley Fool et Vista Partners. Écart entre comptant et Comex non expliqué. La Fed, dont une hausse de taux est attendue, décide le 9 décembre."}, {"nom": "Pétrole Brent", "unite": "USD/baril", "valeur": 90.75, "date": "2026-12-08", "var_1m": "-0,8 %", "enjeu": "Concerne directement le Nigeria, l'Angola, l'Algérie et la Libye. Valeur du mardi 8/12 déduite de Trading Economics, qui affichait le Brent à 90,78 dollars le 9/12 au matin (+0,03 %), soit environ 90,75 dollars la veille, après une clôture à 89,89 dollars le 7/12 selon DTN ; −0,78 % sur un mois selon le même site. Le Brent s'est stabilisé au-dessus de 90 dollars, près de ses plus bas depuis le 24/11, entre attaques contre des pétroliers au Moyen-Orient et sanctions contre l'Iran d'une part, perspective d'un excédent mondial d'autre part, selon Trading Economics. L'OPEP+ a reporté le 29/11 sa décision sur la production de 2027 à sa réunion du 6 juin 2027. Chiffre de clôture non confirmé par une seconde source."}, {"nom": "Cuivre (COMEX)", "unite": "USD/livre", "valeur": 5.5, "date": "2026-12-08", "var_1m": "-11,2 %", "enjeu": "Premier produit d'exportation de la Zambie et de la RD Congo. Le cuivre a remonté vers 5,54 dollars la livre en séance le mardi 8/12, porté par l'amélioration de l'appétit pour le risque et par des importations chinoises de cuivre de novembre au plus haut depuis près de deux ans, selon Trading Economics ; la clôture retenue (5,50 dollars) est la valeur « précédente » affichée par le site le 9/12 au matin, qui indiquait 5,53 dollars (+0,41 %) et −11,16 % sur un mois. Le cuivre reste loin de son record de 6,85 dollars de septembre 2026."}, {"nom": "Cobalt", "unite": "USD/t", "valeur": 49585, "date": "2026-12-03", "var_1m": "+47,9 %", "enjeu": "La RD Congo assure environ trois quarts de l'offre mondiale. Le cours CFD du cobalt a bondi de 6,46 %, à 49 585 dollars la tonne, le 3/12 et n'a plus bougé depuis (cotation inchangée le 7/12, dernière affichée par Trading Economics le 8/12), soit +47,90 % sur un mois et −5,05 % sur un an selon le même site. La suspension de toutes les exportations congolaises de cobalt, annoncée le 24/11 par le ministre des Mines Louis Watum, est en vigueur depuis le lundi 30 novembre, sans date de fin ; l'Arecoms la réévaluera après quatre mois."}, {"nom": "Café arabica", "unite": "cents US/livre", "valeur": 269.95, "date": "2026-12-08", "var_1m": "+1,0 %", "enjeu": "Exportation majeure de l'Éthiopie, de l'Ouganda (surtout du robusta, non coté ici), du Kenya et de la Tanzanie. L'arabica (ICE, contrat CFD) valait 269,95 cents la livre le mardi 8/12 (+0,20 % sur la séance selon Trading Economics), soit +1,01 % sur un mois et −31,52 % sur un an ; il reste proche de son plus bas depuis juin, pénalisé par la remontée des stocks certifiés ICE et la perspective d'une récolte brésilienne abondante."}], "taux": [{"pays": "Nigeria", "banque": "CBN", "taux": "23 %", "derniere": "2026-11-24 (maintien lors de la 308e réunion du CPM, annoncé par le gouverneur Olayemi Cardoso)", "prochaine": null}, {"pays": "Afrique du Sud", "banque": "SARB", "taux": "7,25 %", "derniere": "2026-11-19 (maintien, vote à 4 contre 3, trois membres favorables à une hausse de 25 pb)", "prochaine": "2027-01-28"}, {"pays": "Ghana", "banque": "Banque du Ghana", "taux": "11 %", "derniere": "2026-11-18 (baisse de 300 pb, plus bas depuis plusieurs décennies)", "prochaine": null}, {"pays": "Kenya", "banque": "CBK", "taux": "8,75 %", "derniere": "2026-10-07 (maintien)", "prochaine": "2026-12-09"}, {"pays": "Égypte", "banque": "Banque centrale d'Égypte", "taux": "20 % (dépôt au jour le jour)", "derniere": "2026-10-29 (hausse de 100 pb, la première depuis mars 2024)", "prochaine": "2026-12-17"}, {"pays": "Éthiopie", "banque": "Banque nationale d'Éthiopie", "taux": "16 %", "derniere": "2026-11-03 (maintien)", "prochaine": null}, {"pays": "UEMOA", "banque": "BCEAO", "taux": "3 %", "derniere": "2026-12-02 (maintien du taux principal à 3 % et du guichet de prêt marginal à 5 % ; inflation de 1,5 % au 3e trimestre, croissance attendue à 6 % en 2026)", "prochaine": null}, {"pays": "CEMAC", "banque": "BEAC", "taux": "4,50 %", "derniere": "2026-09-28 (maintien ; facilité de prêt marginal à 5,75 %, selon Finances AO du 30/09)", "prochaine": null}, {"pays": "Maroc", "banque": "Bank Al-Maghrib", "taux": "2,25 %", "derniere": "2026-09-22 (maintien)", "prochaine": "2026-12-15"}, {"pays": "Maurice", "banque": "Banque de Maurice", "taux": "5 %", "derniere": "novembre 2026 (hausse de 25 pb, la première depuis mai 2026)", "prochaine": null}, {"pays": "Zambie", "banque": "Banque de Zambie", "taux": "10,75 %", "derniere": "2026-09-30 (baisse de 250 pb)", "prochaine": null}, {"pays": "Ouganda", "banque": "Banque d'Ouganda", "taux": "12 %", "derniere": "2026-11-09 (maintien ; taux d'escompte relevé à 17 %)", "prochaine": null}, {"pays": "Tunisie", "banque": "Banque centrale de Tunisie", "taux": "7 %", "derniere": "2026-10-07 (maintien ; un nouveau maintien fin novembre n'a pas pu être confirmé par les sources consultées)", "prochaine": null}], "sources": [{"nom": "WithinNigeria – naira NFEM et marché parallèle (14/11/2026)", "url": "https://www.withinnigeria.com/2026/11/14/dollar-to-naira-today-november-14-2026-nfem-rate-near-%E2%82%A61358-as-black-market-climbs-to-%E2%82%A61445/"}, {"nom": "WithinNigeria – cours NFEM du 9/10/2026", "url": "https://www.withinnigeria.com/2026/10/12/dollar-to-naira-today-october-12-2026-nfem-holds-near-%E2%82%A61332-while-black-market-quotes-%E2%82%A61380/"}, {"nom": "Nairametrics – cedi (10/11/2026)", "url": "https://nairametrics.com/2026/11/10/ghanaian-cedi-appreciates-against-dollar-as-exchange-rates-fluctuate/"}, {"nom": "ModernGhana – cedi au 12/10/2026", "url": "https://www.modernghana.com/news/1535344/october-12-cedi-sells-at-ghs1230-on-forex-market.html"}, {"nom": "KDRTV – shilling kényan (bulletin CBK)", "url": "https://www.kdrtv.co.ke/business/kenyan-shilling-remains-stable-at-ksh129-96-against-dollar-as-pound-hits-ksh175/"}, {"nom": "Cairo Mubasher – dollar/livre au 11/11/2026", "url": "https://www.cairomubasher.com/252115"}, {"nom": "Yahoo Finance – historique USD/EGP", "url": "https://finance.yahoo.com/quote/EGP%3DX/history/"}, {"nom": "Bank Al-Maghrib – cours de virement du 19/11/2026", "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate"}, {"nom": "BCE – cours de référence EUR/USD", "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"}, {"nom": "Capital Ethiopia – enchère NBE du 10/11/2026", "url": "https://capitalethiopia.com/2026/11/10/dollar-demand-outstrips-supply-as-birr-weakens-further-in-nbes-latest-auction/"}, {"nom": "TanzaniaInvest – semaine au 6/11/2026", "url": "https://www.tanzaniainvest.com/finance/capitalmarkets/financial-markets-report-6-november-2026"}, {"nom": "Trading Economics – matières premières", "url": "https://tradingeconomics.com/commodities"}, {"nom": "Trading Economics – or (20/11/2026)", "url": "https://tradingeconomics.com/commodity/gold"}, {"nom": "Trading Economics – rand sud-africain (27/11/2026)", "url": "https://tradingeconomics.com/south-africa/currency"}, {"nom": "Trading Economics – Brent (20/11/2026)", "url": "https://tradingeconomics.com/commodity/brent-crude-oil"}, {"nom": "Trading Economics – cacao (27/11/2026)", "url": "https://tradingeconomics.com/commodity/cocoa"}, {"nom": "Trading Economics – cuivre (27/11/2026)", "url": "https://tradingeconomics.com/commodity/copper"}, {"nom": "Trading Economics – café arabica (19/11/2026)", "url": "https://tradingeconomics.com/commodity/coffee"}, {"nom": "Trading Economics – cobalt (19/11/2026)", "url": "https://tradingeconomics.com/commodity/cobalt"}, {"nom": "Bankygate – cours de la Banque centrale d'Égypte (16/11/2026)", "url": "https://www.bankygate.com/en/Banky/Currencies"}, {"nom": "Enterprise – hausse des taux de la CBE et prochaine réunion le 17/12", "url": "https://enterpriseam.com/egypt/2026/11/01/cbe-hikes-for-the-first-time-since-march-2024-raising-rates-100-bps-and-moving-its-inflation-target-to-4q-2027/"}, {"nom": "Trading Economics – taux directeur éthiopien (3/11/2026)", "url": "https://tradingeconomics.com/ethiopia/interest-rate/news/597637"}, {"nom": "Banque du Ghana – déclaration du gouverneur au Parlement (6/11/2026)", "url": "https://www.bog.gov.gh/wp-content/uploads/2026/11/Statement-by-Governor-Dr-Johnson-Pandit-Asiama-at-the-Meeting-with-Parliamentary-Committee-on-Economy-and-Development-061126.pdf"}, {"nom": "BusinessTech – attentes avant la décision de la SARB (27/10/2026)", "url": "https://businesstech.co.za/news/?p=881553"}, {"nom": "Mansa Markets – cacao", "url": "https://www.mansamarkets.com/commodities/cocoa"}, {"nom": "Sagagist – réunion du CPM de la CBN", "url": "https://www.sagagist.com.ng/2026/11/cbn-announces-date-to-decide-on.html"}, {"nom": "Business News South Africa – SARB", "url": "https://businessnewssouthafrica.co.za/markets-finance/economists-expect-sarb-rate-hike-in-november-despite-fuel-tax-relief/"}, {"nom": "Banque du Ghana – communiqué du MPC de septembre 2026", "url": "https://www.bog.gov.gh/wp-content/uploads/2026/09/MPC-Press-Release-September-2026.pdf"}, {"nom": "CBK – communiqué du MPC du 7/10/2026", "url": "https://www.centralbank.go.ke/uploads/mpc_press_release/224745454_MPC%20Press%20Release%20-%20Meeting%20of%20October%207%202026.pdf"}, {"nom": "Business Recorder – prochaine réunion de la CBK le 9/12", "url": "https://www.brecorder.com/news/40448406/kenya-central-bank-to-hold-next-interest-rate-setting-meeting-on-december-9"}, {"nom": "Trading Economics – taux directeur égyptien (fil d'actualité)", "url": "https://tradingeconomics.com/egypt/interest-rate/news/552849"}, {"nom": "Financial Afrik – BCEAO (9/9/2026)", "url": "https://www.financialafrik.com/2026/09/09/uemoa-la-bceao-maintient-ses-taux-directeurs-linflation-attendue-a-1-en-2026/"}, {"nom": "Gabon Media Time – BEAC (28/9/2026)", "url": "https://gabonmediatime.com/cemac-la-beac-opte-pour-le-statu-quo-et-garde-son-taux-directeur-a-450/"}, {"nom": "TelQuel – Bank Al-Maghrib (22/9/2026)", "url": "https://telquel.ma/instant-t/2026/09/22/bank-al-maghrib-maintient-son-taux-directeur-a-225_2008947"}, {"nom": "Ecofin Agency – Banque d'Ouganda", "url": "https://www.ecofinagency.com/news-finances/1011-60669-uganda-holds-key-rate-at-12-raises-bank-rate-to-17"}, {"nom": "Kitco – rapport de clôture du 16/11/2026 (Brent, or)", "url": "https://www.kitco.com/news/article/2026-11-16/gold-silver-extend-losses-tech-selloff-dollar-pressure-metals-kitco-pm"}, {"nom": "GoldSeek – règlement de l'or Comex du 16/11/2026", "url": "https://goldseek.com/article/comex-gold-settles-083-lower-384740"}, {"nom": "Arbiterz – naira NAFEM du 17/11/2026", "url": "https://arbiterz.com/naira-dollar-rate-today-november-18-2026-naira-weakens-to-n1363-at-nafem/"}, {"nom": "Euro-rates.info – cours de référence BCE du 18/11/2026 (USD, ZAR)", "url": "https://euro-rates.info/en/home/USD/2026-11-18"}, {"nom": "CNBC Africa – inflation sud-africaine d'octobre et attentes avant la SARB (18/11/2026)", "url": "https://www.cnbcafrica.com/2026/south-africa-inflation-accelerates-to-5-2-y-y-in-october-as-expected"}, {"nom": "ModernGhana – cedi au 17/11/2026", "url": "https://www.modernghana.com/news/1545244/november-17-cedi-sells-at-ghs1235-on-forex-marke.html"}, {"nom": "Citi Newsroom – dépréciation du cedi (18/11/2026)", "url": "https://www.citinewsroom.com/2026/11/cedi-depreciation-reaches-10-6-in-november-bog-data/"}, {"nom": "Youm7 – cours du dollar à la Banque centrale d'Égypte (18/11/2026)", "url": "https://www.youm7.com/story/2026/11/18/53-77-%D8%AC%D9%86%D9%8A%D9%87-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%81%D9%89-%D8%A8%D9%86%D9%83-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1/7623862"}, {"nom": "Kitco – rapport de clôture du 18/11/2026 (or, Brent)", "url": "https://www.kitco.com/news/article/2026-11-18/gold-plunges-below-3750-silver-tumbles-hawkish-fed-minutes-pressure-metals"}, {"nom": "CappNotes – clôtures du 18/11/2026 (cuivre)", "url": "https://cappnotes.substack.com/p/closing-look-wednesday-november-18"}, {"nom": "Citi Newsroom – la Banque du Ghana abaisse son taux à 11 % (18/11/2026)", "url": "https://www.citinewsroom.com/2026/11/bog-cuts-policy-rate-by-300-basis-points-to-11/"}, {"nom": "GBC – décision du MPC de la Banque du Ghana (18/11/2026)", "url": "https://www.gbcghanaonline.com/general-news/bog-cuts-policy-rate-by-300-basis-points-to-11-0-reaching-multi-decade-low/2026/"}, {"nom": "SARB – déclaration de politique monétaire de novembre 2026", "url": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/november"}, {"nom": "BusinessTech – attentes avant la décision de la SARB du 19/11 (17/11/2026)", "url": "https://businesstech.co.za/news/finance/884684/what-to-expect-from-interest-rates-this-week/"}, {"nom": "Euro-rates.info – cours de référence BCE du 19/11/2026 (USD, ZAR)", "url": "https://euro-rates.info/en/home/USD/2026-11-19"}, {"nom": "Trading Economics – taux directeur mauricien (11/11/2026)", "url": "https://tradingeconomics.com/mauritius/interest-rate/news/600400"}, {"nom": "Trading Economics – taux directeur zambien (30/9/2026)", "url": "https://tradingeconomics.com/zambia/interest-rate/news/588168"}, {"nom": "BCE – cours de référence du 20/11/2026 (USD, ZAR)", "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"}, {"nom": "CBK – bulletin hebdomadaire (semaine close le 13/11/2026)", "url": "https://www.centralbank.go.ke/uploads/weekly_bulletin/816739182_Weekly%20Bulletin%20Week%20Ending%20November%2013,%202026.pdf"}, {"nom": "TechEconomy – naira NFEM du 17/11/2026", "url": "https://techeconomy.ng/dollar-to-naira-exchange-rate-today-november-18-2026"}, {"nom": "TheNigeriaLawyer – naira NFEM et parallèle du 20/11/2026", "url": "https://thenigerialawyer.com/%E2%82%A61472-in-parallel-market-%E2%82%A61394-at-official-window-naira-weakens-further-against-dollar/"}, {"nom": "Nairametrics – naira au 19/11/2026", "url": "https://nairametrics.com/2026/11/20/naira-heads-to-n1400-weakest-close-in-eight-months/"}, {"nom": "ModernGhana – cedi au 19/11/2026", "url": "https://www.modernghana.com/news/1545915/november-19-cedi-sells-at-ghs1245-on-forex-marke.html"}, {"nom": "Youm7 – dollar à la Banque centrale d'Égypte (20/11/2026)", "url": "https://www.youm7.com/story/2026/11/20/%D9%83%D9%85-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%89-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%89-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-20/7625502"}, {"nom": "Bank Al-Maghrib – cours de virement du 20/11/2026", "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate"}, {"nom": "Trading Economics – cedi ghanéen (20/11/2026)", "url": "https://tradingeconomics.com/ghana/currency"}, {"nom": "Trading Economics – shilling kényan (20/11/2026)", "url": "https://tradingeconomics.com/kenya/currency"}, {"nom": "Trading Economics – café arabica (20/11/2026)", "url": "https://tradingeconomics.com/commodity/coffee"}, {"nom": "BCE – cours de référence du 23/11/2026 (USD, ZAR)", "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"}, {"nom": "Trading Economics – rand sud-africain (27/11/2026)", "url": "https://tradingeconomics.com/south-africa/currency"}, {"nom": "Trading Economics – cedi ghanéen (23/11/2026)", "url": "https://tradingeconomics.com/ghana/currency"}, {"nom": "Trading Economics – shilling kényan (23/11/2026)", "url": "https://tradingeconomics.com/kenya/currency"}, {"nom": "Trading Economics – or (23-24/11/2026)", "url": "https://tradingeconomics.com/commodity/gold"}, {"nom": "Admiral Markets – rebond des marchés du 23/11/2026", "url": "https://admiralmarkets.com/analytics/traders-blog/why-is-the-stock-market-up-today-november-23-2026"}, {"nom": "Trading Economics – Brent (23/11/2026)", "url": "https://tradingeconomics.com/commodity/brent-crude-oil"}, {"nom": "Trading Economics – cacao (27/11/2026)", "url": "https://tradingeconomics.com/commodity/cocoa"}, {"nom": "Trading Economics – cuivre (27/11/2026)", "url": "https://tradingeconomics.com/commodity/copper"}, {"nom": "Trading Economics – café arabica (23/11/2026)", "url": "https://tradingeconomics.com/commodity/coffee"}, {"nom": "Trading Economics – cobalt (23/11/2026)", "url": "https://tradingeconomics.com/commodity/cobalt"}, {"nom": "ThisDay – attentes avant la décision de la CBN (24/11/2026)", "url": "https://www.thisdaylive.com/2026/11/24/uwaleke-explains-why-cbn-may-not-change-policy-rates/"}, {"nom": "Bloomberg – le naira s'affaiblit (23/11/2026, titre)", "url": "https://www.bloomberg.com/news/articles/2026-11-23/nigeria-s-naira-weakens-with-investors-wary-of-election-upset"}, {"nom": "Arbiterz – naira NFEM (23/11/2026)", "url": "https://arbiterz.com/naira-dollar-rate-november-23-2026-official-rate-weakens-to-n1394"}, {"nom": "Nairametrics – la CBN maintient son taux à 23 % (24/11/2026)", "url": "https://nairametrics.com/2026/11/24/cbn-retains-mpr-at-23/"}, {"nom": "Nairametrics – naira et volume de change du 23/11/2026", "url": "https://nairametrics.com/2026/11/24/fx-turnover-hits-951-million-highest-in-1-month-as-naira-recovers-marginally/"}, {"nom": "Euro-rates.info – cours de référence BCE du 24/11/2026 (USD, ZAR)", "url": "https://euro-rates.info/en/home/USD/2026-11-24"}, {"nom": "Trading Economics – rand sud-africain (27/11/2026)", "url": "https://tradingeconomics.com/south-africa/currency"}, {"nom": "Trading Economics – cedi ghanéen (25/11/2026)", "url": "https://tradingeconomics.com/ghana/currency"}, {"nom": "Trading Economics – shilling kényan (24/11/2026)", "url": "https://tradingeconomics.com/kenya/currency"}, {"nom": "Trading Economics – or (25/11/2026)", "url": "https://tradingeconomics.com/commodity/gold"}, {"nom": "Trading Economics – Brent (25/11/2026)", "url": "https://tradingeconomics.com/commodity/brent-crude-oil"}, {"nom": "Trading Economics – cacao (27/11/2026)", "url": "https://tradingeconomics.com/commodity/cocoa"}, {"nom": "Trading Economics – cuivre (27/11/2026)", "url": "https://tradingeconomics.com/commodity/copper"}, {"nom": "Trading Economics – café arabica (24/11/2026)", "url": "https://tradingeconomics.com/commodity/coffee"}, {"nom": "Trading Economics – cobalt (24/11/2026)", "url": "https://tradingeconomics.com/commodity/cobalt"}, {"nom": "Africanews – la RD Congo suspend de nouveau ses exportations de cobalt (24/11/2026)", "url": "https://www.africanews.com/2026/11/24/dr-congo-halts-cobalt-exports-again-amid-drop-in-prices/"}, {"nom": "BCE – cours de référence du 25/11/2026 (USD, ZAR)", "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"}, {"nom": "Trading Economics – rand sud-africain (27/11/2026)", "url": "https://tradingeconomics.com/south-africa/currency"}, {"nom": "Trading Economics – shilling kényan (25/11/2026)", "url": "https://tradingeconomics.com/kenya/currency"}, {"nom": "Bank Al-Maghrib – cours de virement du 24/11/2026", "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate"}, {"nom": "Trading Economics – cacao (27/11/2026)", "url": "https://tradingeconomics.com/commodity/cocoa"}, {"nom": "Trading Economics – café arabica (25/11/2026)", "url": "https://tradingeconomics.com/commodity/coffee"}, {"nom": "BCE – cours de référence du 26/11/2026 (USD, ZAR)", "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"}, {"nom": "Arbiterz – naira NAFEM du 25/11/2026", "url": "https://arbiterz.com/naira-dollar-rate-november-26-2026-naira-falls-to-n1397-at-nafem"}, {"nom": "Youm7 – dollar à la Banque centrale d'Égypte (26/11/2026)", "url": "https://www.youm7.com/story/2026/11/26/%D8%AB%D8%A8%D8%A7%D8%AA-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-26/7632386"}, {"nom": "Bank Al-Maghrib – cours de virement du 25/11/2026", "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate"}, {"nom": "Trading Economics – rand sud-africain (27/11/2026)", "url": "https://tradingeconomics.com/south-africa/currency"}, {"nom": "Trading Economics – cedi ghanéen (26/11/2026)", "url": "https://tradingeconomics.com/ghana/currency"}, {"nom": "Trading Economics – shilling kényan (26/11/2026)", "url": "https://tradingeconomics.com/kenya/currency"}, {"nom": "Trading Economics – or (26-27/11/2026)", "url": "https://tradingeconomics.com/commodity/gold"}, {"nom": "Trading Economics – Brent (26-27/11/2026)", "url": "https://tradingeconomics.com/commodity/brent-crude-oil"}, {"nom": "Trading Economics – cacao (27/11/2026)", "url": "https://tradingeconomics.com/commodity/cocoa"}, {"nom": "Trading Economics – cuivre (27/11/2026)", "url": "https://tradingeconomics.com/commodity/copper"}, {"nom": "Trading Economics – café arabica (26/11/2026)", "url": "https://tradingeconomics.com/commodity/coffee"}, {"nom": "The Edge – point matières premières du 26/11/2026 (Brent, or, cuivre)", "url": "https://edgeconsultancykw.com/commodities-wrap-26-november-2026/"}, {"nom": "Yahoo Finance – marchés du vendredi 27 novembre (or)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"}, {"nom": "Boursorama – l'Europe finit dans le vert (Brent, 27/11/2026)", "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-se-redresse-apres-des-jours-agites-7a90b76fa80051ac5f520514c134a130"}, {"nom": "Ad-hoc-news – Dax steigt am Black Friday (or, 27/11/2026)", "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-steigt-am-black-friday-auf-rund-25-400-punkte/70561470"}, {"nom": "Mining South East Europe – suspension des exportations de cobalt à partir du 30/11 (25/11/2026)", "url": "https://www.miningsee.eu/congo-to-halt-all-cobalt-exports-again-from-30-november-as-prices-slump/"}, {"nom": "Mosaïque FM – la BCT maintient son taux directeur à 7 % (7/10/2026)", "url": "https://www.mosaiquefm.net/mobile/fr/national-tunisie/1532753/la-bct-maintient-son-taux-directeur-inchange"}, {"nom": "Free Malaysia Today (AFP) – réunion de l'OPEP+ du 29/11/2026", "url": "https://www.freemalaysiatoday.com/category/business/2026/11/29/opec-braces-for-difficult-2027-oil-output-talks"}, {"nom": "Trading Economics – shilling kényan (27/11/2026)", "url": "https://tradingeconomics.com/kenya/currency"}, {"nom": "Trading Economics – cedi ghanéen (30/11/2026)", "url": "https://tradingeconomics.com/ghana/currency"}, {"nom": "Trading Economics – livre égyptienne (27/11/2026)", "url": "https://tradingeconomics.com/egypt/currency"}, {"nom": "Trading Economics – naira nigérian (27/11/2026)", "url": "https://tradingeconomics.com/nigeria/currency"}, {"nom": "Bank Al-Maghrib – cours de virement du 27/11/2026", "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate"}, {"nom": "BCE – cours de référence du 27/11/2026 (USD, ZAR)", "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"}, {"nom": "Unbiased News – Oil Monitor, semaine du 22 au 28 novembre 2026 (règlement du Brent)", "url": "https://unbiasednews.substack.com/p/oil-monitor-weekly-summary-week-of"}, {"nom": "FXEmpire – l'OPEP+ maintient sa production, différend avec l'Irak (29/11/2026)", "url": "https://www.fxempire.com/forecasts/article/oil-news-opec-holds-output-steady-as-iraq-dispute-clouds-2027-outlook-1648355"}, {"nom": "Trading Economics – rand sud-africain (30/11/2026)", "url": "https://tradingeconomics.com/south-africa/currency"}, {"nom": "Trading Economics – shilling kényan (30/11/2026)", "url": "https://tradingeconomics.com/kenya/currency"}, {"nom": "Trading Economics – livre égyptienne (30/11/2026)", "url": "https://tradingeconomics.com/egypt/currency"}, {"nom": "Trading Economics – cedi ghanéen (1er/12/2026)", "url": "https://tradingeconomics.com/ghana/currency"}, {"nom": "Trading Economics – naira (30/11/2026)", "url": "https://tradingeconomics.com/nigeria/currency"}, {"nom": "BCE – cours de référence EUR/USD du 30/11/2026", "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"}, {"nom": "Trading Economics – cacao, café, cobalt (30/11/2026)", "url": "https://tradingeconomics.com/commodity/cocoa"}, {"nom": "Motley Fool – Stock Market Today, Nov. 30, 2026 (or)", "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"}, {"nom": "Trading Economics – rand sud-africain (1er/12/2026)", "url": "https://tradingeconomics.com/south-africa/currency"}, {"nom": "Trading Economics – livre égyptienne (1er/12/2026)", "url": "https://tradingeconomics.com/egypt/currency"}, {"nom": "Trading Economics – naira (1er/12/2026)", "url": "https://tradingeconomics.com/nigeria/currency"}, {"nom": "Bank Al-Maghrib – cours de virement du 30/11/2026", "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate"}, {"nom": "BCE – cours de référence du 1er/12/2026 (USD, ZAR)", "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"}, {"nom": "Trading Economics – cacao (1er/12/2026)", "url": "https://tradingeconomics.com/commodity/cocoa"}, {"nom": "Trading Economics – or (2/12/2026)", "url": "https://tradingeconomics.com/commodity/gold"}, {"nom": "Motley Fool – Stock Market Today, Dec. 1, 2026 (or)", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"}, {"nom": "Trading Economics – Brent (2/12/2026)", "url": "https://tradingeconomics.com/commodity/brent-crude-oil"}, {"nom": "AP via La Nación – séance du 1er/12/2026 (bond du pétrole)", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-1212026-nid01122026/"}, {"nom": "Trading Economics – cuivre (2/12/2026)", "url": "https://tradingeconomics.com/commodity/copper"}, {"nom": "Trading Economics – café arabica (1er/12/2026)", "url": "https://tradingeconomics.com/commodity/coffee"}, {"nom": "World Oil Monitor – réunions de l'OPEP+ (29/11/2026)", "url": "https://worldoilmonitor.com/opec-meeting-schedule"}, {"nom": "Trésor de Côte d'Ivoire – réunion du CPM de la BCEAO le 2/12/2026", "url": "https://tresor.gouv.ci/tres/bceao-le-comite-de-politique-monetaire-se-reunit-le-2-decembre/"}, {"nom": "Financial Afrik – UEMOA : la BCEAO maintient ses taux directeurs à 3 % et 5 % (2/12/2026)", "url": "https://www.financialafrik.com/2026/12/02/uemoa-la-bceao-maintient-ses-taux-directeurs-a-3-et-5/"}, {"nom": "BCE – historique des cours de référence sur 90 jours (2/12/2026, USD, ZAR)", "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml"}, {"nom": "Trading Economics – rand sud-africain (2/12/2026)", "url": "https://tradingeconomics.com/south-africa/currency"}, {"nom": "Trading Economics – cedi ghanéen (2/12/2026)", "url": "https://tradingeconomics.com/ghana/currency"}, {"nom": "Trading Economics – shilling kényan (1er/12/2026)", "url": "https://tradingeconomics.com/kenya/currency"}, {"nom": "Trading Economics – livre égyptienne (2/12/2026)", "url": "https://tradingeconomics.com/egypt/currency"}, {"nom": "PrimeTimes – naira NFEM du 1er/12/2026", "url": "https://primetimes.com.ng/2026/12/dollar-to-naira-today-naira-weakens-to-%E2%82%A61382-as-currency-trading-slows/"}, {"nom": "Bank Al-Maghrib – cours de virement du 1er/12/2026", "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate"}, {"nom": "Trading Economics – or (2-3/12/2026)", "url": "https://tradingeconomics.com/commodity/gold"}, {"nom": "USAGold – rapport quotidien des métaux précieux du 2/12/2026", "url": "https://www.usagold.com/daily-precious-metals-market-report-december-2-2026/"}, {"nom": "Investrade – Market Review, December 02, 2026 (Brent, or Comex)", "url": "https://investrade.com/market-review-december-02-2026/"}, {"nom": "TradingKey – Today's Market Recap du 2/12/2026 (or)", "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262332334-market-recap-dow-jensen-huang-gtc-salesforce-plunges-earnings-tradingkey"}, {"nom": "Trading Economics – Brent (2-3/12/2026)", "url": "https://tradingeconomics.com/commodity/brent-crude-oil"}, {"nom": "BFM Bourse – séance du 2/12/2026 (Brent)", "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-catapulte-par-airbus-le-cac-40-se-reconcilie-avec-les-8300-points-1174856.html"}, {"nom": "Trading Economics – cacao (2/12/2026)", "url": "https://tradingeconomics.com/commodity/cocoa"}, {"nom": "Trading Economics – café arabica (2/12/2026)", "url": "https://tradingeconomics.com/commodity/coffee"}, {"nom": "Trading Economics – cuivre (3/12/2026)", "url": "https://tradingeconomics.com/commodity/copper"}, {"nom": "Trading Economics – cobalt (1er/12/2026)", "url": "https://tradingeconomics.com/commodity/cobalt"}, {"nom": "Euro-rates.info – cours de référence BCE du 3/12/2026 (USD, ZAR)", "url": "https://euro-rates.info/en/home/USD/2026-12-03"}, {"nom": "Trading Economics – or (3-4/12/2026)", "url": "https://tradingeconomics.com/commodity/gold"}, {"nom": "Trading Economics – Brent (3-4/12/2026)", "url": "https://tradingeconomics.com/commodity/brent-crude-oil"}, {"nom": "Trading Economics – cacao (3/12/2026)", "url": "https://tradingeconomics.com/commodity/cocoa"}, {"nom": "Trading Economics – café arabica (3/12/2026)", "url": "https://tradingeconomics.com/commodity/coffee"}, {"nom": "Trading Economics – cuivre (3-4/12/2026)", "url": "https://tradingeconomics.com/commodity/copper"}, {"nom": "Reuters via Boursorama – séance du 3/12/2026 (Brent)", "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-legere-hausse-le-patron-de-nvidia-repond-au-senat-0b4496762217e9ece84cc34bcc76caa0"}, {"nom": "Vista Partners – Daily Market Summary, December 3, 2026 (or, brut, bitcoin)", "url": "https://vistapglobal.com/stocks-traded-choppy-finish-mixed-as-encryption-fears-rattled-crypto-and-lifted-cybersecurity-daily-market-summary-for-thursday-december-3-2026-amd-amzn-ant-biib-crm-eprx-googl/"}, {"nom": "BCE – cours de référence du 4/12/2026 (USD, ZAR)", "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"}, {"nom": "Trading Economics – rand sud-africain (4/12/2026)", "url": "https://tradingeconomics.com/south-africa/currency"}, {"nom": "Trading Economics – cedi ghanéen (4/12/2026)", "url": "https://tradingeconomics.com/ghana/currency"}, {"nom": "Trading Economics – shilling kényan (4/12/2026)", "url": "https://tradingeconomics.com/kenya/currency"}, {"nom": "Trading Economics – livre égyptienne (4/12/2026)", "url": "https://tradingeconomics.com/egypt/currency"}, {"nom": "Trading Economics – naira (4/12/2026)", "url": "https://tradingeconomics.com/nigeria/currency"}, {"nom": "Bank Al-Maghrib – cours de virement du 3/12/2026", "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate"}, {"nom": "Trading Economics – or (4/12/2026)", "url": "https://tradingeconomics.com/commodity/gold"}, {"nom": "Trading Economics – Brent (4/12/2026)", "url": "https://tradingeconomics.com/commodity/brent-crude-oil"}, {"nom": "Trading Economics – cuivre (4/12/2026)", "url": "https://tradingeconomics.com/commodity/copper"}, {"nom": "Trading Economics – cacao (4/12/2026)", "url": "https://tradingeconomics.com/commodity/cocoa"}, {"nom": "Trading Economics – café arabica (4/12/2026)", "url": "https://tradingeconomics.com/commodity/coffee"}, {"nom": "Trading Economics – cobalt (3-4/12/2026)", "url": "https://tradingeconomics.com/commodity/cobalt"}, {"nom": "Reuters via Boursorama – séance du 4/12/2026 (Brent, or)", "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-bfa910455f4965f0dcd1664f5a10e4e1"}, {"nom": "Business Post – Naira Depreciates to N1,385/$1 at Official Market, N1,440/$1 at Black Market (5/12/2026)", "url": "https://businesspost.ng/economy/naira-depreciates-to-n1385-1-at-official-market-n1440-1-at-black-market/"}, {"nom": "WithinNigeria – Dollar to Naira Today, December 5, 2026", "url": "https://www.withinnigeria.com/2026/12/05/dollar-to-naira-today-december-5-2026-cbn-nfem-and-black-market-rates/"}, {"nom": "Nairametrics – Naira extends December losses (3/12/2026)", "url": "https://nairametrics.com/2026/12/03/naira-extends-december-losses-slides-to-n1384/"}, {"nom": "Bank Al-Maghrib – agenda, réunion du Conseil", "url": "https://www.bkam.ma/Agenda/Reunion-du-conseil-de-bank-al-maghrib"}, {"nom": "Finances AO – BEAC : les taux directeurs maintenus à 4,50 % (30/09/2026)", "url": "https://financesao.com/beac-les-taux-directeurs-maintenus-a-450-dans-un-contexte-de-ralentissement/"}, {"nom": "Nairametrics – Naira weakens to N1,391 despite 172% jump in FX turnover (4/12/2026)", "url": "https://nairametrics.com/2026/12/04/naira-weakens-to-n1391-despite-172-jump-in-fx-turnover/"}, {"nom": "BCE – cours de référence du 7/12/2026", "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"}, {"nom": "Trading Economics – cacao (7/12/2026)", "url": "https://tradingeconomics.com/commodity/cocoa"}, {"nom": "Trading Economics – cuivre (8/12/2026)", "url": "https://tradingeconomics.com/commodity/copper"}, {"nom": "Trading Economics – Brent et or (8/12/2026)", "url": "https://tradingeconomics.com/commodity/brent-crude-oil"}, {"nom": "Trading Economics – cobalt (7/12/2026)", "url": "https://tradingeconomics.com/commodity/cobalt"}, {"nom": "Trading Economics – cedi ghanéen (7/12/2026)", "url": "https://tradingeconomics.com/ghana/currency"}, {"nom": "Trading Economics – shilling kényan (7/12/2026)", "url": "https://tradingeconomics.com/kenya/currency"}, {"nom": "Trading Economics – livre égyptienne (7/12/2026)", "url": "https://tradingeconomics.com/egypt/currency"}, {"nom": "Trading Economics – rand sud-africain (8/12/2026)", "url": "https://tradingeconomics.com/south-africa/currency"}, {"nom": "The Nation – Brent falls below US$90 a barrel on Dec 7 as surplus looms (8/12/2026)", "url": "https://www.nationthailand.com/news/world/40074378"}, {"nom": "The Library – Oil Settles Lower for a Third Day… (7/12/2026)", "url": "https://thelibraryestate.com/futures-options-market-report-oil-settles-lower-for-a-third-day-as-a-surplus-outlook-erases-an-early-tanker-attack-gain-dec-7-2026/"}, {"nom": "WithinNigeria – Dollar to Naira Today, December 7, 2026", "url": "https://www.withinnigeria.com/2026/12/07/dollar-to-naira-today-december-7-2026-naira-weakens-to-%E2%82%A61385-57-officially-as-black-market-rate-climbs-past-%E2%82%A61470/"}, {"nom": "BCE – cours de référence USD du 8/12/2026", "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"}, {"nom": "Trading Economics – rand sud-africain (9/12/2026)", "url": "https://tradingeconomics.com/south-africa/currency"}, {"nom": "Trading Economics – cedi ghanéen (8/12/2026)", "url": "https://tradingeconomics.com/ghana/currency"}, {"nom": "Trading Economics – shilling kényan (8/12/2026)", "url": "https://tradingeconomics.com/kenya/currency"}, {"nom": "Trading Economics – livre égyptienne (8/12/2026)", "url": "https://tradingeconomics.com/egypt/currency"}, {"nom": "Trading Economics – naira (9/12/2026)", "url": "https://tradingeconomics.com/nigeria/currency"}, {"nom": "Bank Al-Maghrib – cours de virement du 8/12/2026", "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate"}, {"nom": "Trading Economics – cacao (8/12/2026)", "url": "https://tradingeconomics.com/commodity/cocoa"}, {"nom": "Trading Economics – or (9/12/2026)", "url": "https://tradingeconomics.com/commodity/gold"}, {"nom": "Trading Economics – Brent (9/12/2026)", "url": "https://tradingeconomics.com/commodity/brent-crude-oil"}, {"nom": "Trading Economics – cuivre (9/12/2026)", "url": "https://tradingeconomics.com/commodity/copper"}, {"nom": "Trading Economics – café arabica (8/12/2026)", "url": "https://tradingeconomics.com/commodity/coffee"}, {"nom": "Trading Economics – cobalt (8/12/2026)", "url": "https://tradingeconomics.com/commodity/cobalt"}, {"nom": "Motley Fool – Stock Market Today, Dec. 8, 2026 (or)", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/"}, {"nom": "Vista Partners – Daily Market Summary, December 8, 2026 (or)", "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"}]}
+{
+ "maj": "Mise à jour du jeudi 10 décembre 2026 (Paris), séance du mercredi 9/12. Cours : Brent au 9/12 (The Nation) ; or et cuivre au 9/12 (valeurs « précédentes » de Trading Economics le 10/12) ; cacao et café arabica au 9/12 (Trading Economics) ; cobalt au 3/12 (cotation inchangée depuis, non revérifiée) ; rand au 9/12 (Trading Economics) et franc CFA au 9/12 (cours de référence BCE) ; cedi, shilling kényan, livre égyptienne et dirham au 8/12 (non actualisés) ; naira (NFEM selon Business Post) au 4/12 ; birr et shilling tanzanien au 10/11 et au 6/11 (non actualisés). Taux directeurs : BCEAO 3 % et 5 % (maintien du 2/12), CBN 23 % (24/11), SARB 7,25 % (19/11), Banque du Ghana 11 % (18/11) ; la CBK (Kenya) s'est réunie le 9/12, décision non vérifiée (budget de recherche épuisé) ; Bank Al-Maghrib se réunit le 15/12 et la Banque centrale d'Égypte le 17/12. La Fed a relevé ses taux à 4 %-4,25 % le 9/12, ce qui a soutenu le dollar. La suspension des exportations congolaises de cobalt est en vigueur depuis le 30/11.",
+ "convention": "Cours en unités de monnaie locale pour 1 dollar. La variation sur un mois est négative quand la monnaie locale s'est affaiblie face au dollar.",
+ "devises": [
+  {
+   "code": "NGN",
+   "nom": "naira nigérian",
+   "pays": "Nigeria",
+   "usd": 1385.07,
+   "date": "2026-12-04",
+   "var_1m": "-3,8 %",
+   "note": "Clôture du marché officiel (NFEM) du vendredi 4/12 selon Business Post (1 385,07 nairas, −51 kobos sur la séance, contre 1 384,56 le 3/12) ; WithinNigeria indique 1 385,57 nairas pour la même séance (et 1 391 dans un autre tableau), écart non expliqué. Non actualisé faute de clôture NFEM lue pour le 7 ou le 8/12 ; Trading Economics affichait 1 362,97 nairas le 9/12 au matin (−0,22 %), un niveau qui ne concorde pas avec les cours NFEM cités par la presse nigériane, à considérer avec prudence. Marché parallèle entre 1 451 et 1 471 nairas le lundi 7/12 selon WithinNigeria. Variation calculée par rapport à la clôture NFEM du 9 octobre (1 332,49), soit sur environ huit semaines."
+  },
+  {
+   "code": "ZAR",
+   "nom": "rand sud-africain",
+   "pays": "Afrique du Sud",
+   "usd": 17.38,
+   "date": "2026-12-09",
+   "var_1m": "-5,2 %",
+   "note": "Cours indiqué par Trading Economics pour le mercredi 9/12 (17,3814 rands pour 1 dollar, −0,18 % sur la séance, soit un léger raffermissement du rand) ; affaiblissement d'environ 5,24 % sur un mois et de 2,76 % sur un an selon le même site. Le rand évolue près de ses plus bas depuis novembre 2025, pénalisé par la vigueur du dollar avant et après la hausse des taux de la Fed du 9/12, la faiblesse des métaux précieux et l'incertitude politique après les municipales ; il est soutenu par la croissance de 0,4 % au 3e trimestre et le relèvement de la note de S&P à BB+, selon Trading Economics. Le cours de référence BCE du 9/12 donnait 18,9299 rands pour 1 euro."
+  },
+  {
+   "code": "GHS",
+   "nom": "cedi ghanéen",
+   "pays": "Ghana",
+   "usd": 11.93,
+   "date": "2026-12-08",
+   "var_1m": "-2,2 %",
+   "note": "Cours indiqué par Trading Economics le mardi 8/12 en cours de séance (11,93 cedis pour 1 dollar, +0,10 %) ; le cedi a perdu 2,21 % sur un mois et 4,19 % sur un an selon le même site. Le chiffre n'est pas une clôture officielle de la Banque du Ghana. Non actualisé au 9/12 (budget de recherche épuisé le 10/12)."
+  },
+  {
+   "code": "KES",
+   "nom": "shilling kényan",
+   "pays": "Kenya",
+   "usd": 130.1,
+   "date": "2026-12-08",
+   "var_1m": "-0,2 %",
+   "note": "Cours de marché indiqué par Trading Economics au 8/12 (130,10 shillings pour 1 dollar, −0,08 %) ; affaiblissement de 0,15 % sur un mois selon le même site. Le comité de politique monétaire de la CBK s'est réuni le 9/12, décision non vérifiée (taux à 8,75 % depuis le maintien du 7 octobre). Non actualisé au 9/12 (budget de recherche épuisé le 10/12)."
+  },
+  {
+   "code": "EGP",
+   "nom": "livre égyptienne",
+   "pays": "Égypte",
+   "usd": 53.95,
+   "date": "2026-12-08",
+   "var_1m": "-0,1 %",
+   "note": "Cours indiqué par Trading Economics le mardi 8/12 en cours de séance (53,95 livres pour 1 dollar, −0,09 % sur la séance, contre 54,00 le 7/12) ; la livre s'affaiblit de 0,13 % sur un mois selon le même site. Inflation de novembre attendue le 10/12 ; réunion de la Banque centrale d'Égypte le 17/12. Non actualisé au 9/12 (budget de recherche épuisé le 10/12)."
+  },
+  {
+   "code": "MAD",
+   "nom": "dirham marocain",
+   "pays": "Maroc",
+   "usd": 10.16,
+   "date": "2026-12-08",
+   "var_1m": null,
+   "note": "Cours de virement moyen de Bank Al-Maghrib du mardi 8/12 (10,1600 dirhams pour 1 dollar, contre 10,1520 le 7/12 et 10,1470 le 3/12). L'euro s'échangeait à 11,0222 dirhams. Le dirham est rattaché à un panier euro/dollar. Réunion du Conseil de Bank Al-Maghrib le 15/12. Non actualisé au 9/12 (budget de recherche épuisé le 10/12)."
+  },
+  {
+   "code": "XOF",
+   "nom": "franc CFA (UEMOA)",
+   "pays": "Bénin, Burkina Faso, Côte d'Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo",
+   "usd": 602.9,
+   "date": "2026-12-09",
+   "var_1m": "-3,0 %",
+   "note": "Calculé à partir de la parité fixe de 655,957 FCFA pour 1 euro et du cours de référence BCE du 9/12 (1,0880 dollar pour 1 euro, contre 1,0846 le 8/12). Variation calculée par rapport au cours BCE du 10/11 (1,1214, soit 584,95 FCFA). Le franc CFA suit mécaniquement l'euro face au dollar. La BCEAO a maintenu ses taux le 2/12."
+  },
+  {
+   "code": "ETB",
+   "nom": "birr éthiopien",
+   "pays": "Éthiopie",
+   "usd": 159.71,
+   "date": "2026-11-10",
+   "var_1m": "-0,6 %",
+   "note": "Taux moyen pondéré de l'enchère de change n° 32 de la NBE. La variation compare les taux marginaux (158,17 le 13/10, 159,19 le 10/11), seule comparaison disponible. Non actualisé au 4/12."
+  },
+  {
+   "code": "TZS",
+   "nom": "shilling tanzanien",
+   "pays": "Tanzanie",
+   "usd": 2640.44,
+   "date": "2026-11-06",
+   "var_1m": null,
+   "note": "Rapport hebdomadaire de la Banque de Tanzanie : cours quasi stable sur une semaine (2 640,73 auparavant). Pas de variation sur un mois sourcée. Non actualisé au 4/12."
+  }
+ ],
+ "matieres": [
+  {
+   "nom": "Cacao",
+   "unite": "USD/t",
+   "valeur": 5401,
+   "date": "2026-12-09",
+   "var_1m": "+10,9 %",
+   "enjeu": "Premier produit d'exportation de la Côte d'Ivoire et du Ghana, qui fournissent ensemble plus de 60 % du cacao mondial selon Trading Economics (le prix bord-champ ivoirien est fixé à 1 200 FCFA/kg). Le cacao a reculé à environ 5 401 dollars la tonne le mercredi 9/12 (−0,74 %), après être passé au-dessus de 5 500 dollars, au plus haut depuis un mois ; il gagne 10,88 % sur un mois mais perd 13,18 % sur un an, selon Trading Economics. Les stocks ICE, au plus haut depuis deux ans et demi (3 986 676 sacs le 8/12), pèsent sur les cours ; la sécheresse liée à El Niño en Côte d'Ivoire et les inondations en Équateur les soutiennent. StoneX prévoit une baisse de 9,6 % de la production mondiale 2026-2027 (4,74 millions de tonnes), qui ferait passer le marché d'un excédent de 494 000 tonnes à un déficit de 64 000 tonnes."
+  },
+  {
+   "nom": "Or",
+   "unite": "USD/once",
+   "valeur": 3832,
+   "date": "2026-12-09",
+   "var_1m": "-5,2 %",
+   "enjeu": "Ressource clé du Ghana, du Mali, du Burkina Faso, de l'Afrique du Sud et du Soudan. Après être tombée vers 3 723 dollars en séance, l'once est remontée au-dessus de 3 800 dollars après la hausse de taux de la Fed du 9/12, largement anticipée ; la valeur retenue (3 832 dollars) est la valeur « précédente » affichée par Trading Economics le 10/12, qui donnait l'once à 3 780,92 dollars (−1,34 %) jeudi, soit −5,19 % sur un mois (variation retenue) et −11,66 % sur un an. Boursorama affichait 3 789,82 dollars (−1,15 %) à une heure non précisée : cotations divergentes selon l'heure."
+  },
+  {
+   "nom": "Pétrole Brent",
+   "unite": "USD/baril",
+   "valeur": 89.7,
+   "date": "2026-12-09",
+   "var_1m": "-1,9 %",
+   "enjeu": "Concerne directement le Nigeria, l'Angola, l'Algérie et la Libye. Le Brent a perdu 1,05 dollar (−1,16 %) à 89,70 dollars le mercredi 9/12, sa plus basse clôture depuis plus de deux semaines, selon The Nation : les stocks de brut américains ont progressé de 2,4 millions de barils, près du double des attentes, et le dollar s'est raffermi après la hausse des taux de la Fed ; les attaques houthies en Arabie saoudite et les attaques de pétroliers près d'Ormuz n'ont pas suffi à soutenir les cours. BFM Bourse donnait 90,30 dollars (−0,5 %) en fin d'après-midi européenne. Variation sur un mois approximative, calculée à partir de la base implicite de Trading Economics (environ 91,5 dollars un mois plus tôt). L'OPEP+ a reporté le 29/11 sa décision sur la production de 2027 à sa réunion du 6 juin 2027."
+  },
+  {
+   "nom": "Cuivre (COMEX)",
+   "unite": "USD/livre",
+   "valeur": 5.58,
+   "date": "2026-12-09",
+   "var_1m": "-11,6 %",
+   "enjeu": "Premier produit d'exportation de la Zambie et de la RD Congo. Valeur du 9/12 déduite de la valeur « précédente » affichée par Trading Economics le 10/12 (5,58 dollars la livre), qui indiquait 5,55 dollars jeudi (−0,58 %), −11,61 % sur un mois et +2,19 % sur un an. Les importations chinoises de cuivre ont bondi de 17 % en novembre, à 503 000 tonnes, au plus haut depuis décembre 2024, mais reculent de 3,5 % sur onze mois, selon le même site. Le cuivre reste loin de son record de 6,85 dollars de septembre 2026."
+  },
+  {
+   "nom": "Cobalt",
+   "unite": "USD/t",
+   "valeur": 49585,
+   "date": "2026-12-03",
+   "var_1m": "+47,9 %",
+   "enjeu": "La RD Congo assure environ trois quarts de l'offre mondiale. Le cours CFD du cobalt a bondi de 6,46 %, à 49 585 dollars la tonne, le 3/12 et n'a plus bougé depuis (cotation inchangée le 7/12, dernière affichée par Trading Economics le 8/12), soit +47,90 % sur un mois et −5,05 % sur un an selon le même site. La suspension de toutes les exportations congolaises de cobalt, annoncée le 24/11 par le ministre des Mines Louis Watum, est en vigueur depuis le lundi 30 novembre, sans date de fin ; l'Arecoms la réévaluera après quatre mois. Cotation non revérifiée le 10/12."
+  },
+  {
+   "nom": "Café arabica",
+   "unite": "cents US/livre",
+   "valeur": 275.0,
+   "date": "2026-12-09",
+   "var_1m": "+3,4 %",
+   "enjeu": "Exportation majeure de l'Éthiopie, de l'Ouganda (surtout du robusta, non coté ici), du Kenya et de la Tanzanie. L'arabica (ICE, contrat CFD) a clôturé à 275,00 cents la livre le mercredi 9/12 (+1,87 % sur la séance selon Trading Economics), soit +3,42 % sur un mois et −31,39 % sur un an ; il reste proche de son plus bas depuis juin, pénalisé par la remontée des stocks certifiés ICE et la perspective d'une récolte brésilienne abondante."
+  }
+ ],
+ "taux": [
+  {
+   "pays": "Nigeria",
+   "banque": "CBN",
+   "taux": "23 %",
+   "derniere": "2026-11-24 (maintien lors de la 308e réunion du CPM, annoncé par le gouverneur Olayemi Cardoso)",
+   "prochaine": null
+  },
+  {
+   "pays": "Afrique du Sud",
+   "banque": "SARB",
+   "taux": "7,25 %",
+   "derniere": "2026-11-19 (maintien, vote à 4 contre 3, trois membres favorables à une hausse de 25 pb)",
+   "prochaine": "2027-01-28"
+  },
+  {
+   "pays": "Ghana",
+   "banque": "Banque du Ghana",
+   "taux": "11 %",
+   "derniere": "2026-11-18 (baisse de 300 pb, plus bas depuis plusieurs décennies)",
+   "prochaine": null
+  },
+  {
+   "pays": "Kenya",
+   "banque": "CBK",
+   "taux": "8,75 %",
+   "derniere": "2026-10-07 (maintien) ; le comité s'est réuni le 9/12, décision non vérifiée à l'heure de la mise à jour",
+   "prochaine": null
+  },
+  {
+   "pays": "Égypte",
+   "banque": "Banque centrale d'Égypte",
+   "taux": "20 % (dépôt au jour le jour)",
+   "derniere": "2026-10-29 (hausse de 100 pb, la première depuis mars 2024)",
+   "prochaine": "2026-12-17"
+  },
+  {
+   "pays": "Éthiopie",
+   "banque": "Banque nationale d'Éthiopie",
+   "taux": "16 %",
+   "derniere": "2026-11-03 (maintien)",
+   "prochaine": null
+  },
+  {
+   "pays": "UEMOA",
+   "banque": "BCEAO",
+   "taux": "3 %",
+   "derniere": "2026-12-02 (maintien du taux principal à 3 % et du guichet de prêt marginal à 5 % ; inflation de 1,5 % au 3e trimestre, croissance attendue à 6 % en 2026)",
+   "prochaine": null
+  },
+  {
+   "pays": "CEMAC",
+   "banque": "BEAC",
+   "taux": "4,50 %",
+   "derniere": "2026-09-28 (maintien ; facilité de prêt marginal à 5,75 %, selon Finances AO du 30/09)",
+   "prochaine": null
+  },
+  {
+   "pays": "Maroc",
+   "banque": "Bank Al-Maghrib",
+   "taux": "2,25 %",
+   "derniere": "2026-09-22 (maintien)",
+   "prochaine": "2026-12-15"
+  },
+  {
+   "pays": "Maurice",
+   "banque": "Banque de Maurice",
+   "taux": "5 %",
+   "derniere": "novembre 2026 (hausse de 25 pb, la première depuis mai 2026)",
+   "prochaine": null
+  },
+  {
+   "pays": "Zambie",
+   "banque": "Banque de Zambie",
+   "taux": "10,75 %",
+   "derniere": "2026-09-30 (baisse de 250 pb)",
+   "prochaine": null
+  },
+  {
+   "pays": "Ouganda",
+   "banque": "Banque d'Ouganda",
+   "taux": "12 %",
+   "derniere": "2026-11-09 (maintien ; taux d'escompte relevé à 17 %)",
+   "prochaine": null
+  },
+  {
+   "pays": "Tunisie",
+   "banque": "Banque centrale de Tunisie",
+   "taux": "7 %",
+   "derniere": "2026-10-07 (maintien ; un nouveau maintien fin novembre n'a pas pu être confirmé par les sources consultées)",
+   "prochaine": null
+  }
+ ],
+ "sources": [
+  {
+   "nom": "WithinNigeria – naira NFEM et marché parallèle (14/11/2026)",
+   "url": "https://www.withinnigeria.com/2026/11/14/dollar-to-naira-today-november-14-2026-nfem-rate-near-%E2%82%A61358-as-black-market-climbs-to-%E2%82%A61445/"
+  },
+  {
+   "nom": "WithinNigeria – cours NFEM du 9/10/2026",
+   "url": "https://www.withinnigeria.com/2026/10/12/dollar-to-naira-today-october-12-2026-nfem-holds-near-%E2%82%A61332-while-black-market-quotes-%E2%82%A61380/"
+  },
+  {
+   "nom": "Nairametrics – cedi (10/11/2026)",
+   "url": "https://nairametrics.com/2026/11/10/ghanaian-cedi-appreciates-against-dollar-as-exchange-rates-fluctuate/"
+  },
+  {
+   "nom": "ModernGhana – cedi au 12/10/2026",
+   "url": "https://www.modernghana.com/news/1535344/october-12-cedi-sells-at-ghs1230-on-forex-market.html"
+  },
+  {
+   "nom": "KDRTV – shilling kényan (bulletin CBK)",
+   "url": "https://www.kdrtv.co.ke/business/kenyan-shilling-remains-stable-at-ksh129-96-against-dollar-as-pound-hits-ksh175/"
+  },
+  {
+   "nom": "Cairo Mubasher – dollar/livre au 11/11/2026",
+   "url": "https://www.cairomubasher.com/252115"
+  },
+  {
+   "nom": "Yahoo Finance – historique USD/EGP",
+   "url": "https://finance.yahoo.com/quote/EGP%3DX/history/"
+  },
+  {
+   "nom": "Bank Al-Maghrib – cours de virement du 19/11/2026",
+   "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate"
+  },
+  {
+   "nom": "BCE – cours de référence EUR/USD",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+  },
+  {
+   "nom": "Capital Ethiopia – enchère NBE du 10/11/2026",
+   "url": "https://capitalethiopia.com/2026/11/10/dollar-demand-outstrips-supply-as-birr-weakens-further-in-nbes-latest-auction/"
+  },
+  {
+   "nom": "TanzaniaInvest – semaine au 6/11/2026",
+   "url": "https://www.tanzaniainvest.com/finance/capitalmarkets/financial-markets-report-6-november-2026"
+  },
+  {
+   "nom": "Trading Economics – matières premières",
+   "url": "https://tradingeconomics.com/commodities"
+  },
+  {
+   "nom": "Trading Economics – or (20/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/gold"
+  },
+  {
+   "nom": "Trading Economics – rand sud-africain (27/11/2026)",
+   "url": "https://tradingeconomics.com/south-africa/currency"
+  },
+  {
+   "nom": "Trading Economics – Brent (20/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "nom": "Trading Economics – cacao (27/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/cocoa"
+  },
+  {
+   "nom": "Trading Economics – cuivre (27/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/copper"
+  },
+  {
+   "nom": "Trading Economics – café arabica (19/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/coffee"
+  },
+  {
+   "nom": "Trading Economics – cobalt (19/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/cobalt"
+  },
+  {
+   "nom": "Bankygate – cours de la Banque centrale d'Égypte (16/11/2026)",
+   "url": "https://www.bankygate.com/en/Banky/Currencies"
+  },
+  {
+   "nom": "Enterprise – hausse des taux de la CBE et prochaine réunion le 17/12",
+   "url": "https://enterpriseam.com/egypt/2026/11/01/cbe-hikes-for-the-first-time-since-march-2024-raising-rates-100-bps-and-moving-its-inflation-target-to-4q-2027/"
+  },
+  {
+   "nom": "Trading Economics – taux directeur éthiopien (3/11/2026)",
+   "url": "https://tradingeconomics.com/ethiopia/interest-rate/news/597637"
+  },
+  {
+   "nom": "Banque du Ghana – déclaration du gouverneur au Parlement (6/11/2026)",
+   "url": "https://www.bog.gov.gh/wp-content/uploads/2026/11/Statement-by-Governor-Dr-Johnson-Pandit-Asiama-at-the-Meeting-with-Parliamentary-Committee-on-Economy-and-Development-061126.pdf"
+  },
+  {
+   "nom": "BusinessTech – attentes avant la décision de la SARB (27/10/2026)",
+   "url": "https://businesstech.co.za/news/?p=881553"
+  },
+  {
+   "nom": "Mansa Markets – cacao",
+   "url": "https://www.mansamarkets.com/commodities/cocoa"
+  },
+  {
+   "nom": "Sagagist – réunion du CPM de la CBN",
+   "url": "https://www.sagagist.com.ng/2026/11/cbn-announces-date-to-decide-on.html"
+  },
+  {
+   "nom": "Business News South Africa – SARB",
+   "url": "https://businessnewssouthafrica.co.za/markets-finance/economists-expect-sarb-rate-hike-in-november-despite-fuel-tax-relief/"
+  },
+  {
+   "nom": "Banque du Ghana – communiqué du MPC de septembre 2026",
+   "url": "https://www.bog.gov.gh/wp-content/uploads/2026/09/MPC-Press-Release-September-2026.pdf"
+  },
+  {
+   "nom": "CBK – communiqué du MPC du 7/10/2026",
+   "url": "https://www.centralbank.go.ke/uploads/mpc_press_release/224745454_MPC%20Press%20Release%20-%20Meeting%20of%20October%207%202026.pdf"
+  },
+  {
+   "nom": "Business Recorder – prochaine réunion de la CBK le 9/12",
+   "url": "https://www.brecorder.com/news/40448406/kenya-central-bank-to-hold-next-interest-rate-setting-meeting-on-december-9"
+  },
+  {
+   "nom": "Trading Economics – taux directeur égyptien (fil d'actualité)",
+   "url": "https://tradingeconomics.com/egypt/interest-rate/news/552849"
+  },
+  {
+   "nom": "Financial Afrik – BCEAO (9/9/2026)",
+   "url": "https://www.financialafrik.com/2026/09/09/uemoa-la-bceao-maintient-ses-taux-directeurs-linflation-attendue-a-1-en-2026/"
+  },
+  {
+   "nom": "Gabon Media Time – BEAC (28/9/2026)",
+   "url": "https://gabonmediatime.com/cemac-la-beac-opte-pour-le-statu-quo-et-garde-son-taux-directeur-a-450/"
+  },
+  {
+   "nom": "TelQuel – Bank Al-Maghrib (22/9/2026)",
+   "url": "https://telquel.ma/instant-t/2026/09/22/bank-al-maghrib-maintient-son-taux-directeur-a-225_2008947"
+  },
+  {
+   "nom": "Ecofin Agency – Banque d'Ouganda",
+   "url": "https://www.ecofinagency.com/news-finances/1011-60669-uganda-holds-key-rate-at-12-raises-bank-rate-to-17"
+  },
+  {
+   "nom": "Kitco – rapport de clôture du 16/11/2026 (Brent, or)",
+   "url": "https://www.kitco.com/news/article/2026-11-16/gold-silver-extend-losses-tech-selloff-dollar-pressure-metals-kitco-pm"
+  },
+  {
+   "nom": "GoldSeek – règlement de l'or Comex du 16/11/2026",
+   "url": "https://goldseek.com/article/comex-gold-settles-083-lower-384740"
+  },
+  {
+   "nom": "Arbiterz – naira NAFEM du 17/11/2026",
+   "url": "https://arbiterz.com/naira-dollar-rate-today-november-18-2026-naira-weakens-to-n1363-at-nafem/"
+  },
+  {
+   "nom": "Euro-rates.info – cours de référence BCE du 18/11/2026 (USD, ZAR)",
+   "url": "https://euro-rates.info/en/home/USD/2026-11-18"
+  },
+  {
+   "nom": "CNBC Africa – inflation sud-africaine d'octobre et attentes avant la SARB (18/11/2026)",
+   "url": "https://www.cnbcafrica.com/2026/south-africa-inflation-accelerates-to-5-2-y-y-in-october-as-expected"
+  },
+  {
+   "nom": "ModernGhana – cedi au 17/11/2026",
+   "url": "https://www.modernghana.com/news/1545244/november-17-cedi-sells-at-ghs1235-on-forex-marke.html"
+  },
+  {
+   "nom": "Citi Newsroom – dépréciation du cedi (18/11/2026)",
+   "url": "https://www.citinewsroom.com/2026/11/cedi-depreciation-reaches-10-6-in-november-bog-data/"
+  },
+  {
+   "nom": "Youm7 – cours du dollar à la Banque centrale d'Égypte (18/11/2026)",
+   "url": "https://www.youm7.com/story/2026/11/18/53-77-%D8%AC%D9%86%D9%8A%D9%87-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%81%D9%89-%D8%A8%D9%86%D9%83-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1/7623862"
+  },
+  {
+   "nom": "Kitco – rapport de clôture du 18/11/2026 (or, Brent)",
+   "url": "https://www.kitco.com/news/article/2026-11-18/gold-plunges-below-3750-silver-tumbles-hawkish-fed-minutes-pressure-metals"
+  },
+  {
+   "nom": "CappNotes – clôtures du 18/11/2026 (cuivre)",
+   "url": "https://cappnotes.substack.com/p/closing-look-wednesday-november-18"
+  },
+  {
+   "nom": "Citi Newsroom – la Banque du Ghana abaisse son taux à 11 % (18/11/2026)",
+   "url": "https://www.citinewsroom.com/2026/11/bog-cuts-policy-rate-by-300-basis-points-to-11/"
+  },
+  {
+   "nom": "GBC – décision du MPC de la Banque du Ghana (18/11/2026)",
+   "url": "https://www.gbcghanaonline.com/general-news/bog-cuts-policy-rate-by-300-basis-points-to-11-0-reaching-multi-decade-low/2026/"
+  },
+  {
+   "nom": "SARB – déclaration de politique monétaire de novembre 2026",
+   "url": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/november"
+  },
+  {
+   "nom": "BusinessTech – attentes avant la décision de la SARB du 19/11 (17/11/2026)",
+   "url": "https://businesstech.co.za/news/finance/884684/what-to-expect-from-interest-rates-this-week/"
+  },
+  {
+   "nom": "Euro-rates.info – cours de référence BCE du 19/11/2026 (USD, ZAR)",
+   "url": "https://euro-rates.info/en/home/USD/2026-11-19"
+  },
+  {
+   "nom": "Trading Economics – taux directeur mauricien (11/11/2026)",
+   "url": "https://tradingeconomics.com/mauritius/interest-rate/news/600400"
+  },
+  {
+   "nom": "Trading Economics – taux directeur zambien (30/9/2026)",
+   "url": "https://tradingeconomics.com/zambia/interest-rate/news/588168"
+  },
+  {
+   "nom": "BCE – cours de référence du 20/11/2026 (USD, ZAR)",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "CBK – bulletin hebdomadaire (semaine close le 13/11/2026)",
+   "url": "https://www.centralbank.go.ke/uploads/weekly_bulletin/816739182_Weekly%20Bulletin%20Week%20Ending%20November%2013,%202026.pdf"
+  },
+  {
+   "nom": "TechEconomy – naira NFEM du 17/11/2026",
+   "url": "https://techeconomy.ng/dollar-to-naira-exchange-rate-today-november-18-2026"
+  },
+  {
+   "nom": "TheNigeriaLawyer – naira NFEM et parallèle du 20/11/2026",
+   "url": "https://thenigerialawyer.com/%E2%82%A61472-in-parallel-market-%E2%82%A61394-at-official-window-naira-weakens-further-against-dollar/"
+  },
+  {
+   "nom": "Nairametrics – naira au 19/11/2026",
+   "url": "https://nairametrics.com/2026/11/20/naira-heads-to-n1400-weakest-close-in-eight-months/"
+  },
+  {
+   "nom": "ModernGhana – cedi au 19/11/2026",
+   "url": "https://www.modernghana.com/news/1545915/november-19-cedi-sells-at-ghs1245-on-forex-marke.html"
+  },
+  {
+   "nom": "Youm7 – dollar à la Banque centrale d'Égypte (20/11/2026)",
+   "url": "https://www.youm7.com/story/2026/11/20/%D9%83%D9%85-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%89-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%89-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-20/7625502"
+  },
+  {
+   "nom": "Bank Al-Maghrib – cours de virement du 20/11/2026",
+   "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate"
+  },
+  {
+   "nom": "Trading Economics – cedi ghanéen (20/11/2026)",
+   "url": "https://tradingeconomics.com/ghana/currency"
+  },
+  {
+   "nom": "Trading Economics – shilling kényan (20/11/2026)",
+   "url": "https://tradingeconomics.com/kenya/currency"
+  },
+  {
+   "nom": "Trading Economics – café arabica (20/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/coffee"
+  },
+  {
+   "nom": "BCE – cours de référence du 23/11/2026 (USD, ZAR)",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "Trading Economics – rand sud-africain (27/11/2026)",
+   "url": "https://tradingeconomics.com/south-africa/currency"
+  },
+  {
+   "nom": "Trading Economics – cedi ghanéen (23/11/2026)",
+   "url": "https://tradingeconomics.com/ghana/currency"
+  },
+  {
+   "nom": "Trading Economics – shilling kényan (23/11/2026)",
+   "url": "https://tradingeconomics.com/kenya/currency"
+  },
+  {
+   "nom": "Trading Economics – or (23-24/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/gold"
+  },
+  {
+   "nom": "Admiral Markets – rebond des marchés du 23/11/2026",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/why-is-the-stock-market-up-today-november-23-2026"
+  },
+  {
+   "nom": "Trading Economics – Brent (23/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "nom": "Trading Economics – cacao (27/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/cocoa"
+  },
+  {
+   "nom": "Trading Economics – cuivre (27/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/copper"
+  },
+  {
+   "nom": "Trading Economics – café arabica (23/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/coffee"
+  },
+  {
+   "nom": "Trading Economics – cobalt (23/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/cobalt"
+  },
+  {
+   "nom": "ThisDay – attentes avant la décision de la CBN (24/11/2026)",
+   "url": "https://www.thisdaylive.com/2026/11/24/uwaleke-explains-why-cbn-may-not-change-policy-rates/"
+  },
+  {
+   "nom": "Bloomberg – le naira s'affaiblit (23/11/2026, titre)",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-23/nigeria-s-naira-weakens-with-investors-wary-of-election-upset"
+  },
+  {
+   "nom": "Arbiterz – naira NFEM (23/11/2026)",
+   "url": "https://arbiterz.com/naira-dollar-rate-november-23-2026-official-rate-weakens-to-n1394"
+  },
+  {
+   "nom": "Nairametrics – la CBN maintient son taux à 23 % (24/11/2026)",
+   "url": "https://nairametrics.com/2026/11/24/cbn-retains-mpr-at-23/"
+  },
+  {
+   "nom": "Nairametrics – naira et volume de change du 23/11/2026",
+   "url": "https://nairametrics.com/2026/11/24/fx-turnover-hits-951-million-highest-in-1-month-as-naira-recovers-marginally/"
+  },
+  {
+   "nom": "Euro-rates.info – cours de référence BCE du 24/11/2026 (USD, ZAR)",
+   "url": "https://euro-rates.info/en/home/USD/2026-11-24"
+  },
+  {
+   "nom": "Trading Economics – rand sud-africain (27/11/2026)",
+   "url": "https://tradingeconomics.com/south-africa/currency"
+  },
+  {
+   "nom": "Trading Economics – cedi ghanéen (25/11/2026)",
+   "url": "https://tradingeconomics.com/ghana/currency"
+  },
+  {
+   "nom": "Trading Economics – shilling kényan (24/11/2026)",
+   "url": "https://tradingeconomics.com/kenya/currency"
+  },
+  {
+   "nom": "Trading Economics – or (25/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/gold"
+  },
+  {
+   "nom": "Trading Economics – Brent (25/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "nom": "Trading Economics – cacao (27/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/cocoa"
+  },
+  {
+   "nom": "Trading Economics – cuivre (27/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/copper"
+  },
+  {
+   "nom": "Trading Economics – café arabica (24/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/coffee"
+  },
+  {
+   "nom": "Trading Economics – cobalt (24/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/cobalt"
+  },
+  {
+   "nom": "Africanews – la RD Congo suspend de nouveau ses exportations de cobalt (24/11/2026)",
+   "url": "https://www.africanews.com/2026/11/24/dr-congo-halts-cobalt-exports-again-amid-drop-in-prices/"
+  },
+  {
+   "nom": "BCE – cours de référence du 25/11/2026 (USD, ZAR)",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "Trading Economics – rand sud-africain (27/11/2026)",
+   "url": "https://tradingeconomics.com/south-africa/currency"
+  },
+  {
+   "nom": "Trading Economics – shilling kényan (25/11/2026)",
+   "url": "https://tradingeconomics.com/kenya/currency"
+  },
+  {
+   "nom": "Bank Al-Maghrib – cours de virement du 24/11/2026",
+   "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate"
+  },
+  {
+   "nom": "Trading Economics – cacao (27/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/cocoa"
+  },
+  {
+   "nom": "Trading Economics – café arabica (25/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/coffee"
+  },
+  {
+   "nom": "BCE – cours de référence du 26/11/2026 (USD, ZAR)",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "Arbiterz – naira NAFEM du 25/11/2026",
+   "url": "https://arbiterz.com/naira-dollar-rate-november-26-2026-naira-falls-to-n1397-at-nafem"
+  },
+  {
+   "nom": "Youm7 – dollar à la Banque centrale d'Égypte (26/11/2026)",
+   "url": "https://www.youm7.com/story/2026/11/26/%D8%AB%D8%A8%D8%A7%D8%AA-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-26/7632386"
+  },
+  {
+   "nom": "Bank Al-Maghrib – cours de virement du 25/11/2026",
+   "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate"
+  },
+  {
+   "nom": "Trading Economics – rand sud-africain (27/11/2026)",
+   "url": "https://tradingeconomics.com/south-africa/currency"
+  },
+  {
+   "nom": "Trading Economics – cedi ghanéen (26/11/2026)",
+   "url": "https://tradingeconomics.com/ghana/currency"
+  },
+  {
+   "nom": "Trading Economics – shilling kényan (26/11/2026)",
+   "url": "https://tradingeconomics.com/kenya/currency"
+  },
+  {
+   "nom": "Trading Economics – or (26-27/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/gold"
+  },
+  {
+   "nom": "Trading Economics – Brent (26-27/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "nom": "Trading Economics – cacao (27/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/cocoa"
+  },
+  {
+   "nom": "Trading Economics – cuivre (27/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/copper"
+  },
+  {
+   "nom": "Trading Economics – café arabica (26/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/coffee"
+  },
+  {
+   "nom": "The Edge – point matières premières du 26/11/2026 (Brent, or, cuivre)",
+   "url": "https://edgeconsultancykw.com/commodities-wrap-26-november-2026/"
+  },
+  {
+   "nom": "Yahoo Finance – marchés du vendredi 27 novembre (or)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"
+  },
+  {
+   "nom": "Boursorama – l'Europe finit dans le vert (Brent, 27/11/2026)",
+   "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-se-redresse-apres-des-jours-agites-7a90b76fa80051ac5f520514c134a130"
+  },
+  {
+   "nom": "Ad-hoc-news – Dax steigt am Black Friday (or, 27/11/2026)",
+   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-steigt-am-black-friday-auf-rund-25-400-punkte/70561470"
+  },
+  {
+   "nom": "Mining South East Europe – suspension des exportations de cobalt à partir du 30/11 (25/11/2026)",
+   "url": "https://www.miningsee.eu/congo-to-halt-all-cobalt-exports-again-from-30-november-as-prices-slump/"
+  },
+  {
+   "nom": "Mosaïque FM – la BCT maintient son taux directeur à 7 % (7/10/2026)",
+   "url": "https://www.mosaiquefm.net/mobile/fr/national-tunisie/1532753/la-bct-maintient-son-taux-directeur-inchange"
+  },
+  {
+   "nom": "Free Malaysia Today (AFP) – réunion de l'OPEP+ du 29/11/2026",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/11/29/opec-braces-for-difficult-2027-oil-output-talks"
+  },
+  {
+   "nom": "Trading Economics – shilling kényan (27/11/2026)",
+   "url": "https://tradingeconomics.com/kenya/currency"
+  },
+  {
+   "nom": "Trading Economics – cedi ghanéen (30/11/2026)",
+   "url": "https://tradingeconomics.com/ghana/currency"
+  },
+  {
+   "nom": "Trading Economics – livre égyptienne (27/11/2026)",
+   "url": "https://tradingeconomics.com/egypt/currency"
+  },
+  {
+   "nom": "Trading Economics – naira nigérian (27/11/2026)",
+   "url": "https://tradingeconomics.com/nigeria/currency"
+  },
+  {
+   "nom": "Bank Al-Maghrib – cours de virement du 27/11/2026",
+   "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate"
+  },
+  {
+   "nom": "BCE – cours de référence du 27/11/2026 (USD, ZAR)",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "Unbiased News – Oil Monitor, semaine du 22 au 28 novembre 2026 (règlement du Brent)",
+   "url": "https://unbiasednews.substack.com/p/oil-monitor-weekly-summary-week-of"
+  },
+  {
+   "nom": "FXEmpire – l'OPEP+ maintient sa production, différend avec l'Irak (29/11/2026)",
+   "url": "https://www.fxempire.com/forecasts/article/oil-news-opec-holds-output-steady-as-iraq-dispute-clouds-2027-outlook-1648355"
+  },
+  {
+   "nom": "Trading Economics – rand sud-africain (30/11/2026)",
+   "url": "https://tradingeconomics.com/south-africa/currency"
+  },
+  {
+   "nom": "Trading Economics – shilling kényan (30/11/2026)",
+   "url": "https://tradingeconomics.com/kenya/currency"
+  },
+  {
+   "nom": "Trading Economics – livre égyptienne (30/11/2026)",
+   "url": "https://tradingeconomics.com/egypt/currency"
+  },
+  {
+   "nom": "Trading Economics – cedi ghanéen (1er/12/2026)",
+   "url": "https://tradingeconomics.com/ghana/currency"
+  },
+  {
+   "nom": "Trading Economics – naira (30/11/2026)",
+   "url": "https://tradingeconomics.com/nigeria/currency"
+  },
+  {
+   "nom": "BCE – cours de référence EUR/USD du 30/11/2026",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+  },
+  {
+   "nom": "Trading Economics – cacao, café, cobalt (30/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/cocoa"
+  },
+  {
+   "nom": "Motley Fool – Stock Market Today, Nov. 30, 2026 (or)",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+  },
+  {
+   "nom": "Trading Economics – rand sud-africain (1er/12/2026)",
+   "url": "https://tradingeconomics.com/south-africa/currency"
+  },
+  {
+   "nom": "Trading Economics – livre égyptienne (1er/12/2026)",
+   "url": "https://tradingeconomics.com/egypt/currency"
+  },
+  {
+   "nom": "Trading Economics – naira (1er/12/2026)",
+   "url": "https://tradingeconomics.com/nigeria/currency"
+  },
+  {
+   "nom": "Bank Al-Maghrib – cours de virement du 30/11/2026",
+   "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate"
+  },
+  {
+   "nom": "BCE – cours de référence du 1er/12/2026 (USD, ZAR)",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "Trading Economics – cacao (1er/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/cocoa"
+  },
+  {
+   "nom": "Trading Economics – or (2/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/gold"
+  },
+  {
+   "nom": "Motley Fool – Stock Market Today, Dec. 1, 2026 (or)",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+  },
+  {
+   "nom": "Trading Economics – Brent (2/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "nom": "AP via La Nación – séance du 1er/12/2026 (bond du pétrole)",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-1212026-nid01122026/"
+  },
+  {
+   "nom": "Trading Economics – cuivre (2/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/copper"
+  },
+  {
+   "nom": "Trading Economics – café arabica (1er/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/coffee"
+  },
+  {
+   "nom": "World Oil Monitor – réunions de l'OPEP+ (29/11/2026)",
+   "url": "https://worldoilmonitor.com/opec-meeting-schedule"
+  },
+  {
+   "nom": "Trésor de Côte d'Ivoire – réunion du CPM de la BCEAO le 2/12/2026",
+   "url": "https://tresor.gouv.ci/tres/bceao-le-comite-de-politique-monetaire-se-reunit-le-2-decembre/"
+  },
+  {
+   "nom": "Financial Afrik – UEMOA : la BCEAO maintient ses taux directeurs à 3 % et 5 % (2/12/2026)",
+   "url": "https://www.financialafrik.com/2026/12/02/uemoa-la-bceao-maintient-ses-taux-directeurs-a-3-et-5/"
+  },
+  {
+   "nom": "BCE – historique des cours de référence sur 90 jours (2/12/2026, USD, ZAR)",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml"
+  },
+  {
+   "nom": "Trading Economics – rand sud-africain (2/12/2026)",
+   "url": "https://tradingeconomics.com/south-africa/currency"
+  },
+  {
+   "nom": "Trading Economics – cedi ghanéen (2/12/2026)",
+   "url": "https://tradingeconomics.com/ghana/currency"
+  },
+  {
+   "nom": "Trading Economics – shilling kényan (1er/12/2026)",
+   "url": "https://tradingeconomics.com/kenya/currency"
+  },
+  {
+   "nom": "Trading Economics – livre égyptienne (2/12/2026)",
+   "url": "https://tradingeconomics.com/egypt/currency"
+  },
+  {
+   "nom": "PrimeTimes – naira NFEM du 1er/12/2026",
+   "url": "https://primetimes.com.ng/2026/12/dollar-to-naira-today-naira-weakens-to-%E2%82%A61382-as-currency-trading-slows/"
+  },
+  {
+   "nom": "Bank Al-Maghrib – cours de virement du 1er/12/2026",
+   "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate"
+  },
+  {
+   "nom": "Trading Economics – or (2-3/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/gold"
+  },
+  {
+   "nom": "USAGold – rapport quotidien des métaux précieux du 2/12/2026",
+   "url": "https://www.usagold.com/daily-precious-metals-market-report-december-2-2026/"
+  },
+  {
+   "nom": "Investrade – Market Review, December 02, 2026 (Brent, or Comex)",
+   "url": "https://investrade.com/market-review-december-02-2026/"
+  },
+  {
+   "nom": "TradingKey – Today's Market Recap du 2/12/2026 (or)",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262332334-market-recap-dow-jensen-huang-gtc-salesforce-plunges-earnings-tradingkey"
+  },
+  {
+   "nom": "Trading Economics – Brent (2-3/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "nom": "BFM Bourse – séance du 2/12/2026 (Brent)",
+   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-catapulte-par-airbus-le-cac-40-se-reconcilie-avec-les-8300-points-1174856.html"
+  },
+  {
+   "nom": "Trading Economics – cacao (2/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/cocoa"
+  },
+  {
+   "nom": "Trading Economics – café arabica (2/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/coffee"
+  },
+  {
+   "nom": "Trading Economics – cuivre (3/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/copper"
+  },
+  {
+   "nom": "Trading Economics – cobalt (1er/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/cobalt"
+  },
+  {
+   "nom": "Euro-rates.info – cours de référence BCE du 3/12/2026 (USD, ZAR)",
+   "url": "https://euro-rates.info/en/home/USD/2026-12-03"
+  },
+  {
+   "nom": "Trading Economics – or (3-4/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/gold"
+  },
+  {
+   "nom": "Trading Economics – Brent (3-4/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "nom": "Trading Economics – cacao (3/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/cocoa"
+  },
+  {
+   "nom": "Trading Economics – café arabica (3/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/coffee"
+  },
+  {
+   "nom": "Trading Economics – cuivre (3-4/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/copper"
+  },
+  {
+   "nom": "Reuters via Boursorama – séance du 3/12/2026 (Brent)",
+   "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-legere-hausse-le-patron-de-nvidia-repond-au-senat-0b4496762217e9ece84cc34bcc76caa0"
+  },
+  {
+   "nom": "Vista Partners – Daily Market Summary, December 3, 2026 (or, brut, bitcoin)",
+   "url": "https://vistapglobal.com/stocks-traded-choppy-finish-mixed-as-encryption-fears-rattled-crypto-and-lifted-cybersecurity-daily-market-summary-for-thursday-december-3-2026-amd-amzn-ant-biib-crm-eprx-googl/"
+  },
+  {
+   "nom": "BCE – cours de référence du 4/12/2026 (USD, ZAR)",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "Trading Economics – rand sud-africain (4/12/2026)",
+   "url": "https://tradingeconomics.com/south-africa/currency"
+  },
+  {
+   "nom": "Trading Economics – cedi ghanéen (4/12/2026)",
+   "url": "https://tradingeconomics.com/ghana/currency"
+  },
+  {
+   "nom": "Trading Economics – shilling kényan (4/12/2026)",
+   "url": "https://tradingeconomics.com/kenya/currency"
+  },
+  {
+   "nom": "Trading Economics – livre égyptienne (4/12/2026)",
+   "url": "https://tradingeconomics.com/egypt/currency"
+  },
+  {
+   "nom": "Trading Economics – naira (4/12/2026)",
+   "url": "https://tradingeconomics.com/nigeria/currency"
+  },
+  {
+   "nom": "Bank Al-Maghrib – cours de virement du 3/12/2026",
+   "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate"
+  },
+  {
+   "nom": "Trading Economics – or (4/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/gold"
+  },
+  {
+   "nom": "Trading Economics – Brent (4/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "nom": "Trading Economics – cuivre (4/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/copper"
+  },
+  {
+   "nom": "Trading Economics – cacao (4/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/cocoa"
+  },
+  {
+   "nom": "Trading Economics – café arabica (4/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/coffee"
+  },
+  {
+   "nom": "Trading Economics – cobalt (3-4/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/cobalt"
+  },
+  {
+   "nom": "Reuters via Boursorama – séance du 4/12/2026 (Brent, or)",
+   "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-bfa910455f4965f0dcd1664f5a10e4e1"
+  },
+  {
+   "nom": "Business Post – Naira Depreciates to N1,385/$1 at Official Market, N1,440/$1 at Black Market (5/12/2026)",
+   "url": "https://businesspost.ng/economy/naira-depreciates-to-n1385-1-at-official-market-n1440-1-at-black-market/"
+  },
+  {
+   "nom": "WithinNigeria – Dollar to Naira Today, December 5, 2026",
+   "url": "https://www.withinnigeria.com/2026/12/05/dollar-to-naira-today-december-5-2026-cbn-nfem-and-black-market-rates/"
+  },
+  {
+   "nom": "Nairametrics – Naira extends December losses (3/12/2026)",
+   "url": "https://nairametrics.com/2026/12/03/naira-extends-december-losses-slides-to-n1384/"
+  },
+  {
+   "nom": "Bank Al-Maghrib – agenda, réunion du Conseil",
+   "url": "https://www.bkam.ma/Agenda/Reunion-du-conseil-de-bank-al-maghrib"
+  },
+  {
+   "nom": "Finances AO – BEAC : les taux directeurs maintenus à 4,50 % (30/09/2026)",
+   "url": "https://financesao.com/beac-les-taux-directeurs-maintenus-a-450-dans-un-contexte-de-ralentissement/"
+  },
+  {
+   "nom": "Nairametrics – Naira weakens to N1,391 despite 172% jump in FX turnover (4/12/2026)",
+   "url": "https://nairametrics.com/2026/12/04/naira-weakens-to-n1391-despite-172-jump-in-fx-turnover/"
+  },
+  {
+   "nom": "BCE – cours de référence du 7/12/2026",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "Trading Economics – cacao (7/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/cocoa"
+  },
+  {
+   "nom": "Trading Economics – cuivre (8/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/copper"
+  },
+  {
+   "nom": "Trading Economics – Brent et or (8/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "nom": "Trading Economics – cobalt (7/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/cobalt"
+  },
+  {
+   "nom": "Trading Economics – cedi ghanéen (7/12/2026)",
+   "url": "https://tradingeconomics.com/ghana/currency"
+  },
+  {
+   "nom": "Trading Economics – shilling kényan (7/12/2026)",
+   "url": "https://tradingeconomics.com/kenya/currency"
+  },
+  {
+   "nom": "Trading Economics – livre égyptienne (7/12/2026)",
+   "url": "https://tradingeconomics.com/egypt/currency"
+  },
+  {
+   "nom": "Trading Economics – rand sud-africain (8/12/2026)",
+   "url": "https://tradingeconomics.com/south-africa/currency"
+  },
+  {
+   "nom": "The Nation – Brent falls below US$90 a barrel on Dec 7 as surplus looms (8/12/2026)",
+   "url": "https://www.nationthailand.com/news/world/40074378"
+  },
+  {
+   "nom": "The Library – Oil Settles Lower for a Third Day… (7/12/2026)",
+   "url": "https://thelibraryestate.com/futures-options-market-report-oil-settles-lower-for-a-third-day-as-a-surplus-outlook-erases-an-early-tanker-attack-gain-dec-7-2026/"
+  },
+  {
+   "nom": "WithinNigeria – Dollar to Naira Today, December 7, 2026",
+   "url": "https://www.withinnigeria.com/2026/12/07/dollar-to-naira-today-december-7-2026-naira-weakens-to-%E2%82%A61385-57-officially-as-black-market-rate-climbs-past-%E2%82%A61470/"
+  },
+  {
+   "nom": "BCE – cours de référence USD du 8/12/2026",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+  },
+  {
+   "nom": "Trading Economics – rand sud-africain (9/12/2026)",
+   "url": "https://tradingeconomics.com/south-africa/currency"
+  },
+  {
+   "nom": "Trading Economics – cedi ghanéen (8/12/2026)",
+   "url": "https://tradingeconomics.com/ghana/currency"
+  },
+  {
+   "nom": "Trading Economics – shilling kényan (8/12/2026)",
+   "url": "https://tradingeconomics.com/kenya/currency"
+  },
+  {
+   "nom": "Trading Economics – livre égyptienne (8/12/2026)",
+   "url": "https://tradingeconomics.com/egypt/currency"
+  },
+  {
+   "nom": "Trading Economics – naira (9/12/2026)",
+   "url": "https://tradingeconomics.com/nigeria/currency"
+  },
+  {
+   "nom": "Bank Al-Maghrib – cours de virement du 8/12/2026",
+   "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate"
+  },
+  {
+   "nom": "Trading Economics – cacao (8/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/cocoa"
+  },
+  {
+   "nom": "Trading Economics – or (9/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/gold"
+  },
+  {
+   "nom": "Trading Economics – Brent (9/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "nom": "Trading Economics – cuivre (9/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/copper"
+  },
+  {
+   "nom": "Trading Economics – café arabica (8/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/coffee"
+  },
+  {
+   "nom": "Trading Economics – cobalt (8/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/cobalt"
+  },
+  {
+   "nom": "Motley Fool – Stock Market Today, Dec. 8, 2026 (or)",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/"
+  },
+  {
+   "nom": "Vista Partners – Daily Market Summary, December 8, 2026 (or)",
+   "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+  },
+  {
+   "nom": "Trading Economics – rand sud-africain (9/12/2026)",
+   "url": "https://tradingeconomics.com/south-africa/currency"
+  },
+  {
+   "nom": "BCE – cours de référence du 9/12/2026",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "The Nation (Thaïlande) – Brent falls 1.16% on December 9 as US crude stocks rise",
+   "url": "https://www.nationthailand.com/news/world/40074465"
+  },
+  {
+   "nom": "BFM Bourse – séance du 9/12/2026 (Brent en fin d'après-midi)",
+   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-avant-le-verdict-de-la-fed-sur-ses-taux-le-cac-40-a-repris-de-la-hauteur-1175309.html"
+  },
+  {
+   "nom": "Trading Economics – or (10/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/gold"
+  },
+  {
+   "nom": "Trading Economics – cacao (9/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/cocoa"
+  },
+  {
+   "nom": "Trading Economics – cuivre (10/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/copper"
+  },
+  {
+   "nom": "Trading Economics – café arabica (9/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/coffee"
+  }
+ ]
+}

@@ -1,558 +1,562 @@
 {
-  "maj": "9 décembre 2026, 5h30 – classements finaux de la saison 2026 après le Grand Prix d'Abu Dhabi (manche 23/23, 6 décembre), calculés par Mosaiq à partir du classement après le Qatar et du résultat de la course (RaceFans) corrigé de la pénalité de 5 secondes infligée après la course à Lando Norris (rétrogradé de la 4e à la 5e place, selon Formula1.com), George Russell remontant 4e. Totaux cohérents avec Formula1.com : Red Bull (485) devance McLaren (484) d'un point pour la 3e place des constructeurs. McLaren a déposé mardi 8 décembre une demande de droit de révision de cette pénalité auprès des commissaires, selon Sky Sports ; aucune date d'audience n'était fixée, avant la remise des prix de la FIA samedi à Shanghai : classement susceptible d'évoluer. Essais post-saison du 8 décembre à Yas Marina : Isack Hadjar (Red Bull) le plus rapide, selon F1i.",
-  "pilotes": [
-    {
-      "pos": 1,
-      "pilote": "Kimi Antonelli",
-      "ecurie": "Mercedes",
-      "points": 442
-    },
-    {
-      "pos": 2,
-      "pilote": "Max Verstappen",
-      "ecurie": "Red Bull",
-      "points": 341
-    },
-    {
-      "pos": 3,
-      "pilote": "George Russell",
-      "ecurie": "Mercedes",
-      "points": 294
-    },
-    {
-      "pos": 4,
-      "pilote": "Lando Norris",
-      "ecurie": "McLaren",
-      "points": 284
-    },
-    {
-      "pos": 5,
-      "pilote": "Lewis Hamilton",
-      "ecurie": "Ferrari",
-      "points": 283
-    },
-    {
-      "pos": 6,
-      "pilote": "Charles Leclerc",
-      "ecurie": "Ferrari",
-      "points": 262
-    },
-    {
-      "pos": 7,
-      "pilote": "Oscar Piastri",
-      "ecurie": "McLaren",
-      "points": 200
-    },
-    {
-      "pos": 8,
-      "pilote": "Isack Hadjar",
-      "ecurie": "Red Bull",
-      "points": 130
-    },
-    {
-      "pos": 9,
-      "pilote": "Liam Lawson",
-      "ecurie": "Racing Bulls",
-      "points": 91
-    },
-    {
-      "pos": 10,
-      "pilote": "Pierre Gasly",
-      "ecurie": "Alpine",
-      "points": 54
-    },
-    {
-      "pos": 11,
-      "pilote": "Arvid Lindblad",
-      "ecurie": "Racing Bulls",
-      "points": 38
-    },
-    {
-      "pos": 12,
-      "pilote": "Franco Colapinto",
-      "ecurie": "Alpine",
-      "points": 35
-    },
-    {
-      "pos": 13,
-      "pilote": "Oliver Bearman",
-      "ecurie": "Haas",
-      "points": 24
-    },
-    {
-      "pos": 14,
-      "pilote": "Gabriel Bortoleto",
-      "ecurie": "Audi",
-      "points": 15
-    },
-    {
-      "pos": 15,
-      "pilote": "Nico Hülkenberg",
-      "ecurie": "Audi",
-      "points": 14
-    },
-    {
-      "pos": 16,
-      "pilote": "Carlos Sainz",
-      "ecurie": "Williams",
-      "points": 11
-    },
-    {
-      "pos": 17,
-      "pilote": "Esteban Ocon",
-      "ecurie": "Haas",
-      "points": 7
-    },
-    {
-      "pos": 18,
-      "pilote": "Fernando Alonso",
-      "ecurie": "Aston Martin",
-      "points": 7
-    },
-    {
-      "pos": 19,
-      "pilote": "Alexander Albon",
-      "ecurie": "Williams",
-      "points": 5
-    },
-    {
-      "pos": 20,
-      "pilote": "Yuki Tsunoda",
-      "ecurie": "Racing Bulls",
-      "points": 1
-    },
-    {
-      "pos": 21,
-      "pilote": "Ryo Hirakawa",
-      "ecurie": "Haas",
-      "points": 1
-    },
-    {
-      "pos": 22,
-      "pilote": "Lance Stroll",
-      "ecurie": "Aston Martin",
-      "points": 0
-    },
-    {
-      "pos": 23,
-      "pilote": "Valtteri Bottas",
-      "ecurie": "Cadillac",
-      "points": 0
-    },
-    {
-      "pos": 24,
-      "pilote": "Sergio Pérez",
-      "ecurie": "Cadillac",
-      "points": 0
-    },
-    {
-      "pos": 25,
-      "pilote": "Rafael Câmara",
-      "ecurie": "Haas",
-      "points": 0
-    }
-  ],
-  "constructeurs": [
-    {
-      "pos": 1,
-      "ecurie": "Mercedes",
-      "points": 736
-    },
-    {
-      "pos": 2,
-      "ecurie": "Ferrari",
-      "points": 545
-    },
-    {
-      "pos": 3,
-      "ecurie": "Red Bull",
-      "points": 485
-    },
-    {
-      "pos": 4,
-      "ecurie": "McLaren",
-      "points": 484
-    },
-    {
-      "pos": 5,
-      "ecurie": "Racing Bulls",
-      "points": 116
-    },
-    {
-      "pos": 6,
-      "ecurie": "Alpine",
-      "points": 89
-    },
-    {
-      "pos": 7,
-      "ecurie": "Haas",
-      "points": 32
-    },
-    {
-      "pos": 8,
-      "ecurie": "Audi",
-      "points": 29
-    },
-    {
-      "pos": 9,
-      "ecurie": "Williams",
-      "points": 16
-    },
-    {
-      "pos": 10,
-      "ecurie": "Aston Martin",
-      "points": 7
-    },
-    {
-      "pos": 11,
-      "ecurie": "Cadillac",
-      "points": 0
-    }
-  ],
-  "dernier_gp": {
-    "nom": "Grand Prix d'Abu Dhabi",
-    "date": "6 décembre 2026",
-    "podium": [
-      "Max Verstappen (Red Bull)",
-      "Oscar Piastri (McLaren)",
-      "Kimi Antonelli (Mercedes)"
-    ],
-    "texte": "Max Verstappen a remporté la dernière course de la saison à Yas Marina en dépassant Oscar Piastri dans l'avant-dernier tour, sa cinquième victoire de l'année, selon Formula1.com : il s'impose en 1 h 27 min 36 s 635, 1\"672 devant Piastri et 2\"315 devant le champion du monde Kimi Antonelli. Lando Norris, pénalisé de 5 secondes après la course pour avoir gagné un avantage en sortant de la piste face à George Russell, est classé 5e derrière ce dernier, ce qui offre la 3e place des constructeurs à Red Bull pour un point, selon Formula1.com. Lewis Hamilton et Charles Leclerc terminent 6e et 7e ; parti en pole, Isack Hadjar finit 8e et Pierre Gasly 9e, devant Oliver Bearman, selon RaceFans. Arvid Lindblad, Gabriel Bortoleto et Valtteri Bottas ont abandonné."
+ "maj": "10 décembre 2026, 5h30 – classements finaux de la saison 2026 après le Grand Prix d'Abu Dhabi (manche 23/23, 6 décembre), calculés par Mosaiq à partir du classement après le Qatar et du résultat de la course (RaceFans) corrigé de la pénalité de 5 secondes infligée après la course à Lando Norris (rétrogradé de la 4e à la 5e place, selon Formula1.com), George Russell remontant 4e. Totaux cohérents avec Formula1.com : Red Bull (485) devance McLaren (484) d'un point pour la 3e place des constructeurs. McLaren a déposé mardi 8 décembre une demande de droit de révision de cette pénalité auprès des commissaires, selon Sky Sports ; l'audience, par visioconférence, est fixée au vendredi 11 décembre à 11h (heure de Paris), selon RaceFans : classement susceptible d'évoluer. Essais post-saison du 8 décembre à Yas Marina : Isack Hadjar (Red Bull) le plus rapide, selon F1i.",
+ "pilotes": [
+  {
+   "pos": 1,
+   "pilote": "Kimi Antonelli",
+   "ecurie": "Mercedes",
+   "points": 442
   },
-  "calendrier": [
-    {
-      "date": "25 octobre 2026",
-      "gp": "Grand Prix des États-Unis",
-      "circuit": "Circuit of the Americas, Austin",
-      "fait": true
-    },
-    {
-      "date": "1er novembre 2026",
-      "gp": "Grand Prix de Mexico",
-      "circuit": "Autódromo Hermanos Rodríguez",
-      "fait": true
-    },
-    {
-      "date": "8 novembre 2026",
-      "gp": "Grand Prix de São Paulo",
-      "circuit": "Interlagos",
-      "fait": true
-    },
-    {
-      "date": "22 novembre 2026 (heure de Paris)",
-      "gp": "Grand Prix de Las Vegas",
-      "circuit": "Las Vegas Strip Circuit",
-      "fait": true
-    },
-    {
-      "date": "29 novembre 2026 (victoire de Kimi Antonelli)",
-      "gp": "Grand Prix du Qatar",
-      "circuit": "Lusail International Circuit",
-      "fait": true
-    },
-    {
-      "date": "6 décembre 2026 (victoire de Max Verstappen)",
-      "gp": "Grand Prix d'Abu Dhabi",
-      "circuit": "Yas Marina",
-      "fait": true
-    }
-  ],
-  "titre": "McLaren demande la révision de la pénalité de Norris, Hadjar en tête des essais d'Abu Dhabi : McLaren a déposé mardi auprès des commissaires du Grand Prix d'Abu Dhabi une demande de droit de révision de la pénalité de cinq secondes infligée à Lando Norris, qui l'a fait passer de la 4e à la 5e place et a offert à Red Bull la 3e place du championnat des constructeurs pour un point, selon Sky Sports. Les mêmes commissaires devront d'abord dire s'il existe un « élément nouveau, significatif et pertinent » ; aucune date d'audience n'était fixée mardi soir, avant la remise des prix de la FIA samedi à Shanghai, selon la même source. L'écart de prix entre la 3e et la 4e place est estimé à environ 10 millions de dollars, rapporte Sky Sports. Le même jour, lors des essais post-saison consacrés notamment aux pneus Pirelli 2027, Isack Hadjar (Red Bull) a signé le meilleur temps en 1'24\"870, devant Lando Norris (1'25\"452) et Frederik Vesti (Mercedes), tandis que Ferrari a connu des soucis techniques, Lewis Hamilton ne bouclant que 20 tours, selon F1i. Kimi Antonelli (Mercedes) est champion du monde avec 442 points, 101 de plus que Max Verstappen, vainqueur de la dernière course dimanche.",
-  "francais": "Parti en pole position, la première de sa carrière, Isack Hadjar (Red Bull) a terminé 8e du Grand Prix d'Abu Dhabi dimanche, selon Formula1.com et RaceFans ; il finit la saison 8e du championnat avec 130 points. Mardi, il a signé le meilleur temps des essais post-saison à Yas Marina en 1'24\"870, avec 0\"582 d'avance sur Lando Norris, selon F1i. Pierre Gasly (Alpine), 9e dimanche malgré une pénalité de 5 secondes, achève la saison 10e avec 54 points. Esteban Ocon (Haas), qui ne courait plus, termine 17e avec 7 points.",
-  "evolution": {
-    "gps": [
-      "AUS",
-      "CHN",
-      "JPN",
-      "MIA",
-      "CAN",
-      "MON",
-      "BCN",
-      "AUT",
-      "GBR",
-      "BEL",
-      "HUN",
-      "NED",
-      "ITA",
-      "ESP",
-      "AZE",
-      "BHR",
-      "SIN",
-      "USA",
-      "MXC",
-      "SAP",
-      "LVG",
-      "QAT",
-      "ABU"
-    ],
-    "pilotes": {
-      "Kimi Antonelli": [
-        18,
-        47,
-        72,
-        100,
-        131,
-        156,
-        156,
-        171,
-        179,
-        204,
-        219,
-        242,
-        267,
-        292,
-        302,
-        320,
-        340,
-        365,
-        380,
-        390,
-        402,
-        427,
-        442
-      ],
-      "Max Verstappen": [
-        8,
-        8,
-        12,
-        26,
-        43,
-        43,
-        55,
-        73,
-        76,
-        91,
-        109,
-        112,
-        127,
-        145,
-        163,
-        188,
-        221,
-        236,
-        261,
-        279,
-        304,
-        316,
-        341
-      ],
-      "George Russell": [
-        25,
-        51,
-        63,
-        80,
-        88,
-        88,
-        106,
-        131,
-        154,
-        154,
-        160,
-        183,
-        201,
-        211,
-        236,
-        236,
-        238,
-        242,
-        250,
-        262,
-        264,
-        282,
-        294
-      ],
-      "Lewis Hamilton": [
-        12,
-        33,
-        41,
-        51,
-        72,
-        90,
-        115,
-        125,
-        147,
-        159,
-        169,
-        183,
-        191,
-        191,
-        199,
-        214,
-        229,
-        241,
-        259,
-        261,
-        267,
-        275,
-        283
-      ]
-    },
-    "note": "Cumul calculé à partir des résultats course et sprint du tableau Wikipedia (barème 25-18-15-12-10-8-6-4-2-1, sprint 8 à 1) jusqu'à Las Vegas, puis des résultats du GP du Qatar (Formula1.com) et du GP d'Abu Dhabi (RaceFans, corrigé de la pénalité de Norris annoncée par Formula1.com) ; les totaux concordent avec le classement officiel avant le Qatar."
+  {
+   "pos": 2,
+   "pilote": "Max Verstappen",
+   "ecurie": "Red Bull",
+   "points": 341
   },
-  "sources": [
-    {
-      "nom": "Sky Sports – McLaren dépose une demande de droit de révision sur la pénalité de Norris (8 déc. 2026)",
-      "url": "https://www.skysports.com/f1/news/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp"
-    },
-    {
-      "nom": "F1i – Hadjar et Red Bull en tête des essais post-saison à Abu Dhabi (8 déc. 2026)",
-      "url": "https://f1i.com/news/580101-hadjar-and-red-bull-top-post-season-test-in-abu-dhabi.html"
-    },
-    {
-      "nom": "Sky Sports – McLaren envisage un droit de révision après la pénalité de Norris (7 déc. 2026)",
-      "url": "https://www.skysports.com/f1/news/13621156/mclaren-weighing-up-right-of-review-challenge-after-lando-norris-abu-dhabi-gp-penalty-cost-third-in-constructors-championship"
-    },
-    {
-      "nom": "Motorsport Week – McLaren dénonce une pénalité « décevante » et coûteuse (7 déc. 2026)",
-      "url": "https://www.motorsportweek.com/2026/12/07/mclaren-damns-costly-lando-norris-f1-abu-dhabi-gp-penalty/"
-    },
-    {
-      "nom": "RaceFans – qui pilote quoi lors des essais post-saison à Yas Marina (7 déc. 2026)",
-      "url": "https://www.racefans.net/2026/12/07/whos-driving-what-in-f1s-post-season-test-at-yas-marina/"
-    },
-    {
-      "nom": "PlanetF1 – première réaction de Norris après la pénalité (6 déc. 2026)",
-      "url": "https://planetf1.com/news/lando-norris-responds-fia-abu-dhabi-gp-penalty"
-    },
-    {
-      "nom": "Formula1.com – Verstappen s'impose devant Piastri à Abu Dhabi (6 déc. 2026)",
-      "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW"
-    },
-    {
-      "nom": "Formula1.com – Stella : « l'équipe est en désaccord avec la décision » après la pénalité de Norris (6 déc. 2026)",
-      "url": "https://www.formula1.com/en/latest/article/the-team-disagrees-with-the-decision-stella-reflects-on-mclaren-losing-p3-in-standings-after-norris-penalty.5W4cW45o9Gw652o9WYmRyE"
-    },
-    {
-      "nom": "RaceFans – résultat du GP d'Abu Dhabi 2026 et classements finaux (6 déc. 2026)",
-      "url": "https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-race-result-and-final-championship-points/"
-    },
-    {
-      "nom": "RaceFans – McLaren perd la 3e place après la pénalité de Norris (6 déc. 2026)",
-      "url": "https://www.racefans.net/2026/12/06/mclaren-lose-third-place-in-championship-after-stewards-penalise-norris/"
-    },
-    {
-      "nom": "Sky Sports – Verstappen remporte la finale de la saison 2026 (6 déc. 2026)",
-      "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli"
-    },
-    {
-      "nom": "Sky Sports – Qualifications d'Abu Dhabi : première pole d'Isack Hadjar devant Antonelli et Russell (5 déc. 2026)",
-      "url": "https://www.skysports.com/f1/news/13620179/abu-dhabi-gp-qualifying-isack-hadjar-claims-maiden-f1-pole-after-outpacing-red-bull-team-mate-max-verstappen-at-season-finale"
-    },
-    {
-      "nom": "Speedcafe – Isack Hadjar takes dominant maiden pole in Abu Dhabi (6 déc. 2026)",
-      "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-qualifying-results-pole-position-isack-hadjar-kimi-antonelli-george-russell/"
-    },
-    {
-      "nom": "Malay Mail – Red Bull's Hadjar beats Verstappen yet again to grab Abu Dhabi pole (6 déc. 2026)",
-      "url": "https://www.malaymail.com/news/sports/2026/12/06/red-bulls-hadjar-beats-verstappen-yet-again-to-grab-abu-dhabi-pole/246149"
-    },
-    {
-      "nom": "Formula1.com – EL2 : Norris devance Verstappen à Abu Dhabi (4 déc. 2026)",
-      "url": "https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1"
-    },
-    {
-      "nom": "Formula1.com – EL1 : Verstappen le plus rapide devant Leclerc et Hamilton à Abu Dhabi (4 déc. 2026)",
-      "url": "https://www.formula1.com/en/latest/article/fp1-verstappen-fastest-in-opening-practice-from-leclerc-and-hamilton-in-abu-dhabi.4LlhjZAZ1bIfIuQZeVTobl"
-    },
-    {
-      "nom": "Yahoo Sports (GPblog) – Red Bull remplace Hadjar par Iwasa en EL1 à Abu Dhabi (2 déc. 2026)",
-      "url": "https://sports.yahoo.com/f1/articles/red-bull-names-temporary-replacement-140900838.html"
-    },
-    {
-      "nom": "ESPN – Grand Prix d'Abu Dhabi 2026 : horaires et enjeux (2 déc. 2026)",
-      "url": "https://www.espn.co.uk/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions"
-    },
-    {
-      "nom": "Formula1.com – résultat officiel du GP du Qatar 2026 (29 nov. 2026)",
-      "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
-    },
-    {
-      "nom": "Formula1.com – Russell en pole au Qatar devant Antonelli et Norris (28 nov. 2026)",
-      "url": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi"
-    },
-    {
-      "nom": "FIA – conférence de presse du jeudi, GP du Qatar 2026 (26 nov. 2026)",
-      "url": "https://www.fia.com/news/f1-2026-qatar-grand-prix-thursday-press-conference-transcript"
-    },
-    {
-      "nom": "Formula1.com – horaires du GP du Qatar 2026 (vérifiés le 27 nov.)",
-      "url": "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-qatar-grand-prix-2026.3XJyoYSnpJEcuZovstTdcG"
-    },
-    {
-      "nom": "Speedweek – enjeux du GP du Qatar (24 nov. 2026)",
-      "url": "https://www.speedweek.com/en/a/formula-1/formula-1-qatar-grand-prix-tv-preview"
-    },
-    {
-      "nom": "Sky Sports – Verstappen remporte le GP de Las Vegas (22 nov. 2026)",
-      "url": "https://www.skysports.com/f1/news/13615083/las-vegas-gp-max-verstappen-wins-wild-race-as-ferraris-lewis-hamilton-and-charles-leclerc-collide-again"
-    },
-    {
-      "nom": "Racer – Verstappen gagne à Las Vegas (22 nov. 2026)",
-      "url": "https://racer.com/2026/11/22/verstappen-wins-f1-race-for-the-ages-in-las-vegas"
-    },
-    {
-      "nom": "ESPN – classement pilotes 2026 (avant Las Vegas)",
-      "url": "https://www.espn.com/f1/standings"
-    },
-    {
-      "nom": "Sky Sports – qualifications du GP de Las Vegas",
-      "url": "https://www.skysports.com/f1/news/13614575/las-vegas-gp-kimi-antonelli-fastest-but-max-verstappen-on-pole-from-george-russell-after-dramatic-qualifying"
-    },
-    {
-      "nom": "Formula1.com – qualifications du GP de Las Vegas",
-      "url": "https://www.formula1.com/en/latest/article/antonelli-quickest-in-las-vegas-gp-qualifying-as-verstappen-inherits-pole-position.6R7udh8iYMHunSOGI6zStK"
-    },
-    {
-      "nom": "Sky Sports – Russell en tête des essais à Las Vegas",
-      "url": "https://www.skysports.com/f1/news/13614175/las-vegas-gp-george-russell-tops-practice-for-mercedes-as-rain-limits-running-on-first-day-of-track-action"
-    },
-    {
-      "nom": "ESPN – pénalité d'Antonelli, Russell en tête des EL2",
-      "url": "https://www.espn.com/f1/story/_/id/50472078/kimi-antonelli-george-russell-las-vegas-grand-prix-formula-1"
-    },
-    {
-      "nom": "RacingNews365 – classements après São Paulo",
-      "url": "https://racingnews365.com/2026-f1-championship-standings-after-sao-paulo-grand-prix"
-    },
-    {
-      "nom": "Crash.net – classements après le GP du Brésil",
-      "url": "https://www.crash.net/f1/news/1110014/1/new-f1-championship-standings-after-brazil-grand-prix"
-    },
-    {
-      "nom": "Formula1.com – compte rendu du GP de São Paulo",
-      "url": "https://www.formula1.com/en/latest/article/norris-beats-verstappen-in-wet-sao-paulo-gp-thriller-as-mercedes-win-constructors-championship.7JN7MXLZf5lk5l0C3gfKGI"
-    },
-    {
-      "nom": "Wikipedia – 2026 Formula One World Championship",
-      "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
-    },
-    {
-      "nom": "ESPN – programme du GP de Las Vegas 2026",
-      "url": "https://www.espn.com/f1/story/_/id/50389130/las-vegas-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions"
-    },
-    {
-      "nom": "GrandPrix.com – pénalité de Piastri à Las Vegas (18 nov. 2026)",
-      "url": "https://www.grandprix.com/news/piastri-faces-10-place-las-vegas-penalty-as-mclaren-gets-new-mercedes-turbo.html"
-    },
-    {
-      "nom": "Motorsport Week – présentation du GP de Las Vegas",
-      "url": "https://www.motorsportweek.com/2026/11/16/f1-las-vegas-gp-preview/"
-    },
-    {
-      "nom": "RacingNews365 – Horaires du GP d'Abu Dhabi 2026 (30 nov. 2026)",
-      "url": "https://racingnews365.com/2026-f1-abu-dhabi-grand-prix-yas-marina-time-schedule"
-    },
-    {
-      "nom": "RacingNews365 – Red Bull et McLaren à égalité avant Abu Dhabi (30 nov. 2026)",
-      "url": "https://racingnews365.com/red-bull-and-mclaren-gear-up-for-intense-f1-showdown-worth-millions"
-    },
-    {
-      "nom": "RacingNews365 – Fred Vesti remplace George Russell en EL1 à Abu Dhabi (1er déc. 2026)",
-      "url": "https://racingnews365.com/mercedes-make-george-russell-change-for-abu-dhabi-grand-prix-fp1"
-    },
-    {
-      "nom": "Gulf News – Abu Dhabi GP : Red Bull et McLaren se disputent la 3e place (30 nov. 2026)",
-      "url": "https://gulfnews.com/uae/abu-dhabi/abu-dhabi-gp-red-bull-and-mclaren-battle-for-third-place-1.500766023"
-    }
-  ]
+  {
+   "pos": 3,
+   "pilote": "George Russell",
+   "ecurie": "Mercedes",
+   "points": 294
+  },
+  {
+   "pos": 4,
+   "pilote": "Lando Norris",
+   "ecurie": "McLaren",
+   "points": 284
+  },
+  {
+   "pos": 5,
+   "pilote": "Lewis Hamilton",
+   "ecurie": "Ferrari",
+   "points": 283
+  },
+  {
+   "pos": 6,
+   "pilote": "Charles Leclerc",
+   "ecurie": "Ferrari",
+   "points": 262
+  },
+  {
+   "pos": 7,
+   "pilote": "Oscar Piastri",
+   "ecurie": "McLaren",
+   "points": 200
+  },
+  {
+   "pos": 8,
+   "pilote": "Isack Hadjar",
+   "ecurie": "Red Bull",
+   "points": 130
+  },
+  {
+   "pos": 9,
+   "pilote": "Liam Lawson",
+   "ecurie": "Racing Bulls",
+   "points": 91
+  },
+  {
+   "pos": 10,
+   "pilote": "Pierre Gasly",
+   "ecurie": "Alpine",
+   "points": 54
+  },
+  {
+   "pos": 11,
+   "pilote": "Arvid Lindblad",
+   "ecurie": "Racing Bulls",
+   "points": 38
+  },
+  {
+   "pos": 12,
+   "pilote": "Franco Colapinto",
+   "ecurie": "Alpine",
+   "points": 35
+  },
+  {
+   "pos": 13,
+   "pilote": "Oliver Bearman",
+   "ecurie": "Haas",
+   "points": 24
+  },
+  {
+   "pos": 14,
+   "pilote": "Gabriel Bortoleto",
+   "ecurie": "Audi",
+   "points": 15
+  },
+  {
+   "pos": 15,
+   "pilote": "Nico Hülkenberg",
+   "ecurie": "Audi",
+   "points": 14
+  },
+  {
+   "pos": 16,
+   "pilote": "Carlos Sainz",
+   "ecurie": "Williams",
+   "points": 11
+  },
+  {
+   "pos": 17,
+   "pilote": "Esteban Ocon",
+   "ecurie": "Haas",
+   "points": 7
+  },
+  {
+   "pos": 18,
+   "pilote": "Fernando Alonso",
+   "ecurie": "Aston Martin",
+   "points": 7
+  },
+  {
+   "pos": 19,
+   "pilote": "Alexander Albon",
+   "ecurie": "Williams",
+   "points": 5
+  },
+  {
+   "pos": 20,
+   "pilote": "Yuki Tsunoda",
+   "ecurie": "Racing Bulls",
+   "points": 1
+  },
+  {
+   "pos": 21,
+   "pilote": "Ryo Hirakawa",
+   "ecurie": "Haas",
+   "points": 1
+  },
+  {
+   "pos": 22,
+   "pilote": "Lance Stroll",
+   "ecurie": "Aston Martin",
+   "points": 0
+  },
+  {
+   "pos": 23,
+   "pilote": "Valtteri Bottas",
+   "ecurie": "Cadillac",
+   "points": 0
+  },
+  {
+   "pos": 24,
+   "pilote": "Sergio Pérez",
+   "ecurie": "Cadillac",
+   "points": 0
+  },
+  {
+   "pos": 25,
+   "pilote": "Rafael Câmara",
+   "ecurie": "Haas",
+   "points": 0
+  }
+ ],
+ "constructeurs": [
+  {
+   "pos": 1,
+   "ecurie": "Mercedes",
+   "points": 736
+  },
+  {
+   "pos": 2,
+   "ecurie": "Ferrari",
+   "points": 545
+  },
+  {
+   "pos": 3,
+   "ecurie": "Red Bull",
+   "points": 485
+  },
+  {
+   "pos": 4,
+   "ecurie": "McLaren",
+   "points": 484
+  },
+  {
+   "pos": 5,
+   "ecurie": "Racing Bulls",
+   "points": 116
+  },
+  {
+   "pos": 6,
+   "ecurie": "Alpine",
+   "points": 89
+  },
+  {
+   "pos": 7,
+   "ecurie": "Haas",
+   "points": 32
+  },
+  {
+   "pos": 8,
+   "ecurie": "Audi",
+   "points": 29
+  },
+  {
+   "pos": 9,
+   "ecurie": "Williams",
+   "points": 16
+  },
+  {
+   "pos": 10,
+   "ecurie": "Aston Martin",
+   "points": 7
+  },
+  {
+   "pos": 11,
+   "ecurie": "Cadillac",
+   "points": 0
+  }
+ ],
+ "dernier_gp": {
+  "nom": "Grand Prix d'Abu Dhabi",
+  "date": "6 décembre 2026",
+  "podium": [
+   "Max Verstappen (Red Bull)",
+   "Oscar Piastri (McLaren)",
+   "Kimi Antonelli (Mercedes)"
+  ],
+  "texte": "Max Verstappen a remporté la dernière course de la saison à Yas Marina en dépassant Oscar Piastri dans l'avant-dernier tour, sa cinquième victoire de l'année, selon Formula1.com : il s'impose en 1 h 27 min 36 s 635, 1\"672 devant Piastri et 2\"315 devant le champion du monde Kimi Antonelli. Lando Norris, pénalisé de 5 secondes après la course pour avoir gagné un avantage en sortant de la piste face à George Russell, est classé 5e derrière ce dernier, ce qui offre la 3e place des constructeurs à Red Bull pour un point, selon Formula1.com. Lewis Hamilton et Charles Leclerc terminent 6e et 7e ; parti en pole, Isack Hadjar finit 8e et Pierre Gasly 9e, devant Oliver Bearman, selon RaceFans. Arvid Lindblad, Gabriel Bortoleto et Valtteri Bottas ont abandonné."
+ },
+ "calendrier": [
+  {
+   "date": "25 octobre 2026",
+   "gp": "Grand Prix des États-Unis",
+   "circuit": "Circuit of the Americas, Austin",
+   "fait": true
+  },
+  {
+   "date": "1er novembre 2026",
+   "gp": "Grand Prix de Mexico",
+   "circuit": "Autódromo Hermanos Rodríguez",
+   "fait": true
+  },
+  {
+   "date": "8 novembre 2026",
+   "gp": "Grand Prix de São Paulo",
+   "circuit": "Interlagos",
+   "fait": true
+  },
+  {
+   "date": "22 novembre 2026 (heure de Paris)",
+   "gp": "Grand Prix de Las Vegas",
+   "circuit": "Las Vegas Strip Circuit",
+   "fait": true
+  },
+  {
+   "date": "29 novembre 2026 (victoire de Kimi Antonelli)",
+   "gp": "Grand Prix du Qatar",
+   "circuit": "Lusail International Circuit",
+   "fait": true
+  },
+  {
+   "date": "6 décembre 2026 (victoire de Max Verstappen)",
+   "gp": "Grand Prix d'Abu Dhabi",
+   "circuit": "Yas Marina",
+   "fait": true
+  }
+ ],
+ "titre": "McLaren fixée vendredi sur sa demande de révision, Hadjar en tête des essais d'Abu Dhabi : les commissaires du Grand Prix d'Abu Dhabi examineront vendredi 11 décembre à 11h (heure de Paris), par visioconférence, la demande de droit de révision déposée par McLaren contre la pénalité de cinq secondes infligée à Lando Norris, qui l'a fait passer de la 4e à la 5e place et a offert à Red Bull la 3e place du championnat des constructeurs pour un point, selon RaceFans. L'audience se tiendra en deux temps : les commissaires diront d'abord s'il existe un « élément nouveau, significatif et pertinent » ; seulement dans ce cas, le fond sera examiné. D'autres « parties concernées » peuvent demander à être entendues, précise la FIA citée par RaceFans. L'écart de prix entre la 3e et la 4e place est estimé à environ 10 millions de dollars. C'est la troisième demande de ce type de McLaren concernant Norris en quatre ans, les deux précédentes ayant échoué, selon la même source. Mardi, lors des essais post-saison consacrés notamment aux pneus Pirelli 2027, Isack Hadjar (Red Bull) a signé le meilleur temps en 1'24\"870, devant Lando Norris et Frederik Vesti (Mercedes), selon F1i. Kimi Antonelli (Mercedes) est champion du monde avec 442 points, 101 de plus que Max Verstappen.",
+ "francais": "Parti en pole position, la première de sa carrière, Isack Hadjar (Red Bull) a terminé 8e du Grand Prix d'Abu Dhabi dimanche, selon Formula1.com et RaceFans ; il finit la saison 8e du championnat avec 130 points. Mardi, il a signé le meilleur temps des essais post-saison à Yas Marina en 1'24\"870, avec 0\"582 d'avance sur Lando Norris, selon F1i. Pierre Gasly (Alpine), 9e dimanche malgré une pénalité de 5 secondes, achève la saison 10e avec 54 points. Esteban Ocon (Haas), qui ne courait plus, termine 17e avec 7 points.",
+ "evolution": {
+  "gps": [
+   "AUS",
+   "CHN",
+   "JPN",
+   "MIA",
+   "CAN",
+   "MON",
+   "BCN",
+   "AUT",
+   "GBR",
+   "BEL",
+   "HUN",
+   "NED",
+   "ITA",
+   "ESP",
+   "AZE",
+   "BHR",
+   "SIN",
+   "USA",
+   "MXC",
+   "SAP",
+   "LVG",
+   "QAT",
+   "ABU"
+  ],
+  "pilotes": {
+   "Kimi Antonelli": [
+    18,
+    47,
+    72,
+    100,
+    131,
+    156,
+    156,
+    171,
+    179,
+    204,
+    219,
+    242,
+    267,
+    292,
+    302,
+    320,
+    340,
+    365,
+    380,
+    390,
+    402,
+    427,
+    442
+   ],
+   "Max Verstappen": [
+    8,
+    8,
+    12,
+    26,
+    43,
+    43,
+    55,
+    73,
+    76,
+    91,
+    109,
+    112,
+    127,
+    145,
+    163,
+    188,
+    221,
+    236,
+    261,
+    279,
+    304,
+    316,
+    341
+   ],
+   "George Russell": [
+    25,
+    51,
+    63,
+    80,
+    88,
+    88,
+    106,
+    131,
+    154,
+    154,
+    160,
+    183,
+    201,
+    211,
+    236,
+    236,
+    238,
+    242,
+    250,
+    262,
+    264,
+    282,
+    294
+   ],
+   "Lewis Hamilton": [
+    12,
+    33,
+    41,
+    51,
+    72,
+    90,
+    115,
+    125,
+    147,
+    159,
+    169,
+    183,
+    191,
+    191,
+    199,
+    214,
+    229,
+    241,
+    259,
+    261,
+    267,
+    275,
+    283
+   ]
+  },
+  "note": "Cumul calculé à partir des résultats course et sprint du tableau Wikipedia (barème 25-18-15-12-10-8-6-4-2-1, sprint 8 à 1) jusqu'à Las Vegas, puis des résultats du GP du Qatar (Formula1.com) et du GP d'Abu Dhabi (RaceFans, corrigé de la pénalité de Norris annoncée par Formula1.com) ; les totaux concordent avec le classement officiel avant le Qatar."
+ },
+ "sources": [
+  {
+   "nom": "RaceFans – La FIA examinera vendredi la demande de révision de McLaren (9 déc. 2026)",
+   "url": "https://www.racefans.net/2026/12/09/fia-to-hear-mclarens-request-to-review-norriss-penalty-on-friday/"
+  },
+  {
+   "nom": "Sky Sports – McLaren dépose une demande de droit de révision sur la pénalité de Norris (8 déc. 2026)",
+   "url": "https://www.skysports.com/f1/news/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp"
+  },
+  {
+   "nom": "F1i – Hadjar et Red Bull en tête des essais post-saison à Abu Dhabi (8 déc. 2026)",
+   "url": "https://f1i.com/news/580101-hadjar-and-red-bull-top-post-season-test-in-abu-dhabi.html"
+  },
+  {
+   "nom": "Sky Sports – McLaren envisage un droit de révision après la pénalité de Norris (7 déc. 2026)",
+   "url": "https://www.skysports.com/f1/news/13621156/mclaren-weighing-up-right-of-review-challenge-after-lando-norris-abu-dhabi-gp-penalty-cost-third-in-constructors-championship"
+  },
+  {
+   "nom": "Motorsport Week – McLaren dénonce une pénalité « décevante » et coûteuse (7 déc. 2026)",
+   "url": "https://www.motorsportweek.com/2026/12/07/mclaren-damns-costly-lando-norris-f1-abu-dhabi-gp-penalty/"
+  },
+  {
+   "nom": "RaceFans – qui pilote quoi lors des essais post-saison à Yas Marina (7 déc. 2026)",
+   "url": "https://www.racefans.net/2026/12/07/whos-driving-what-in-f1s-post-season-test-at-yas-marina/"
+  },
+  {
+   "nom": "PlanetF1 – première réaction de Norris après la pénalité (6 déc. 2026)",
+   "url": "https://planetf1.com/news/lando-norris-responds-fia-abu-dhabi-gp-penalty"
+  },
+  {
+   "nom": "Formula1.com – Verstappen s'impose devant Piastri à Abu Dhabi (6 déc. 2026)",
+   "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW"
+  },
+  {
+   "nom": "Formula1.com – Stella : « l'équipe est en désaccord avec la décision » après la pénalité de Norris (6 déc. 2026)",
+   "url": "https://www.formula1.com/en/latest/article/the-team-disagrees-with-the-decision-stella-reflects-on-mclaren-losing-p3-in-standings-after-norris-penalty.5W4cW45o9Gw652o9WYmRyE"
+  },
+  {
+   "nom": "RaceFans – résultat du GP d'Abu Dhabi 2026 et classements finaux (6 déc. 2026)",
+   "url": "https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-race-result-and-final-championship-points/"
+  },
+  {
+   "nom": "RaceFans – McLaren perd la 3e place après la pénalité de Norris (6 déc. 2026)",
+   "url": "https://www.racefans.net/2026/12/06/mclaren-lose-third-place-in-championship-after-stewards-penalise-norris/"
+  },
+  {
+   "nom": "Sky Sports – Verstappen remporte la finale de la saison 2026 (6 déc. 2026)",
+   "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli"
+  },
+  {
+   "nom": "Sky Sports – Qualifications d'Abu Dhabi : première pole d'Isack Hadjar devant Antonelli et Russell (5 déc. 2026)",
+   "url": "https://www.skysports.com/f1/news/13620179/abu-dhabi-gp-qualifying-isack-hadjar-claims-maiden-f1-pole-after-outpacing-red-bull-team-mate-max-verstappen-at-season-finale"
+  },
+  {
+   "nom": "Speedcafe – Isack Hadjar takes dominant maiden pole in Abu Dhabi (6 déc. 2026)",
+   "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-qualifying-results-pole-position-isack-hadjar-kimi-antonelli-george-russell/"
+  },
+  {
+   "nom": "Malay Mail – Red Bull's Hadjar beats Verstappen yet again to grab Abu Dhabi pole (6 déc. 2026)",
+   "url": "https://www.malaymail.com/news/sports/2026/12/06/red-bulls-hadjar-beats-verstappen-yet-again-to-grab-abu-dhabi-pole/246149"
+  },
+  {
+   "nom": "Formula1.com – EL2 : Norris devance Verstappen à Abu Dhabi (4 déc. 2026)",
+   "url": "https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1"
+  },
+  {
+   "nom": "Formula1.com – EL1 : Verstappen le plus rapide devant Leclerc et Hamilton à Abu Dhabi (4 déc. 2026)",
+   "url": "https://www.formula1.com/en/latest/article/fp1-verstappen-fastest-in-opening-practice-from-leclerc-and-hamilton-in-abu-dhabi.4LlhjZAZ1bIfIuQZeVTobl"
+  },
+  {
+   "nom": "Yahoo Sports (GPblog) – Red Bull remplace Hadjar par Iwasa en EL1 à Abu Dhabi (2 déc. 2026)",
+   "url": "https://sports.yahoo.com/f1/articles/red-bull-names-temporary-replacement-140900838.html"
+  },
+  {
+   "nom": "ESPN – Grand Prix d'Abu Dhabi 2026 : horaires et enjeux (2 déc. 2026)",
+   "url": "https://www.espn.co.uk/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions"
+  },
+  {
+   "nom": "Formula1.com – résultat officiel du GP du Qatar 2026 (29 nov. 2026)",
+   "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
+  },
+  {
+   "nom": "Formula1.com – Russell en pole au Qatar devant Antonelli et Norris (28 nov. 2026)",
+   "url": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi"
+  },
+  {
+   "nom": "FIA – conférence de presse du jeudi, GP du Qatar 2026 (26 nov. 2026)",
+   "url": "https://www.fia.com/news/f1-2026-qatar-grand-prix-thursday-press-conference-transcript"
+  },
+  {
+   "nom": "Formula1.com – horaires du GP du Qatar 2026 (vérifiés le 27 nov.)",
+   "url": "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-qatar-grand-prix-2026.3XJyoYSnpJEcuZovstTdcG"
+  },
+  {
+   "nom": "Speedweek – enjeux du GP du Qatar (24 nov. 2026)",
+   "url": "https://www.speedweek.com/en/a/formula-1/formula-1-qatar-grand-prix-tv-preview"
+  },
+  {
+   "nom": "Sky Sports – Verstappen remporte le GP de Las Vegas (22 nov. 2026)",
+   "url": "https://www.skysports.com/f1/news/13615083/las-vegas-gp-max-verstappen-wins-wild-race-as-ferraris-lewis-hamilton-and-charles-leclerc-collide-again"
+  },
+  {
+   "nom": "Racer – Verstappen gagne à Las Vegas (22 nov. 2026)",
+   "url": "https://racer.com/2026/11/22/verstappen-wins-f1-race-for-the-ages-in-las-vegas"
+  },
+  {
+   "nom": "ESPN – classement pilotes 2026 (avant Las Vegas)",
+   "url": "https://www.espn.com/f1/standings"
+  },
+  {
+   "nom": "Sky Sports – qualifications du GP de Las Vegas",
+   "url": "https://www.skysports.com/f1/news/13614575/las-vegas-gp-kimi-antonelli-fastest-but-max-verstappen-on-pole-from-george-russell-after-dramatic-qualifying"
+  },
+  {
+   "nom": "Formula1.com – qualifications du GP de Las Vegas",
+   "url": "https://www.formula1.com/en/latest/article/antonelli-quickest-in-las-vegas-gp-qualifying-as-verstappen-inherits-pole-position.6R7udh8iYMHunSOGI6zStK"
+  },
+  {
+   "nom": "Sky Sports – Russell en tête des essais à Las Vegas",
+   "url": "https://www.skysports.com/f1/news/13614175/las-vegas-gp-george-russell-tops-practice-for-mercedes-as-rain-limits-running-on-first-day-of-track-action"
+  },
+  {
+   "nom": "ESPN – pénalité d'Antonelli, Russell en tête des EL2",
+   "url": "https://www.espn.com/f1/story/_/id/50472078/kimi-antonelli-george-russell-las-vegas-grand-prix-formula-1"
+  },
+  {
+   "nom": "RacingNews365 – classements après São Paulo",
+   "url": "https://racingnews365.com/2026-f1-championship-standings-after-sao-paulo-grand-prix"
+  },
+  {
+   "nom": "Crash.net – classements après le GP du Brésil",
+   "url": "https://www.crash.net/f1/news/1110014/1/new-f1-championship-standings-after-brazil-grand-prix"
+  },
+  {
+   "nom": "Formula1.com – compte rendu du GP de São Paulo",
+   "url": "https://www.formula1.com/en/latest/article/norris-beats-verstappen-in-wet-sao-paulo-gp-thriller-as-mercedes-win-constructors-championship.7JN7MXLZf5lk5l0C3gfKGI"
+  },
+  {
+   "nom": "Wikipedia – 2026 Formula One World Championship",
+   "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+  },
+  {
+   "nom": "ESPN – programme du GP de Las Vegas 2026",
+   "url": "https://www.espn.com/f1/story/_/id/50389130/las-vegas-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions"
+  },
+  {
+   "nom": "GrandPrix.com – pénalité de Piastri à Las Vegas (18 nov. 2026)",
+   "url": "https://www.grandprix.com/news/piastri-faces-10-place-las-vegas-penalty-as-mclaren-gets-new-mercedes-turbo.html"
+  },
+  {
+   "nom": "Motorsport Week – présentation du GP de Las Vegas",
+   "url": "https://www.motorsportweek.com/2026/11/16/f1-las-vegas-gp-preview/"
+  },
+  {
+   "nom": "RacingNews365 – Horaires du GP d'Abu Dhabi 2026 (30 nov. 2026)",
+   "url": "https://racingnews365.com/2026-f1-abu-dhabi-grand-prix-yas-marina-time-schedule"
+  },
+  {
+   "nom": "RacingNews365 – Red Bull et McLaren à égalité avant Abu Dhabi (30 nov. 2026)",
+   "url": "https://racingnews365.com/red-bull-and-mclaren-gear-up-for-intense-f1-showdown-worth-millions"
+  },
+  {
+   "nom": "RacingNews365 – Fred Vesti remplace George Russell en EL1 à Abu Dhabi (1er déc. 2026)",
+   "url": "https://racingnews365.com/mercedes-make-george-russell-change-for-abu-dhabi-grand-prix-fp1"
+  },
+  {
+   "nom": "Gulf News – Abu Dhabi GP : Red Bull et McLaren se disputent la 3e place (30 nov. 2026)",
+   "url": "https://gulfnews.com/uae/abu-dhabi/abu-dhabi-gp-red-bull-and-mclaren-battle-for-third-place-1.500766023"
+  }
+ ]
 }

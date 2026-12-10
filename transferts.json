@@ -1,5 +1,5 @@
 {
- "maj": "8 décembre 2026",
+ "maj": "10 décembre 2026",
  "fenetre": "Mercato d'hiver : ouverture le 1er janvier 2027 (dates selon les pays)",
  "dates_fenetre": [
   {
@@ -32,6 +32,119 @@
   }
  ],
  "items": [
+  {
+   "joueur": "Alex Scott",
+   "de": "Bournemouth",
+   "vers": "Chelsea",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "avancé",
+   "texte": "Chelsea et Bournemouth seraient « pratiquement d'accord » pour le milieu de terrain, un dernier tour de négociation restant nécessaire, selon l'informateur Si Phillips (sptc.news), cité par TEAMtalk le 9 décembre ; Valentin Barco pourrait être inclus dans l'opération. Aucun montant confirmé ni annonce des clubs.",
+   "source": {
+    "nom": "TEAMtalk (d'après Si Phillips)",
+    "url": "https://www.teamtalk.com/chelsea/alex-scott-deal-valentin-barco-sacrifice-bournemouth"
+   },
+   "date": "2026-12-09"
+  },
+  {
+   "joueur": "Abde Ezzalzouli",
+   "de": "Betis",
+   "vers": "PSG",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le président du Betis, Ángel Haro, a jugé « accessible » la clause libératoire de 60 millions d'euros de l'ailier marocain et n'a pas exclu un départ cet hiver (Cadena COPE) ; le PSG s'intéresserait au joueur, selon Foot Mercato (9 décembre). Aucune offre annoncée.",
+   "source": {
+    "nom": "Foot Mercato",
+    "url": "https://www.footmercato.net/a3809867486186472068-psg-le-betis-sattend-au-depart-dabde-ezzalzouli"
+   },
+   "date": "2026-12-09"
+  },
+  {
+   "joueur": "Erling Haaland",
+   "de": "Man City",
+   "vers": "Barça",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le journaliste espagnol Francois Gallardo affirme sur X que l'attaquant a trouvé un accord pour rejoindre le FC Barcelone à l'été 2027 ; TEAMtalk (9 décembre), qui relaie l'information, souligne qu'aucun autre média ne la confirme. Haaland est sous contrat jusqu'en 2034 ; ni les clubs ni le joueur ne se sont exprimés.",
+   "source": {
+    "nom": "TEAMtalk (d'après Francois Gallardo)",
+    "url": "https://www.teamtalk.com/manchester-city/erling-haaland-man-city-striker-agrees-deal-join-barcelona-journalist"
+   },
+   "date": "2026-12-09",
+   "a_verifier": "Information d'une source unique, non confirmée par d'autres médias"
+  },
+  {
+   "joueur": "Francesco Pio Esposito",
+   "de": "Inter",
+   "vers": "Arsenal",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Arsenal multiplierait les vérifications sur l'attaquant de l'Inter, selon TEAMtalk (9 décembre) ; le directeur général de l'Inter, Giuseppe Marotta, a déclaré à Calciomercato que le club ne vend pas sauf si le joueur demande à partir, et l'agent du joueur assure que son avenir est à l'Inter.",
+   "source": {
+    "nom": "TEAMtalk",
+    "url": "https://www.teamtalk.com/arsenal/transfer-news-pio-esposito-striker-target-inter-sell-one-condition"
+   },
+   "date": "2026-12-09"
+  },
+  {
+   "joueur": "Lamine Camara",
+   "de": "Monaco",
+   "vers": "Liverpool",
+   "championnat": "ligue-1",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le milieu sénégalais de Monaco serait la recrue la plus probable de Liverpool en janvier, selon Pete O'Rourke (Football Insider), cité par TEAMtalk le 9 décembre ; Monaco serait prêt à vendre un joueur cet hiver. Aucune offre ni accord rapporté.",
+   "source": {
+    "nom": "TEAMtalk (d'après Football Insider)",
+    "url": "https://www.teamtalk.com/liverpool/likeliest-january-signing-named-lamine-camara-transfer-updates"
+   },
+   "date": "2026-12-09"
+  },
+  {
+   "joueur": "Trent Alexander-Arnold",
+   "de": "Real Madrid",
+   "vers": "Chelsea",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Chelsea étudierait le latéral droit parmi quatre options pour remplacer Malo Gusto, selon le journaliste Simon Phillips ; Fabrizio Romano indique toutefois que le Real Madrid ne compte pas le vendre en janvier et que le joueur ne pousse pas pour partir (TEAMtalk, 9 décembre).",
+   "source": {
+    "nom": "TEAMtalk (d'après Simon Phillips et Fabrizio Romano)",
+    "url": "https://www.teamtalk.com/chelsea/real-madrid-reach-decision-selling-trent-alexander-arnold-chelsea-january"
+   },
+   "date": "2026-12-09"
+  },
+  {
+   "joueur": "Pierre-Emerick Aubameyang",
+   "de": "La Corogne",
+   "vers": "",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Deux clubs de Ligue 1, non identifiés, suivent l'attaquant gabonais de 37 ans (7 buts en 12 matchs de Liga), selon Foot Mercato (9 décembre) ; La Corogne pourrait se montrer réticente à le laisser partir cet hiver.",
+   "source": {
+    "nom": "Foot Mercato",
+    "url": "https://www.footmercato.net/a9209416930897971772-mercato-pierre-emerick-aubameyang-ne-laisse-pas-insensible-2-clubs-de-ligue-1"
+   },
+   "date": "2026-12-09"
+  },
+  {
+   "joueur": "Gustavo Varela",
+   "de": "Monza",
+   "vers": "Tottenham",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Tottenham ferait partie des principaux prétendants à l'attaquant de Monza pour janvier, selon Tutto Juve, cité par TEAMtalk le 8 décembre ; Monza demanderait environ 50 millions d'euros et Naples, Côme, Arsenal et Liverpool seraient aussi intéressés. Aucun accord rapporté.",
+   "source": {
+    "nom": "TEAMtalk (d'après Tutto Juve)",
+    "url": "https://www.teamtalk.com/tottenham-hotspur/spurs-now-leading-contenders-sign-gustavo-varela-missing-de-zerbi-link"
+   },
+   "date": "2026-12-08"
+  },
   {
    "joueur": "JJ Gabriel",
    "de": "Man United",
@@ -87,149 +200,6 @@
     "url": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529"
    },
    "date": "2026-12-07"
-  },
-  {
-   "joueur": "Antonio Nusa",
-   "de": "Leipzig",
-   "vers": "",
-   "championnat": "bundesliga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Arsenal et le PSG s'intéresseraient à l'ailier norvégien de Leipzig, sous contrat jusqu'en 2029, selon TuttoMercatoWeb (7 décembre) ; le joueur a minimisé ces rumeurs.",
-   "source": {
-    "nom": "TuttoMercatoWeb – Calciomercato no stop (7 déc. 2026)",
-    "url": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529"
-   },
-   "date": "2026-12-07"
-  },
-  {
-   "joueur": "Leonardo Balerdi",
-   "de": "OM",
-   "vers": "Roma",
-   "championnat": "serie-a",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Prêté par l'OM à la Roma l'été dernier (1 million d'euros) avec une option d'achat de 9, 11 ou 14 millions d'euros selon son temps de jeu, le défenseur argentin devrait être conservé définitivement par le club romain, qui semble prêt à payer le montant maximal, selon TuttoMercatoWeb, repris par Foot Mercato dimanche 6 décembre. Les conditions sportives restent à préciser.",
-   "source": {
-    "nom": "Foot Mercato (d'après TuttoMercatoWeb)",
-    "url": "https://www.footmercato.net/a992958822814781336-mercato-om-un-joli-coup-a-plusieurs-millions-se-dessine-en-coulisses"
-   },
-   "date": "2026-12-06"
-  },
-  {
-   "joueur": "Nico Paz, Igor Thiago, Wesley, Rayan…",
-   "de": "",
-   "vers": "Man United",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Manchester United aurait ciblé sept joueurs (Jacobo Ramón, Nico Paz, Igor Thiago, Rayan, Wesley, Agustín Giay et « Flaco » López) et disposerait d'un budget de plus de 100 millions d'euros pour janvier, selon le quotidien espagnol AS, repris par Foot Mercato (article mis à jour le 6 décembre). Les cinq premiers ne seraient visés qu'en cas de maintien du club en Premier League, selon la même source.",
-   "source": {
-    "nom": "Foot Mercato (d'après AS)",
-    "url": "https://www.footmercato.net/a2648786712019083117-manchester-united-a-deja-cible-sept-joueurs-pour-sa-reconstruction"
-   },
-   "date": "2026-12-06"
-  },
-  {
-   "joueur": "Francesco Pio Esposito",
-   "de": "Inter",
-   "vers": "Bayern",
-   "championnat": "serie-a",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le Bayern Munich préparerait une offre de plus de 60 millions d'euros, bonus en plus, pour l'attaquant italien de l'Inter, selon La Repubblica, repris par la revue de presse de Sky Sports. Aucune offre officielle n'a été confirmée.",
-   "source": {
-    "nom": "Sky Sports (d'après La Repubblica)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk/13620148/nico-paz-transfer-real-madrid-left-amused-by-man-utd-boss-mauricio-pochettinos-interest-in-como-star-paper-talk"
-   },
-   "date": "2026-12-04",
-   "montant": "plus de 60 M€ + bonus (selon La Repubblica)"
-  },
-  {
-   "joueur": "Nico Paz",
-   "de": "Côme",
-   "vers": "Man United",
-   "championnat": "serie-a",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le Real Madrid, qui dispose d'une clause de rachat estimée à 80 millions d'euros sur le milieu argentin de Côme, s'amuserait de l'intérêt de Manchester United, selon The Sun, repris par la revue de presse de Sky Sports.",
-   "source": {
-    "nom": "Sky Sports (d'après The Sun)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk/13620148/nico-paz-transfer-real-madrid-left-amused-by-man-utd-boss-mauricio-pochettinos-interest-in-como-star-paper-talk"
-   },
-   "date": "2026-12-04",
-   "montant": "clause de rachat du Real Madrid : 80 M€ (selon The Sun)"
-  },
-  {
-   "joueur": "Dodô",
-   "de": "Fiorentina",
-   "vers": "Atlético",
-   "championnat": "serie-a",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "L'Atlético de Madrid serait proche d'un accord pour le latéral brésilien de la Fiorentina, selon le journaliste Matteo Moretto, cité par la revue de presse de Sky Sports.",
-   "source": {
-    "nom": "Sky Sports (d'après Matteo Moretto)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk/13620148/nico-paz-transfer-real-madrid-left-amused-by-man-utd-boss-mauricio-pochettinos-interest-in-como-star-paper-talk"
-   },
-   "date": "2026-12-04"
-  },
-  {
-   "joueur": "Younes Ebnoutalib",
-   "de": "Francfort",
-   "vers": "Dortmund",
-   "championnat": "bundesliga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "L'attaquant de l'Eintracht Francfort serait le candidat prioritaire du Borussia Dortmund pour remplacer Serhou Guirassy, selon Sky Allemagne, cité par la revue de presse de Sky Sports.",
-   "source": {
-    "nom": "Sky Sports (d'après Sky Allemagne)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk/13620148/nico-paz-transfer-real-madrid-left-amused-by-man-utd-boss-mauricio-pochettinos-interest-in-como-star-paper-talk"
-   },
-   "date": "2026-12-04"
-  },
-  {
-   "joueur": "Nathan Ngoy",
-   "de": "Lille",
-   "vers": "Man City",
-   "championnat": "ligue-1",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Manchester City s'est joint à la course pour le défenseur lillois, également suivi par le PSG et le Bayern Munich, selon le journaliste Sacha Tavolieri, cité par la revue de presse de Sky Sports.",
-   "source": {
-    "nom": "Sky Sports (d'après Sacha Tavolieri)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk/13620148/nico-paz-transfer-real-madrid-left-amused-by-man-utd-boss-mauricio-pochettinos-interest-in-como-star-paper-talk"
-   },
-   "date": "2026-12-04"
-  },
-  {
-   "joueur": "Endrick",
-   "de": "Real Madrid",
-   "vers": "Milan",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "L'attaquant brésilien de 20 ans souhaiterait quitter le Real Madrid dès janvier en raison de son faible temps de jeu, selon ESPN, et l'AC Milan ferait figure de favori pour l'accueillir, selon La Gazzetta dello Sport, informations reprises par Sky Sports vendredi 4 décembre. La forme du transfert (prêt ou vente) n'est pas précisée.",
-   "source": {
-    "nom": "Sky Sports (d'après ESPN et La Gazzetta dello Sport)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk"
-   },
-   "date": "2026-12-04"
-  },
-  {
-   "joueur": "Manu Koné",
-   "de": "Roma",
-   "vers": "",
-   "championnat": "serie-a",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le milieu français de 25 ans est suivi par plusieurs clubs de Premier League, mais la Roma ne compte pas le vendre en janvier, sauf offre impossible à refuser, selon le Corriere dello Sport, repris par Sky Sports vendredi 4 décembre.",
-   "source": {
-    "nom": "Sky Sports (d'après le Corriere dello Sport)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk"
-   },
-   "date": "2026-12-04",
-   "a_verifier": "FootballTransfers évoquait le 3 décembre un « accord » trouvé par la Roma pour un transfert en janvier, sans source nommée ni club acheteur ; information contradictoire non retenue."
   }
  ]
 }

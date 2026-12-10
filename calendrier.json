@@ -1,5 +1,5 @@
 {
- "maj": "9 décembre 2026",
+ "maj": "10 décembre 2026",
  "competitions": [
   {
    "id": "ligue-1",
@@ -143,14 +143,8 @@
   {
    "id": "liga",
    "nom": "Liga",
-   "journee": "Match en retard Rayo-Athletic (9 décembre) et 16e journée (11-14 décembre)",
+   "journee": "16e journée (11-14 décembre)",
    "matchs": [
-    {
-     "date": "2026-12-09",
-     "heure": "20:00",
-     "dom": "Rayo Vallecano",
-     "ext": "Athletic Bilbao"
-    },
     {
      "date": "2026-12-11",
      "heure": "21:00",
@@ -212,7 +206,7 @@
      "ext": "Celta Vigo"
     }
    ],
-   "note": "Lundi 7 décembre (fin de la 15e journée) : Séville 6-1 Malaga, selon Foot Mercato et EFE (Infobae). Programme et horaires de la 16e journée selon Maxifoot. Rayo-Athletic (8e journée), interrompu à 0-0 à la 25e minute, reprendra le 9 décembre à huis clos à Vallecas pour les 65 minutes restantes, selon Bilbao Hiria."
+   "note": "Mercredi 9 décembre (match en retard de la 8e journée, repris à huis clos) : Rayo Vallecano 0-5 Athletic Bilbao, selon LaLiga et Foot Mercato. Lundi 7 décembre (fin de la 15e journée) : Séville 6-1 Malaga. Programme et horaires de la 16e journée selon Maxifoot."
   },
   {
    "id": "serie-a",
@@ -347,64 +341,118 @@
   {
    "id": "ligue-des-champions",
    "nom": "Ligue des champions",
-   "journee": "6e journée, suite (phase de ligue, mercredi 9 décembre)",
+   "journee": "7e journée (phase de ligue, 19-20 janvier 2027)",
    "matchs": [
     {
-     "date": "2026-12-09",
+     "date": "2027-01-19",
      "heure": "18:45",
-     "dom": "Betis",
-     "ext": "Côme"
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "18:45",
-     "dom": "Slovan Bratislava",
-     "ext": "Shakhtar Donetsk"
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "21:00",
-     "dom": "Arsenal",
-     "ext": "Real Madrid"
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "21:00",
-     "dom": "Dortmund",
-     "ext": "Inter"
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "21:00",
-     "dom": "LASK",
-     "ext": "Fenerbahçe"
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "21:00",
-     "dom": "Liverpool",
-     "ext": "Porto"
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "21:00",
-     "dom": "PSV",
+     "dom": "Bodø/Glimt",
      "ext": "Atlético"
     },
     {
-     "date": "2026-12-09",
-     "heure": "21:00",
-     "dom": "Lens",
-     "ext": "Bodø/Glimt"
+     "date": "2027-01-19",
+     "heure": "18:45",
+     "dom": "Galatasaray",
+     "ext": "Feyenoord"
     },
     {
-     "date": "2026-12-09",
+     "date": "2027-01-19",
+     "heure": "21:00",
+     "dom": "AEK Athènes",
+     "ext": "Roma"
+    },
+    {
+     "date": "2027-01-19",
+     "heure": "21:00",
+     "dom": "Aston Villa",
+     "ext": "Dortmund"
+    },
+    {
+     "date": "2027-01-19",
+     "heure": "21:00",
+     "dom": "Inter",
+     "ext": "Liverpool"
+    },
+    {
+     "date": "2027-01-19",
+     "heure": "21:00",
+     "dom": "Porto",
+     "ext": "Slavia Prague"
+    },
+    {
+     "date": "2027-01-19",
+     "heure": "21:00",
+     "dom": "Lille",
+     "ext": "Slovan Bratislava"
+    },
+    {
+     "date": "2027-01-19",
+     "heure": "21:00",
+     "dom": "Real Madrid",
+     "ext": "LASK"
+    },
+    {
+     "date": "2027-01-19",
      "heure": "21:00",
      "dom": "Stuttgart",
-     "ext": "Lille"
+     "ext": "Club Bruges"
+    },
+    {
+     "date": "2027-01-20",
+     "heure": "18:45",
+     "dom": "Fenerbahçe",
+     "ext": "Villarreal"
+    },
+    {
+     "date": "2027-01-20",
+     "heure": "18:45",
+     "dom": "Sabah",
+     "ext": "Naples"
+    },
+    {
+     "date": "2027-01-20",
+     "heure": "21:00",
+     "dom": "Côme",
+     "ext": "PSG"
+    },
+    {
+     "date": "2027-01-20",
+     "heure": "21:00",
+     "dom": "Man United",
+     "ext": "Bayern Munich"
+    },
+    {
+     "date": "2027-01-20",
+     "heure": "21:00",
+     "dom": "Leipzig",
+     "ext": "Shakhtar Donetsk"
+    },
+    {
+     "date": "2027-01-20",
+     "heure": "21:00",
+     "dom": "Lens",
+     "ext": "Man City"
+    },
+    {
+     "date": "2027-01-20",
+     "heure": "21:00",
+     "dom": "Betis",
+     "ext": "Arsenal"
+    },
+    {
+     "date": "2027-01-20",
+     "heure": "21:00",
+     "dom": "Sporting",
+     "ext": "Barcelone"
+    },
+    {
+     "date": "2027-01-20",
+     "heure": "21:00",
+     "dom": "Viking",
+     "ext": "PSV"
     }
    ],
-   "note": "Mardi 8 décembre (1re partie de la 6e journée) : Barcelone 2-1 Man City, Aston Villa 1-1 PSG, Bayern 3-5 Slavia Prague, Man United 1-1 Leipzig, Naples 2-1 Club Bruges, AEK 3-3 Galatasaray, Roma 0-0 Sporting, Viking 3-2 Feyenoord, Villarreal 4-2 Sabah, selon l'UEFA et CBS Sports. Programme et horaires (heure de Paris) du mercredi relevés sur Maxifoot ; calendrier de la phase de ligue selon l'UEFA."
+   "note": "Mercredi 9 décembre (fin de la 6e journée) : Arsenal 2-4 Real Madrid, Liverpool 1-2 Porto, Dortmund 2-1 Inter, Lens 4-0 Bodø/Glimt, Stuttgart 0-1 Lille, PSV 1-1 Atlético, LASK 2-2 Fenerbahçe, Betis 0-0 Côme, Slovan Bratislava 0-3 Shakhtar, selon Foot Mercato. Programme et horaires (heure de Paris) de la 7e journée selon l'UEFA ; 8e et dernière journée le mercredi 27 janvier 2027 (18 matchs à 21 h, dont Liverpool-Lens, Roma-Lille, Barcelone-Côme et PSG-Galatasaray)."
   },
   {
    "id": "ligue-europa",
@@ -648,6 +696,14 @@
  ],
  "sources": [
   {
+   "nom": "Foot Mercato – résultats du mercredi 9 décembre 2026",
+   "url": "https://www.footmercato.net/live/2026-12-09"
+  },
+  {
+   "nom": "LaLiga – Rayo Vallecano 0-5 Athletic Club (9 déc. 2026)",
+   "url": "https://www.laliga.com/en-FR/match/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-athletic-club-8"
+  },
+  {
    "nom": "Foot Mercato – résultats du lundi 7 décembre 2026",
    "url": "https://www.footmercato.net/live/2026-12-07"
   },
@@ -698,10 +754,6 @@
   {
    "nom": "Maxifoot – Ligue Conférence 2026-27, 5e journée (programme)",
    "url": "https://m.maxifoot.fr/resultat-ligue-conference-phase-groupe-journee-5.htm"
-  },
-  {
-   "nom": "Bilbao Hiria – Rayo-Athletic reprendra le 9 décembre à huis clos (29 oct. 2026)",
-   "url": "https://bilbaohiria.com/deportes/rayo-athletic-nueva-fecha-9-diciembre-puerta-cerrada"
   },
   {
    "nom": "LFP – Programmation TV de la J13 à la J18 (20 oct. 2026)",
