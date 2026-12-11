@@ -1,87 +1,87 @@
 {
  "titre": "Les Tesselles du week-end",
- "periode": "4-6 décembre 2026",
- "publie": "2026-12-04",
- "intro": "Thomas Mann de retour en Allemagne chez Pawel Pawlikowski, les dessins originaux de Benjamin Lacombe, Dédé Saint-Prix au Trianon, le nouveau Blueberry de Christophe Blain et Joann Sfar et la Biennale de Dakar : cinq sorties pour le week-end du 4 au 6 décembre.",
+ "periode": "11-13 décembre 2026",
+ "publie": "2026-12-11",
+ "intro": "Une noce nantaise chez Christophe Honoré, l'adolescence des filles au Grand Palais, le jazz manouche des frères Ferré, Reiser l'écologiste chez Glénat et le festival Dakar Court : cinq sorties pour le week-end du 11 au 13 décembre.",
  "items": [
   {
    "n": 1,
    "discipline": "cinéma",
-   "titre": "Fatherland",
-   "qui": "Pawel Pawlikowski",
-   "quoi": "En 1949, l'écrivain Thomas Mann retourne en Allemagne avec sa fille Erika, dans un pays qu'il avait fui. Sandra Hüller, Hanns Zischler et August Diehl tiennent les rôles principaux.",
+   "titre": "Mariage au goût d'orange",
+   "qui": "Christophe Honoré",
+   "quoi": "En 1978, dans les faubourgs de Nantes, la famille Puig se réunit pour le mariage du plus jeune fils, tandis que le père banni reste absent. Adaptation par le cinéaste de sa propre pièce Le Ciel de Nantes, avec Adèle Exarchopoulos, Vincent Lacoste et Paul Kircher, présentée à Cannes Première en mai 2026.",
    "ou": "en salles",
-   "quand": "Sorti le mercredi 2 décembre 2026",
+   "quand": "Sorti le mercredi 9 décembre 2026",
    "prix": null,
-   "pourquoi": "Prix de la mise en scène au Festival de Cannes 2026 (ex aequo), le film repose selon Pierre Henri, de L'Officiel des spectacles, « sur la grande maîtrise de sa mise en scène ».",
-   "pays": "Poland",
+   "pourquoi": "Martina Barone, de nss magazine, y voit « une œuvre qui possède l'envergure du théâtre », selon la revue de presse de NoteCritique.",
+   "pays": "France",
    "source": {
-    "nom": "L'Officiel des spectacles",
-    "url": "https://www.offi.fr/tendances/cinema/fatherland-la-gloire-de-mon-pere-1182.html"
+    "nom": "NoteCritique",
+    "url": "https://www.notecritique.fr/sorties-cinema-du-9-decembre-2026/"
    }
   },
   {
    "n": 2,
    "discipline": "arts",
-   "titre": "Rêves de papier",
-   "qui": "Benjamin Lacombe",
-   "quoi": "Exposition personnelle de l'illustrateur, qui réunit près d'une centaine de peintures originales et des croquis inédits. Les œuvres sont présentées dans une scénographie immersive conçue pour l'occasion.",
-   "ou": "Galerie Daniel Maghen, Paris",
-   "quand": "Du jeudi 3 décembre 2026 au 9 janvier 2027 (horaires à vérifier auprès de la galerie)",
-   "prix": null,
-   "pourquoi": "Sortiraparis classe l'exposition parmi les nouveautés parisiennes de décembre et met en avant ses dessins préparatoires jamais montrés.",
+   "titre": "Girls : adolescence, mode et rébellion",
+   "qui": "Elisa De Wyngaert (commissaire), d'après l'exposition du MoMu d'Anvers",
+   "quoi": "L'exposition réunit plus de 150 pièces sur l'adolescence féminine à travers l'art, la mode et la photographie, dont des œuvres de Louise Bourgeois. Elle comprend notamment une reconstitution de la chambre des sœurs Lisbon de Virgin Suicides, selon l'AFP.",
+   "ou": "Grand Palais, 3 avenue du Général-Eisenhower, Paris 8e",
+   "quand": "Du 9 décembre 2026 au 21 mars 2027, du mardi au dimanche, nocturne le vendredi (horaires à vérifier)",
+   "prix": "15 € (réduit 12 €), gratuit pour les moins de 18 ans",
+   "pourquoi": "Cyrielle d'Alexandrie, dans Unidivers, qualifie la démarche participative du projet d'« ambition substantielle ».",
    "pays": "France",
    "source": {
-    "nom": "Sortiraparis",
-    "url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/guides/290145-new-in-paris-these-exhibitions-opening-in-december-2026"
+    "nom": "Unidivers",
+    "url": "https://unidivers.fr/paris-girls-au-grand-palais-quand-les-adolescentes-cessent-detre-des-muses/"
    }
   },
   {
    "n": 3,
    "discipline": "musique",
-   "titre": "Dédé Saint-Prix en concert",
-   "qui": "Dédé Saint-Prix",
-   "quoi": "Le musicien martiniquais, qui revendique plus de 60 ans de carrière et plus de 25 albums, défend notamment le chouval bwa. Accompagné de percussions et d'un groupe, il présente aussi son dernier album, Back to the Roots.",
-   "ou": "Le Trianon, 80 boulevard de Rochechouart, Paris 18e",
-   "quand": "Dimanche 6 décembre 2026 à 18h",
-   "prix": "De 38,50 à 44 €",
-   "pourquoi": "Selon l'agenda de la Ville de Paris, le concert met en avant la culture martiniquaise et la langue créole.",
+   "titre": "Boulou & Elios Ferré invitent Ludovic Beier",
+   "qui": "Boulou et Elios Ferré, avec Ludovic Beier",
+   "quoi": "Les deux guitaristes de jazz manouche sont accompagnés de l'accordéoniste Ludovic Beier. Le trio rend hommage à Matelo, Baro et Sarane Ferré.",
+   "ou": "Sunset Sunside, Paris 1er (métro Châtelet)",
+   "quand": "Samedi 12 décembre 2026 à 20h30",
+   "prix": "38,50 €",
+   "pourquoi": "Selon L'Agenda culturel, le concert salue Matelo, Baro et Sarane Ferré comme les inventeurs de la valse swing.",
    "pays": "France",
    "source": {
-    "nom": "Paris.fr (agenda de la Ville de Paris)",
-    "url": "https://www.paris.fr/evenements/dede-saint-prix-en-concert-exceptionnel-au-trianon-le-6-decembre-a-18h-126010"
+    "nom": "L'Agenda culturel",
+    "url": "https://75.agendaculturel.fr/concert/boulou-elios-ferre-invitent-ludovic-beier.html"
    }
   },
   {
    "n": 4,
    "discipline": "BD",
-   "titre": "Une aventure du lieutenant Blueberry, vol. 2 : Les Hommes de non-justice",
-   "qui": "Christophe Blain, d'après une histoire de Joann Sfar",
-   "quoi": "Second et dernier tome du diptyque ouvert avec Amertume Apache (2019), dans lequel Blueberry tente d'éviter l'escalade entre soldats et Apaches après le meurtre de deux Amérindiennes. L'album de 72 pages paraît chez Dargaud, tiré à 70 000 exemplaires selon Livres Hebdo.",
+   "titre": "Reiser, l'homme qui parlait au soleil",
+   "qui": "Jean-Marc Reiser, textes de Jean-Marc Parisis",
+   "quoi": "Recueil consacré aux idées écologiques du dessinateur Jean-Marc Reiser, publié par Glénat. Les dessins sont accompagnés de textes de l'écrivain Jean-Marc Parisis.",
    "ou": "en librairie",
-   "quand": "Paru le vendredi 4 décembre 2026",
-   "prix": "18,50 €",
-   "pourquoi": "Selon la critique d'Anne-Claire Norot publiée par Livres Hebdo, Christophe Blain « orchestre à merveille ce huis clos à ciel ouvert ».",
+   "quand": "Paru le mercredi 9 décembre 2026 (Glénat)",
+   "prix": "À partir de 23 €",
+   "pourquoi": "Dans sa sélection des nouveautés BD de décembre, L'Éclaireur Fnac met en avant « l'esprit libre, mordant et terriblement actuel » de Reiser.",
    "pays": "France",
    "source": {
-    "nom": "Livres Hebdo",
-    "url": "https://www.livreshebdo.fr/article/joann-sfar-et-christophe-blain-une-aventure-du-lieutenant-blueberry-vol-2-les-hommes-de-non"
+    "nom": "L'Éclaireur Fnac",
+    "url": "https://leclaireur.fnac.com/selection/cp57668-le-top-des-nouveautes-de-decembre-bd-bd-jeunesse/"
    }
   },
   {
    "n": 5,
-   "discipline": "arts",
-   "titre": "Dak'Art 2026, 16e Biennale de l'art africain contemporain",
-   "qui": "Morad Montazami (directeur artistique)",
-   "quoi": "La biennale a pour thème « (Anti)fragilité, arts de la réparation et stratégies du contrecoup », avec la République démocratique du Congo comme pays invité d'honneur. L'exposition internationale réunit 54 propositions artistiques et une section design dans l'ancien Palais de justice du Cap Manuel.",
-   "ou": "Dakar (ancien Palais de justice du Cap Manuel, Galerie nationale d'art et expositions « Off » dans la ville)",
-   "quand": "Jusqu'au 19 décembre 2026, tous les jours de 10h à 19h",
-   "prix": "Gratuit (programme officiel)",
-   "pourquoi": "Selon l'Associated Press, reprise par Gulf Today, Morad Montazami décrit l'antifragilité comme « un concept paradoxal » et plus de 450 expositions éphémères accompagnent la biennale dans la ville.",
+   "discipline": "cinéma",
+   "titre": "Dakar Court, 9e Festival international du court-métrage de Dakar",
+   "qui": "Association Cinemarekk et Institut français du Sénégal",
+   "quoi": "Le festival présente en compétition des courts-métrages de fiction de cinéastes africains et de la diaspora. Les projections ont lieu au Musée des Civilisations noires, à l'Institut français du Sénégal et au cinéma Pathé.",
+   "ou": "Dakar (Musée des Civilisations noires, Institut français du Sénégal, cinéma Pathé)",
+   "quand": "Jusqu'au samedi 12 décembre 2026",
+   "prix": null,
+   "pourquoi": "Selon Les Dépêches de Brazzaville, le festival entend « faire naître une véritable politique du court métrage ».",
    "pays": "Senegal",
    "source": {
-    "nom": "Bénin Web TV",
-    "url": "https://beninwebtv.bj/biennale-de-dakar-2026-les-expositions-ouvrent-au-public-des-le-20-novembre/"
+    "nom": "Au Sénégal",
+    "url": "https://au-senegal.com/festival-international-du-court-metrage-de-dakar-9e-edition,18647.html?lang=fr"
    }
   }
  ]

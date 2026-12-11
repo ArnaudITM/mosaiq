@@ -1,5 +1,5 @@
 {
- "maj": "clôture du mercredi 9 décembre 2026 pour le CAC 40, le S&P 500 et le Nasdaq Composite ; EUR/USD : cours de référence BCE du 9 décembre",
+ "maj": "clôture du jeudi 10 décembre 2026 pour le CAC 40, le S&P 500 et le Nasdaq Composite ; EUR/USD : cours de référence BCE du 10 décembre",
  "frequence": "quotidienne",
  "series": [
   {
@@ -7,10 +7,6 @@
    "nom": "CAC 40",
    "unite": "pts",
    "points": [
-    [
-     "2026-11-11",
-     8332.87
-    ],
     [
      "2026-11-12",
      8361.36
@@ -90,6 +86,10 @@
     [
      "2026-12-09",
      8375.78
+    ],
+    [
+     "2026-12-10",
+     8260.81
     ]
    ]
   },
@@ -98,10 +98,6 @@
    "nom": "S&P 500",
    "unite": "pts",
    "points": [
-    [
-     "2026-11-11",
-     7619.38
-    ],
     [
      "2026-11-12",
      7592.4
@@ -177,6 +173,10 @@
     [
      "2026-12-09",
      7258.07
+    ],
+    [
+     "2026-12-10",
+     7046.57
     ]
    ]
   },
@@ -185,10 +185,6 @@
    "nom": "Nasdaq Composite",
    "unite": "pts",
    "points": [
-    [
-     "2026-11-11",
-     25466.19
-    ],
     [
      "2026-11-12",
      25366.09
@@ -264,6 +260,10 @@
     [
      "2026-12-09",
      24063.38
+    ],
+    [
+     "2026-12-10",
+     23334.34
     ]
    ]
   },
@@ -273,10 +273,6 @@
    "unite": "USD pour 1 EUR",
    "note": "Cours de référence quotidien de la BCE (fixing vers 14h15 CET), et non cours de clôture de marché.",
    "points": [
-    [
-     "2026-11-11",
-     1.1127
-    ],
     [
      "2026-11-12",
      1.1081
@@ -356,11 +352,15 @@
     [
      "2026-12-09",
      1.088
+    ],
+    [
+     "2026-12-10",
+     1.0855
     ]
    ]
   }
  ],
- "absent": "Séance du 9/12 : CAC 40 +0,79 % (+65,32 points) à 8 375,78 points, fin de trois séances de baisse, porté par Safran et Airbus avant la décision de la Fed, selon l'AFP reprise par Boursorama et Zonebourse ; Nexans −20,61 %. S&P 500 +0,01 % à 7 258,07 (+0,99 point), Nasdaq Composite +0,16 % à 24 063,38 (+37,28), Dow Jones −0,01 % à 50 735,17 (−3,63), selon AP via Yahoo Finance, le jour où la Fed a relevé ses taux à 4 %-4,25 %. EUR/USD BCE du 9/12 : 1,0880 (contre 1,0846 le 8/12). La valeur du 3/12 (1,0827) reste déduite du cours inverse publié par Euro-rates.info. Fenêtre glissante depuis le 11/11 pour toutes les séries (21 séances pour le CAC 40 et l'EUR/USD, 20 pour le S&P 500 et le Nasdaq, Wall Street ayant été fermée le 26/11 pour Thanksgiving) ; points du 10/11 retirés le 10/12. Brent non fourni en série quotidienne (voir afrique_marches.json).",
+ "absent": "Séance du 10/12 : CAC 40 −1,37 % à 8 260,81 points, sous les 8 300, après la hausse des taux de la Fed et l'inflation américaine à 3,7 %, selon Zonebourse et BFM Bourse. S&P 500 −2,91 % à 7 046,57 (−211,50 points), Nasdaq Composite −3,03 % à 23 334,34 (−729,04), Dow Jones −3,13 % à 49 148,59 (−1 586,58), selon AP via Yahoo Finance et Spectrum News. EUR/USD BCE du 10/12 : 1,0855 (contre 1,0880 le 9/12). La valeur du 3/12 (1,0827) reste déduite du cours inverse publié par Euro-rates.info. Fenêtre glissante depuis le 12/11 pour toutes les séries (21 séances pour le CAC 40 et l'EUR/USD, 20 pour le S&P 500 et le Nasdaq, Wall Street ayant été fermée le 26/11 pour Thanksgiving) ; points du 11/11 retirés le 11/12. Brent non fourni en série quotidienne (voir afrique_marches.json).",
  "sources": [
   {
    "nom": "Boursorama – historique CAC 40",
@@ -680,6 +680,26 @@
   },
   {
    "nom": "BCE – cours de référence du 9/12/2026",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "Zonebourse – CAC 40 : la Bourse de Paris clôture en net repli après les annonces de la Fed (10/12/2026)",
+   "url": "https://www.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-cloture-en-net-repli-apres-les-annonces-de-la-fed-ce7850d8db88f621"
+  },
+  {
+   "nom": "BFM Bourse – Plombé par Wall Street et les craintes sur l'IA, le CAC 40 recule de 1,4 % (10/12/2026)",
+   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-plombe-par-wall-street-et-les-craintes-sur-l-ia-le-cac-40-recule-de-14-1175408.html"
+  },
+  {
+   "nom": "AP via Yahoo Finance – How major US stock indexes fared Thursday 12/10/2026",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"
+  },
+  {
+   "nom": "AP via Spectrum News – The S&P 500 sinks 2.9% as inflation stays high (10/12/2026)",
+   "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high"
+  },
+  {
+   "nom": "BCE – cours de référence du 10/12/2026",
    "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
   }
  ]

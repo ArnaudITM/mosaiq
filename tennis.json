@@ -1,5 +1,5 @@
 {
- "maj": "10 décembre 2026 – Pas de nouveau classement depuis celui du 7 décembre (atptour.com) : top 20 ATP et Français du top 100 inchangés (Fils 6e, Van Assche 33e, Humbert 38e, Halys 45e, Géa 48e, Rinderknech 57e, Mannarino 59e, Atmane 75e, Droguet 80e, Jacquet 86e, Bonzi 93e). Top 20 WTA tel que consulté sur wtatennis.com le 7 décembre ; Françaises du top 100 : Parry (34e) confirmée, Jeanjean et Ferro non revérifiées. Next Gen ATP Finals du 9 au 13 décembre à Reggio de Calabre (Last Word on Tennis), avec le Français Moïse Kouamé, vainqueur de son premier match (ATP). Six Kings Slam : 27, 28 et 30 décembre à Riyad, sans Jannik Sinner (opéré du genou), remplacé par Daniil Medvedev, selon Tennis Uptodate (29 nov.) et A Digital Boom (5 déc.). Calendrier : exhibition Alcaraz-Fonseca à São Paulo le 12 décembre ; ATP Awards à partir du 14 décembre ; puis United Cup et Open d'Australie.",
+ "maj": "11 décembre 2026 – Pas de nouveau classement depuis celui du 7 décembre (atptour.com) : top 20 ATP et Français du top 100 inchangés (Fils 6e, Van Assche 33e, Humbert 38e, Halys 45e, Géa 48e, Rinderknech 57e, Mannarino 59e, Atmane 75e, Droguet 80e, Jacquet 86e, Bonzi 93e). Top 20 WTA tel que consulté sur wtatennis.com le 7 décembre ; Françaises du top 100 : Parry (34e) confirmée, Jeanjean et Ferro non revérifiées. Next Gen ATP Finals du 9 au 13 décembre à Reggio de Calabre : Moïse Kouamé, vainqueur de son premier match, affrontait Jan Kumstat jeudi (programme ATP) ; résultat non obtenu au moment de la rédaction. Six Kings Slam : 27, 28 et 30 décembre à Riyad, sans Jannik Sinner, remplacé par Daniil Medvedev, selon Tennis Uptodate (29 nov.) et A Digital Boom (5 déc.). Calendrier : exhibition Alcaraz-Fonseca à São Paulo le 12 décembre ; ATP Awards à partir du 14 décembre ; puis United Cup et Open d'Australie.",
  "atp": {
   "date": "7 décembre 2026 (classement officiel ATP)",
   "top": [
@@ -452,6 +452,14 @@
  ],
  "infos": [
   {
+   "titre": "Next Gen ATP Finals : Kouamé face à Kumstat pour son deuxième match",
+   "texte": "Après sa victoire contre Pierluigi Basile, Moïse Kouamé affrontait le Tchèque Jan Kumstat jeudi en deuxième match de la journée sur le court central de Reggio de Calabre, selon le programme publié par l'ATP ; le résultat n'était pas disponible au moment de la rédaction. Kumstat avait battu le Japonais Rei Sakamoto 4-1, 4-1, 4-1 lors de la première journée. Le Français de 17 ans est le plus jeune qualifié en neuf éditions du tournoi, rappelle l'ATP.",
+   "source": {
+    "nom": "ATP – Next Gen ATP Finals 2026 : programme",
+    "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-schedule"
+   }
+  },
+  {
    "titre": "Next Gen ATP Finals : Kouamé sauve huit balles de match pour son entrée",
    "texte": "Moïse Kouamé a battu l'Italien Pierluigi Basile 2-4, 2-4, 4-1, 4-3 (9), 4-3 (7) mercredi à Reggio de Calabre, lors de la première journée des Next Gen ATP Finals, après avoir sauvé huit balles de match, un record sur le circuit cette saison, selon l'ATP. Le Français de 17 ans, 135e mondial et entraîné par Richard Gasquet, est le plus jeune qualifié de l'histoire de l'épreuve, selon la même source. Dans le même groupe, le Tchèque Jan Kumstat a battu le Japonais Rei Sakamoto 4-1, 4-1, 4-1. Le tournoi, réservé aux huit meilleurs joueurs de 20 ans et moins, se dispute jusqu'au 13 décembre en sets de quatre jeux, selon Last Word on Tennis.",
    "source": {
@@ -645,6 +653,10 @@
   }
  ],
  "sources": [
+  {
+   "nom": "ATP – Next Gen ATP Finals 2026 : programme",
+   "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-schedule"
+  },
   {
    "nom": "ATP – Kouamé sauve huit balles de match à la Next Gen ATP Finals (9 déc. 2026)",
    "url": "https://www.atptour.com/en/news/kouame-basile-sakamoto-kumstat-next-gen-atp-finals-2026-wednesday"

@@ -1,5 +1,5 @@
 {
- "maj": "10 décembre 2026",
+ "maj": "11 décembre 2026",
  "competitions": [
   {
    "id": "ligue-1",
@@ -457,234 +457,125 @@
   {
    "id": "ligue-europa",
    "nom": "Ligue Europa",
-   "journee": "6e journée (phase de ligue, jeudi 10 décembre)",
-   "matchs": [
-    {
-     "date": "2026-12-10",
-     "heure": "18:45",
-     "dom": "AZ Alkmaar",
-     "ext": "Sturm Graz"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "18:45",
-     "dom": "Ararat-Armenia",
-     "ext": "NEC Nimègue"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "18:45",
-     "dom": "Hapoel Beer Sheva",
-     "ext": "Juventus"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "18:45",
-     "dom": "Jagiellonia Białystok",
-     "ext": "Crystal Palace"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "18:45",
-     "dom": "OM",
-     "ext": "Celta Vigo"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "18:45",
-     "dom": "Omonia Nicosie",
-     "ext": "Celtic"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "18:45",
-     "dom": "Anderlecht",
-     "ext": "Hoffenheim"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "18:45",
-     "dom": "Rennes",
-     "ext": "Dinamo Zagreb"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "21:00",
-     "dom": "Milan",
-     "ext": "Sunderland"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "21:00",
-     "dom": "Leverkusen",
-     "ext": "Beşiktaş"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "21:00",
-     "dom": "Benfica",
-     "ext": "OFI Crète"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "21:00",
-     "dom": "Bournemouth",
-     "ext": "Plzeň"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "21:00",
-     "dom": "Lech Poznań",
-     "ext": "Ferencváros"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "21:00",
-     "dom": "Levski Sofia",
-     "ext": "Lillestrøm"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "21:00",
-     "dom": "Celje",
-     "ext": "Olympiakos"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "21:00",
-     "dom": "OL",
-     "ext": "Union Saint-Gilloise"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "21:00",
-     "dom": "Real Sociedad",
-     "ext": "Torreense"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "21:00",
-     "dom": "Salzbourg",
-     "ext": "Sparta Prague"
-    }
-   ],
-   "note": "Programme et horaires (heure de Paris) relevés sur Maxifoot. 5e journée (26 novembre) : OM-Levski Sofia 1-0, OL-Lillestrøm 0-0, NEC Nimègue-Rennes 3-1."
+   "journee": "7e journée (phase de ligue, janvier 2027)",
+   "matchs": [],
+   "note": "Jeudi 10 décembre (6e journée) : OM 1-1 Celta Vigo, Rennes 2-1 Dinamo Zagreb, OL 2-2 Union Saint-Gilloise, Milan 3-0 Sunderland, Benfica 6-1 OFI Crète, Leverkusen 4-0 Beşiktaş, Bournemouth 2-3 Viktoria Plzeň, Hapoel Beer Sheva 1-5 Juventus, selon Foot Mercato. La Juventus prend la tête (16 points) ; Rennes est 17e et l'OL 18e (9 points), l'OM 24e (7 points), dernière place qualificative pour les barrages, selon Foot Mercato. Deux journées restent à jouer en janvier ; l'OL se déplacera à Jagiellonia. Programme et horaires de la 7e journée non encore vérifiés."
   },
   {
    "id": "ligue-conference",
    "nom": "Ligue Conférence",
-   "journee": "5e journée (phase de ligue, jeudi 10 décembre)",
+   "journee": "6e journée (phase de ligue, jeudi 17 décembre)",
    "matchs": [
     {
-     "date": "2026-12-10",
-     "heure": "16:30",
-     "dom": "Kairat Almaty",
-     "ext": "Universitatea Craiova"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "18:45",
-     "dom": "Saburtalo",
-     "ext": "Étoile rouge de Belgrade"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "18:45",
-     "dom": "Copenhague",
-     "ext": "Lugano"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "18:45",
-     "dom": "Getafe",
-     "ext": "Escaldes"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "18:45",
-     "dom": "Kuopio PS",
-     "ext": "CSKA Sofia"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "18:45",
-     "dom": "Lincoln Red Imps",
-     "ext": "Midtjylland"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "18:45",
-     "dom": "Riga",
-     "ext": "Atalanta"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "18:45",
-     "dom": "Fribourg",
-     "ext": "Panathinaïkos"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "18:45",
-     "dom": "Brann Bergen",
-     "ext": "Braga"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "18:45",
-     "dom": "Trabzonspor",
-     "ext": "Jablonec"
-    },
-    {
-     "date": "2026-12-10",
+     "date": "2026-12-17",
      "heure": "21:00",
-     "dom": "AGF Aarhus",
-     "ext": "Twente"
+     "dom": "Ajax",
+     "ext": "Getafe"
     },
     {
-     "date": "2026-12-10",
+     "date": "2026-12-17",
      "heure": "21:00",
-     "dom": "Brighton",
-     "ext": "Monaco"
+     "dom": "Atalanta",
+     "ext": "Mjällby"
     },
     {
-     "date": "2026-12-10",
+     "date": "2026-12-17",
      "heure": "21:00",
-     "dom": "Thoune",
-     "ext": "La Gantoise"
+     "dom": "Borac Banja Luka",
+     "ext": "Riga"
     },
     {
-     "date": "2026-12-10",
+     "date": "2026-12-17",
      "heure": "21:00",
-     "dom": "Hajduk Split",
-     "ext": "Nordsjælland"
+     "dom": "Braga",
+     "ext": "Egnatia"
     },
     {
-     "date": "2026-12-10",
+     "date": "2026-12-17",
      "heure": "21:00",
-     "dom": "Hearts",
-     "ext": "Borac Banja Luka"
+     "dom": "Étoile rouge de Belgrade",
+     "ext": "Trabzonspor"
     },
     {
-     "date": "2026-12-10",
+     "date": "2026-12-17",
      "heure": "21:00",
-     "dom": "Egnatia",
-     "ext": "Kauno Žalgiris"
+     "dom": "CSKA Sofia",
+     "ext": "Thoune"
     },
     {
-     "date": "2026-12-10",
+     "date": "2026-12-17",
      "heure": "21:00",
-     "dom": "Mjällby",
-     "ext": "Pafos"
+     "dom": "La Gantoise",
+     "ext": "Brann Bergen"
     },
     {
-     "date": "2026-12-10",
+     "date": "2026-12-17",
      "heure": "21:00",
-     "dom": "Saint-Trond",
-     "ext": "Ajax"
+     "dom": "Inter Club d'Escaldes",
+     "ext": "AGF Aarhus"
+    },
+    {
+     "date": "2026-12-17",
+     "heure": "21:00",
+     "dom": "Jablonec",
+     "ext": "Iberia 1999"
+    },
+    {
+     "date": "2026-12-17",
+     "heure": "21:00",
+     "dom": "Kauno Žalgiris",
+     "ext": "Fribourg"
+    },
+    {
+     "date": "2026-12-17",
+     "heure": "21:00",
+     "dom": "Lugano",
+     "ext": "Saint-Trond"
+    },
+    {
+     "date": "2026-12-17",
+     "heure": "21:00",
+     "dom": "Midtjylland",
+     "ext": "Hajduk Split"
+    },
+    {
+     "date": "2026-12-17",
+     "heure": "21:00",
+     "dom": "Monaco",
+     "ext": "Lincoln Red Imps"
+    },
+    {
+     "date": "2026-12-17",
+     "heure": "21:00",
+     "dom": "Nordsjælland",
+     "ext": "Kuopio PS"
+    },
+    {
+     "date": "2026-12-17",
+     "heure": "21:00",
+     "dom": "Paphos",
+     "ext": "Hearts"
+    },
+    {
+     "date": "2026-12-17",
+     "heure": "21:00",
+     "dom": "Panathinaïkos",
+     "ext": "Brighton"
+    },
+    {
+     "date": "2026-12-17",
+     "heure": "21:00",
+     "dom": "Twente",
+     "ext": "Kairat Almaty"
+    },
+    {
+     "date": "2026-12-17",
+     "heure": "21:00",
+     "dom": "Universitatea Craiova",
+     "ext": "Copenhague"
     }
    ],
-   "note": "Programme et horaires (heure de Paris) relevés sur Maxifoot. 4e journée (26 novembre) : Hearts-Monaco 2-3."
+   "note": "Jeudi 10 décembre (5e journée) : Brighton 2-2 Monaco (doublé de Diop pour Monaco), Fribourg 2-1 Panathinaïkos, Getafe 4-1 Escaldes, Riga 1-6 Atalanta, Saint-Trond 2-0 Ajax, selon Foot Mercato. Programme de la 6e journée selon L'Alerte Foot (tous les matchs à 21 h)."
   },
   {
    "id": "selections",
@@ -695,6 +586,18 @@
   }
  ],
  "sources": [
+  {
+   "nom": "Foot Mercato – résultats du jeudi 10 décembre 2026",
+   "url": "https://www.footmercato.net/live/2026-12-10"
+  },
+  {
+   "nom": "Foot Mercato – Ligue Europa : le classement complet après la 6e journée (10 déc. 2026)",
+   "url": "https://www.footmercato.net/a4026534348955515595-ligue-europa-le-classement-complet-apres-la-6e-journee"
+  },
+  {
+   "nom": "L'Alerte Foot – calendrier de la Ligue Conférence 2026-2027",
+   "url": "https://www.lalertefoot.com/ligue-conference/calendrier"
+  },
   {
    "nom": "Foot Mercato – résultats du mercredi 9 décembre 2026",
    "url": "https://www.footmercato.net/live/2026-12-09"

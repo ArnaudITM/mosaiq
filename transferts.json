@@ -1,5 +1,5 @@
 {
- "maj": "10 décembre 2026",
+ "maj": "11 décembre 2026",
  "fenetre": "Mercato d'hiver : ouverture le 1er janvier 2027 (dates selon les pays)",
  "dates_fenetre": [
   {
@@ -39,12 +39,68 @@
    "championnat": "premier-league",
    "type": "transfert",
    "statut": "avancé",
-   "texte": "Chelsea et Bournemouth seraient « pratiquement d'accord » pour le milieu de terrain, un dernier tour de négociation restant nécessaire, selon l'informateur Si Phillips (sptc.news), cité par TEAMtalk le 9 décembre ; Valentin Barco pourrait être inclus dans l'opération. Aucun montant confirmé ni annonce des clubs.",
+   "texte": "Chelsea se rapprocherait d'un accord pour le milieu de Bournemouth en vue du mercato de janvier, le journaliste Simon Phillips affirmant que l'opération est « pratiquement conclue », selon FootballTransfers (10 décembre) ; Bournemouth s'intéresserait à un prêt de Valentín Barco. Aucun montant ni annonce officielle.",
    "source": {
-    "nom": "TEAMtalk (d'après Si Phillips)",
-    "url": "https://www.teamtalk.com/chelsea/alex-scott-deal-valentin-barco-sacrifice-bournemouth"
+    "nom": "FootballTransfers (d'après Simon Phillips)",
+    "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/chelsea-transfer-news-today-antonio-nusa-alex-scott-10-december"
    },
-   "date": "2026-12-09"
+   "date": "2026-12-10"
+  },
+  {
+   "joueur": "Lamine Camara",
+   "de": "Monaco",
+   "vers": "Liverpool",
+   "championnat": "ligue-1",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Liverpool aurait ouvert des discussions pour le milieu international sénégalais de 22 ans, selon le journaliste Nicolò Schira, cité par EPL Index (10 décembre) ; Monaco en demanderait 70 millions d'euros. Aucune offre officielle annoncée.",
+   "source": {
+    "nom": "EPL Index (d'après Nicolò Schira)",
+    "url": "https://eplindex.com/153330/journalist-liverpool-in-talks-over-e70m-january-deal.html"
+   },
+   "date": "2026-12-10"
+  },
+  {
+   "joueur": "Antonio Nusa",
+   "de": "Leipzig",
+   "vers": "Chelsea",
+   "championnat": "bundesliga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Chelsea suivrait l'ailier norvégien de 21 ans, valorisé autour de 100 millions d'euros, et pourrait concurrencer Arsenal, selon le Daily Mail cité par FootballTransfers (10 décembre). Aucune approche rapportée.",
+   "source": {
+    "nom": "FootballTransfers (d'après le Daily Mail)",
+    "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/chelsea-transfer-news-today-antonio-nusa-alex-scott-10-december"
+   },
+   "date": "2026-12-10"
+  },
+  {
+   "joueur": "Alejandro Balde",
+   "de": "Barça",
+   "vers": "Man United",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Manchester United souhaiterait recruter le latéral gauche en janvier, le Barça étant prêt à vendre pour environ 40 millions d'euros, selon TEAMtalk (10 décembre) ; le journaliste espagnol Juan Jesus évoque une vente cet hiver poussée par Deco. Aucun accord rapporté.",
+   "source": {
+    "nom": "TEAMtalk",
+    "url": "https://www.teamtalk.com/manchester-united/alejandro-balde-manchester-united-barcelona-january-transfer-latest"
+   },
+   "date": "2026-12-10"
+  },
+  {
+   "joueur": "Jarrad Branthwaite",
+   "de": "Everton",
+   "vers": "Man United",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Une piste hivernale serait écartée : de faux agents du défenseur ont approché Manchester United, et sa clause de 75 millions de livres ne serait activable qu'en été, selon le Daily Mail cité par Football365 (10 décembre).",
+   "source": {
+    "nom": "Football365 (d'après le Daily Mail)",
+    "url": "https://www.football365.com/news/man-utd-fooled-fake-agents-75m-transfer-target-january-deal-called-off"
+   },
+   "date": "2026-12-10"
   },
   {
    "joueur": "Abde Ezzalzouli",
@@ -76,6 +132,34 @@
    "a_verifier": "Information d'une source unique, non confirmée par d'autres médias"
   },
   {
+   "joueur": "Joshua Zirkzee",
+   "de": "Man United",
+   "vers": "Naples",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "L'attaquant néerlandais aurait donné son accord pour un départ à Naples en janvier, le directeur sportif napolitain devant se rendre en Angleterre, selon Il Roma cité par FootballTransfers (8 décembre).",
+   "source": {
+    "nom": "FootballTransfers (d'après Il Roma)",
+    "url": "https://www.footballtransfers.com/us/transfer-news/uk-premier-league/2026/12/transfer-rumours-january-deal-agreed-as-man-utd-choose-bruno-fernandes-replacement"
+   },
+   "date": "2026-12-08"
+  },
+  {
+   "joueur": "Vinicius Jr",
+   "de": "Real Madrid",
+   "vers": "",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le Real Madrid serait ouvert à des offres en janvier, un montant de 130 millions d'euros étant évoqué, selon la COPE citée par FootballTransfers (8 décembre) ; Foot Mercato (10 décembre) décrit une situation qui « se dégrade fortement » pour l'ailier brésilien. Aucune offre rapportée.",
+   "source": {
+    "nom": "Foot Mercato",
+    "url": "https://www.footmercato.net/a1045614109630836433-real-madrid-la-situation-de-vinicius-jr-se-degrade-fortement"
+   },
+   "date": "2026-12-10"
+  },
+  {
    "joueur": "Francesco Pio Esposito",
    "de": "Inter",
    "vers": "Arsenal",
@@ -86,20 +170,6 @@
    "source": {
     "nom": "TEAMtalk",
     "url": "https://www.teamtalk.com/arsenal/transfer-news-pio-esposito-striker-target-inter-sell-one-condition"
-   },
-   "date": "2026-12-09"
-  },
-  {
-   "joueur": "Lamine Camara",
-   "de": "Monaco",
-   "vers": "Liverpool",
-   "championnat": "ligue-1",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le milieu sénégalais de Monaco serait la recrue la plus probable de Liverpool en janvier, selon Pete O'Rourke (Football Insider), cité par TEAMtalk le 9 décembre ; Monaco serait prêt à vendre un joueur cet hiver. Aucune offre ni accord rapporté.",
-   "source": {
-    "nom": "TEAMtalk (d'après Football Insider)",
-    "url": "https://www.teamtalk.com/liverpool/likeliest-january-signing-named-lamine-camara-transfer-updates"
    },
    "date": "2026-12-09"
   },
@@ -130,76 +200,6 @@
     "url": "https://www.footmercato.net/a9209416930897971772-mercato-pierre-emerick-aubameyang-ne-laisse-pas-insensible-2-clubs-de-ligue-1"
    },
    "date": "2026-12-09"
-  },
-  {
-   "joueur": "Gustavo Varela",
-   "de": "Monza",
-   "vers": "Tottenham",
-   "championnat": "serie-a",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Tottenham ferait partie des principaux prétendants à l'attaquant de Monza pour janvier, selon Tutto Juve, cité par TEAMtalk le 8 décembre ; Monza demanderait environ 50 millions d'euros et Naples, Côme, Arsenal et Liverpool seraient aussi intéressés. Aucun accord rapporté.",
-   "source": {
-    "nom": "TEAMtalk (d'après Tutto Juve)",
-    "url": "https://www.teamtalk.com/tottenham-hotspur/spurs-now-leading-contenders-sign-gustavo-varela-missing-de-zerbi-link"
-   },
-   "date": "2026-12-08"
-  },
-  {
-   "joueur": "JJ Gabriel",
-   "de": "Man United",
-   "vers": "Real Madrid",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "avancé",
-   "texte": "Manchester United et le Real Madrid sont en négociations pour l'attaquant de 16 ans, qui aurait trouvé un accord avec le club madrilène, selon le journaliste Ben Jacobs, cité par TEAMtalk le 7 décembre. Aucune annonce officielle des clubs ; les modalités et le calendrier d'un départ restent à définir.",
-   "source": {
-    "nom": "TEAMtalk (d'après Ben Jacobs)",
-    "url": "https://teamtalk.com/manchester-united/real-madrid-man-utd-jj-gabriel-january-transfer-latest"
-   },
-   "date": "2026-12-07"
-  },
-  {
-   "joueur": "Gustavo Varela",
-   "de": "Monza",
-   "vers": "Inter",
-   "championnat": "serie-a",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "L'Inter préparerait une offre de 25 millions d'euros plus bonus pour l'attaquant de Monza, deuxième meilleur buteur de Serie A (12 buts), avec un éventuel prêt à Monza jusqu'à la fin de saison ; Monza demanderait 35 millions et Naples et la Juventus seraient aussi intéressés, selon TuttoMercatoWeb (7 décembre).",
-   "source": {
-    "nom": "TuttoMercatoWeb – Calciomercato no stop (7 déc. 2026)",
-    "url": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529"
-   },
-   "date": "2026-12-07"
-  },
-  {
-   "joueur": "David Raum",
-   "de": "Leipzig",
-   "vers": "Milan",
-   "championnat": "bundesliga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le latéral gauche de Leipzig, sous contrat jusqu'en juin 2027, est suivi par Milan et la Juventus, selon TuttoMercatoWeb (7 décembre), qui précise que Milan souhaite céder Pervis Estupiñán.",
-   "source": {
-    "nom": "TuttoMercatoWeb – Calciomercato no stop (7 déc. 2026)",
-    "url": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529"
-   },
-   "date": "2026-12-07"
-  },
-  {
-   "joueur": "Alejandro Balde",
-   "de": "Barça",
-   "vers": "Roma",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "La Roma étudierait la piste du latéral du FC Barcelone, évalué à environ 25 millions d'euros, pour remplacer Wesley, selon TuttoMercatoWeb (7 décembre).",
-   "source": {
-    "nom": "TuttoMercatoWeb – Calciomercato no stop (7 déc. 2026)",
-    "url": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529"
-   },
-   "date": "2026-12-07"
   }
  ]
 }

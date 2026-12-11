@@ -1,1 +1,590 @@
-{"maj": "10 décembre 2026", "bourse": {"date": "2026-12-09", "note": "Séance du mercredi 9 décembre : la Réserve fédérale a relevé ses taux d'un quart de point, à 4,00 %-4,25 %, et signalé de nouvelles hausses en 2027 ; le S&P 500 (+0,01 %) et le Dow Jones (−0,01 %) ont fini quasi inchangés et le Nasdaq a gagné 0,16 %, selon Reuters. Nvidia a progressé de 2,3 % le jour où elle a déposé son rapport trimestriel retardé, tandis que Microsoft reculait d'environ 4 %. Alphabet : action de catégorie C (GOOG) ; TSMC : ADR coté à New York, clôture du 9 décembre non trouvée ; variations calculées à partir des clôtures des 8 et 9 décembre.", "titres": [{"nom": "Nvidia", "ticker": "NVDA", "cours": 132.82, "devise": "USD", "var": 2.28, "capi": null}, {"nom": "Apple", "ticker": "AAPL", "cours": 352.27, "devise": "USD", "var": -0.5, "capi": null}, {"nom": "Microsoft", "ticker": "MSFT", "cours": 457.89, "devise": "USD", "var": -3.98, "capi": null}, {"nom": "Alphabet", "ticker": "GOOG", "cours": 278.59, "devise": "USD", "var": -0.52, "capi": null}, {"nom": "Amazon", "ticker": "AMZN", "cours": 257.55, "devise": "USD", "var": -0.72, "capi": null}, {"nom": "Meta", "ticker": "META", "cours": 651.17, "devise": "USD", "var": -1.43, "capi": null}, {"nom": "TSMC", "ticker": "TSM", "cours": null, "devise": "USD", "var": null, "capi": null}], "sources": [{"nom": "Reuters via Euronext – US stocks end flat, yields fall after Fed hikes; Nvidia up after hours (09/12/2026)", "url": "https://live.euronext.com/en/financial-news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-after-hours"}, {"nom": "Stock Titan – Stock Market Today, December 9, 2026", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"}, {"nom": "Stock Alarm (NVDA, clôture du 9 décembre 2026)", "url": "https://pro.stockalarm.io/quote/NVDA/historical-prices"}, {"nom": "Stock Alarm (AAPL, clôture du 9 décembre 2026)", "url": "https://pro.stockalarm.io/quote/AAPL/historical-prices"}, {"nom": "Stock Alarm (MSFT, clôture du 9 décembre 2026)", "url": "https://pro.stockalarm.io/quote/MSFT/historical-prices"}, {"nom": "Stock Alarm (AMZN, clôture du 9 décembre 2026)", "url": "https://pro.stockalarm.io/quote/AMZN/historical-prices"}, {"nom": "Stock Alarm (META, clôture du 9 décembre 2026)", "url": "https://pro.stockalarm.io/quote/META/historical-prices"}, {"nom": "Yahoo Finance (GOOG, clôture du 9 décembre 2026)", "url": "https://finance.yahoo.com/quote/goog"}]}, "agenda": [{"date": "2026-12-10", "titre": "Remise des prix Nobel de physique, chimie et médecine", "lieu": "Stockholm, Suède", "theme": "sciences", "texte": "La cérémonie se tient le 10 décembre à 16 h au Konserthuset de Stockholm, après les conférences des lauréats en début de semaine, selon la Fondation Nobel.", "source": {"nom": "Nobel Prize", "url": "https://www.nobelprize.org/press-programme-for-nobel-week-2026/"}}, {"date": "2026-12-10", "titre": "The Game Awards 2026", "lieu": "Los Angeles, États-Unis", "theme": "jeux", "texte": "La cérémonie de récompenses du jeu vidéo se tient au Peacock Theater de Los Angeles, date annoncée par son organisateur.", "source": {"nom": "Insider Gaming", "url": "https://insider-gaming.com/the-game-awards-2026-date-and-venue-revealed/"}}, {"date": "2026-12-10", "titre": "Jensen Huang (Nvidia) auditionné par la commission du renseignement de la Chambre", "lieu": "Washington, États-Unis", "theme": "regulation", "texte": "Le PDG de Nvidia doit témoigner jeudi devant la commission permanente du renseignement de la Chambre des représentants, au lendemain du dépôt du rapport trimestriel retardé du groupe, selon Reuters.", "source": {"nom": "Reuters via Euronext", "url": "https://live.euronext.com/en/financial-news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-after-hours"}}, {"date": "2026-12-11", "titre": "Lancement d'EduGames par Asali Africa", "lieu": "Lagos, Nigeria", "theme": "startups", "texte": "L'agence lagossienne Asali Africa lance ce jeu-questionnaire par SMS et USSD sur le réseau MTN, dont les gagnants reçoivent du crédit téléphonique ou des bourses scolaires allant jusqu'à 10 millions de nairas versées aux écoles, selon Techpoint Africa.", "source": {"nom": "Techpoint Africa", "url": "https://techpoint.africa/coverage/asali-africa-edugames/"}}, {"date": "2026-12-12", "titre": "IEDM 2026", "lieu": "San Francisco, États-Unis", "theme": "materiel", "texte": "La 72e conférence internationale de l'IEEE sur les composants électroniques se tient du 12 au 16 décembre au Hilton San Francisco Union Square sur le thème « Devices at the Heart of the Intelligence Revolution », avec des interventions d'Intel Foundry, SK Hynix et STMicroelectronics, selon les organisateurs.", "source": {"nom": "IEEE IEDM", "url": "https://ieee-iedm.org/"}}, {"date": "2026-12-12", "titre": "Ouganda : fin de l'amnistie pour les points d'accès Wi-Fi", "lieu": "Kampala, Ouganda", "theme": "telecoms", "texte": "Les opérateurs de points d'accès Wi-Fi publics non enregistrés auprès de la Commission des communications de l'Ouganda (UCC) s'exposent à des poursuites après le 12 décembre, terme d'une amnistie supplémentaire de 30 jours accordée par le ministre des TIC, selon Techpoint Africa.", "source": {"nom": "Techpoint Africa", "url": "https://techpoint.africa/news/uganda-wifi-hotspot-licensing/"}}, {"date": "2026-12-13", "titre": "Nobel Week Lights : dernière soirée", "lieu": "Stockholm, Suède", "theme": "grandpublic", "texte": "Les installations lumineuses en plein air de la Nobel Week Lights, visibles à Stockholm depuis le 5 décembre de 16 h à 22 h, s'achèvent le 13 décembre, selon la Fondation Nobel.", "source": {"nom": "Nobel Prize", "url": "https://www.nobelprize.org/press-programme-for-nobel-week-2026/"}}, {"date": "2026-12-14", "titre": "Rivian : accès anticipé à la conduite assistée « Point to Point »", "lieu": "États-Unis", "theme": "auto", "texte": "Rivian ouvre « la semaine prochaine » à un groupe restreint de clients l'accès anticipé à sa conduite assistée mains libres, concurrente du FSD de Tesla, avant un déploiement plus large attendu mi-2027, selon TechCrunch ; date exacte non communiquée.", "source": {"nom": "TechCrunch", "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/"}}, {"date": "2026-12-15", "titre": "Perspectives du marché solaire européen 2026-2030", "lieu": "En ligne", "theme": "energie", "texte": "SolarPower Europe présente en webinaire son rapport EU Market Outlook for Solar Power 2026-2030 sur les tendances du déploiement solaire dans l'Union européenne, selon l'agenda de l'association.", "source": {"nom": "SolarPower Europe", "url": "https://www.solarpowereurope.org/events"}}, {"date": "2026-12-15", "titre": "Réunion ministérielle intermédiaire de l'ESA", "lieu": "Rome, Italie", "theme": "espace", "texte": "Les ministres des États membres de l'Agence spatiale européenne se réunissent le 15 décembre à Rome pour fixer une orientation commune sur l'exploration (orbite basse, Lune, Mars) ; l'ESA doit y demander la réaffectation de 260 millions d'euros, dont 100 millions pour les études d'un véhicule d'équipage européen, selon Orbital Wire.", "source": {"nom": "ESA", "url": "https://www.esa.int/fr/events/esa-intermediate-ministerial-meeting-2026"}}, {"date": "2026-12-16", "titre": "Conférence IEEE ROBIO 2026", "lieu": "Tengchong, Chine", "theme": "robotique", "texte": "La conférence internationale de l'IEEE sur la robotique et la biomimétique se tient du 16 au 20 décembre, selon le calendrier de l'IEEE Robotics and Automation Society.", "source": {"nom": "IEEE Robotics and Automation Society", "url": "https://www.ieee-ras.org/event/2026-ieee-international-conference-on-robotics-and-biomimetics-robio-70439/"}}, {"date": "2026-12-18", "titre": "Ariane 6 : lancement du satellite météorologique Metop-SG B1", "lieu": "Kourou, Guyane (France)", "theme": "espace", "texte": "Une Ariane 62 doit emporter le satellite européen Metop-SG B1 depuis le Centre spatial guyanais, avec un décollage prévu le 18 décembre à 0 h 36, selon le calendrier de Next Spaceflight ; date susceptible d'évoluer.", "source": {"nom": "Next Spaceflight", "url": "https://nextspaceflight.com/launches/"}}, {"date": "2026-12-18", "titre": "Africa Tech Summit Nairobi : clôture des candidatures", "lieu": "Nairobi, Kenya", "theme": "startups", "texte": "Les start-up de la fintech, de l'IA, de la e-santé et des technologies climatiques peuvent candidater jusqu'au 18 décembre à la vitrine d'investissement du sommet prévu en février 2027, selon Disrupt Africa.", "source": {"nom": "Disrupt Africa", "url": "https://disruptafrica.com/2026/12/04/africa-tech-summit-nairobi-to-return-in-february-2027-focus-on-ai-fintech/"}}, {"date": "2026-12-18", "titre": "Conférence RAAI 2026 sur la robotique, l'automatisation et l'IA", "lieu": "Singapour", "theme": "robotique", "texte": "La sixième conférence internationale sur la robotique, l'automatisation et l'intelligence artificielle se tient du 18 au 20 décembre à Singapour, selon le calendrier de l'IEEE Robotics and Automation Society.", "source": {"nom": "IEEE Robotics and Automation Society", "url": "https://www.ieee-ras.org/event/2026-6th-international-conference-on-robotics-automation-and-artificial-intelligence-raai-72290/"}}, {"date": "2026-12-22", "titre": "Avio : échéance théorique de l'examen de l'offre d'ICEYE par la Consob", "lieu": "Rome, Italie", "theme": "espace", "texte": "Saisie le 7 décembre du document d'offre de 2,05 milliards d'euros du finlandais ICEYE sur le constructeur du lanceur Vega C, la Consob se prononce en principe sous quinze jours, délai prolongeable, selon European Spaceflight ; date indicative.", "source": {"nom": "European Spaceflight", "url": "https://europeanspaceflight.com/iceye-moves-forward-with-avio-takeover-bid-submitting-key-regulatory-filing/"}}], "modeles": [{"date": "2026-12-09", "nom": "RM-1", "editeur": "Reflection Robotics", "pays": "États-Unis", "type": "fermé", "usage": "robotique industrielle", "note": "Premier modèle de fondation de la start-up, fondé sur les transformeurs, destiné à piloter les bras robotisés existants et à apprendre des tâches d'usine (tri, vissage) après une courte démonstration, entraîné sur des dizaines de milliers d'heures de vidéo réelle sans simulation ; testé chez des industriels non nommés, sans publication des poids annoncée, selon TechCrunch.", "source": {"nom": "TechCrunch", "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"}}, {"date": "2026-12-08", "nom": "Nano Banana 3", "editeur": "Google", "pays": "États-Unis", "type": "fermé", "usage": "image", "note": "Nouvelle version du modèle de génération et de retouche d'images de Google, avec des modifications objet par objet et des arrière-plans transparents, selon le suivi des sorties de NoCode MBA ; modèle accessible via les services de Google, sans poids publiés.", "source": {"nom": "NoCode MBA – AI Release Tracker, décembre 2026", "url": "https://www.nocode.mba/ai-release-tracker/2026/12"}}, {"date": "2026-12-08", "nom": "Transcribe 2 et Transcribe 2 Nano", "editeur": "Cohere", "pays": "Canada", "type": "ouvert", "usage": "reconnaissance vocale", "note": "Deux modèles de transcription publiés sous licence Apache 2.0 sur Hugging Face : Transcribe 2 (2 milliards de paramètres, 14 langues), avec un taux d'erreur de 4,39 % sur sept jeux de données anglais, présenté par Cohere comme le premier modèle ouvert du classement Open ASR de Hugging Face, et Transcribe 2 Nano (450 millions de paramètres), conçu pour tourner sur des appareils grand public, selon Sam on AI.", "source": {"nom": "Sam on AI – AI Brief du 8 décembre 2026", "url": "https://samonai.substack.com/p/ai-brief-december-8-2026"}}, {"date": "2026-12-07", "nom": "Muse Ember 1.1", "editeur": "Meta", "pays": "États-Unis", "type": "fermé", "usage": "code et agents", "note": "Mise à jour d'un modèle de Meta pour la programmation et les flux d'agents, avec une meilleure utilisation d'outils en plusieurs étapes, proposée via la Meta Model API, selon le suivi des sorties de NoCode MBA.", "source": {"nom": "NoCode MBA – AI Release Tracker, décembre 2026", "url": "https://www.nocode.mba/ai-release-tracker/2026/12"}}, {"date": "2026-12-07", "nom": "Vernier", "editeur": "Ai2", "pays": "États-Unis", "type": "ouvert", "usage": "prévision météorologique", "note": "Modèle de descente d'échelle qui transforme les prévisions HRRR de l'agence américaine NOAA en cartes de vent, de température et de point de rosée à 100 mètres de résolution ; points de contrôle de recherche publiés, selon le suivi des sorties de NoCode MBA.", "source": {"nom": "NoCode MBA – AI Release Tracker, décembre 2026", "url": "https://www.nocode.mba/ai-release-tracker/2026/12"}}, {"date": "2026-12-05", "nom": "MiniCPM5-15B-A2.5B", "editeur": "ModelBest / OpenBMB", "pays": "Chine", "type": "ouvert", "usage": "agents embarqués", "note": "Modèle à mélange d'experts de 15 milliards de paramètres dont 2,5 milliards actifs par jeton, conçu pour des agents fonctionnant sur l'appareil, publié sous licence Apache 2.0 sur Hugging Face et ModelScope, selon Pandaily.", "source": {"nom": "Pandaily", "url": "https://pandaily.com/modelbest-openbmb-minicpm5-15b-a2-5b-on-device"}}, {"date": "2026-12-05", "nom": "Ash", "editeur": "Multiverse Computing", "pays": "Espagne", "type": "ouvert", "usage": "robotique", "note": "Deux modèles compacts de contrôle de robots, compressés à partir de π0.5 pour tourner sur une carte Jetson Orin Nano Super (8 Go), avec 221 à 230 ms par décision ; poids publiés sous licence propre comportant des restrictions commerciales, résultats obtenus en simulation, selon Sam on AI.", "source": {"nom": "Sam on AI – AI Brief du 5 décembre 2026", "url": "https://samonai.substack.com/p/ai-brief-december-5-2026"}}, {"date": "2026-12-05", "nom": "DR Tulu 2", "editeur": "Ai2", "pays": "États-Unis", "type": "ouvert", "usage": "agent de recherche", "note": "Agent de recherche documentaire de 4 milliards de paramètres entraîné par apprentissage par renforcement, publié avec poids et code d'entraînement ; ses auteurs revendiquent une moyenne de 49,3 sur dix bancs d'essai, contre 39,6 pour Tongyi DeepResearch, selon Sam on AI.", "source": {"nom": "Sam on AI – AI Brief du 5 décembre 2026", "url": "https://samonai.substack.com/p/ai-brief-december-5-2026"}}], "afrique": [{"date": "2026-12-09", "nom": "Flextock et Velents", "pays": "Égypte", "secteur": "commerce en ligne / IA", "montant": null, "type": "partenariat", "texte": "La plateforme égyptienne de logistique pour le commerce en ligne Flextock (fondée en 2021, 12,6 millions de dollars levés en série A en février 2026) s'associe à Velents, start-up égypto-saoudienne d'agents d'IA en arabe, pour automatiser le service client des marchands sur WhatsApp et par téléphone (confirmations de commande, retours, paiements) ; les agents ont déjà traité environ 1 900 appels en dialectes arabes et réduit de 48 % le coût moyen par conversation, selon Disrupt Africa.", "source": {"nom": "Disrupt Africa", "url": "https://disruptafrica.com/2026/12/09/egyptian-startups-flextock-velents-partner-to-deploy-ai-agents-for-e-commerce-customer-service/"}}, {"date": "2026-12-08", "nom": "MoneyHash", "pays": "Égypte", "secteur": "fintech / paiements", "montant": null, "type": "partenariat", "texte": "La plateforme égyptienne d'orchestration des paiements, fondée en 2021 par Nader Abdelrazik et Mustafa Eid, s'associe au nigérian Paystack (groupe Stripe) : ses clients peuvent se connecter à Paystack sans intégration séparée, avec une couverture en Afrique du Sud, au Nigeria, au Ghana, au Kenya et en Côte d'Ivoire, selon Disrupt Africa.", "source": {"nom": "Disrupt Africa", "url": "https://disruptafrica.com/2026/12/08/egypts-moneyhash-partners-paystack-to-simplify-payments-across-africa/"}}, {"date": "2026-12-07", "nom": "Shekel Mobility", "pays": "Nigeria", "secteur": "fintech / automobile", "montant": "40 M$", "type": "levée", "texte": "La plateforme lagossienne de commerce automobile, fondée en 2022, obtient 40 millions de dollars de financements par dette : 20 millions en rachat de créances auprès de SixPoint Capital et 20 millions de lignes de crédit régionales (Absa Bank Kenya, VFD Microfinance Bank, Dash Microfinance Bank, Zedvance, Lenco, Glep), pour étendre le crédit de stock aux concessionnaires au Nigeria et au Kenya ; elle revendique plus de 300 millions de dollars de transactions sur plus de 14 100 véhicules et plus de 2 000 concessionnaires inscrits, selon Launch Base Africa.", "source": {"nom": "Launch Base Africa", "url": "https://launchbaseafrica.com/2026/12/07/shekel-mobility-secures-40m-to-test-asset-backed-lending-in-high-rate-nigeria-and-kenya/"}}, {"date": "2026-12-04", "nom": "Talenteo", "pays": "Algérie", "secteur": "logiciels RH", "montant": null, "type": "levée", "texte": "La start-up algérienne de logiciels de ressources humaines en nuage (paie, présence, formation, évaluations), fondée en 2023 par Louai Djaffer et Tarik Metnani, boucle un tour Seed+ à six chiffres auprès de 216 Capital, Madica, FrontEnd Ventures et d'investisseurs providentiels, portant son financement d'amorçage au-delà d'un million de dollars ; elle revendique plus de 200 entreprises clientes en Algérie, en Tunisie et en Côte d'Ivoire et vise d'autres marchés francophones début 2027, selon WeeTracker.", "source": {"nom": "WeeTracker", "url": "https://weetracker.com/2026/12/04/talenteo-raises-seed-funding-over-1-million/"}}, {"date": "2026-12-03", "nom": "Valternative", "pays": "Afrique du Sud", "secteur": "mobilité électrique", "montant": "737 M de rands (42,3 M$)", "type": "levée", "texte": "Partenaire d'Uber pour les véhicules électriques en Afrique du Sud, l'entreprise fondée en 2022 lève 737 millions de rands (environ 42,3 millions de dollars), en fonds propres et ligne de crédit de croissance, auprès de Standard Bank, Convergence Partners Energy Finance et de family offices ; elle exploite 375 voitures et environ 1 200 deux-roues et vise 3 000 voitures et 3 000 motos électriques d'ici fin 2027, selon Launch Base Africa.", "source": {"nom": "Launch Base Africa", "url": "https://launchbaseafrica.com/2026/12/03/uber-exited-nigeria-and-uganda-now-its-south-african-ev-partner-has-42-3m-to-prove-a-new-playbook/"}}, {"date": "2026-12-03", "nom": "Stitch", "pays": "Afrique du Sud", "secteur": "fintech / paiements", "montant": null, "type": "levée", "texte": "Invenfin, branche de capital-risque du groupe Remgro (famille Rupert), prend une participation non divulguée dans ce spécialiste capétois des infrastructures de paiement fondé en 2019, qui a levé plus de 125 millions de dollars et compte Takealot, MTN et Vodacom parmi ses clients ; Stitch veut s'étendre aux logiciels fondés sur l'IA et au crédit, selon Launch Base Africa.", "source": {"nom": "Launch Base Africa", "url": "https://launchbaseafrica.com/2026/12/03/payments-startup-stitch-billionaire-johann-rupert/"}}, {"date": "2026-12-02", "nom": "Procode Platforms", "pays": "Zimbabwe", "secteur": "fintech / tokenisation", "montant": "30 000 $", "type": "levée", "texte": "La fintech zimbabwéenne, fondée en juin 2024 par Munyaradzi Togarepi, lève 30 000 dollars en pré-amorçage auprès du directeur général, non nommé, d'une banque zimbabwéenne, qui rejoint son conseil ; sa plateforme RetailBase Markets veut faciliter l'accès des particuliers aux titres tokenisés, à commencer par ceux de la Bourse de Victoria Falls (VFEX), dans le cadre du bac à sable réglementaire de la SEC du Zimbabwe, selon Tech In Africa.", "source": {"nom": "Tech In Africa", "url": "https://www.techinafrica.com/zimbabwes-procode-platforms-raises-30000-to-expand-blockchain-based-securities-trading/"}}, {"date": "2026-12-01", "nom": "Chowdeck", "pays": "Nigeria", "secteur": "livraison / commerce rapide", "montant": "21 M$", "type": "levée", "texte": "La plateforme nigériane de livraison de repas, fondée en 2021 par trois anciens ingénieurs de Paystack, lève 21 millions de dollars en série B codirigée par Novastar Ventures et Norrsken22 ; elle veut développer son activité d'épicerie en « dark stores » (Chowstore), des services financiers pour vendeurs et livreurs, et revendique 3,5 millions d'utilisateurs, selon Launch Base Africa.", "source": {"nom": "Launch Base Africa", "url": "https://launchbaseafrica.com/2026/12/01/nigerian-food-delivery-startup-chowdeck-raises-21m-for-dark-stores-and-fintech-pivot/"}}], "attendus": [{"quand": "semaine du 7 décembre", "date_tri": "2026-12-11", "titre": "Vote de la Chambre des représentants sur l'interdiction des voitures chinoises", "acteur": "Congrès des États-Unis", "theme": "regulation", "statut": "officiel", "texte": "La Chambre doit voter cette semaine, en procédure accélérée exigeant une majorité des deux tiers, le Connected Vehicle Security Act (H.R. 8730), qui interdirait à partir du 1er janvier 2027 la fabrication, la vente et l'importation de véhicules par des entreprises sous contrôle chinois, ainsi que les logiciels de connectivité et de conduite autonome liés à la Chine, la Russie, l'Iran ou la Corée du Nord ; le texte devra ensuite passer au Sénat, selon Electrek.", "source": {"nom": "Electrek", "url": "https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"}}, {"quand": "décembre", "date_tri": "2026-12-15", "titre": "Premières livraisons du Cybercab de Tesla à des particuliers", "acteur": "Tesla", "theme": "auto", "statut": "officiel", "texte": "Tesla a ouvert des commandes sur invitation à 29 990 dollars avant taxes, plus un abonnement de 299 dollars par mois, avec une livraison estimée en décembre à Austin ; le NHTSA a interrogé Tesla sur la conformité du véhicule sans pédale de frein et n'a pas statué.", "source": {"nom": "Electrek", "url": "https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/"}}, {"quand": "décembre", "date_tri": "2026-12-15", "titre": "Mise en vente de la borne bidirectionnelle Elli BiDi Charger en Allemagne", "acteur": "Volkswagen (Elli)", "theme": "energie", "statut": "officiel", "texte": "La borne de 11 kW permettant aux voitures électriques du groupe de réinjecter du courant dans le réseau doit être commercialisée en décembre en Allemagne à 1 995 euros hors installation, d'autres pays européens étant prévus en 2027, selon newmobility.news.", "source": {"nom": "newmobility.news", "url": "https://newmobility.news/en/2026/11/27/vw-brings-v2g-to-the-masses-with-e1995-bidirectional-wallbox/"}}, {"quand": "d'ici fin décembre", "date_tri": "2026-12-20", "titre": "Service commercial de robotaxis Zoox à Los Angeles", "acteur": "Zoox (Amazon)", "theme": "robotique", "statut": "officiel", "texte": "Zoox, déjà disponible sur l'application Uber à Las Vegas depuis le 16 novembre, dit prévoir le lancement d'un service commercial à Los Angeles cette année.", "source": {"nom": "TechCrunch", "url": "https://techcrunch.com/2026/11/16/zoox-robotaxis-are-now-on-the-uber-app-in-las-vegas/"}}, {"quand": "vers Noël", "date_tri": "2026-12-24", "titre": "Vega C : lancement de six satellites IRIDE", "acteur": "Avio", "theme": "espace", "statut": "officiel", "texte": "Le PDG d'Avio, Giulio Ranzo, a indiqué le 11 novembre que le vol, prévu début décembre, était retardé par la livraison tardive des satellites ; European Spaceflight situe désormais le lancement vers Noël, sans date officielle.", "source": {"nom": "European Spaceflight", "url": "https://europeanspaceflight.com/next-vega-c-launch-edges-closer-to-christmas-day-as-satellites-arrive-late/"}}], "afrique_agenda": [{"date": "2026-12-11", "date_fin": null, "titre": "Lancement d'EduGames (Asali Africa)", "lieu": "Lagos, Nigeria", "texte": "Lancement d'un jeu-questionnaire par SMS et USSD sur MTN offrant crédit téléphonique et bourses scolaires jusqu'à 10 millions de nairas, présenté à la presse le 3 décembre, selon Techpoint Africa.", "source": {"nom": "Techpoint Africa", "url": "https://techpoint.africa/coverage/asali-africa-edugames/"}}, {"date": "2026-12-12", "date_fin": null, "titre": "Ouganda : date limite d'enregistrement des points d'accès Wi-Fi", "lieu": "Kampala, Ouganda", "texte": "Fin de l'amnistie de 30 jours accordée aux opérateurs de Wi-Fi public pour s'enregistrer auprès de l'UCC ; au-delà, les non-enregistrés s'exposent à des poursuites, selon Techpoint Africa.", "source": {"nom": "Techpoint Africa", "url": "https://techpoint.africa/news/uganda-wifi-hotspot-licensing/"}}, {"date": "2026-12-18", "date_fin": null, "titre": "Africa Tech Summit Nairobi : clôture des candidatures à l'Investment Showcase", "lieu": "Nairobi, Kenya", "texte": "Les start-up de la fintech, de l'IA, du Web3, de la e-santé et des technologies climatiques peuvent candidater jusqu'au 18 décembre à la vitrine d'investissement du sommet, selon Disrupt Africa.", "source": {"nom": "Disrupt Africa", "url": "https://disruptafrica.com/2026/12/04/africa-tech-summit-nairobi-to-return-in-february-2027-focus-on-ai-fintech/"}}, {"date": "2027-02-10", "date_fin": "2027-02-11", "titre": "Africa Tech Summit Nairobi 2027", "lieu": "Nairobi, Kenya", "texte": "La neuvième édition se tient au Sarit Expo Centre, avec plus de 2 000 délégués attendus et des volets consacrés à la finance numérique, à l'IA, aux technologies climatiques et aux start-up, selon Disrupt Africa.", "source": {"nom": "Disrupt Africa", "url": "https://disruptafrica.com/2026/12/04/africa-tech-summit-nairobi-to-return-in-february-2027-focus-on-ai-fintech/"}}, {"date": "2027-02-25", "date_fin": "2027-02-27", "titre": "Tech Revolution Africa 3.0", "lieu": "Lagos, Nigeria", "texte": "La troisième édition, sur le thème « Built to Last », doit réunir plus de 6 500 participants au Landmark Event Centre de Victoria Island autour de l'IA, de la fintech, du cloud, de l'investissement et de la régulation, selon un communiqué sponsorisé publié par Techpoint Africa.", "source": {"nom": "Techpoint Africa", "url": "https://techpoint.africa/brandpress/tech-revolution-africa-3-0-lagos-to-host-6500-technology-stakeholders/"}}]}
+{
+ "maj": "11 décembre 2026",
+ "bourse": {
+  "date": "2026-12-10",
+  "note": "Séance du jeudi 10 décembre : Wall Street a nettement reculé (S&P 500 −2,91 % à 7 046,57, Nasdaq −3,03 %, Dow Jones −3,13 %), Nvidia chutant de 5,46 % après que son rapport trimestriel retardé a fait état d'amendes « raisonnablement possibles » pour violation des contrôles à l'exportation, sur fond d'inquiétudes sur le financement des infrastructures d'IA au lendemain de la hausse des taux de la Fed, selon The Motley Fool. Cours issus du bandeau de cotation de The Motley Fool, variations recoupées par Portfolio Terminal ; Alphabet : action de catégorie C (GOOG) ; TSMC : ADR coté à New York, clôture selon BigGo Finance, variation non retenue faute de source concordante (environ −5 % selon BigGo, −3,62 % selon TradingKey).",
+  "titres": [
+   {
+    "nom": "Nvidia",
+    "ticker": "NVDA",
+    "cours": 125.57,
+    "devise": "USD",
+    "var": -5.46,
+    "capi": null
+   },
+   {
+    "nom": "Apple",
+    "ticker": "AAPL",
+    "cours": 341.43,
+    "devise": "USD",
+    "var": -3.08,
+    "capi": null
+   },
+   {
+    "nom": "Microsoft",
+    "ticker": "MSFT",
+    "cours": 441.6,
+    "devise": "USD",
+    "var": -3.56,
+    "capi": null
+   },
+   {
+    "nom": "Alphabet",
+    "ticker": "GOOG",
+    "cours": 268.34,
+    "devise": "USD",
+    "var": -3.68,
+    "capi": null
+   },
+   {
+    "nom": "Amazon",
+    "ticker": "AMZN",
+    "cours": 249.89,
+    "devise": "USD",
+    "var": -2.97,
+    "capi": null
+   },
+   {
+    "nom": "Meta",
+    "ticker": "META",
+    "cours": 649.34,
+    "devise": "USD",
+    "var": -0.28,
+    "capi": null
+   },
+   {
+    "nom": "TSMC",
+    "ticker": "TSM",
+    "cours": 324.36,
+    "devise": "USD",
+    "var": null,
+    "capi": null
+   }
+  ],
+  "sources": [
+   {
+    "nom": "The Motley Fool – Stock Market Today, Dec. 10: Nvidia Slides on Possible Fines and Export-Control Risks in Late 10-Q",
+    "url": "https://fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-nvidia-slides-on-possible-fines-and-export-control-risks-in-late-10-q"
+   },
+   {
+    "nom": "Portfolio Terminal – Stock Market Close December 10, 2026",
+    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-10-2026"
+   },
+   {
+    "nom": "BigGo Finance – TSMC ADR Plunges 5% (11/12/2026)",
+    "url": "https://finance.biggo.com/news/1a4a4aca-ff27-4765-8298-0ff770bfa69a"
+   },
+   {
+    "nom": "TradingKey – TSM Moved Down by 3.62% on Dec 10",
+    "url": "https://www.tradingkey.com/news/market-movers/262344227-market-movers-tsm-20261210"
+   }
+  ]
+ },
+ "agenda": [
+  {
+   "date": "2026-12-11",
+   "titre": "Lancement d'EduGames par Asali Africa",
+   "lieu": "Lagos, Nigeria",
+   "theme": "startups",
+   "texte": "L'agence lagossienne Asali Africa lance ce jeu-questionnaire par SMS et USSD sur le réseau MTN, dont les gagnants reçoivent du crédit téléphonique ou des bourses scolaires allant jusqu'à 10 millions de nairas versées aux écoles, selon Techpoint Africa.",
+   "source": {
+    "nom": "Techpoint Africa",
+    "url": "https://techpoint.africa/coverage/asali-africa-edugames/"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "titre": "IEDM 2026",
+   "lieu": "San Francisco, États-Unis",
+   "theme": "materiel",
+   "texte": "La 72e conférence internationale de l'IEEE sur les composants électroniques se tient du 12 au 16 décembre au Hilton San Francisco Union Square sur le thème « Devices at the Heart of the Intelligence Revolution », avec des interventions d'Intel Foundry, SK Hynix et STMicroelectronics, selon les organisateurs.",
+   "source": {
+    "nom": "IEEE IEDM",
+    "url": "https://ieee-iedm.org/"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "titre": "Ouganda : fin de l'amnistie pour les points d'accès Wi-Fi",
+   "lieu": "Kampala, Ouganda",
+   "theme": "telecoms",
+   "texte": "Les opérateurs de points d'accès Wi-Fi publics non enregistrés auprès de la Commission des communications de l'Ouganda (UCC) s'exposent à des poursuites après le 12 décembre, terme d'une amnistie supplémentaire de 30 jours accordée par le ministre des TIC, selon Techpoint Africa.",
+   "source": {
+    "nom": "Techpoint Africa",
+    "url": "https://techpoint.africa/news/uganda-wifi-hotspot-licensing/"
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "titre": "Nobel Week Lights : dernière soirée",
+   "lieu": "Stockholm, Suède",
+   "theme": "grandpublic",
+   "texte": "Les installations lumineuses en plein air de la Nobel Week Lights, visibles à Stockholm depuis le 5 décembre de 16 h à 22 h, s'achèvent le 13 décembre, selon la Fondation Nobel.",
+   "source": {
+    "nom": "Nobel Prize",
+    "url": "https://www.nobelprize.org/press-programme-for-nobel-week-2026/"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "titre": "Rivian : accès anticipé à la conduite assistée « Point to Point »",
+   "lieu": "États-Unis",
+   "theme": "auto",
+   "texte": "Rivian ouvre « la semaine prochaine » à un groupe restreint de clients l'accès anticipé à sa conduite assistée mains libres, concurrente du FSD de Tesla, avant un déploiement plus large attendu mi-2027, selon TechCrunch ; date exacte non communiquée.",
+   "source": {
+    "nom": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "titre": "Perspectives du marché solaire européen 2026-2030",
+   "lieu": "En ligne",
+   "theme": "energie",
+   "texte": "SolarPower Europe présente en webinaire son rapport EU Market Outlook for Solar Power 2026-2030 sur les tendances du déploiement solaire dans l'Union européenne, selon l'agenda de l'association.",
+   "source": {
+    "nom": "SolarPower Europe",
+    "url": "https://www.solarpowereurope.org/events"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "titre": "Réunion ministérielle intermédiaire de l'ESA",
+   "lieu": "Rome, Italie",
+   "theme": "espace",
+   "texte": "Les ministres des États membres de l'Agence spatiale européenne se réunissent le 15 décembre à Rome pour fixer une orientation commune sur l'exploration (orbite basse, Lune, Mars) ; l'ESA doit y demander la réaffectation de 260 millions d'euros, dont 100 millions pour les études d'un véhicule d'équipage européen, selon Orbital Wire.",
+   "source": {
+    "nom": "ESA",
+    "url": "https://www.esa.int/fr/events/esa-intermediate-ministerial-meeting-2026"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "titre": "Bruxelles présente le Quality Jobs Act",
+   "lieu": "Bruxelles, Belgique",
+   "theme": "regulation",
+   "texte": "La Commission européenne doit publier son projet de texte sur la qualité de l'emploi, avec un chapitre sur la gestion algorithmique exigeant une supervision humaine des décisions RH prises avec l'IA, selon AI Weekly, d'après le Financial Times.",
+   "source": {
+    "nom": "AI Weekly",
+    "url": "https://aiweekly.co/alerts/eus-mnzatu-warns-firms-not-to-hand-hr-to-ai-ahead-of-dec-15-act"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "titre": "Conférence IEEE ROBIO 2026",
+   "lieu": "Tengchong, Chine",
+   "theme": "robotique",
+   "texte": "La conférence internationale de l'IEEE sur la robotique et la biomimétique se tient du 16 au 20 décembre, selon le calendrier de l'IEEE Robotics and Automation Society.",
+   "source": {
+    "nom": "IEEE Robotics and Automation Society",
+    "url": "https://www.ieee-ras.org/event/2026-ieee-international-conference-on-robotics-and-biomimetics-robio-70439/"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "titre": "Ariane 6 : lancement du satellite météorologique Metop-SG B1",
+   "lieu": "Kourou, Guyane (France)",
+   "theme": "espace",
+   "texte": "Une Ariane 62 doit emporter le satellite européen Metop-SG B1 depuis le Centre spatial guyanais, avec un décollage prévu le 18 décembre à 0 h 36, selon le calendrier de Next Spaceflight ; date susceptible d'évoluer.",
+   "source": {
+    "nom": "Next Spaceflight",
+    "url": "https://nextspaceflight.com/launches/"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "titre": "Africa Tech Summit Nairobi : clôture des candidatures",
+   "lieu": "Nairobi, Kenya",
+   "theme": "startups",
+   "texte": "Les start-up de la fintech, de l'IA, de la e-santé et des technologies climatiques peuvent candidater jusqu'au 18 décembre à la vitrine d'investissement du sommet prévu en février 2027, selon Disrupt Africa.",
+   "source": {
+    "nom": "Disrupt Africa",
+    "url": "https://disruptafrica.com/2026/12/04/africa-tech-summit-nairobi-to-return-in-february-2027-focus-on-ai-fintech/"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "titre": "Conférence RAAI 2026 sur la robotique, l'automatisation et l'IA",
+   "lieu": "Singapour",
+   "theme": "robotique",
+   "texte": "La sixième conférence internationale sur la robotique, l'automatisation et l'intelligence artificielle se tient du 18 au 20 décembre à Singapour, selon le calendrier de l'IEEE Robotics and Automation Society.",
+   "source": {
+    "nom": "IEEE Robotics and Automation Society",
+    "url": "https://www.ieee-ras.org/event/2026-6th-international-conference-on-robotics-automation-and-artificial-intelligence-raai-72290/"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "titre": "Avio : échéance théorique de l'examen de l'offre d'ICEYE par la Consob",
+   "lieu": "Rome, Italie",
+   "theme": "espace",
+   "texte": "Saisie le 7 décembre du document d'offre de 2,05 milliards d'euros du finlandais ICEYE sur le constructeur du lanceur Vega C, la Consob se prononce en principe sous quinze jours, délai prolongeable, selon European Spaceflight ; date indicative.",
+   "source": {
+    "nom": "European Spaceflight",
+    "url": "https://europeanspaceflight.com/iceye-moves-forward-with-avio-takeover-bid-submitting-key-regulatory-filing/"
+   }
+  }
+ ],
+ "modeles": [
+  {
+   "date": "2026-12-10",
+   "nom": "gemini-transcribe-1 et gemini-transcribe-live-1",
+   "editeur": "Google",
+   "pays": "États-Unis",
+   "type": "fermé",
+   "usage": "reconnaissance vocale",
+   "note": "Nouveaux modèles de transcription succédant à la famille 3.5, facturés 1,25 dollar par million de jetons audio en entrée et 7,50 dollars en sortie texte, soit 37 % de moins que gemini-3.5-transcribe, selon le suivi des sorties de BeevR.",
+   "source": {
+    "nom": "BeevR – AI Model Releases December 2026",
+    "url": "https://beevr.ai/blog/ai-model-releases-december-2026"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "nom": "RM-1",
+   "editeur": "Reflection Robotics",
+   "pays": "États-Unis",
+   "type": "fermé",
+   "usage": "robotique industrielle",
+   "note": "Premier modèle de fondation de la start-up, fondé sur les transformeurs, destiné à piloter les bras robotisés existants et à apprendre des tâches d'usine (tri, vissage) après une courte démonstration, entraîné sur des dizaines de milliers d'heures de vidéo réelle sans simulation ; testé chez des industriels non nommés, sans publication des poids annoncée, selon TechCrunch.",
+   "source": {
+    "nom": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "nom": "qwen-audio-3.1-understanding",
+   "editeur": "Alibaba",
+   "pays": "Chine",
+   "type": "fermé",
+   "usage": "compréhension audio",
+   "note": "Modèle de compréhension audio proposé par API sur la plateforme Model Studio d'Alibaba ; tarif non précisé, selon le suivi des sorties de BeevR.",
+   "source": {
+    "nom": "BeevR – AI Model Releases December 2026",
+    "url": "https://beevr.ai/blog/ai-model-releases-december-2026"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "nom": "SPECTER3",
+   "editeur": "Ai2",
+   "pays": "États-Unis",
+   "type": "ouvert",
+   "usage": "plongements pour articles scientifiques et brevets",
+   "note": "Famille de quatre modèles ouverts de 270 millions à 4 milliards de paramètres, aux poids gratuits, destinés à représenter articles scientifiques et brevets pour la recherche documentaire, selon le suivi des sorties de BeevR.",
+   "source": {
+    "nom": "BeevR – AI Model Releases December 2026",
+    "url": "https://beevr.ai/blog/ai-model-releases-december-2026"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "nom": "Transcribe 2 et Transcribe 2 Nano",
+   "editeur": "Cohere",
+   "pays": "Canada",
+   "type": "ouvert",
+   "usage": "reconnaissance vocale",
+   "note": "Deux modèles de transcription publiés sous licence Apache 2.0 sur Hugging Face : Transcribe 2 (2 milliards de paramètres, 14 langues), avec un taux d'erreur de 4,39 % sur sept jeux de données anglais, présenté par Cohere comme le premier modèle ouvert du classement Open ASR de Hugging Face, et Transcribe 2 Nano (450 millions de paramètres), conçu pour tourner sur des appareils grand public, selon Sam on AI.",
+   "source": {
+    "nom": "Sam on AI – AI Brief du 8 décembre 2026",
+    "url": "https://samonai.substack.com/p/ai-brief-december-8-2026"
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "nom": "Muse Ember 1.1",
+   "editeur": "Meta",
+   "pays": "États-Unis",
+   "type": "fermé",
+   "usage": "code et agents",
+   "note": "Mise à jour d'un modèle de Meta pour la programmation et les flux d'agents, avec une meilleure utilisation d'outils en plusieurs étapes, proposée via la Meta Model API, selon le suivi des sorties de NoCode MBA.",
+   "source": {
+    "nom": "NoCode MBA – AI Release Tracker, décembre 2026",
+    "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "nom": "MiniCPM5-15B-A2.5B",
+   "editeur": "ModelBest / OpenBMB",
+   "pays": "Chine",
+   "type": "ouvert",
+   "usage": "agents embarqués",
+   "note": "Modèle à mélange d'experts de 15 milliards de paramètres dont 2,5 milliards actifs par jeton, conçu pour des agents fonctionnant sur l'appareil, publié sous licence Apache 2.0 sur Hugging Face et ModelScope, selon Pandaily.",
+   "source": {
+    "nom": "Pandaily",
+    "url": "https://pandaily.com/modelbest-openbmb-minicpm5-15b-a2-5b-on-device"
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "nom": "Ash",
+   "editeur": "Multiverse Computing",
+   "pays": "Espagne",
+   "type": "ouvert",
+   "usage": "robotique",
+   "note": "Deux modèles compacts de contrôle de robots, compressés à partir de π0.5 pour tourner sur une carte Jetson Orin Nano Super (8 Go), avec 221 à 230 ms par décision ; poids publiés sous licence propre comportant des restrictions commerciales, résultats obtenus en simulation, selon Sam on AI.",
+   "source": {
+    "nom": "Sam on AI – AI Brief du 5 décembre 2026",
+    "url": "https://samonai.substack.com/p/ai-brief-december-5-2026"
+   }
+  }
+ ],
+ "afrique": [
+  {
+   "date": "2026-12-10",
+   "nom": "Greenwheels Africa",
+   "pays": "Kenya",
+   "secteur": "mobilité électrique",
+   "montant": "12 M$",
+   "type": "levée",
+   "texte": "La société de mobilité électrique, présente au Kenya et au Ghana, obtient une facilité de dette senior garantie de 12 millions de dollars auprès de l'Africa Go Green Fund, géré par Cygnum Capital, selon le suivi des opérations de Launch Base Africa du 10 décembre.",
+   "source": {
+    "nom": "Launch Base Africa – African Startup Deal Tracker, Newest Deals (10/12/2026)",
+    "url": "https://launchbaseafrica.com/2026/12/10/african-startup-deal-tracker-newest-deals-26/"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "nom": "HealthFriend",
+   "pays": "Nigeria",
+   "secteur": "e-santé / IA",
+   "montant": null,
+   "type": "levée",
+   "texte": "La start-up nigériane d'orientation médicale par IA à partir des symptômes reçoit un investissement non divulgué de Cornerstone Venture Capital, selon le suivi des opérations de Launch Base Africa du 10 décembre.",
+   "source": {
+    "nom": "Launch Base Africa – African Startup Deal Tracker, Newest Deals (10/12/2026)",
+    "url": "https://launchbaseafrica.com/2026/12/10/african-startup-deal-tracker-newest-deals-26/"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "nom": "Flextock et Velents",
+   "pays": "Égypte",
+   "secteur": "commerce en ligne / IA",
+   "montant": null,
+   "type": "partenariat",
+   "texte": "La plateforme égyptienne de logistique pour le commerce en ligne Flextock (fondée en 2021, 12,6 millions de dollars levés en série A en février 2026) s'associe à Velents, start-up égypto-saoudienne d'agents d'IA en arabe, pour automatiser le service client des marchands sur WhatsApp et par téléphone (confirmations de commande, retours, paiements) ; les agents ont déjà traité environ 1 900 appels en dialectes arabes et réduit de 48 % le coût moyen par conversation, selon Disrupt Africa.",
+   "source": {
+    "nom": "Disrupt Africa",
+    "url": "https://disruptafrica.com/2026/12/09/egyptian-startups-flextock-velents-partner-to-deploy-ai-agents-for-e-commerce-customer-service/"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "nom": "MoneyHash",
+   "pays": "Égypte",
+   "secteur": "fintech / paiements",
+   "montant": null,
+   "type": "partenariat",
+   "texte": "La plateforme égyptienne d'orchestration des paiements, fondée en 2021 par Nader Abdelrazik et Mustafa Eid, s'associe au nigérian Paystack (groupe Stripe) : ses clients peuvent se connecter à Paystack sans intégration séparée, avec une couverture en Afrique du Sud, au Nigeria, au Ghana, au Kenya et en Côte d'Ivoire, selon Disrupt Africa.",
+   "source": {
+    "nom": "Disrupt Africa",
+    "url": "https://disruptafrica.com/2026/12/08/egypts-moneyhash-partners-paystack-to-simplify-payments-across-africa/"
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "nom": "Shekel Mobility",
+   "pays": "Nigeria",
+   "secteur": "fintech / automobile",
+   "montant": "40 M$",
+   "type": "levée",
+   "texte": "La plateforme lagossienne de commerce automobile, fondée en 2022, obtient 40 millions de dollars de financements par dette : 20 millions en rachat de créances auprès de SixPoint Capital et 20 millions de lignes de crédit régionales (Absa Bank Kenya, VFD Microfinance Bank, Dash Microfinance Bank, Zedvance, Lenco, Glep), pour étendre le crédit de stock aux concessionnaires au Nigeria et au Kenya ; elle revendique plus de 300 millions de dollars de transactions sur plus de 14 100 véhicules et plus de 2 000 concessionnaires inscrits, selon Launch Base Africa.",
+   "source": {
+    "nom": "Launch Base Africa",
+    "url": "https://launchbaseafrica.com/2026/12/07/shekel-mobility-secures-40m-to-test-asset-backed-lending-in-high-rate-nigeria-and-kenya/"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "nom": "Talenteo",
+   "pays": "Algérie",
+   "secteur": "logiciels RH",
+   "montant": null,
+   "type": "levée",
+   "texte": "La start-up algérienne de logiciels de ressources humaines en nuage (paie, présence, formation, évaluations), fondée en 2023 par Louai Djaffer et Tarik Metnani, boucle un tour Seed+ à six chiffres auprès de 216 Capital, Madica, FrontEnd Ventures et d'investisseurs providentiels, portant son financement d'amorçage au-delà d'un million de dollars ; elle revendique plus de 200 entreprises clientes en Algérie, en Tunisie et en Côte d'Ivoire et vise d'autres marchés francophones début 2027, selon WeeTracker.",
+   "source": {
+    "nom": "WeeTracker",
+    "url": "https://weetracker.com/2026/12/04/talenteo-raises-seed-funding-over-1-million/"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "nom": "Valternative",
+   "pays": "Afrique du Sud",
+   "secteur": "mobilité électrique",
+   "montant": "737 M de rands (42,3 M$)",
+   "type": "levée",
+   "texte": "Partenaire d'Uber pour les véhicules électriques en Afrique du Sud, l'entreprise fondée en 2022 lève 737 millions de rands (environ 42,3 millions de dollars), en fonds propres et ligne de crédit de croissance, auprès de Standard Bank, Convergence Partners Energy Finance et de family offices ; elle exploite 375 voitures et environ 1 200 deux-roues et vise 3 000 voitures et 3 000 motos électriques d'ici fin 2027, selon Launch Base Africa.",
+   "source": {
+    "nom": "Launch Base Africa",
+    "url": "https://launchbaseafrica.com/2026/12/03/uber-exited-nigeria-and-uganda-now-its-south-african-ev-partner-has-42-3m-to-prove-a-new-playbook/"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "nom": "Stitch",
+   "pays": "Afrique du Sud",
+   "secteur": "fintech / paiements",
+   "montant": null,
+   "type": "levée",
+   "texte": "Invenfin, branche de capital-risque du groupe Remgro (famille Rupert), prend une participation non divulguée dans ce spécialiste capétois des infrastructures de paiement fondé en 2019, qui a levé plus de 125 millions de dollars et compte Takealot, MTN et Vodacom parmi ses clients ; Stitch veut s'étendre aux logiciels fondés sur l'IA et au crédit, selon Launch Base Africa.",
+   "source": {
+    "nom": "Launch Base Africa",
+    "url": "https://launchbaseafrica.com/2026/12/03/payments-startup-stitch-billionaire-johann-rupert/"
+   }
+  }
+ ],
+ "attendus": [
+  {
+   "quand": "semaine du 7 décembre",
+   "date_tri": "2026-12-11",
+   "titre": "Vote de la Chambre des représentants sur l'interdiction des voitures chinoises",
+   "acteur": "Congrès des États-Unis",
+   "theme": "regulation",
+   "statut": "officiel",
+   "texte": "La Chambre doit voter cette semaine, en procédure accélérée exigeant une majorité des deux tiers, le Connected Vehicle Security Act (H.R. 8730), qui interdirait à partir du 1er janvier 2027 la fabrication, la vente et l'importation de véhicules par des entreprises sous contrôle chinois, ainsi que les logiciels de connectivité et de conduite autonome liés à la Chine, la Russie, l'Iran ou la Corée du Nord ; le texte devra ensuite passer au Sénat, selon Electrek.",
+   "source": {
+    "nom": "Electrek",
+    "url": "https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+   }
+  },
+  {
+   "quand": "décembre",
+   "date_tri": "2026-12-15",
+   "titre": "Premières livraisons du Cybercab de Tesla à des particuliers",
+   "acteur": "Tesla",
+   "theme": "auto",
+   "statut": "officiel",
+   "texte": "Tesla a ouvert des commandes sur invitation à 29 990 dollars avant taxes, plus un abonnement de 299 dollars par mois, avec une livraison estimée en décembre à Austin ; le NHTSA a interrogé Tesla sur la conformité du véhicule sans pédale de frein et n'a pas statué.",
+   "source": {
+    "nom": "Electrek",
+    "url": "https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/"
+   }
+  },
+  {
+   "quand": "décembre",
+   "date_tri": "2026-12-15",
+   "titre": "Mise en vente de la borne bidirectionnelle Elli BiDi Charger en Allemagne",
+   "acteur": "Volkswagen (Elli)",
+   "theme": "energie",
+   "statut": "officiel",
+   "texte": "La borne de 11 kW permettant aux voitures électriques du groupe de réinjecter du courant dans le réseau doit être commercialisée en décembre en Allemagne à 1 995 euros hors installation, d'autres pays européens étant prévus en 2027, selon newmobility.news.",
+   "source": {
+    "nom": "newmobility.news",
+    "url": "https://newmobility.news/en/2026/11/27/vw-brings-v2g-to-the-masses-with-e1995-bidirectional-wallbox/"
+   }
+  },
+  {
+   "quand": "15 décembre",
+   "date_tri": "2026-12-15",
+   "titre": "Publication du Quality Jobs Act européen",
+   "acteur": "Commission européenne",
+   "theme": "regulation",
+   "statut": "officiel",
+   "texte": "La commissaire à l'Emploi Roxana Mînzatu a présenté au Financial Times ce texte ciblé sur la gestion algorithmique, la sous-traitance et les risques pour la santé au travail ; des projets prévoient qu'un humain, et non une IA, décide des licenciements, selon AI Weekly.",
+   "source": {
+    "nom": "AI Weekly",
+    "url": "https://aiweekly.co/alerts/eus-mnzatu-warns-firms-not-to-hand-hr-to-ai-ahead-of-dec-15-act"
+   }
+  },
+  {
+   "quand": "d'ici fin décembre",
+   "date_tri": "2026-12-20",
+   "titre": "Service commercial de robotaxis Zoox à Los Angeles",
+   "acteur": "Zoox (Amazon)",
+   "theme": "robotique",
+   "statut": "officiel",
+   "texte": "Zoox, déjà disponible sur l'application Uber à Las Vegas depuis le 16 novembre, dit prévoir le lancement d'un service commercial à Los Angeles cette année.",
+   "source": {
+    "nom": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/16/zoox-robotaxis-are-now-on-the-uber-app-in-las-vegas/"
+   }
+  },
+  {
+   "quand": "vers Noël",
+   "date_tri": "2026-12-24",
+   "titre": "Vega C : lancement de six satellites IRIDE",
+   "acteur": "Avio",
+   "theme": "espace",
+   "statut": "officiel",
+   "texte": "Le PDG d'Avio, Giulio Ranzo, a indiqué le 11 novembre que le vol, prévu début décembre, était retardé par la livraison tardive des satellites ; European Spaceflight situe désormais le lancement vers Noël, sans date officielle.",
+   "source": {
+    "nom": "European Spaceflight",
+    "url": "https://europeanspaceflight.com/next-vega-c-launch-edges-closer-to-christmas-day-as-satellites-arrive-late/"
+   }
+  },
+  {
+   "quand": "26 mai 2027",
+   "date_tri": "2027-05-26",
+   "titre": "Royaume-Uni : interdiction des réseaux sociaux aux moins de 16 ans",
+   "acteur": "Gouvernement britannique",
+   "theme": "regulation",
+   "statut": "officiel",
+   "texte": "Le Royaume-Uni interdira les réseaux sociaux aux moins de 16 ans à partir du 26 mai 2027 ; environ 200 services pourraient être concernés, la liste n'étant pas publiée, selon la BBC reprise par MyJoyOnline.",
+   "source": {
+    "nom": "MyJoyOnline (reprise de la BBC)",
+    "url": "https://www.myjoyonline.com/more-kids-on-instagram-and-tiktok-than-before-australias-social-media-ban-survey-shows/"
+   }
+  }
+ ],
+ "afrique_agenda": [
+  {
+   "date": "2026-12-11",
+   "date_fin": null,
+   "titre": "Lancement d'EduGames (Asali Africa)",
+   "lieu": "Lagos, Nigeria",
+   "texte": "Lancement d'un jeu-questionnaire par SMS et USSD sur MTN offrant crédit téléphonique et bourses scolaires jusqu'à 10 millions de nairas, présenté à la presse le 3 décembre, selon Techpoint Africa.",
+   "source": {
+    "nom": "Techpoint Africa",
+    "url": "https://techpoint.africa/coverage/asali-africa-edugames/"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "date_fin": null,
+   "titre": "Ouganda : date limite d'enregistrement des points d'accès Wi-Fi",
+   "lieu": "Kampala, Ouganda",
+   "texte": "Fin de l'amnistie de 30 jours accordée aux opérateurs de Wi-Fi public pour s'enregistrer auprès de l'UCC ; au-delà, les non-enregistrés s'exposent à des poursuites, selon Techpoint Africa.",
+   "source": {
+    "nom": "Techpoint Africa",
+    "url": "https://techpoint.africa/news/uganda-wifi-hotspot-licensing/"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "date_fin": null,
+   "titre": "Africa Tech Summit Nairobi : clôture des candidatures à l'Investment Showcase",
+   "lieu": "Nairobi, Kenya",
+   "texte": "Les start-up de la fintech, de l'IA, du Web3, de la e-santé et des technologies climatiques peuvent candidater jusqu'au 18 décembre à la vitrine d'investissement du sommet, selon Disrupt Africa.",
+   "source": {
+    "nom": "Disrupt Africa",
+    "url": "https://disruptafrica.com/2026/12/04/africa-tech-summit-nairobi-to-return-in-february-2027-focus-on-ai-fintech/"
+   }
+  },
+  {
+   "date": "2027-02-10",
+   "date_fin": "2027-02-11",
+   "titre": "Africa Tech Summit Nairobi 2027",
+   "lieu": "Nairobi, Kenya",
+   "texte": "La neuvième édition se tient au Sarit Expo Centre, avec plus de 2 000 délégués attendus et des volets consacrés à la finance numérique, à l'IA, aux technologies climatiques et aux start-up, selon Disrupt Africa.",
+   "source": {
+    "nom": "Disrupt Africa",
+    "url": "https://disruptafrica.com/2026/12/04/africa-tech-summit-nairobi-to-return-in-february-2027-focus-on-ai-fintech/"
+   }
+  },
+  {
+   "date": "2027-02-25",
+   "date_fin": "2027-02-27",
+   "titre": "Tech Revolution Africa 3.0",
+   "lieu": "Lagos, Nigeria",
+   "texte": "La troisième édition, sur le thème « Built to Last », doit réunir plus de 6 500 participants au Landmark Event Centre de Victoria Island autour de l'IA, de la fintech, du cloud, de l'investissement et de la régulation, selon un communiqué sponsorisé publié par Techpoint Africa.",
+   "source": {
+    "nom": "Techpoint Africa",
+    "url": "https://techpoint.africa/brandpress/tech-revolution-africa-3-0-lagos-to-host-6500-technology-stakeholders/"
+   }
+  }
+ ]
+}

@@ -1,5 +1,49 @@
 {
  "editions": {
+  "2026-12-11": {
+   "fichier": "2026-12-11.mp3",
+   "duree": "4 min 23",
+   "secondes": 263,
+   "voix": "Romain (ElevenLabs)",
+   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le vendredi 11 décembre. Au sommaire ce matin… En Israël, Gadi Eisenkot est investi Premier ministre… Benyamin Netanyahou est renvoyé dans l'opposition. En Russie, Vladimir Poutine juge la prise du Donbass « inévitable ». Et Wall Street chute de près de 3 %.\n\nLa Knesset a accordé jeudi sa confiance au gouvernement de Gadi Eisenkot, par 58 voix contre 50. Sa coalition n'a pu passer que grâce à l'abstention des députés de la Liste unie arabe. Et les lectures divergent. À droite, en Israël, Benyamin Netanyahou dénonce un « gouvernement de mensonges ». Chez les Européens, Kaja Kallas voit dans ce gouvernement « une chance de changement ». Côté palestinien, le Hamas juge que ce changement n'altère pas la « nature coloniale » d'Israël. Ailleurs dans le monde… Vladimir Poutine a jugé « inévitable » la « libération complète » du Donbass. Kyiv conteste ses bilans militaires. En Corée du Sud, le Parlement a destitué le président de la Cour suprême, par 169 voix contre 4… une première dans l'histoire du pays.\n\nL'Assemblée nationale examine ce vendredi les 2 motions de censure de la gauche contre le budget de la Sécurité sociale. Sans les voix du Rassemblement national, leur rejet est attendu. Le gouvernement devrait ensuite engager un 49-3 sur les recettes du budget de l'État. Par ailleurs, l'ancien secrétaire d'État Jean-Vincent Placé a été condamné jeudi à 2 ans de prison, dont 8 mois sous bracelet électronique, pour des agressions sexuelles sur 2 femmes. Sa défense a annoncé faire appel.\n\nAu Nigeria, le président Bola Tinubu a promulgué la réforme qui permet aux 36 États fédérés de créer leur propre police. En République démocratique du Congo, l'Organisation mondiale de la santé réclame une trêve humanitaire de 6 mois… pour enrayer l'épidémie d'Ebola. En Égypte, les prix des carburants augmentent d'environ 10 %. En Afrique du Sud, la banque des Brics prête 1 milliard de dollars à l'opérateur ferroviaire public Prasa.\n\nDans les Outre-mer… Emmanuel Macron arrive ce vendredi en Martinique, première étape d'une tournée de 3 jours aux Antilles. C'est sa première venue dans la région depuis septembre 2018. Jean-Luc Mélenchon est attendu sur l'île le même jour. En Guyane, un câble sous-marin de près de 2 100 kilomètres, inauguré jeudi, relie désormais Cayenne à l'Europe… sans passer par les États-Unis.\n\nCôté économie, Wall Street a chuté jeudi, au lendemain de la hausse des taux de la Réserve fédérale américaine. Le Dow Jones a perdu 3,1 %, le S&P 500 2,9 %. À Paris, le CAC 40 a cédé 1,37 %. Aux États-Unis, l'inflation est restée stable à 3,7 % sur un an en novembre. Et TF1 relance son projet de rachat de M6, valorisé 1,9 milliard d'euros. En tech et sciences, l'interdiction australienne des réseaux sociaux aux moins de 16 ans patine. TikTok écope de la première amende… 364 000 dollars australiens.\n\nLe chanteur américain Don McLean, auteur d'« American Pie » et de « Vincent », est mort jeudi en Californie, à 81 ans. Et à Stockholm, la poétesse canadienne Anne Carson a reçu son prix Nobel de littérature, des mains du roi de Suède.\n\nPour finir, le sport. En Ligue Europa, Rennes bat le Dinamo Zagreb 2 à 1. Lyon fait match nul 2 à 2 face à l'Union Saint-Gilloise, et Marseille 1 à 1 face au Celta Vigo. En Ligue Conférence, Monaco arrache le nul 2 à 2 à Brighton, grâce à un doublé de Diop. En basket, Miami écrase Cleveland 139 à 89… la deuxième plus large victoire de l'histoire du Heat.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
+   "chapitres": [
+    {
+     "id": "monde",
+     "debut": 27.05,
+     "fin": 74.77
+    },
+    {
+     "id": "france",
+     "debut": 74.87,
+     "fin": 105.39
+    },
+    {
+     "id": "afrique",
+     "debut": 105.49,
+     "fin": 135.37
+    },
+    {
+     "id": "outremer",
+     "debut": 135.47,
+     "fin": 162.15
+    },
+    {
+     "id": "eco",
+     "debut": 162.25,
+     "fin": 201.25
+    },
+    {
+     "id": "culture",
+     "debut": 201.35,
+     "fin": 218.99
+    },
+    {
+     "id": "sport",
+     "debut": 219.09,
+     "fin": 246.97
+    }
+   ]
+  },
   "2026-12-10": {
    "fichier": "2026-12-10.mp3",
    "duree": "4 min 47",
@@ -263,51 +307,7 @@
      "fin": 257.77
     }
    ]
-  },
-  "2026-12-04": {
-   "fichier": "2026-12-04.mp3",
-   "duree": "4 min 53",
-   "secondes": 293,
-   "voix": "Romain (ElevenLabs)",
-   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le vendredi 4 décembre. Au sommaire ce matin… Le Danemark rejoint le parapluie nucléaire français, et Moscou accuse Paris et Londres de viser Kaliningrad. En Israël, les députés de Naftali Bennett font défection, et Gadi Eisenkot relance sa coalition contre Benyamin Netanyahou. Et Berlin convoque l'ambassadeur russe, après la frappe près de son ambassade à Kyiv.\n\nJeudi à Paris, la Première ministre danoise Mette Frederiksen et Emmanuel Macron ont signé une déclaration d'intention sur la dissuasion nucléaire, au lendemain d'un texte similaire conclu avec les Pays-Bas. Le même jour, le ministère russe de la Défense a accusé le Royaume-Uni, la France et plusieurs alliés de préparer l'isolement de l'enclave de Kaliningrad. Et les lectures divergent. À Copenhague, le gouvernement danois estime que l'accord complète l'Otan, sans la remplacer. Chez les analystes de défense européens, on y voit une portée d'abord symbolique : aucun exercice, aucune unité, aucune date. À Moscou, on dénonce un complot franco-britannique… en s'appuyant sur la transcription d'un appel que Londres et Paris qualifient de faux. Ailleurs dans le monde… En Israël, les 6 députés de Naftali Bennett ont rompu avec lui. Ils négocient désormais directement avec Gadi Eisenkot, chargé de former un gouvernement d'ici dimanche. Et l'Allemagne a convoqué l'ambassadeur de Russie, après une frappe qui a endommagé son ambassade à Kyiv. Ces attaques ont tué au moins 21 personnes dans la capitale ukrainienne. Moscou nie toute responsabilité.\n\nEn France, l'Assemblée nationale a adopté à l'unanimité, jeudi, une résolution demandant d'inscrire le cancer du sein dans les tableaux de maladies professionnelles. Le gouvernement a apporté son soutien. Les députés ont aussi voté en première lecture le dépistage chromosomique des embryons dans certains parcours de procréation médicalement assistée. 121 voix pour, 26 contre. Le texte part au Sénat.\n\nAu Sénégal, l'armée enquête sur une fuite de documents militaires franco-sénégalais, diffusés par une plateforme liée à la Russie. Paris confirme leur authenticité, mais les juge dépassés. Au Soudan du Sud, 5 partis d'opposition menacent de boycotter les élections de 2027, à cause de frais de candidature jugés prohibitifs. Au Nigeria, l'action de la raffinerie Dangote a gagné jusqu'à 30 %, après la plus grosse introduction en Bourse d'Afrique. En Éthiopie, le journal indépendant The Reporter est autorisé à reparaître.\n\nDans les Outre-mer… En Martinique, le bouclier qualité-prix 2026-2027 a été signé jeudi. Les paniers de produits courants baissent de 1,8 % à 3,2 %, selon le type de magasin. En Nouvelle-Calédonie, l'essence est au plus haut depuis 2023 : 204 francs CFP le litre. 7 syndicats maintiennent une mobilisation le 12 décembre.\n\nCôté économie, la Bourse de Paris a fini stable jeudi : plus 0,08 %. Le bitcoin, lui, a perdu jusqu'à 12 %, sous les 51 000 dollars… au plus bas depuis août 2024. En cause : un avertissement de l'agence de sécurité nationale américaine, la NSA, sur la solidité du chiffrement face à l'intelligence artificielle. En tech et sciences, la NSA demande d'« accélérer immédiatement » la migration vers la cryptographie post-quantique. 9 grandes entreprises soutiennent l'appel. Et à Paris, 8 groupes européens, dont Airbus, Mistral AI et Siemens, se sont engagés à coopérer sur l'intelligence artificielle et les semi-conducteurs.\n\nEn culture… À Lyon, la 27e Fête des Lumières s'ouvre samedi. 27 œuvres gratuites dans 20 lieux, et près de 2 millions de visiteurs attendus. Et en Ouganda, le chanteur Jose Chameleone est mort mardi à Kampala, à 47 ans… quelques jours avant le concert d'adieu qu'il préparait pour ce vendredi. Les hommages affluent dans toute l'Afrique de l'Est.\n\nPour finir, le sport. En Premier League, Tottenham a concédé le nul à domicile face à Fulham, 1 à 1. En NBA, Miami a renversé Washington, 125 à 121, avec 29 points de Giannis Antetokounmpo. Et en football américain, Kansas City a battu les Rams 17 à 10, et passe seul en tête de sa division.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
-   "chapitres": [
-    {
-     "id": "monde",
-     "debut": 31.05,
-     "fin": 97.81
-    },
-    {
-     "id": "france",
-     "debut": 97.91,
-     "fin": 123.95
-    },
-    {
-     "id": "afrique",
-     "debut": 124.05,
-     "fin": 160.09
-    },
-    {
-     "id": "outremer",
-     "debut": 160.19,
-     "fin": 186.87
-    },
-    {
-     "id": "eco",
-     "debut": 186.97,
-     "fin": 229.49
-    },
-    {
-     "id": "culture",
-     "debut": 229.59,
-     "fin": 253.47
-    },
-    {
-     "id": "sport",
-     "debut": 253.57,
-     "fin": 276.81
-    }
-   ]
   }
  },
- "maj": "2026-12-10"
+ "maj": "2026-12-11"
 }

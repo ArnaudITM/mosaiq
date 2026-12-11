@@ -1,45 +1,7 @@
 {
- "semaine": "10 – 23 décembre 2026",
+ "semaine": "11 – 24 décembre 2026",
  "fuseau": "Heures de Paris (UTC+1). null = heure non confirmée par les sources consultées.",
  "evenements": [
-  {
-   "date": "2026-12-10",
-   "heure": "09:30",
-   "pays": "Suisse",
-   "type": "banque centrale",
-   "titre": "Décision de politique monétaire de la Banque nationale suisse (BNS)",
-   "enjeu": "Dernière décision trimestrielle de l'année, au lendemain de celle de la Fed ; conférence de presse à 10 h.",
-   "source": {
-    "nom": "Admiral Markets – décisions des banques centrales en décembre 2026",
-    "url": "https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times"
-   },
-   "attendu": "Taux actuel : 0 % ; statu quo largement attendu, selon LiteFinance"
-  },
-  {
-   "date": "2026-12-10",
-   "heure": "14:30",
-   "pays": "États-Unis",
-   "type": "indicateur",
-   "titre": "Indice des prix à la consommation de novembre (BLS)",
-   "enjeu": "Publié au lendemain de la hausse des taux de la Fed du 9 décembre (fourchette portée à 4 %-4,25 %) ; un chiffre élevé renforcerait les chances d'une nouvelle hausse le 27 janvier, selon Eurasia Business News.",
-   "source": {
-    "nom": "Admiral Markets – calendrier avant le rapport sur l'emploi ; Bureau of Labor Statistics ; Trading Economics – Week Ahead (4/12/2026, tradingeconomics.com/articles/12042026175734.htm)",
-    "url": "https://admiralmarkets.com/analytics/traders-blog/nonfarm-payrolls-december-4-2026-preview"
-   },
-   "attendu": "Inflation attendue à 3,7 % sur un an (sous-jacente : 2,9 %), selon Trading Economics"
-  },
-  {
-   "date": "2026-12-10",
-   "heure": null,
-   "pays": "Égypte",
-   "type": "indicateur",
-   "titre": "Inflation de novembre (CAPMAS)",
-   "enjeu": "Dernier chiffre d'inflation avant la réunion de la Banque centrale d'Égypte du 17 décembre, qui a relevé ses taux de 100 pb le 29 octobre.",
-   "source": {
-    "nom": "The Edge – The Week Ahead 6 to 12 December 2026",
-    "url": "https://edgeconsultancykw.com/week-ahead-6-12-december-2026/"
-   }
-  },
   {
    "date": "2026-12-11",
    "heure": "08:00",
@@ -314,5 +276,5 @@
    }
   }
  ],
- "non_trouve": "Aucun rendez-vous économique sourcé pour les samedi 12 et dimanche 13 décembre (le Tankan japonais, publié le 13/12 à 23 h 50 GMT, tombe le 14/12 à 0 h 50, heure de Paris), ni pour les dimanche 20 et lundi 21 décembre : le calendrier de la Fed ne prévoit le 21/12 que des publications statistiques quotidiennes, et celui de Markets Unpacked ne mentionne rien entre le 19 et le 22/12 ; le 22/12 ne porte que la statistique H.6 de la Fed. Le 19/12 ne porte que l'échéance française de la loi spéciale. La BCE (14 h 15), la Banque d'Angleterre (13 h) et la Banque de Norvège (10 h, selon Admiral Markets) décident le 17/12, la Banque du Japon le 18/12. Pour respecter la limite de trois rendez-vous par jour, ont été écartés notamment : résultats de Costco et audition à huis clos du patron de Nvidia devant le Congrès (10/12, selon BFM Bourse), date limite pour demander un vote séparé sur la partie dépenses du budget (avant le 11/12, selon Public Sénat), inflation indienne (14/12), Conseil des affaires générales de l'UE (15/12), production industrielle américaine (16/12 à 15 h 15, heure de Paris, calendrier de la Fed), décision de la Banque de Norvège, résultats de Micron et de Nike et inflation définitive de la zone euro (17/12), résultats de Darden (18/12). Les dates des PMI flash de décembre et du taux de référence des prêts chinois (LPR) n'ont pas pu être vérifiées (budget de recherche épuisé le 10/12). SARB : prochaine décision le 28/01/2027 ; CBN (Nigeria) : prochaine réunion non trouvée ; BEAC : date de la session de décembre non trouvée ; BCEAO : dernière réunion de l'année tenue le 2/12 ; aucune réunion de l'OPEP+ annoncée dans la fenêtre. Rendez-vous du 9/12 (Banque du Canada, Fed – hausse à 4 %-4,25 % –, Banque centrale du Kenya, dont la décision n'a pas pu être vérifiée) retirés le 10/12 ; PCE et PIB américains du 23/12 intégrés à la frise."
+ "non_trouve": "Aucun rendez-vous économique sourcé pour les samedi 12 et dimanche 13 décembre (le Tankan japonais, publié le 13/12 à 23 h 50 GMT, tombe le 14/12 à 0 h 50, heure de Paris), ni pour les dimanche 20 et lundi 21 décembre : le calendrier de la Fed ne prévoit le 21/12 que des publications statistiques quotidiennes, et celui de Markets Unpacked ne mentionne rien entre le 19 et le 22/12 ; le 22/12 ne porte que la statistique H.6 de la Fed. Le 19/12 ne porte que l'échéance française de la loi spéciale. La BCE (14 h 15), la Banque d'Angleterre (13 h) et la Banque de Norvège (10 h, selon Admiral Markets) décident le 17/12, la Banque du Japon le 18/12. Pour respecter la limite de trois rendez-vous par jour, ont été écartés notamment : résultats de Costco et audition à huis clos du patron de Nvidia devant le Congrès (10/12, selon BFM Bourse), date limite pour demander un vote séparé sur la partie dépenses du budget (avant le 11/12, selon Public Sénat), inflation indienne (14/12), Conseil des affaires générales de l'UE (15/12), production industrielle américaine (16/12 à 15 h 15, heure de Paris, calendrier de la Fed), décision de la Banque de Norvège, résultats de Micron et de Nike et inflation définitive de la zone euro (17/12), résultats de Darden (18/12). Les dates des PMI flash de décembre et du taux de référence des prêts chinois (LPR) n'ont pas pu être vérifiées (budget de recherche épuisé le 10/12). SARB : prochaine décision le 28/01/2027 ; CBN (Nigeria) : prochaine réunion non trouvée ; BEAC : date de la session de décembre non trouvée ; BCEAO : dernière réunion de l'année tenue le 2/12 ; aucune réunion de l'OPEP+ annoncée dans la fenêtre. Rendez-vous du 10/12 (BNS, inflation américaine de novembre – 3,7 % sur un an –, inflation égyptienne) retirés le 11/12. Aucun rendez-vous sourcé pour le jeudi 24 décembre (veille de Noël) : budget de recherche épuisé le 11/12, calendrier non revérifié. Pas de réunion de la BCE la semaine du 7 décembre ; prochaine décision le 17/12."
 }
