@@ -1,61 +1,61 @@
 {
- "maj": "11 décembre 2026",
+ "maj": "12 décembre 2026",
  "bourse": {
-  "date": "2026-12-10",
-  "note": "Séance du jeudi 10 décembre : Wall Street a nettement reculé (S&P 500 −2,91 % à 7 046,57, Nasdaq −3,03 %, Dow Jones −3,13 %), Nvidia chutant de 5,46 % après que son rapport trimestriel retardé a fait état d'amendes « raisonnablement possibles » pour violation des contrôles à l'exportation, sur fond d'inquiétudes sur le financement des infrastructures d'IA au lendemain de la hausse des taux de la Fed, selon The Motley Fool. Cours issus du bandeau de cotation de The Motley Fool, variations recoupées par Portfolio Terminal ; Alphabet : action de catégorie C (GOOG) ; TSMC : ADR coté à New York, clôture selon BigGo Finance, variation non retenue faute de source concordante (environ −5 % selon BigGo, −3,62 % selon TradingKey).",
+  "date": "2026-12-11",
+  "note": "Séance du vendredi 11 décembre : le Nasdaq a gagné 1,09 % à 23 587,96 et le S&P 500 0,28 % à 7 066,17, tandis que le Dow Jones a cédé 0,31 % à 48 993,88, la hausse étant portée par Broadcom (+8,72 %), Meta (+5,85 %), Micron (+6,62 %) et Nvidia (+1,56 %), alors que l'énergie reculait de 4,81 % ; sur la semaine, le S&P 500 perd 3,16 %, selon Portfolio Terminal. Cours issus des pages de cotation de MarketAlleys (données Finnhub), variations recoupées par Portfolio Terminal ; Alphabet : action de catégorie A (GOOGL), et non plus C (GOOG) comme dans l'édition précédente ; TSMC : clôture du 11 décembre non trouvée sur une source fiable.",
   "titres": [
    {
     "nom": "Nvidia",
     "ticker": "NVDA",
-    "cours": 125.57,
+    "cours": 127.53,
     "devise": "USD",
-    "var": -5.46,
+    "var": 1.56,
     "capi": null
    },
    {
     "nom": "Apple",
     "ticker": "AAPL",
-    "cours": 341.43,
+    "cours": 338.65,
     "devise": "USD",
-    "var": -3.08,
+    "var": -0.81,
     "capi": null
    },
    {
     "nom": "Microsoft",
     "ticker": "MSFT",
-    "cours": 441.6,
+    "cours": 439.91,
     "devise": "USD",
-    "var": -3.56,
+    "var": -0.38,
     "capi": null
    },
    {
     "nom": "Alphabet",
-    "ticker": "GOOG",
-    "cours": 268.34,
+    "ticker": "GOOGL",
+    "cours": 268.85,
     "devise": "USD",
-    "var": -3.68,
+    "var": -1.15,
     "capi": null
    },
    {
     "nom": "Amazon",
     "ticker": "AMZN",
-    "cours": 249.89,
+    "cours": 252.39,
     "devise": "USD",
-    "var": -2.97,
+    "var": 1.0,
     "capi": null
    },
    {
     "nom": "Meta",
     "ticker": "META",
-    "cours": 649.34,
+    "cours": 687.34,
     "devise": "USD",
-    "var": -0.28,
+    "var": 5.85,
     "capi": null
    },
    {
     "nom": "TSMC",
     "ticker": "TSM",
-    "cours": 324.36,
+    "cours": null,
     "devise": "USD",
     "var": null,
     "capi": null
@@ -63,35 +63,36 @@
   ],
   "sources": [
    {
-    "nom": "The Motley Fool – Stock Market Today, Dec. 10: Nvidia Slides on Possible Fines and Export-Control Risks in Late 10-Q",
-    "url": "https://fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-nvidia-slides-on-possible-fines-and-export-control-risks-in-late-10-q"
+    "nom": "Portfolio Terminal – Stock Market Close December 11, 2026",
+    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
    },
    {
-    "nom": "Portfolio Terminal – Stock Market Close December 10, 2026",
-    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-10-2026"
+    "nom": "MarketAlleys – NVIDIA closes at $127.53 after 1.56% rise on Dec 11",
+    "url": "https://www.marketalleys.com/post/nvidia-closes-at-127-53-after-1-56-rise-on-dec-11-2026-12-12"
    },
    {
-    "nom": "BigGo Finance – TSMC ADR Plunges 5% (11/12/2026)",
-    "url": "https://finance.biggo.com/news/1a4a4aca-ff27-4765-8298-0ff770bfa69a"
+    "nom": "MarketAlleys – Apple (AAPL)",
+    "url": "https://www.marketalleys.com/markets/stocks/aapl"
    },
    {
-    "nom": "TradingKey – TSM Moved Down by 3.62% on Dec 10",
-    "url": "https://www.tradingkey.com/news/market-movers/262344227-market-movers-tsm-20261210"
+    "nom": "MarketAlleys – Microsoft (MSFT)",
+    "url": "https://www.marketalleys.com/markets/stocks/msft"
+   },
+   {
+    "nom": "MarketAlleys – Alphabet (GOOGL)",
+    "url": "https://www.marketalleys.com/markets/stocks/googl"
+   },
+   {
+    "nom": "MarketAlleys – Amazon (AMZN)",
+    "url": "https://www.marketalleys.com/markets/stocks/amzn"
+   },
+   {
+    "nom": "MarketAlleys – Meta Platforms (META)",
+    "url": "https://www.marketalleys.com/markets/stocks/meta"
    }
   ]
  },
  "agenda": [
-  {
-   "date": "2026-12-11",
-   "titre": "Lancement d'EduGames par Asali Africa",
-   "lieu": "Lagos, Nigeria",
-   "theme": "startups",
-   "texte": "L'agence lagossienne Asali Africa lance ce jeu-questionnaire par SMS et USSD sur le réseau MTN, dont les gagnants reçoivent du crédit téléphonique ou des bourses scolaires allant jusqu'à 10 millions de nairas versées aux écoles, selon Techpoint Africa.",
-   "source": {
-    "nom": "Techpoint Africa",
-    "url": "https://techpoint.africa/coverage/asali-africa-edugames/"
-   }
-  },
   {
    "date": "2026-12-12",
    "titre": "IEDM 2026",
@@ -137,6 +138,17 @@
    }
   },
   {
+   "date": "2026-12-14",
+   "titre": "Oracle publie ses résultats trimestriels",
+   "lieu": "États-Unis",
+   "theme": "ia",
+   "texte": "Oracle doit présenter le 14 décembre après la clôture de Wall Street les résultats de son deuxième trimestre de l'exercice 2027, scrutés pour ses investissements dans les centres de données d'IA ; le consensus attend un bénéfice par action de 1,93 dollar, selon MarketAlleys.",
+   "source": {
+    "nom": "MarketAlleys",
+    "url": "https://www.marketalleys.com/post/nvidia-closes-at-127-53-after-1-56-rise-on-dec-11-2026-12-12"
+   }
+  },
+  {
    "date": "2026-12-15",
    "titre": "Perspectives du marché solaire européen 2026-2030",
    "lieu": "En ligne",
@@ -178,6 +190,17 @@
    "source": {
     "nom": "IEEE Robotics and Automation Society",
     "url": "https://www.ieee-ras.org/event/2026-ieee-international-conference-on-robotics-and-biomimetics-robio-70439/"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "titre": "Début des soldes d'hiver de Steam",
+   "lieu": "En ligne",
+   "theme": "grandpublic",
+   "texte": "Les soldes d'hiver de la boutique de jeux vidéo de Valve débutent le 17 décembre à 19 h (heure de Paris) et durent jusqu'au 4 janvier 2027 ; les votes des Steam Awards 2026 sont ouverts sur la même période, jusqu'au 2 janvier, selon Outsider Gaming.",
+   "source": {
+    "nom": "Outsider Gaming",
+    "url": "https://outsidergaming.com/steam-winter-sale/"
    }
   },
   {
@@ -228,6 +251,19 @@
  "modeles": [
   {
    "date": "2026-12-10",
+   "nom": "QVAC TranscribePsy2",
+   "editeur": "Tether",
+   "pays": "Salvador",
+   "type": "ouvert",
+   "usage": "reconnaissance vocale hors ligne",
+   "note": "Deux modèles à poids ouverts de reconnaissance vocale fonctionnant sans connexion : TranscribePsy2-0.6B (627 millions de paramètres, 25 langues européennes, téléchargement dès 411 Mio), avec un taux d'erreur de 5,28 % en anglais sur le classement Open ASR contre 6,54 % pour Parakeet-TDT-0.6B-v3 de Nvidia, et une version de 254 millions de paramètres (8 langues, 180 Mio) pour téléphones peu puissants ; licence non précisée, selon Tether.",
+   "source": {
+    "nom": "Tether – Tether introduces TranscribePsy2 (10/12/2026)",
+    "url": "https://tether.io/news/tether-introduces-transcribepsy2-for-offline-speech-recognition-across-25-european-languages/"
+   }
+  },
+  {
+   "date": "2026-12-10",
    "nom": "gemini-transcribe-1 et gemini-transcribe-live-1",
    "editeur": "Google",
    "pays": "États-Unis",
@@ -237,6 +273,32 @@
    "source": {
     "nom": "BeevR – AI Model Releases December 2026",
     "url": "https://beevr.ai/blog/ai-model-releases-december-2026"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "nom": "FLUX 3.1 Video",
+   "editeur": "Black Forest Labs",
+   "pays": "Allemagne",
+   "type": "fermé",
+   "usage": "génération de vidéo avec son",
+   "note": "Modèle de génération de vidéos avec audio jusqu'à 20 secondes à partir d'images, de vidéos et d'enregistrements de référence, proposé par API en versions Quality (0,12 à 0,41 dollar la seconde selon la résolution) et Fast (0,10 à 0,39 dollar), selon GIGAZINE ; mise à disposition des poids non indiquée.",
+   "source": {
+    "nom": "GIGAZINE – FLUX 3.1 Video (10/12/2026)",
+    "url": "https://gigazine.net/gsc_news/en/20261210-flux-3-1-video"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "nom": "Midjourney V9",
+   "editeur": "Midjourney",
+   "pays": "États-Unis",
+   "type": "fermé",
+   "usage": "génération d'images",
+   "note": "Nouvelle version par défaut du générateur d'images, avec aperçu en direct pendant la saisie de la requête, agrandissement jusqu'à 4K (contre 2K auparavant), un mode « réflexion » pour les requêtes difficiles et une meilleure prise en charge des longues requêtes ; réservée aux abonnés, la V8.2 restant disponible, selon The Defiant.",
+   "source": {
+    "nom": "The Defiant – Midjourney V9 adds live image previews and 4K upscaling",
+    "url": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling"
    }
   },
   {
@@ -290,48 +352,35 @@
     "nom": "Sam on AI – AI Brief du 8 décembre 2026",
     "url": "https://samonai.substack.com/p/ai-brief-december-8-2026"
    }
-  },
-  {
-   "date": "2026-12-07",
-   "nom": "Muse Ember 1.1",
-   "editeur": "Meta",
-   "pays": "États-Unis",
-   "type": "fermé",
-   "usage": "code et agents",
-   "note": "Mise à jour d'un modèle de Meta pour la programmation et les flux d'agents, avec une meilleure utilisation d'outils en plusieurs étapes, proposée via la Meta Model API, selon le suivi des sorties de NoCode MBA.",
-   "source": {
-    "nom": "NoCode MBA – AI Release Tracker, décembre 2026",
-    "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
-   }
-  },
-  {
-   "date": "2026-12-05",
-   "nom": "MiniCPM5-15B-A2.5B",
-   "editeur": "ModelBest / OpenBMB",
-   "pays": "Chine",
-   "type": "ouvert",
-   "usage": "agents embarqués",
-   "note": "Modèle à mélange d'experts de 15 milliards de paramètres dont 2,5 milliards actifs par jeton, conçu pour des agents fonctionnant sur l'appareil, publié sous licence Apache 2.0 sur Hugging Face et ModelScope, selon Pandaily.",
-   "source": {
-    "nom": "Pandaily",
-    "url": "https://pandaily.com/modelbest-openbmb-minicpm5-15b-a2-5b-on-device"
-   }
-  },
-  {
-   "date": "2026-12-05",
-   "nom": "Ash",
-   "editeur": "Multiverse Computing",
-   "pays": "Espagne",
-   "type": "ouvert",
-   "usage": "robotique",
-   "note": "Deux modèles compacts de contrôle de robots, compressés à partir de π0.5 pour tourner sur une carte Jetson Orin Nano Super (8 Go), avec 221 à 230 ms par décision ; poids publiés sous licence propre comportant des restrictions commerciales, résultats obtenus en simulation, selon Sam on AI.",
-   "source": {
-    "nom": "Sam on AI – AI Brief du 5 décembre 2026",
-    "url": "https://samonai.substack.com/p/ai-brief-december-5-2026"
-   }
   }
  ],
  "afrique": [
+  {
+   "date": "2026-12-11",
+   "nom": "Zuri Health",
+   "pays": "Kenya",
+   "secteur": "e-santé",
+   "montant": null,
+   "type": "rachat",
+   "texte": "La start-up kényane de télésanté lancée en 2021 (consultations par SMS, USSD, téléphone et application, cliniques mobiles, pharmacie) rachète 80 % de la participation de son investisseur de 2022, Launch Africa Ventures, qui reste actionnaire ; montant non divulgué. C'est le troisième rachat de parts mené par ses fondateurs dans le cadre d'un programme de liquidité ; elle revendique plus d'un million d'utilisateurs actifs dans neuf marchés africains, selon Disrupt Africa.",
+   "source": {
+    "nom": "Disrupt Africa",
+    "url": "https://disruptafrica.com/2026/12/11/kenyas-zuri-health-completes-3rd-founder-led-buyback-acquiring-80-of-launch-africas-stake/"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "nom": "Eldera",
+   "pays": "Égypte",
+   "secteur": "jeux vidéo",
+   "montant": null,
+   "type": "levée",
+   "texte": "Le studio égyptien de jeux vidéo fondé en 2026 par Naguib Suliman, qui développe des titres inspirés de l'histoire et de la mythologie arabes, lève un tour de pré-amorçage d'un montant non divulgué mené par KenKo Ventures, pour commercialiser son premier jeu, Last Emir, attendu sur PC, Xbox et PlayStation d'ici fin 2027, et s'implanter en Arabie saoudite, selon Disrupt Africa.",
+   "source": {
+    "nom": "Disrupt Africa",
+    "url": "https://disruptafrica.com/2026/12/11/egyptian-gaming-startup-eldera-raises-pre-seed-funding-round/"
+   }
+  },
   {
    "date": "2026-12-10",
    "nom": "Greenwheels Africa",
@@ -360,6 +409,19 @@
   },
   {
    "date": "2026-12-09",
+   "nom": "JUMO",
+   "pays": "Afrique du Sud",
+   "secteur": "fintech / crédit",
+   "montant": "14 M$",
+   "type": "levée",
+   "texte": "La SFI (groupe Banque mondiale) apporte jusqu'à 14 millions de dollars aux programmes de titrisation de prêts par mobile money de JUMO, fintech fondée en 2015, immatriculée à Maurice et opérant depuis Le Cap : jusqu'à 10 millions au Ghana et 4 millions en tranche mezzanine en Ouganda, pour financer le crédit aux petites entreprises ; JUMO revendique 36 millions de clients uniques, selon Launch Base Africa.",
+   "source": {
+    "nom": "Launch Base Africa",
+    "url": "https://launchbaseafrica.com/2026/12/09/ifc-backs-14m-jumo-deal-as-african-fintech-securitisation-gains-ground/"
+   }
+  },
+  {
+   "date": "2026-12-09",
    "nom": "Flextock et Velents",
    "pays": "Égypte",
    "secteur": "commerce en ligne / IA",
@@ -369,19 +431,6 @@
    "source": {
     "nom": "Disrupt Africa",
     "url": "https://disruptafrica.com/2026/12/09/egyptian-startups-flextock-velents-partner-to-deploy-ai-agents-for-e-commerce-customer-service/"
-   }
-  },
-  {
-   "date": "2026-12-08",
-   "nom": "MoneyHash",
-   "pays": "Égypte",
-   "secteur": "fintech / paiements",
-   "montant": null,
-   "type": "partenariat",
-   "texte": "La plateforme égyptienne d'orchestration des paiements, fondée en 2021 par Nader Abdelrazik et Mustafa Eid, s'associe au nigérian Paystack (groupe Stripe) : ses clients peuvent se connecter à Paystack sans intégration séparée, avec une couverture en Afrique du Sud, au Nigeria, au Ghana, au Kenya et en Côte d'Ivoire, selon Disrupt Africa.",
-   "source": {
-    "nom": "Disrupt Africa",
-    "url": "https://disruptafrica.com/2026/12/08/egypts-moneyhash-partners-paystack-to-simplify-payments-across-africa/"
    }
   },
   {
@@ -409,48 +458,9 @@
     "nom": "WeeTracker",
     "url": "https://weetracker.com/2026/12/04/talenteo-raises-seed-funding-over-1-million/"
    }
-  },
-  {
-   "date": "2026-12-03",
-   "nom": "Valternative",
-   "pays": "Afrique du Sud",
-   "secteur": "mobilité électrique",
-   "montant": "737 M de rands (42,3 M$)",
-   "type": "levée",
-   "texte": "Partenaire d'Uber pour les véhicules électriques en Afrique du Sud, l'entreprise fondée en 2022 lève 737 millions de rands (environ 42,3 millions de dollars), en fonds propres et ligne de crédit de croissance, auprès de Standard Bank, Convergence Partners Energy Finance et de family offices ; elle exploite 375 voitures et environ 1 200 deux-roues et vise 3 000 voitures et 3 000 motos électriques d'ici fin 2027, selon Launch Base Africa.",
-   "source": {
-    "nom": "Launch Base Africa",
-    "url": "https://launchbaseafrica.com/2026/12/03/uber-exited-nigeria-and-uganda-now-its-south-african-ev-partner-has-42-3m-to-prove-a-new-playbook/"
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "nom": "Stitch",
-   "pays": "Afrique du Sud",
-   "secteur": "fintech / paiements",
-   "montant": null,
-   "type": "levée",
-   "texte": "Invenfin, branche de capital-risque du groupe Remgro (famille Rupert), prend une participation non divulguée dans ce spécialiste capétois des infrastructures de paiement fondé en 2019, qui a levé plus de 125 millions de dollars et compte Takealot, MTN et Vodacom parmi ses clients ; Stitch veut s'étendre aux logiciels fondés sur l'IA et au crédit, selon Launch Base Africa.",
-   "source": {
-    "nom": "Launch Base Africa",
-    "url": "https://launchbaseafrica.com/2026/12/03/payments-startup-stitch-billionaire-johann-rupert/"
-   }
   }
  ],
  "attendus": [
-  {
-   "quand": "semaine du 7 décembre",
-   "date_tri": "2026-12-11",
-   "titre": "Vote de la Chambre des représentants sur l'interdiction des voitures chinoises",
-   "acteur": "Congrès des États-Unis",
-   "theme": "regulation",
-   "statut": "officiel",
-   "texte": "La Chambre doit voter cette semaine, en procédure accélérée exigeant une majorité des deux tiers, le Connected Vehicle Security Act (H.R. 8730), qui interdirait à partir du 1er janvier 2027 la fabrication, la vente et l'importation de véhicules par des entreprises sous contrôle chinois, ainsi que les logiciels de connectivité et de conduite autonome liés à la Chine, la Russie, l'Iran ou la Corée du Nord ; le texte devra ensuite passer au Sénat, selon Electrek.",
-   "source": {
-    "nom": "Electrek",
-    "url": "https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
-   }
-  },
   {
    "quand": "décembre",
    "date_tri": "2026-12-15",
@@ -531,17 +541,6 @@
   }
  ],
  "afrique_agenda": [
-  {
-   "date": "2026-12-11",
-   "date_fin": null,
-   "titre": "Lancement d'EduGames (Asali Africa)",
-   "lieu": "Lagos, Nigeria",
-   "texte": "Lancement d'un jeu-questionnaire par SMS et USSD sur MTN offrant crédit téléphonique et bourses scolaires jusqu'à 10 millions de nairas, présenté à la presse le 3 décembre, selon Techpoint Africa.",
-   "source": {
-    "nom": "Techpoint Africa",
-    "url": "https://techpoint.africa/coverage/asali-africa-edugames/"
-   }
-  },
   {
    "date": "2026-12-12",
    "date_fin": null,

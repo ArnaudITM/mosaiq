@@ -3,7 +3,7 @@
  "nom": "Bundesliga",
  "pays": "Allemagne",
  "saison": "2026-27",
- "maj": "après la 12e journée (du 4 au 6 décembre ; Schalke 0-1 Dortmund et Elversberg 5-2 Stuttgart le dimanche 6)",
+ "maj": "après la 12e journée complète et le match d'ouverture de la 13e journée (vendredi 11 décembre : Hambourg 1-3 Schalke) ; Hambourg et Schalke comptent 13 matchs, les autres clubs 12. Évolution arrêtée à la 12e journée (13e incomplète). Buteurs : relevé Foot Mercato du 12 décembre (ajout de Krattenmacher, 5 buts ; aucun buteur du vendredi au seuil) ; passeurs inchangés",
  "classement": [
   {
    "pos": 1,
@@ -128,14 +128,14 @@
   {
    "pos": 11,
    "club": "Hambourg",
-   "j": 12,
+   "j": 13,
    "g": 5,
    "n": 1,
-   "p": 6,
-   "bp": 12,
-   "bc": 25,
+   "p": 7,
+   "bp": 13,
+   "bc": 28,
    "pts": 16,
-   "forme": "DVDNV"
+   "forme": "VDNVD"
   },
   {
    "pos": 12,
@@ -188,14 +188,14 @@
   {
    "pos": 16,
    "club": "Schalke",
-   "j": 12,
-   "g": 1,
+   "j": 13,
+   "g": 2,
    "n": 4,
    "p": 7,
-   "bp": 6,
-   "bc": 20,
-   "pts": 7,
-   "forme": "DDNDD"
+   "bp": 9,
+   "bc": 21,
+   "pts": 10,
+   "forme": "DNDDV"
   },
   {
    "pos": 17,
@@ -279,18 +279,23 @@
    "buts": 6
   },
   {
+   "joueur": "Mats Krattenmacher",
+   "club": "Elversberg",
+   "buts": 5
+  },
+  {
    "joueur": "Ermedin Demirović",
    "club": "Stuttgart",
    "buts": 5
   },
   {
-   "joueur": "Yuito Suzuki",
-   "club": "Fribourg",
+   "joueur": "Stefano Marino",
+   "club": "Paderborn",
    "buts": 5
   },
   {
-   "joueur": "Stefano Marino",
-   "club": "Paderborn",
+   "joueur": "Yuito Suzuki",
+   "club": "Fribourg",
    "buts": 5
   },
   {
@@ -347,52 +352,12 @@
   }
  ],
  "derniere_journee": {
-  "label": "12e journée",
+  "label": "13e journée (en cours, match du vendredi 11 décembre)",
   "matchs": [
    {
-    "dom": "Bayern",
-    "ext": "Paderborn",
-    "score": "1-0"
-   },
-   {
-    "dom": "Leipzig",
-    "ext": "Mayence",
+    "dom": "Hambourg",
+    "ext": "Schalke",
     "score": "1-3"
-   },
-   {
-    "dom": "Leverkusen",
-    "ext": "Gladbach",
-    "score": "3-1"
-   },
-   {
-    "dom": "Fribourg",
-    "ext": "Hoffenheim",
-    "score": "1-1"
-   },
-   {
-    "dom": "Augsbourg",
-    "ext": "Cologne",
-    "score": "2-0"
-   },
-   {
-    "dom": "Union Berlin",
-    "ext": "Hambourg",
-    "score": "1-2"
-   },
-   {
-    "dom": "Francfort",
-    "ext": "Brême",
-    "score": "2-1"
-   },
-   {
-    "dom": "Schalke",
-    "ext": "Dortmund",
-    "score": "0-1"
-   },
-   {
-    "dom": "Elversberg",
-    "ext": "Stuttgart",
-    "score": "5-2"
    }
   ]
  },
@@ -473,6 +438,14 @@
  },
  "sources": [
   {
+   "nom": "Medicine Hat News (The Canadian Press/AP) – Hambourg 1-3 Schalke, Udinese 2-3 Frosinone, Auxerre 1-1 Toulouse, Elche 0-0 Séville (11 déc. 2026)",
+   "url": "https://medicinehatnews.com/sports/national-sports/2026/12/11/schalke-and-frosinone-grab-three-goal-wins-as-struggling-elche-celebrates-point-against-sevilla/"
+  },
+  {
+   "nom": "Foot Africa – Moussa Sylla inscrit son premier but en Bundesliga, Schalke bat Hambourg (11 déc. 2026)",
+   "url": "https://foot-africa.com/actualites/moussa-sylla-inscrit-son-premier-but-en-bundesliga-alors-que-schalke-bat-hambourg-1446827"
+  },
+  {
    "nom": "Foot Mercato – résultats du dimanche 6 décembre 2026 (Schalke 0-1 Dortmund, Elversberg 5-2 Stuttgart)",
    "url": "https://www.footmercato.net/live/2026-12-06"
   },
@@ -521,7 +494,7 @@
    "url": "https://www.bundesliga.com/en/bundesliga/stats/players/goals/2026-2027"
   },
   {
-   "nom": "Foot Mercato – buteurs Bundesliga 2026/2027",
+   "nom": "Foot Mercato – buteurs Bundesliga 2026/2027 (relevé du 12 déc. 2026)",
    "url": "https://www.footmercato.net/allemagne/bundesliga/buteur"
   },
   {

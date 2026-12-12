@@ -1,5 +1,5 @@
 {
- "maj": "au 11 décembre 2026, 5h30 (heure de Paris) – résultats de la nuit du 10 au 11 décembre : huit matchs terminés au moment de la rédaction (scores finaux ESPN, CBS Chicago, NerdSports, Digest Sports) ; cinq rencontres (Suns-Thunder, Lakers-Jazz, Warriors-Nuggets, Kings-Timberwolves, Clippers-Rockets) étaient encore en cours ou non terminées dans les pages consultées et ne sont pas intégrées : bilans de ces dix équipes arrêtés avant la nuit. Classements recalculés par Mosaiq à partir des bilans Sportradar du 10 décembre et des scores de la nuit. Leaders et moyennes des Français selon Basketball-Reference (page révisée le 8 décembre, non mise à jour). Finale de la NBA Cup Celtics-Spurs le vendredi 11 décembre (heure de l'Est), soit samedi 12 décembre à 2h heure de Paris, à Indianapolis selon NBA.com ; elle ne compte pas au classement. Programme de la nuit du 12 au 13 décembre non vérifié. Heure de Paris = heure de l'Est + 6 h.",
+ "maj": "au 12 décembre 2026, 5h30 (heure de Paris) – finale de la NBA Cup de la nuit du 11 au 12 décembre (Celtics 94-84 Spurs, selon The Boston Globe ; ne compte pas au classement) et cinq matchs de la côte Ouest de la nuit du 10 au 11 décembre intégrés (ESPN, Digest Sports, AP). Classements recalculés par Mosaiq à partir des bilans de la veille et de ces scores ; égalités (Mavericks-Warriors à 13-10, Pelicans-Jazz à 7-18) non départagées selon les critères officiels. Leaders et moyennes des Français selon Basketball-Reference (page révisée le 8 décembre, non mise à jour). Programme des nuits du 12 au 13 et du 13 au 14 décembre selon TeamCalendar (horaires de l'Est convertis : heure de Paris = heure de l'Est + 6 h).",
  "est": [
   {
    "pos": 1,
@@ -167,31 +167,31 @@
    "pos": 2,
    "equipe": "Rockets",
    "ville": "Houston",
-   "v": 18,
+   "v": 19,
    "d": 5,
-   "pct": ".783",
-   "ecart": "1",
-   "serie": "V6"
+   "pct": ".792",
+   "ecart": "0.5",
+   "serie": "V7"
   },
   {
    "pos": 3,
    "equipe": "Lakers",
    "ville": "Los Angeles",
    "v": 18,
-   "d": 5,
-   "pct": ".783",
-   "ecart": "1",
-   "serie": "V2"
+   "d": 6,
+   "pct": ".750",
+   "ecart": "1.5",
+   "serie": "D1"
   },
   {
    "pos": 4,
    "equipe": "Timberwolves",
    "ville": "Minnesota",
    "v": 18,
-   "d": 6,
-   "pct": ".750",
-   "ecart": "1.5",
-   "serie": "V4"
+   "d": 7,
+   "pct": ".720",
+   "ecart": "2",
+   "serie": "D1"
   },
   {
    "pos": 5,
@@ -215,16 +215,6 @@
   },
   {
    "pos": 7,
-   "equipe": "Nuggets",
-   "ville": "Denver",
-   "v": 12,
-   "d": 9,
-   "pct": ".571",
-   "ecart": "6",
-   "serie": "V1"
-  },
-  {
-   "pos": 8,
    "equipe": "Mavericks",
    "ville": "Dallas",
    "v": 13,
@@ -234,34 +224,44 @@
    "serie": "V1"
   },
   {
-   "pos": 9,
+   "pos": 8,
    "equipe": "Warriors",
    "ville": "Golden State",
+   "v": 13,
+   "d": 10,
+   "pct": ".565",
+   "ecart": "6",
+   "serie": "V2"
+  },
+  {
+   "pos": 9,
+   "equipe": "Nuggets",
+   "ville": "Denver",
    "v": 12,
    "d": 10,
    "pct": ".545",
    "ecart": "6.5",
-   "serie": "V1"
+   "serie": "D1"
   },
   {
    "pos": 10,
    "equipe": "Thunder",
    "ville": "Oklahoma City",
-   "v": 11,
+   "v": 12,
    "d": 12,
-   "pct": ".478",
-   "ecart": "8",
-   "serie": "D2"
+   "pct": ".500",
+   "ecart": "7.5",
+   "serie": "V1"
   },
   {
    "pos": 11,
    "equipe": "Suns",
    "ville": "Phoenix",
    "v": 10,
-   "d": 12,
-   "pct": ".455",
-   "ecart": "8.5",
-   "serie": "D1"
+   "d": 13,
+   "pct": ".435",
+   "ecart": "9",
+   "serie": "D2"
   },
   {
    "pos": 12,
@@ -277,31 +277,31 @@
    "pos": 13,
    "equipe": "Jazz",
    "ville": "Utah",
-   "v": 6,
+   "v": 7,
    "d": 18,
-   "pct": ".250",
-   "ecart": "13.5",
-   "serie": "V1"
+   "pct": ".280",
+   "ecart": "13",
+   "serie": "V2"
   },
   {
    "pos": 14,
    "equipe": "Clippers",
    "ville": "Los Angeles",
    "v": 5,
-   "d": 17,
-   "pct": ".227",
-   "ecart": "13.5",
-   "serie": "D2"
+   "d": 18,
+   "pct": ".217",
+   "ecart": "14",
+   "serie": "D3"
   },
   {
    "pos": 15,
    "equipe": "Kings",
    "ville": "Sacramento",
-   "v": 2,
+   "v": 3,
    "d": 20,
-   "pct": ".091",
-   "ecart": "16.5",
-   "serie": "D6"
+   "pct": ".130",
+   "ecart": "16",
+   "serie": "V1"
   }
  ],
  "leaders": {
@@ -407,7 +407,7 @@
    "joueur": "Victor Wembanyama",
    "equipe": "Spurs",
    "stats": "31,4 pts, 12,2 rbd, 3,7 contres (22 matchs, avant la demi-finale)",
-   "texte": "Pas de match dans la nuit de jeudi à vendredi. En demi-finale de la NBA Cup, il avait marqué 35 points (dont 20 dans le premier quart-temps) avec 14 rebonds dans la victoire 109-91 de San Antonio à Memphis, selon ESPN. Les Spurs (20-5, 1er de l'Ouest) affrontent Boston en finale dans la nuit de vendredi à samedi (2h, heure de Paris) à Indianapolis, selon NBA.com."
+   "texte": "30 points et 14 rebonds, sans contre, dans la défaite 84-94 de San Antonio contre Boston en finale de la NBA Cup, dans la nuit de vendredi à samedi à Indianapolis, selon The Boston Globe ; la défense des Celtics sur le pivot français a fait la différence, selon le quotidien. Les Spurs (20-5, 1er de l'Ouest) reçoivent les Clippers dans la nuit de dimanche à lundi (1h, heure de Paris)."
   },
   {
    "joueur": "Noa Essengue",
@@ -425,13 +425,13 @@
    "joueur": "Rudy Gobert",
    "equipe": "Timberwolves",
    "stats": "8,5 pts, 10,1 rbd, 1,0 contre (22 matchs)",
-   "texte": "Match à Sacramento en cours au moment de la rédaction (Minnesota menait 52-50 à la mi-temps, Gobert 4 points et 4 rebonds, selon ESPN). Lors du match précédent, 9 points et 7 rebonds dans la victoire 105-104 contre les Clippers, selon les données Sportradar."
+   "texte": "11 points (3 sur 8 au tir) et 13 rebonds en 36 minutes dans la défaite 106-109 de Minnesota à Sacramento dans la nuit de jeudi à vendredi, selon Digest Sports. Les Timberwolves (18-7) jouent à Phoenix dans la nuit de samedi à dimanche (3h)."
   },
   {
    "joueur": "Joan Beringer",
    "equipe": "Timberwolves",
    "stats": "5,5 pts, 6,4 rbd, 1,5 contre (24 matchs)",
-   "texte": "Incertain (genou gauche) avant le match à Sacramento, selon Hoops Rumors ; il n'était pas entré en jeu en première période, selon la feuille de match ESPN, la rencontre étant en cours au moment de la rédaction."
+   "texte": "N'a pas joué à Sacramento (blessure, incertain au jour le jour), selon Digest Sports."
   },
   {
    "joueur": "Sidy Cissoko",
@@ -485,10 +485,52 @@
    "joueur": "Maxime Raynaud",
    "equipe": "Kings",
    "stats": "moyennes non relevées",
-   "texte": "Match contre Minnesota en cours au moment de la rédaction : 8 points (4 sur 6 au tir) et 2 rebonds à la mi-temps, Sacramento étant mené 50-52, selon ESPN. Les Kings (2-20) restent sur six défaites."
+   "texte": "11 points (5 sur 8 au tir), 3 rebonds et 2 passes décisives en 19 minutes dans la victoire 109-106 de Sacramento contre Minnesota, selon Digest Sports ; Darius Acuff Jr. a marqué 29 points. Les Kings (3-20) mettent fin à une série de six défaites."
   }
  ],
  "derniers": [
+  {
+   "date": "2026-12-11",
+   "dom": "Celtics",
+   "ext": "Spurs",
+   "score_dom": 94,
+   "score_ext": 84
+  },
+  {
+   "date": "2026-12-10",
+   "dom": "Suns",
+   "ext": "Thunder",
+   "score_dom": 104,
+   "score_ext": 123
+  },
+  {
+   "date": "2026-12-10",
+   "dom": "Lakers",
+   "ext": "Jazz",
+   "score_dom": 119,
+   "score_ext": 120
+  },
+  {
+   "date": "2026-12-10",
+   "dom": "Warriors",
+   "ext": "Nuggets",
+   "score_dom": 142,
+   "score_ext": 117
+  },
+  {
+   "date": "2026-12-10",
+   "dom": "Kings",
+   "ext": "Timberwolves",
+   "score_dom": 109,
+   "score_ext": 106
+  },
+  {
+   "date": "2026-12-10",
+   "dom": "Clippers",
+   "ext": "Rockets",
+   "score_dom": 113,
+   "score_ext": 127
+  },
   {
    "date": "2026-12-10",
    "dom": "76ers",
@@ -551,59 +593,119 @@
    "ext": "Spurs",
    "score_dom": 91,
    "score_ext": 109
-  },
-  {
-   "date": "2026-12-08",
-   "dom": "Hawks",
-   "ext": "Celtics",
-   "score_dom": 97,
-   "score_ext": 111
-  },
-  {
-   "date": "2026-12-07",
-   "dom": "Bulls",
-   "ext": "Nets",
-   "score_dom": 91,
-   "score_ext": 118
-  },
-  {
-   "date": "2026-12-07",
-   "dom": "Pelicans",
-   "ext": "Warriors",
-   "score_dom": 119,
-   "score_ext": 120
-  },
-  {
-   "date": "2026-12-07",
-   "dom": "Raptors",
-   "ext": "Hornets",
-   "score_dom": 117,
-   "score_ext": 111
-  },
-  {
-   "date": "2026-12-07",
-   "dom": "Pacers",
-   "ext": "Heat",
-   "score_dom": 138,
-   "score_ext": 110
-  },
-  {
-   "date": "2026-12-06",
-   "dom": "Nuggets",
-   "ext": "Kings",
-   "score_dom": 118,
-   "score_ext": 102
   }
  ],
  "a_venir": [
   {
    "date": "2026-12-12",
+   "heure_paris": "23:00",
+   "dom": "Grizzlies",
+   "ext": "Bucks"
+  },
+  {
+   "date": "2026-12-13",
+   "heure_paris": "01:00",
+   "dom": "Wizards",
+   "ext": "Hornets"
+  },
+  {
+   "date": "2026-12-13",
+   "heure_paris": "01:30",
+   "dom": "76ers",
+   "ext": "Magic"
+  },
+  {
+   "date": "2026-12-13",
    "heure_paris": "02:00",
-   "dom": "Celtics",
-   "ext": "Spurs"
+   "dom": "Cavaliers",
+   "ext": "Warriors"
+  },
+  {
+   "date": "2026-12-13",
+   "heure_paris": "02:30",
+   "dom": "Heat",
+   "ext": "Knicks"
+  },
+  {
+   "date": "2026-12-13",
+   "heure_paris": "03:00",
+   "dom": "Suns",
+   "ext": "Timberwolves"
+  },
+  {
+   "date": "2026-12-13",
+   "heure_paris": "03:30",
+   "dom": "Jazz",
+   "ext": "Nuggets"
+  },
+  {
+   "date": "2026-12-13",
+   "heure_paris": "04:00",
+   "dom": "Trail Blazers",
+   "ext": "Hawks"
+  },
+  {
+   "date": "2026-12-13",
+   "heure_paris": "21:00",
+   "dom": "Nets",
+   "ext": "Celtics"
+  },
+  {
+   "date": "2026-12-13",
+   "heure_paris": "21:30",
+   "dom": "Thunder",
+   "ext": "Raptors"
+  },
+  {
+   "date": "2026-12-13",
+   "heure_paris": "23:00",
+   "dom": "Pacers",
+   "ext": "Pistons"
+  },
+  {
+   "date": "2026-12-14",
+   "heure_paris": "00:00",
+   "dom": "Bulls",
+   "ext": "Rockets"
+  },
+  {
+   "date": "2026-12-14",
+   "heure_paris": "01:00",
+   "dom": "Spurs",
+   "ext": "Clippers"
+  },
+  {
+   "date": "2026-12-14",
+   "heure_paris": "03:00",
+   "dom": "Kings",
+   "ext": "Pelicans"
   }
  ],
  "infos": [
+  {
+   "titre": "NBA Cup : Boston bat San Antonio et remporte son premier titre",
+   "texte": "Les Celtics ont battu les Spurs 94-84 en finale de la NBA Cup, vendredi soir (heure de l'Est) au Hinkle Fieldhouse d'Indianapolis, et remportent le tournoi pour la première fois, selon The Boston Globe. Paul George a marqué 22 points, dont 13 dans les sept dernières minutes et demie, Derrick White 19 et Baylor Scheierman 14. Jayson Tatum, maladroit au tir (5 sur 21) mais auteur de 18 rebonds et 7 passes, a été désigné meilleur joueur du tournoi. Victor Wembanyama a marqué 30 points avec 14 rebonds. Le match ne compte pas au classement.",
+   "source": {
+    "nom": "The Boston Globe – Celtics 94-84 Spurs, finale de la NBA Cup (11 déc. 2026)",
+    "url": "https://www.bostonglobe.com/2026/12/11/sports/nba-cup-celtics-spurs-game-score/"
+   }
+  },
+  {
+   "titre": "Houston enchaîne une septième victoire, Golden State corrige Denver",
+   "texte": "Les Rockets ont battu les Clippers 127-113 à Los Angeles dans la nuit de jeudi à vendredi, avec 33 points de Kevin Durant et un triple-double d'Alperen Şengün (21 points, 10 rebonds, 11 passes), selon Digest Sports ; Houston (19-5) est 2e de l'Ouest. Les Warriors ont battu les Nuggets 142-117 : Yaxel Lendeborg a marqué 25 points, Stephen Curry et Brandin Podziemski (9 sur 9 au tir) 23 chacun, selon ESPN.",
+   "source": {
+    "nom": "Digest Sports – Rockets 127-113 Clippers, feuille de match (10 déc. 2026)",
+    "url": "https://digestsports.com/nba/games/rockets-vs-clippers-2026-12-10/"
+   }
+  },
+  {
+   "titre": "Utah surprend les Lakers d'un point, Oklahoma City revient à 50 %",
+   "texte": "Le Jazz s'est imposé 120-119 chez les Lakers dans la nuit de jeudi à vendredi, selon ESPN. Shai Gilgeous-Alexander a marqué 25 points dans la victoire 123-104 du Thunder à Phoenix, qui ramène Oklahoma City à 12 victoires pour 12 défaites, selon l'AP. À Sacramento, les Kings ont battu Minnesota 109-106 grâce à 29 points de Darius Acuff Jr., selon Digest Sports.",
+   "source": {
+    "nom": "ESPN – Jazz 120-119 Lakers (10 déc. 2026)",
+    "url": "https://www.espn.com/nba/game?gameId=401937115"
+   }
+  },
   {
    "titre": "Miami écrase Cleveland de 50 points",
    "texte": "Le Heat a battu les Cavaliers 139-89 dans la nuit de jeudi à vendredi, sa deuxième plus large victoire de l'histoire de la franchise, selon ESPN. Giannis Antetokounmpo, de retour après une douleur à l'orteil, a marqué 21 points, Bam Adebayo 20 points et 11 rebonds, et Miami a réussi 21 tirs à trois points. Donovan Mitchell et James Harden ont inscrit 20 points chacun pour Cleveland, qui a perdu six de ses sept derniers matchs. Miami (15-8) gagne un neuvième match de suite à domicile ; les Cavaliers tombent à 10-14.",
@@ -637,14 +739,6 @@
    }
   },
   {
-   "titre": "NBA Cup : Boston-San Antonio en finale, samedi à 2h",
-   "texte": "La finale de la NBA Cup opposera les Celtics aux Spurs le vendredi 11 décembre à Indianapolis, selon ESPN et NBA.com, soit samedi 12 décembre à 2h, heure de Paris, selon le programme Sportradar. San Antonio dispute sa deuxième finale consécutive après sa défaite face aux Knicks l'an dernier, rappelle ESPN. Le résultat de la finale ne compte pas au classement. Le championnat reprend dans la nuit de jeudi à vendredi avec treize rencontres.",
-   "source": {
-    "nom": "NBA.com – Emirates NBA Cup (finale le 11 décembre à Indianapolis)",
-    "url": "https://www.nba.com/emirates-nba-cup"
-   }
-  },
-  {
    "titre": "NBA Cup : Boston bat Atlanta et file en finale",
    "texte": "Les Celtics ont battu les Hawks 111-97 à Atlanta en demi-finale de la NBA Cup dans la nuit de mardi à mercredi, selon ESPN. Jayson Tatum a marqué 33 points avec 10 rebonds et 7 tirs à trois points, et Payton Pritchard 20 points, dont 11 dans le dernier quart-temps, rapporte CBS Sports. Pour Atlanta, Nickeil Alexander-Walker a inscrit 20 points et Onyeka Okongwu 19 points et 14 rebonds ; les Hawks ont tiré à 36 % de réussite, dont 28 % à trois points, selon CBS Sports. Boston (16-8) enchaîne une quatrième victoire, Atlanta tombe à 14-9.",
    "source": {
@@ -662,6 +756,38 @@
   }
  ],
  "sources": [
+  {
+   "nom": "The Boston Globe – Celtics 94-84 Spurs, finale de la NBA Cup (11 déc. 2026)",
+   "url": "https://www.bostonglobe.com/2026/12/11/sports/nba-cup-celtics-spurs-game-score/"
+  },
+  {
+   "nom": "Digest Sports – Rockets 127-113 Clippers, feuille de match (10 déc. 2026)",
+   "url": "https://digestsports.com/nba/games/rockets-vs-clippers-2026-12-10/"
+  },
+  {
+   "nom": "Digest Sports – Kings 109-106 Timberwolves, feuille de match (10 déc. 2026)",
+   "url": "https://digestsports.com/nba/games/timberwolves-vs-kings-2026-12-10/"
+  },
+  {
+   "nom": "ESPN – Warriors 142-117 Nuggets (10 déc. 2026)",
+   "url": "https://www.espn.com/nba/recap/_/gameId/401937114"
+  },
+  {
+   "nom": "ESPN – Jazz 120-119 Lakers (10 déc. 2026)",
+   "url": "https://www.espn.com/nba/game?gameId=401937115"
+  },
+  {
+   "nom": "ABC News (AP) – Thunder 123-104 Suns (10 déc. 2026)",
+   "url": "https://abcnews.com/Sports/wireStory/gilgeous-alexander-scores-25-thunder-return-500-123-138837833"
+  },
+  {
+   "nom": "ESPN – Thunder 123-104 Suns (10 déc. 2026)",
+   "url": "https://www.espn.com/nba/game/_/gameId/401937113/thunder-suns"
+  },
+  {
+   "nom": "TeamCalendar – NBA, matchs de la semaine du 11 au 17 décembre 2026",
+   "url": "https://teamcalendar.com/nba/games-this-week"
+  },
   {
    "nom": "ESPN – Heat 139-89 Cavaliers (10 déc. 2026)",
    "url": "https://www.espn.com/nba/recap/_/gameId/401937111"

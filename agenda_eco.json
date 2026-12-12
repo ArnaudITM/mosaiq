@@ -1,44 +1,7 @@
 {
- "semaine": "11 – 24 décembre 2026",
+ "semaine": "12 – 25 décembre 2026",
  "fuseau": "Heures de Paris (UTC+1). null = heure non confirmée par les sources consultées.",
  "evenements": [
-  {
-   "date": "2026-12-11",
-   "heure": "08:00",
-   "pays": "Royaume-Uni",
-   "type": "indicateur",
-   "titre": "PIB mensuel d'octobre (Office for National Statistics)",
-   "enjeu": "Mesure de l'activité britannique avant la décision de la Banque d'Angleterre du 17 décembre.",
-   "source": {
-    "nom": "FinanceCalendar – décembre 2026",
-    "url": "https://www.financecalendar.com/events/month/2026-12/"
-   }
-  },
-  {
-   "date": "2026-12-11",
-   "heure": "08:45",
-   "pays": "France",
-   "type": "indicateur",
-   "titre": "Insee : inflation de novembre (résultats définitifs)",
-   "attendu": "Estimation provisoire du 27/11 : 2,9 % sur un an (IPCH : 3,2 %), après 3,4 % en octobre",
-   "enjeu": "Confirmation du net ralentissement de l'inflation, lié au recul des produits pétroliers, avant la réunion de la BCE des 16-17 décembre.",
-   "source": {
-    "nom": "Insee – prix à la consommation, novembre 2026 (estimation provisoire)",
-    "url": "https://www.insee.fr/fr/statistiques/9161375"
-   }
-  },
-  {
-   "date": "2026-12-11",
-   "heure": null,
-   "pays": "Chine",
-   "type": "indicateur",
-   "titre": "Masse monétaire, nouveaux prêts en yuans et financement social total de novembre",
-   "enjeu": "Indicateurs de la demande de crédit en Chine.",
-   "source": {
-    "nom": "Lundgreen's Investor Insights – Next Week in China: 7-11 December 2026",
-    "url": "https://www.lundgreensinvestorinsights.com/next-week-in-china-7-11-december-2026/"
-   }
-  },
   {
    "date": "2026-12-14",
    "heure": "00:50",
@@ -54,18 +17,6 @@
   },
   {
    "date": "2026-12-14",
-   "heure": "14:30",
-   "pays": "Canada",
-   "type": "indicateur",
-   "titre": "Indice des prix à la consommation de novembre (Statistique Canada)",
-   "enjeu": "Premier indicateur d'inflation publié après la décision de la Banque du Canada du 9 décembre.",
-   "source": {
-    "nom": "FinanceCalendar – décembre 2026",
-    "url": "https://www.financecalendar.com/events/month/2026-12/"
-   }
-  },
-  {
-   "date": "2026-12-14",
    "heure": null,
    "pays": "États-Unis",
    "type": "politique",
@@ -74,6 +25,18 @@
    "source": {
     "nom": "Wikipédia – sommet du G20 de 2026",
     "url": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "heure": null,
+   "pays": "États-Unis",
+   "type": "résultats",
+   "titre": "Résultats trimestriels d'Oracle (après la clôture de Wall Street)",
+   "enjeu": "Premier test de la semaine pour les valeurs liées à l'intelligence artificielle, après la forte baisse de la tech américaine le 10 décembre.",
+   "source": {
+    "nom": "Stockti – calendrier des résultats du 14 au 18 décembre 2026",
+    "url": "https://stockti.com/earnings-calendar/dec-14-18-2026"
    }
   },
   {
@@ -127,14 +90,14 @@
   },
   {
    "date": "2026-12-16",
-   "heure": "09:30",
-   "pays": "Suède",
-   "type": "banque centrale",
-   "titre": "Décision de politique monétaire de la Riksbank et rapport de politique monétaire",
-   "enjeu": "Dernière décision de l'année de la banque centrale suédoise, la veille de celles de la BCE et de la Banque d'Angleterre.",
+   "heure": "10:00",
+   "pays": "Zone euro",
+   "type": "indicateur",
+   "titre": "Indices PMI flash de décembre (S&P Global / HCOB)",
+   "enjeu": "Première mesure de l'activité de fin d'année dans le secteur privé, la veille de la décision de la BCE.",
    "source": {
-    "nom": "Riksbank – calendrier 2026 ; FinanceCalendar (heure)",
-    "url": "https://www.riksbank.se/en-gb/press-and-published/calendar/calendar-2026/2026-12-16/"
+    "nom": "FinanceCalendar – calendrier de la zone euro",
+    "url": "https://www.financecalendar.com/euro-area/"
    }
   },
   {
@@ -167,7 +130,7 @@
    "pays": "Zone euro",
    "type": "banque centrale",
    "titre": "Décision de politique monétaire de la BCE (réunion des 16 et 17 décembre)",
-   "enjeu": "Première réunion depuis octobre, aucune n'ayant eu lieu en novembre ; nouvelles projections économiques de l'Eurosystème.",
+   "enjeu": "Première réunion depuis octobre, aucune n'ayant eu lieu en novembre ; nouvelles projections économiques de l'Eurosystème. Le même jour, Eurostat publie l'inflation de novembre de la zone euro (11 h, selon FinanceCalendar) et l'institut Ifo son indice du climat des affaires allemand de décembre (10 h 30, selon l'Ifo).",
    "source": {
     "nom": "Admiral Markets – décisions des banques centrales en décembre 2026",
     "url": "https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times"
@@ -256,6 +219,30 @@
     "nom": "Markets Unpacked – calendrier économique de décembre 2026 ; Admiral Markets",
     "url": "https://www.marketsunpacked.com/2026/11/december-2026-economic-calendar-dates.html"
    }
+  },
+  {
+   "date": "2026-12-24",
+   "heure": "19:00",
+   "pays": "États-Unis",
+   "type": "marchés",
+   "titre": "Veille de Noël : clôture anticipée de Wall Street (13 h, heure de New York)",
+   "enjeu": "Séance écourtée et volumes réduits avant la fermeture du 25 décembre.",
+   "source": {
+    "nom": "Markets Unpacked – calendrier économique de décembre 2026",
+    "url": "https://www.marketsunpacked.com/2026/11/december-2026-economic-calendar-dates.html"
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "heure": null,
+   "pays": "États-Unis",
+   "type": "marchés",
+   "titre": "Noël : marchés américains fermés",
+   "enjeu": "Pas de cotation à Wall Street ; la plupart des places européennes sont également fermées pour Noël.",
+   "source": {
+    "nom": "Markets Unpacked – calendrier économique de décembre 2026",
+    "url": "https://www.marketsunpacked.com/2026/11/december-2026-economic-calendar-dates.html"
+   }
   }
  ],
  "hors_fenetre": [
@@ -276,5 +263,5 @@
    }
   }
  ],
- "non_trouve": "Aucun rendez-vous économique sourcé pour les samedi 12 et dimanche 13 décembre (le Tankan japonais, publié le 13/12 à 23 h 50 GMT, tombe le 14/12 à 0 h 50, heure de Paris), ni pour les dimanche 20 et lundi 21 décembre : le calendrier de la Fed ne prévoit le 21/12 que des publications statistiques quotidiennes, et celui de Markets Unpacked ne mentionne rien entre le 19 et le 22/12 ; le 22/12 ne porte que la statistique H.6 de la Fed. Le 19/12 ne porte que l'échéance française de la loi spéciale. La BCE (14 h 15), la Banque d'Angleterre (13 h) et la Banque de Norvège (10 h, selon Admiral Markets) décident le 17/12, la Banque du Japon le 18/12. Pour respecter la limite de trois rendez-vous par jour, ont été écartés notamment : résultats de Costco et audition à huis clos du patron de Nvidia devant le Congrès (10/12, selon BFM Bourse), date limite pour demander un vote séparé sur la partie dépenses du budget (avant le 11/12, selon Public Sénat), inflation indienne (14/12), Conseil des affaires générales de l'UE (15/12), production industrielle américaine (16/12 à 15 h 15, heure de Paris, calendrier de la Fed), décision de la Banque de Norvège, résultats de Micron et de Nike et inflation définitive de la zone euro (17/12), résultats de Darden (18/12). Les dates des PMI flash de décembre et du taux de référence des prêts chinois (LPR) n'ont pas pu être vérifiées (budget de recherche épuisé le 10/12). SARB : prochaine décision le 28/01/2027 ; CBN (Nigeria) : prochaine réunion non trouvée ; BEAC : date de la session de décembre non trouvée ; BCEAO : dernière réunion de l'année tenue le 2/12 ; aucune réunion de l'OPEP+ annoncée dans la fenêtre. Rendez-vous du 10/12 (BNS, inflation américaine de novembre – 3,7 % sur un an –, inflation égyptienne) retirés le 11/12. Aucun rendez-vous sourcé pour le jeudi 24 décembre (veille de Noël) : budget de recherche épuisé le 11/12, calendrier non revérifié. Pas de réunion de la BCE la semaine du 7 décembre ; prochaine décision le 17/12."
+ "non_trouve": "Aucun rendez-vous économique sourcé pour les samedi 12, dimanche 13, dimanche 20 et lundi 21 décembre ; le 19/12 ne porte que l'échéance française de la loi spéciale et le 22/12 que la statistique H.6 de la Fed. Écartés pour respecter la limite de trois rendez-vous par jour : IPC canadien de novembre (14/12), décision de la Riksbank (16/12, 9 h 30), résultats de Nike, Lennar et FedEx (16/12) ; résultats de Micron et d'Accenture (17/12) et de Carnival (18/12), selon Stockti. Non vérifiés : indice de confiance du Conference Board et commandes de biens durables américains de fin décembre, PMI flash britannique et américain (date non confirmée), éventuelle réunion de l'OPEP+ (aucune annoncée dans la fenêtre)."
 }

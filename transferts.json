@@ -1,5 +1,5 @@
 {
- "maj": "11 décembre 2026",
+ "maj": "12 décembre 2026",
  "fenetre": "Mercato d'hiver : ouverture le 1er janvier 2027 (dates selon les pays)",
  "dates_fenetre": [
   {
@@ -32,6 +32,48 @@
   }
  ],
  "items": [
+  {
+   "joueur": "Ludovic Blas",
+   "de": "Rennes",
+   "vers": "OM",
+   "championnat": "ligue-1",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le milieu offensif de 28 ans, sous contrat jusqu'en juin 2027, aurait donné son accord à l'OM pour un transfert d'environ 5 millions d'euros, selon QuatreTroisTrois repris par La Gazzetta Express (11 décembre). L'opération dépendrait de l'autorisation de la DNCG, devant laquelle l'OM passe le 17 décembre. Rien d'officiel.",
+   "source": {
+    "nom": "La Gazzetta Express (d'après QuatreTroisTrois)",
+    "url": "https://www.lagazzettaexpress.com/fr/om-stade-rennais-mercato-ludovic-blas-dit-oui-a-marseille-pour-environ-5-me-261072/"
+   },
+   "date": "2026-12-11"
+  },
+  {
+   "joueur": "Richarlison",
+   "de": "Tottenham",
+   "vers": "Man United",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Mauricio Pochettino étudierait un transfert de l'attaquant brésilien en janvier, le joueur souhaitant rejoindre Old Trafford, selon The Sun cité par la revue de presse de Sky Sports (11 décembre). Aucune offre rapportée.",
+   "source": {
+    "nom": "Sky Sports (d'après The Sun)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk"
+   },
+   "date": "2026-12-11"
+  },
+  {
+   "joueur": "David Raum",
+   "de": "Leipzig",
+   "vers": "Milan",
+   "championnat": "bundesliga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "L'AC Milan voudrait devancer Manchester United pour le latéral gauche allemand dès janvier, selon TEAMtalk cité par la revue de presse de Sky Sports (11 décembre). Manchester United pensait pouvoir le recruter à prix réduit, selon Football Insider (FootballTransfers, 8 décembre). Aucune offre officielle.",
+   "source": {
+    "nom": "Sky Sports (d'après TEAMtalk)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk"
+   },
+   "date": "2026-12-11"
+  },
   {
    "joueur": "Alex Scott",
    "de": "Bournemouth",
@@ -117,33 +159,18 @@
    "date": "2026-12-09"
   },
   {
-   "joueur": "Erling Haaland",
-   "de": "Man City",
-   "vers": "Barça",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le journaliste espagnol Francois Gallardo affirme sur X que l'attaquant a trouvé un accord pour rejoindre le FC Barcelone à l'été 2027 ; TEAMtalk (9 décembre), qui relaie l'information, souligne qu'aucun autre média ne la confirme. Haaland est sous contrat jusqu'en 2034 ; ni les clubs ni le joueur ne se sont exprimés.",
-   "source": {
-    "nom": "TEAMtalk (d'après Francois Gallardo)",
-    "url": "https://www.teamtalk.com/manchester-city/erling-haaland-man-city-striker-agrees-deal-join-barcelona-journalist"
-   },
-   "date": "2026-12-09",
-   "a_verifier": "Information d'une source unique, non confirmée par d'autres médias"
-  },
-  {
    "joueur": "Joshua Zirkzee",
    "de": "Man United",
-   "vers": "Naples",
+   "vers": "Côme",
    "championnat": "premier-league",
    "type": "transfert",
    "statut": "rumeur",
-   "texte": "L'attaquant néerlandais aurait donné son accord pour un départ à Naples en janvier, le directeur sportif napolitain devant se rendre en Angleterre, selon Il Roma cité par FootballTransfers (8 décembre).",
+   "texte": "Côme aurait entamé des discussions avec l'entourage de l'attaquant néerlandais et préparerait une offre de prêt avec option d'achat, Manchester United en demandant environ 25 millions d'euros, selon le journaliste Nicolò Schira cité par Football365 (11 décembre). Naples était aussi cité, Il Roma ayant rapporté le 8 décembre un accord du joueur pour un départ en Campanie (FootballTransfers). Rien d'officiel.",
    "source": {
-    "nom": "FootballTransfers (d'après Il Roma)",
-    "url": "https://www.footballtransfers.com/us/transfer-news/uk-premier-league/2026/12/transfer-rumours-january-deal-agreed-as-man-utd-choose-bruno-fernandes-replacement"
+    "nom": "Football365 (d'après Nicolò Schira)",
+    "url": "https://www.football365.com/news/man-utd-striker-transfer-given-green-light-pochettino-overruled-21m-offer-seal-deal"
    },
-   "date": "2026-12-08"
+   "date": "2026-12-11"
   },
   {
    "joueur": "Vinicius Jr",
@@ -152,12 +179,12 @@
    "championnat": "liga",
    "type": "transfert",
    "statut": "rumeur",
-   "texte": "Le Real Madrid serait ouvert à des offres en janvier, un montant de 130 millions d'euros étant évoqué, selon la COPE citée par FootballTransfers (8 décembre) ; Foot Mercato (10 décembre) décrit une situation qui « se dégrade fortement » pour l'ailier brésilien. Aucune offre rapportée.",
+   "texte": "Arsenal aurait renoncé à la piste de l'ailier brésilien et cherchera un ailier gauche ailleurs en janvier, selon The Athletic cité par la revue de presse de Sky Sports (11 décembre). Le Real Madrid serait ouvert à des offres autour de 130 millions d'euros, selon la COPE citée par FootballTransfers (8 décembre) ; Foot Mercato (10 décembre) décrit une situation qui « se dégrade fortement ». Aucune offre rapportée.",
    "source": {
-    "nom": "Foot Mercato",
-    "url": "https://www.footmercato.net/a1045614109630836433-real-madrid-la-situation-de-vinicius-jr-se-degrade-fortement"
+    "nom": "Sky Sports (d'après The Athletic)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk"
    },
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   {
    "joueur": "Francesco Pio Esposito",

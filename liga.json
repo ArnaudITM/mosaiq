@@ -3,7 +3,7 @@
  "nom": "Liga",
  "pays": "Espagne",
  "saison": "2026-27",
- "maj": "15e journée terminée (lundi 7 décembre : Séville 6-1 Malaga) et match en retard de la 8e journée Rayo Vallecano 0-5 Athletic Bilbao joué le mercredi 9 décembre (LaLiga, Foot Mercato). Tous les clubs comptent désormais 15 matchs, sauf Barça, Real Madrid, Atlético et Real Sociedad (16, matchs avancés/en retard de la semaine du 1er décembre inclus). Buteurs : relevé Foot Mercato du 7 décembre, avant Séville-Malaga et Rayo-Athletic (aucun buteur de ces deux matchs n'a pu être vérifié au seuil de la liste) ; passeurs : relevé antérieur au lundi",
+ "maj": "15e journée terminée et match en retard Rayo Vallecano 0-5 Athletic Bilbao (mercredi 9 décembre) intégrés ; 16e journée en cours : seul Elche 0-0 Séville (vendredi 11 décembre) est ajouté. Séville et Elche comptent 16 matchs, comme Barça, Real Madrid, Atlético et Real Sociedad (matchs avancés/en retard) ; les autres clubs 15. Évolution arrêtée à la 15e journée (16e incomplète). Buteurs et passeurs inchangés (match sans but) : relevés Foot Mercato antérieurs à Séville-Malaga et Rayo-Athletic",
  "classement": [
   {
    "pos": 1,
@@ -56,14 +56,14 @@
   {
    "pos": 5,
    "club": "Séville",
-   "j": 15,
+   "j": 16,
    "g": 7,
-   "n": 4,
+   "n": 5,
    "p": 4,
    "bp": 28,
    "bc": 23,
-   "pts": 25,
-   "forme": "DNNVV"
+   "pts": 26,
+   "forme": "NNVVN"
   },
   {
    "pos": 6,
@@ -222,14 +222,14 @@
   {
    "pos": 19,
    "club": "Elche",
-   "j": 15,
+   "j": 16,
    "g": 2,
-   "n": 5,
+   "n": 6,
    "p": 8,
    "bp": 17,
    "bc": 26,
-   "pts": 11,
-   "forme": "DDNDD"
+   "pts": 12,
+   "forme": "DNDDN"
   },
   {
    "pos": 20,
@@ -403,62 +403,12 @@
   }
  ],
  "derniere_journee": {
-  "label": "15e journée, plus le match en retard de la 8e journée Rayo-Athletic (mercredi 9 décembre)",
+  "label": "16e journée (en cours, match du vendredi 11 décembre)",
   "matchs": [
    {
-    "dom": "Alavés",
-    "ext": "Espanyol",
-    "score": "2-2"
-   },
-   {
-    "dom": "Racing Santander",
-    "ext": "La Corogne",
-    "score": "1-2"
-   },
-   {
-    "dom": "Rayo Vallecano",
-    "ext": "Levante",
-    "score": "2-1"
-   },
-   {
-    "dom": "Villarreal",
-    "ext": "Real Sociedad",
-    "score": "3-1"
-   },
-   {
-    "dom": "Barça",
-    "ext": "Celta Vigo",
-    "score": "4-1"
-   },
-   {
-    "dom": "Osasuna",
-    "ext": "Elche",
-    "score": "2-0"
-   },
-   {
-    "dom": "Athletic Bilbao",
-    "ext": "Real Madrid",
-    "score": "1-1"
-   },
-   {
-    "dom": "Getafe",
-    "ext": "Valence",
-    "score": "0-3"
-   },
-   {
-    "dom": "Atlético",
-    "ext": "Betis",
-    "score": "5-6"
-   },
-   {
-    "dom": "Séville",
-    "ext": "Malaga",
-    "score": "6-1"
-   },
-   {
-    "dom": "Rayo Vallecano",
-    "ext": "Athletic Bilbao",
-    "score": "0-5"
+    "dom": "Elche",
+    "ext": "Séville",
+    "score": "0-0"
    }
   ]
  },
@@ -538,6 +488,10 @@
   }
  },
  "sources": [
+  {
+   "nom": "Medicine Hat News (The Canadian Press/AP) – Hambourg 1-3 Schalke, Udinese 2-3 Frosinone, Auxerre 1-1 Toulouse, Elche 0-0 Séville (11 déc. 2026)",
+   "url": "https://medicinehatnews.com/sports/national-sports/2026/12/11/schalke-and-frosinone-grab-three-goal-wins-as-struggling-elche-celebrates-point-against-sevilla/"
+  },
   {
    "nom": "LaLiga – Rayo Vallecano 0-5 Athletic Club (8e journée, joué le 9 déc. 2026)",
    "url": "https://www.laliga.com/en-FR/match/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-athletic-club-8"

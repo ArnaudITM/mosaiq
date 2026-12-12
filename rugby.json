@@ -1,6 +1,6 @@
 {
  "top14": {
-  "maj": "après la 11e journée complète (saison 2026-2027), Toulon ayant battu Bordeaux-Bègles 20-6 avec le bonus offensif dimanche 6 décembre – classement repris de Sports Infos (ski-nordique.net), concordant avec le calcul de Mosaiq à partir du classement de la 10e journée et des scores publiés par RugbyPass, Sud Radio, Rugbyscope et Orange Sports. Classement officiel LNR non consulté ; égalités (Bordeaux-Bègles, Montpellier, Lyon à 32 points ; Perpignan et Vannes à 16) départagées selon cette source. Pas de Top 14 ce week-end : 2e journée de Champions Cup du vendredi 11 au dimanche 13 décembre (Planet Rugby), ouverte ce vendredi à 21h par Stade Français-Northampton et Glasgow-Pau (RugbyPass) ; compositions non vérifiées ; 12e journée les 19 et 20 décembre (LNR).",
+  "maj": "après la 11e journée complète (saison 2026-2027), Toulon ayant battu Bordeaux-Bègles 20-6 avec le bonus offensif dimanche 6 décembre – classement repris de Sports Infos (ski-nordique.net), concordant avec le calcul de Mosaiq à partir du classement de la 10e journée et des scores publiés par RugbyPass, Sud Radio, Rugbyscope et Orange Sports. Classement officiel LNR non consulté ; égalités (Bordeaux-Bègles, Montpellier, Lyon à 32 points ; Perpignan et Vannes à 16) départagées selon cette source. Pas de Top 14 ce week-end : 2e journée de Champions Cup du vendredi 11 au dimanche 13 décembre (Planet Rugby), ouverte vendredi par les défaites de Pau à Glasgow (12-43) et du Stade Français contre Northampton (31-38), selon RugbyPass ; compositions non vérifiées ; 12e journée les 19 et 20 décembre (LNR).",
   "classement": [
    {
     "pos": 1,
@@ -105,12 +105,12 @@
    "journee": "Champions Cup, 2e journée (clubs français) – heure de Paris (horaires RugbyPass convertis par Mosaiq, recoupés avec les horaires France 2). 11e journée de Top 14 : Toulon 20-6 Bordeaux-Bègles le 6 décembre (Rugbyscope, Orange Sports), après Toulouse 29-12 Racing 92, Castres 18-20 Lyon, Montpellier 45-25 La Rochelle, Perpignan 16-17 Clermont, Vannes 38-22 Bayonne et Pau 45-9 Stade Français le 5 décembre (RugbyPass, Sud Radio)",
    "matchs": [
     {
-     "date": "vendredi 11 décembre, 21h",
+     "date": "vendredi 11 décembre, 21h – score final 31-38",
      "dom": "Stade Français",
      "ext": "Northampton"
     },
     {
-     "date": "vendredi 11 décembre, 21h",
+     "date": "vendredi 11 décembre, 21h – score final 43-12",
      "dom": "Glasgow",
      "ext": "Pau"
     },
@@ -197,6 +197,14 @@
   "texte": "Le XV de France a remporté le premier Championnat des nations en battant l'Afrique du Sud 40-34 dimanche 29 novembre à Twickenham, selon Sky Sports et ABC News : menés après un retour sud-africain en seconde période, les Bleus l'ont emporté sur un essai de Théo Attissogbe dans le temps additionnel. Thomas Ramos a réussi quatre transformations et quatre pénalités, selon Sky Sports. Bilan des Bleus dans la compétition : six victoires et une défaite (34-32 en Nouvelle-Zélande en juillet)."
  },
  "infos": [
+  {
+   "titre": "Champions Cup : Pau lourdement battu à Glasgow, le Stade Français s'incline contre Northampton",
+   "texte": "La 2e journée de Champions Cup a mal commencé pour les clubs français vendredi : Pau, coleader du Top 14, a été battu 43-12 par Glasgow à Scotstoun, et le Stade Français s'est incliné 31-38 face à Northampton au stade Jean-Bouin, selon RugbyPass. Samedi, Toulouse joue chez les Lions (14h), Clermont à Leicester et Montpellier contre les Bulls (16h15), La Rochelle chez les Saracens (18h30) ; dimanche, Bordeaux-Bègles reçoit les Stormers (16h15) et le Racing 92 Gloucester (18h30).",
+   "source": {
+    "nom": "RugbyPass – Glasgow 43-12 Pau, Champions Cup, 2e journée (11 déc. 2026)",
+    "url": "https://www.rugbypass.com/fr/live/glasgow-vs-pau/"
+   }
+  },
   {
    "titre": "Top 14 : la 12e journée les 19 et 20 décembre",
    "texte": "Après la 2e journée de Champions Cup, le Top 14 reprend les 19 et 20 décembre avec la 12e journée, selon le calendrier de la LNR : Lyon-Toulon (samedi 14h30), Bayonne-Perpignan, Clermont-Montpellier, La Rochelle-Castres et Racing 92-Vannes (16h35), Stade Français-Toulouse (21h), puis Bordeaux-Bègles-Pau le dimanche 20 décembre à 21h05.",
@@ -303,6 +311,14 @@
   }
  ],
  "sources": [
+  {
+   "nom": "RugbyPass – Glasgow 43-12 Pau, Champions Cup, 2e journée (11 déc. 2026)",
+   "url": "https://www.rugbypass.com/fr/live/glasgow-vs-pau/"
+  },
+  {
+   "nom": "RugbyPass – Stade Français 31-38 Northampton, Champions Cup, 2e journée (11 déc. 2026)",
+   "url": "https://www.rugbypass.com/fr/live/northampton-vs-stade-francais/"
+  },
   {
    "nom": "RugbyPass – Programme des 11, 12 et 13 décembre 2026 (Champions Cup et Challenge Cup, 2e journée)",
    "url": "https://www.rugbypass.com/fixtures/2026-12-11/"

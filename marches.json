@@ -1,5 +1,5 @@
 {
- "maj": "clôture du jeudi 10 décembre 2026 pour le CAC 40, le S&P 500 et le Nasdaq Composite ; EUR/USD : cours de référence BCE du 10 décembre",
+ "maj": "clôture du vendredi 11 décembre 2026 pour le CAC 40 ; EUR/USD : cours de référence BCE du 11 décembre ; S&P 500 : clôture du vendredi 11 décembre (7 066,17, +0,28 %, Yahoo Finance) ; Nasdaq Composite : clôture du jeudi 10 décembre (niveau du 11/12 non vérifié, +1,09 % selon Yahoo Finance)",
  "frequence": "quotidienne",
  "series": [
   {
@@ -7,10 +7,6 @@
    "nom": "CAC 40",
    "unite": "pts",
    "points": [
-    [
-     "2026-11-12",
-     8361.36
-    ],
     [
      "2026-11-13",
      8368.91
@@ -90,6 +86,10 @@
     [
      "2026-12-10",
      8260.81
+    ],
+    [
+     "2026-12-11",
+     8230.29
     ]
    ]
   },
@@ -98,10 +98,6 @@
    "nom": "S&P 500",
    "unite": "pts",
    "points": [
-    [
-     "2026-11-12",
-     7592.4
-    ],
     [
      "2026-11-13",
      7561.67
@@ -177,6 +173,10 @@
     [
      "2026-12-10",
      7046.57
+    ],
+    [
+     "2026-12-11",
+     7066.17
     ]
    ]
   },
@@ -185,10 +185,6 @@
    "nom": "Nasdaq Composite",
    "unite": "pts",
    "points": [
-    [
-     "2026-11-12",
-     25366.09
-    ],
     [
      "2026-11-13",
      25136.27
@@ -274,10 +270,6 @@
    "note": "Cours de référence quotidien de la BCE (fixing vers 14h15 CET), et non cours de clôture de marché.",
    "points": [
     [
-     "2026-11-12",
-     1.1081
-    ],
-    [
      "2026-11-13",
      1.1052
     ],
@@ -356,11 +348,15 @@
     [
      "2026-12-10",
      1.0855
+    ],
+    [
+     "2026-12-11",
+     1.082
     ]
    ]
   }
  ],
- "absent": "Séance du 10/12 : CAC 40 −1,37 % à 8 260,81 points, sous les 8 300, après la hausse des taux de la Fed et l'inflation américaine à 3,7 %, selon Zonebourse et BFM Bourse. S&P 500 −2,91 % à 7 046,57 (−211,50 points), Nasdaq Composite −3,03 % à 23 334,34 (−729,04), Dow Jones −3,13 % à 49 148,59 (−1 586,58), selon AP via Yahoo Finance et Spectrum News. EUR/USD BCE du 10/12 : 1,0855 (contre 1,0880 le 9/12). La valeur du 3/12 (1,0827) reste déduite du cours inverse publié par Euro-rates.info. Fenêtre glissante depuis le 12/11 pour toutes les séries (21 séances pour le CAC 40 et l'EUR/USD, 20 pour le S&P 500 et le Nasdaq, Wall Street ayant été fermée le 26/11 pour Thanksgiving) ; points du 11/11 retirés le 11/12. Brent non fourni en série quotidienne (voir afrique_marches.json).",
+ "absent": "Séance du 11/12 : CAC 40 −0,37 % à 8 230,29 points, selon l'historique de Boursorama. EUR/USD BCE du 11/12 : 1,0820 (contre 1,0855 le 10/12), selon le PDF des cours de référence de la BCE. Clôtures américaines du vendredi 11/12 non trouvées dans une source vérifiable (aucune dépêche AP « How major US stock indexes fared » indexée) : Trading Economics évoquait un rebond (« Wall Street Rebounds as Chipmakers Recover », S&P 500 +0,3 % vers 7 066 points, Nasdaq 100 +1,3 %, Dow Jones en baisse d'environ 150 points), sans certitude qu'il s'agisse des niveaux de clôture ; S&P 500 et Nasdaq Composite restent donc arrêtés au 10/12 (S&P 500 7 046,57, Nasdaq Composite 23 334,34, selon AP). Séance du 10/12 : CAC 40 −1,37 % à 8 260,81 points, selon Zonebourse et BFM Bourse. Fenêtre glissante depuis le 13/11 (points du 12/11 retirés le 12/12) : 21 séances pour le CAC 40 et l'EUR/USD, 19 pour le S&P 500 et le Nasdaq (Wall Street fermée le 26/11). La valeur EUR/USD du 3/12 (1,0827) reste déduite du cours inverse publié par Euro-rates.info. Brent non fourni en série quotidienne (voir afrique_marches.json).",
  "sources": [
   {
    "nom": "Boursorama – historique CAC 40",
@@ -701,6 +697,22 @@
   {
    "nom": "BCE – cours de référence du 10/12/2026",
    "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "Boursorama – historique CAC 40 (clôture du 11/12/2026)",
+   "url": "https://www.boursorama.com/bourse/indices/cours/historique/1rPCAC"
+  },
+  {
+   "nom": "BCE – cours de référence du 11/12/2026 (PDF)",
+   "url": "https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf"
+  },
+  {
+   "nom": "Trading Economics – marché américain (11/12/2026, niveaux non confirmés)",
+   "url": "https://tradingeconomics.com/united-states/stock-market"
+  },
+  {
+   "nom": "Yahoo Finance – Stock market today, 11 décembre 2026 (S&P 500 à 7 066,17)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-222517190.html"
   }
  ]
 }

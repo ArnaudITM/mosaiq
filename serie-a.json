@@ -3,7 +3,7 @@
  "nom": "Serie A",
  "pays": "Italie",
  "saison": "2026-27",
- "maj": "14e journée terminée (lundi 7 décembre : Venise 2-1 Sassuolo, Fiorentina 3-1 Cagliari). Ordre des égalités selon Mediagol. Buteurs : relevé Foot Mercato complété avec le doublé de Mateo Pellegrino ; passeurs : relevé antérieur au lundi",
+ "maj": "14e journée terminée ; 15e journée en cours : seul Udinese 2-3 Frosinone (vendredi 11 décembre) est intégré, Udinese et Frosinone comptent 15 matchs, les autres clubs 14. Évolution arrêtée à la 14e journée (15e incomplète). Buteurs : relevé Foot Mercato du 12 décembre (aucun buteur du vendredi au seuil de 5 buts) ; passeurs : relevé antérieur, passes décisives du vendredi non vérifiées (Ghedjemis et Schmid, buteurs vendredi, restent à 4 passes)",
  "classement": [
   {
    "pos": 1,
@@ -68,14 +68,14 @@
   {
    "pos": 6,
    "club": "Frosinone",
-   "j": 14,
-   "g": 7,
+   "j": 15,
+   "g": 8,
    "n": 3,
    "p": 4,
-   "bp": 32,
-   "bc": 24,
-   "pts": 24,
-   "forme": "VDDVN"
+   "bp": 35,
+   "bc": 26,
+   "pts": 27,
+   "forme": "DDVNV"
   },
   {
    "pos": 7,
@@ -224,14 +224,14 @@
   {
    "pos": 19,
    "club": "Udinese",
-   "j": 14,
+   "j": 15,
    "g": 2,
    "n": 3,
-   "p": 9,
-   "bp": 14,
-   "bc": 30,
+   "p": 10,
+   "bp": 16,
+   "bc": 33,
    "pts": 9,
-   "forme": "DDNVD"
+   "forme": "DNVDD"
   },
   {
    "pos": 20,
@@ -421,57 +421,12 @@
   }
  ],
  "derniere_journee": {
-  "label": "14e journée",
+  "label": "15e journée (en cours, match du vendredi 11 décembre)",
   "matchs": [
    {
-    "dom": "Bologne",
-    "ext": "Roma",
-    "score": "1-0"
-   },
-   {
-    "dom": "Monza",
-    "ext": "Côme",
-    "score": "2-0"
-   },
-   {
-    "dom": "Frosinone",
-    "ext": "Inter",
-    "score": "4-4"
-   },
-   {
-    "dom": "Naples",
-    "ext": "Lecce",
-    "score": "0-1"
-   },
-   {
-    "dom": "Genoa",
-    "ext": "Torino",
-    "score": "2-2"
-   },
-   {
-    "dom": "Lazio",
-    "ext": "Atalanta",
-    "score": "2-2"
-   },
-   {
-    "dom": "Juventus",
-    "ext": "Udinese",
-    "score": "4-0"
-   },
-   {
-    "dom": "Milan",
-    "ext": "Parme",
-    "score": "1-0"
-   },
-   {
-    "dom": "Venise",
-    "ext": "Sassuolo",
-    "score": "2-1"
-   },
-   {
-    "dom": "Fiorentina",
-    "ext": "Cagliari",
-    "score": "3-1"
+    "dom": "Udinese",
+    "ext": "Frosinone",
+    "score": "2-3"
    }
   ]
  },
@@ -558,6 +513,14 @@
   }
  },
  "sources": [
+  {
+   "nom": "Medicine Hat News (The Canadian Press/AP) – Hambourg 1-3 Schalke, Udinese 2-3 Frosinone, Auxerre 1-1 Toulouse, Elche 0-0 Séville (11 déc. 2026)",
+   "url": "https://medicinehatnews.com/sports/national-sports/2026/12/11/schalke-and-frosinone-grab-three-goal-wins-as-struggling-elche-celebrates-point-against-sevilla/"
+  },
+  {
+   "nom": "Foot Mercato – buteurs Serie A 2026/2027 (relevé du 12 déc. 2026)",
+   "url": "https://www.footmercato.net/italie/serie-a/buteur"
+  },
   {
    "nom": "Foot Mercato – résultats du lundi 7 décembre 2026 (Venise 2-1 Sassuolo, Fiorentina 3-1 Cagliari)",
    "url": "https://www.footmercato.net/live/2026-12-07"

@@ -1,5 +1,49 @@
 {
  "editions": {
+  "2026-12-12": {
+   "fichier": "2026-12-12.mp3",
+   "duree": "4 min 37",
+   "secondes": 277,
+   "voix": "Romain (ElevenLabs)",
+   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le samedi 12 décembre. Au sommaire ce matin… En Ukraine, Donald Trump annonce deux trêves des fêtes et un échange de 3 404 prisonniers, alors que 26 personnes ont été tuées à Zaporijjia. Au Yémen, la guerre entre les Houthis et la coalition saoudienne s'étend jusqu'à Riyad. Et à deux jours du G20 de Miami, Donald Trump impose un agenda resserré et un format inédit.\n\nLe G20 se réunit les 14 et 15 décembre au Trump National Doral, le complexe de golf du président américain, près de Miami. L'Afrique du Sud n'est pas invitée. La Russie sera représentée par Sergueï Lavrov. Et les lectures divergent. À Washington, Marco Rubio parle d'un « nouveau G20 », délesté du climat, de la dette et du développement. Pour l'économiste Gary Clyde Hufbauer, le risque est celui d'un « accident ferroviaire à Miami ». Et pour des analystes du Sud global, l'exclusion de l'Afrique du Sud crée un précédent. Ailleurs dans le monde… Donald Trump affirme que Vladimir Poutine a accepté deux trêves des fêtes, pour le Nouvel An et le Noël orthodoxe. Aucune confirmation du Kremlin n'a été trouvée. Le même jour, des frappes russes sur deux bus à Zaporijjia ont fait 26 morts. Au Yémen, une attaque houthie contre la Kingdom Tower de Riyad a fait 13 blessés mercredi.\n\nEn France, les deux motions de censure de la gauche contre le budget de la Sécurité sociale ont été rejetées vendredi, faute de soutien du Rassemblement national. Sébastien Lecornu a aussitôt engagé deux nouveaux 49-3. Les nouvelles motions de censure seront examinées lundi matin. Présidentielle : David Lisnard tient dimanche à Lyon son premier grand meeting. Le maire de Cannes, candidat de Nouvelle Énergie, est crédité de 16 % par un sondage Toluna Harris Interactive.\n\nEn Angola, le Mouvement populaire de libération de l'Angola, au pouvoir depuis 1975, désigne Manuel Homem, 47 ans, pour la présidentielle d'août 2027. Au Nigeria, Aliko Dangote annonce 67,9 milliards de dollars d'investissements sur 4 ans, notamment dans le raffinage. En Égypte, six journalistes du site de vérification Matsadaash sont renvoyés devant une cour antiterroriste. Première audience le 13 décembre. Au Cameroun, le gouvernement demande au Conseil constitutionnel d'annuler, à Yaoundé, la liste sur laquelle figure l'opposant Maurice Kamto.\n\nDans les Outre-mer… En Martinique, Emmanuel Macron a annoncé vendredi de nouveaux moyens contre le narcotrafic, dont un deuxième avion des douanes, et 16 millions d'euros supplémentaires pour l'agriculture des Antilles. À Mayotte, l'eau du robinet est déconseillée dans 9 communes, après la détection de manganèse. Même bouillie, elle ne doit pas être bue.\n\nCôté économie, le CAC 40 a cédé 0,37 % vendredi. À New York, le Nasdaq a rebondi de 1,09 %. Le Brent a chuté d'environ 5,5 %, autour de 85 dollars le baril, sur des espoirs d'apaisement avec l'Iran. Et Ubisoft a encore gagné 9,9 %, après l'apport de 448 millions d'euros de Tencent. En tech et sciences, l'allemand Black Forest Labs rachète la start-up zurichoise mimic robotics, qui conçoit des mains robotisées. Et au Kenya, des chercheurs publient un jeu de données pour suivre la reforestation de la forêt de Kieni.\n\nEn culture, le semba angolais, genre musical né dans les quartiers populaires de Luanda, entre au patrimoine culturel immatériel de l'Unesco. Et le 90e prix Louis-Delluc distingue « Notre Salut », d'Emmanuel Marre… et, pour un premier film, « La Gradiva », de Marine Atlan.\n\nPour finir, le sport. En finale de la NBA Cup, Boston bat San Antonio 94 à 84, malgré 30 points de Victor Wembanyama. En Ligue 1, Auxerre et Toulouse font match nul, 1 à 1. Et en rugby, en Champions Cup, Pau a été battu 43 à 12 par Glasgow.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
+   "chapitres": [
+    {
+     "id": "monde",
+     "debut": 32.25,
+     "fin": 87.41
+    },
+    {
+     "id": "france",
+     "debut": 87.51,
+     "fin": 118.75
+    },
+    {
+     "id": "afrique",
+     "debut": 118.85,
+     "fin": 157.45
+    },
+    {
+     "id": "outremer",
+     "debut": 157.55,
+     "fin": 181.43
+    },
+    {
+     "id": "eco",
+     "debut": 181.53,
+     "fin": 219.97
+    },
+    {
+     "id": "culture",
+     "debut": 220.07,
+     "fin": 239.71
+    },
+    {
+     "id": "sport",
+     "debut": 239.81,
+     "fin": 261.05
+    }
+   ]
+  },
   "2026-12-11": {
    "fichier": "2026-12-11.mp3",
    "duree": "4 min 23",
@@ -263,51 +307,7 @@
      "fin": 251.93
     }
    ]
-  },
-  "2026-12-05": {
-   "fichier": "2026-12-05.mp3",
-   "duree": "4 min 34",
-   "secondes": 274,
-   "voix": "Romain (ElevenLabs)",
-   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le samedi 5 décembre. Au sommaire ce matin… Au Liban, le Hezbollah descend dans la rue contre l'État. Au Venezuela, Edmundo González rentre d'exil, toujours sans date d'élection. Et Nvidia entraîne Wall Street : l'action a perdu 7,8 %.\n\nPour le quatrième jour, des partisans du Hezbollah ont bloqué des routes de Beyrouth vendredi, et affronté les forces de sécurité. En cause : le renvoi devant le Conseil judiciaire d'une affaire de camion d'explosifs appartenant au mouvement. Près de l'aéroport, 3 soldats ont été blessés par une attaque à la grenade. Et les lectures divergent. À Beyrouth, l'État libanais défend le monopole de la force : le droit de manifester, pas celui de bloquer le pays. Chez le Hezbollah et ses alliés, on dénonce une « agression politique et judiciaire » dictée de l'étranger. Et chez les analystes de la scène libanaise, on relève une fissure du duo chiite : le mouvement Amal, de Nabih Berri, s'est tenu à l'écart des manifestations. Ailleurs dans le monde… Au Venezuela, l'opposant Edmundo González est rentré à Caracas jeudi soir, après 27 mois d'exil en Espagne. Le mandat d'arrêt émis contre lui n'a pas été publiquement levé. Et la présidente par intérim, Delcy Rodríguez, n'a fixé aucune date d'élection.\n\nEn France, un hommage national a été rendu vendredi aux Invalides aux victimes de l'attentat raciste du 23 octobre, à Trappes et La Verrière, dans les Yvelines. Le Premier ministre, Sébastien Lecornu, a appelé à « regarder en face le racisme qui tue en France ». Au Sénat, les élus ont voté jeudi soir une baisse de 400 millions d'euros des crédits de l'aide médicale d'État, dans le projet de budget 2027… contre l'avis du gouvernement.\n\nEn Éthiopie, le Parlement a adopté une révision de la Constitution qui crée une présidence exécutive. Abiy Ahmed devrait l'occuper à partir du 9 avril 2027. En République démocratique du Congo, l'épidémie d'Ebola a fait 6 209 morts pour 12 550 cas confirmés au 2 décembre. L'épicentre glisse vers Beni, au Nord-Kivu. En Tunisie, au moins 23 migrants sont morts au large de Chebba, dont 4 enfants. En Afrique du Sud, l'Alliance démocratique menace de quitter le gouvernement d'unité nationale.\n\nDans les Outre-mer… En Guyane, les restes de 6 Amérindiens kalina et arawak, exhibés à Paris en 1892, sont rentrés chez eux. Leur inhumation coutumière est prévue ce samedi à Iracoubo. À Mayotte, la demande d'électricité a atteint un record : 79 mégawatts.\n\nCôté économie, le CAC 40 a cédé 0,22 % vendredi, mais gagne 2,35 % sur la semaine. À New York, le Nasdaq a chuté de 2,37 %, après un rapport sur l'emploi décevant : 6 000 postes supprimés en novembre aux États-Unis. Et le bitcoin est passé sous 50 000 dollars, une première depuis août 2024. En tech et sciences, un outil d'intelligence artificielle développé à l'université de Cambridge a détecté les 13 cancers du rein confirmés lors d'un essai de dépistage dans le Yorkshire.\n\nÀ Alger, le 13e Festival international du film s'ouvre ce samedi à l'Opéra : 107 films d'une quarantaine de pays, jusqu'au 12 décembre. Et à Rennes, les Trans Musicales entrent dans leur dernier week-end : 74 artistes venus de 42 pays, jusqu'au 6 décembre.\n\nPour finir, le sport. En Ligue 1, le Paris Saint-Germain s'est imposé 2 à 0 à Toulouse vendredi soir : c'est sa 10e victoire de suite en championnat. En beach soccer, le Maroc s'est qualifié pour sa première finale de Coupe d'Afrique des nations, en battant le Mozambique 5 à 4 après prolongation. Il affrontera dimanche le Sénégal. Et en NBA Cup, Atlanta a éliminé Philadelphie 107 à 98, en quart de finale.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
-   "chapitres": [
-    {
-     "id": "monde",
-     "debut": 26.17,
-     "fin": 85.25
-    },
-    {
-     "id": "france",
-     "debut": 85.35,
-     "fin": 115.47
-    },
-    {
-     "id": "afrique",
-     "debut": 115.57,
-     "fin": 151.69
-    },
-    {
-     "id": "outremer",
-     "debut": 151.79,
-     "fin": 173.59
-    },
-    {
-     "id": "eco",
-     "debut": 173.69,
-     "fin": 208.53
-    },
-    {
-     "id": "culture",
-     "debut": 208.63,
-     "fin": 228.27
-    },
-    {
-     "id": "sport",
-     "debut": 228.37,
-     "fin": 257.77
-    }
-   ]
   }
  },
- "maj": "2026-12-11"
+ "maj": "2026-12-12"
 }

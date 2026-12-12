@@ -1,5 +1,5 @@
 {
- "maj": "11 décembre 2026 – Pas de nouveau classement depuis celui du 7 décembre (atptour.com) : top 20 ATP et Français du top 100 inchangés (Fils 6e, Van Assche 33e, Humbert 38e, Halys 45e, Géa 48e, Rinderknech 57e, Mannarino 59e, Atmane 75e, Droguet 80e, Jacquet 86e, Bonzi 93e). Top 20 WTA tel que consulté sur wtatennis.com le 7 décembre ; Françaises du top 100 : Parry (34e) confirmée, Jeanjean et Ferro non revérifiées. Next Gen ATP Finals du 9 au 13 décembre à Reggio de Calabre : Moïse Kouamé, vainqueur de son premier match, affrontait Jan Kumstat jeudi (programme ATP) ; résultat non obtenu au moment de la rédaction. Six Kings Slam : 27, 28 et 30 décembre à Riyad, sans Jannik Sinner, remplacé par Daniil Medvedev, selon Tennis Uptodate (29 nov.) et A Digital Boom (5 déc.). Calendrier : exhibition Alcaraz-Fonseca à São Paulo le 12 décembre ; ATP Awards à partir du 14 décembre ; puis United Cup et Open d'Australie.",
+ "maj": "12 décembre 2026 – Pas de nouveau classement depuis celui du 7 décembre (atptour.com) : top 20 ATP et Français du top 100 inchangés (Fils 6e, Van Assche 33e, Humbert 38e, Halys 45e, Géa 48e, Rinderknech 57e, Mannarino 59e, Atmane 75e, Droguet 80e, Jacquet 86e, Bonzi 93e). Top 20 WTA tel que consulté sur wtatennis.com le 7 décembre ; Françaises du top 100 : Parry (34e) confirmée, Jeanjean et Ferro non revérifiées. Next Gen ATP Finals du 9 au 13 décembre à Reggio de Calabre : Moïse Kouamé éliminé en phase de groupes (une victoire, deux défaites, selon Tennis Majors) ; demi-finales samedi 12 décembre, finale dimanche à 20h. Six Kings Slam : 27, 28 et 30 décembre à Riyad, sans Jannik Sinner, remplacé par Daniil Medvedev, selon Tennis Uptodate (29 nov.) et A Digital Boom (5 déc.). Calendrier : exhibition Alcaraz-Fonseca à São Paulo le 12 décembre ; ATP Awards à partir du 14 décembre ; puis United Cup et Open d'Australie.",
  "atp": {
   "date": "7 décembre 2026 (classement officiel ATP)",
   "top": [
@@ -415,7 +415,7 @@
  "calendrier": [
   {
    "dates": "9-13 décembre 2026",
-   "nom": "Next Gen ATP Finals (huit joueurs de 20 ans et moins, dont Moïse Kouamé)",
+   "nom": "Next Gen ATP Finals (huit joueurs de 20 ans et moins ; demi-finales le 12, finale le 13 décembre)",
    "lieu": "Reggio de Calabre (Italie)",
    "type": "Next Gen ATP Finals"
   },
@@ -452,11 +452,11 @@
  ],
  "infos": [
   {
-   "titre": "Next Gen ATP Finals : Kouamé face à Kumstat pour son deuxième match",
-   "texte": "Après sa victoire contre Pierluigi Basile, Moïse Kouamé affrontait le Tchèque Jan Kumstat jeudi en deuxième match de la journée sur le court central de Reggio de Calabre, selon le programme publié par l'ATP ; le résultat n'était pas disponible au moment de la rédaction. Kumstat avait battu le Japonais Rei Sakamoto 4-1, 4-1, 4-1 lors de la première journée. Le Français de 17 ans est le plus jeune qualifié en neuf éditions du tournoi, rappelle l'ATP.",
+   "titre": "Next Gen ATP Finals : Kouamé éliminé, Landaluce-Sakamoto en demi-finale",
+   "texte": "Moïse Kouamé a été éliminé des Next Gen ATP Finals de Reggio de Calabre après deux défaites sans gagner un set, face au Tchèque Jan Kumstat jeudi (4-0, 4-1, 4-2, selon l'ATP) puis au Japonais Rei Sakamoto vendredi (4-3 (4), 4-2, 4-1), selon Tennis Majors. Le Français de 17 ans avait remporté son premier match contre Pierluigi Basile en sauvant huit balles de match. Samedi, Martin Landaluce affronte Rei Sakamoto en demi-finale, et Jan Kumstat, premier du groupe Bleu sans perdre un set, le vainqueur du match Darwin Blanch-Joel Schwaerzler ; la finale est prévue dimanche à 20h (heure locale), selon Tennis Majors.",
    "source": {
-    "nom": "ATP – Next Gen ATP Finals 2026 : programme",
-    "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-schedule"
+    "nom": "Tennis Majors – Sakamoto bat Kouamé et rejoint les demi-finales (11 déc. 2026)",
+    "url": "https://www.tennismajors.com/atp/next-gen-atp-finals/sakamoto-beats-kouame-to-reach-next-gen-atp-finals-semi-finals-will-face-landaluce-868255.html"
    }
   },
   {
@@ -653,6 +653,14 @@
   }
  ],
  "sources": [
+  {
+   "nom": "Tennis Majors – Sakamoto bat Kouamé et rejoint les demi-finales (11 déc. 2026)",
+   "url": "https://www.tennismajors.com/atp/next-gen-atp-finals/sakamoto-beats-kouame-to-reach-next-gen-atp-finals-semi-finals-will-face-landaluce-868255.html"
+  },
+  {
+   "nom": "ATP – Next Gen ATP Finals 2026 : résultats",
+   "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-results"
+  },
   {
    "nom": "ATP – Next Gen ATP Finals 2026 : programme",
    "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-schedule"

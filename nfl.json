@@ -1,5 +1,5 @@
 {
- "maj": "11 décembre 2026, 5h30 – semaine 14 (10 au 14 décembre, heure de l'Est, selon ESPN et Sportradar ; et non semaine 15). Thursday Night Football Patriots-Vikings (nuit du 10 au 11 décembre) : New England menait 3-0 à la mi-temps (NBC Sports) et toujours 3-0 au troisième quart-temps selon la dernière page ESPN consultée ; score final non disponible au moment de la rédaction, bilans non mis à jour. Bilans et scores de la semaine 13 confirmés par le tableau des scores ESPN ; ordre dans les divisions selon le fil de données Sportradar consulté le 8 décembre ; égalités (Steelers-Bengals et Broncos-Chiefs à 8-4/9-3, Lions-Vikings à 9-3, Seahawks-Rams à 7-5, Falcons-Saints à 3-9) départagées selon le rang Sportradar. Chargers, Dolphins et Titans sont éliminés de la course aux play-offs selon Sportradar. Leaders statistiques selon ESPN (chiffres relevés le 30 novembre, non revérifiés). Programme du reste de la semaine 14 et diffuseurs selon ESPN ; Cowboys et Cardinals exempts. Heure de Paris = heure de l'Est + 6 h.",
+ "maj": "12 décembre 2026, 5h30 – semaine 14 (10 au 14 décembre, heure de l'Est, selon ESPN et Sportradar ; et non semaine 15). Thursday Night Football (nuit du 10 au 11 décembre) : Minnesota a gagné 10-9 à New England selon Fox Sports ; bilans des Vikings (10-3) et des Patriots (7-6) mis à jour. Bilans et scores de la semaine 13 confirmés par le tableau des scores ESPN ; ordre dans les divisions selon le fil de données Sportradar consulté le 8 décembre ; égalités (Steelers-Bengals et Broncos-Chiefs à 8-4/9-3, Seahawks-Rams à 7-5, Falcons-Saints à 3-9) départagées selon le rang Sportradar. Chargers, Dolphins et Titans sont éliminés de la course aux play-offs selon Sportradar. Leaders statistiques selon ESPN (chiffres relevés le 30 novembre, non revérifiés). Programme du reste de la semaine 14 et diffuseurs selon ESPN ; Cowboys et Cardinals exempts. Heure de Paris = heure de l'Est + 6 h.",
  "divisions": [
   {
    "nom": "AFC Est",
@@ -13,7 +13,7 @@
     {
      "equipe": "Patriots",
      "v": 7,
-     "d": 5,
+     "d": 6,
      "n": 0
     },
     {
@@ -156,13 +156,13 @@
      "n": 0
     },
     {
-     "equipe": "Lions",
-     "v": 9,
+     "equipe": "Vikings",
+     "v": 10,
      "d": 3,
      "n": 0
     },
     {
-     "equipe": "Vikings",
+     "equipe": "Lions",
      "v": 9,
      "d": 3,
      "n": 0
@@ -345,6 +345,13 @@
   ]
  },
  "derniers": [
+  {
+   "date": "2026-12-10",
+   "dom": "Patriots",
+   "ext": "Vikings",
+   "score_dom": 9,
+   "score_ext": 10
+  },
   {
    "date": "2026-12-07",
    "dom": "Seahawks",
@@ -574,11 +581,11 @@
  },
  "infos": [
   {
-   "titre": "TNF : New England mène Minnesota 3-0 à la pause, Cousins intercepté deux fois",
-   "texte": "Les Patriots menaient les Vikings 3-0 à la mi-temps du Thursday Night Football à Foxborough, sur un field goal de 47 yards d'Andy Borregales, selon NBC Sports. Kirk Cousins (13 passes sur 20, 150 yards) a été intercepté sur deux possessions consécutives, par Christian Gonzalez et Craig Woodson ; Tommy DeVito, titulaire à la place de Drake Maye, a lui aussi été intercepté, par Charles Demmings. Les tackles Morgan Moses et Caleb Lomu sont sortis sur blessure au genou, selon la même source. Le score était toujours de 3-0 au troisième quart-temps selon la dernière page ESPN consultée ; le résultat final n'était pas disponible au moment de la rédaction.",
+   "titre": "TNF : Minnesota s'impose 10-9 à New England",
+   "texte": "Les Vikings ont battu les Patriots 10-9 à Foxborough en ouverture de la semaine 14, selon Fox Sports. Jordan Mason a inscrit le seul touchdown du match, Justin Jefferson a capté 7 ballons pour 83 yards, tandis qu'Andy Borregales a réussi les trois field goals de New England. Minnesota a perdu trois ballons, New England deux. Kirk Cousins a dépassé Joe Flacco au 14e rang de l'histoire pour les yards à la passe (48 200), selon la même source. Les Vikings passent à 10-3, les Patriots à 7-6.",
    "source": {
-    "nom": "NBC Sports (PFT) – Patriots 3-0 Vikings à la mi-temps (10 déc. 2026)",
-    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-patriots-lead-vikings-3-0-at-halftime"
+    "nom": "Fox Sports – Vikings 10-9 Patriots, feuille de match (semaine 14, 10 déc. 2026)",
+    "url": "https://www.foxsports.com/nfl/week-14-minnesota-vikings-vs-new-england-patriots-dec-10-2026-game-boxscore-11311"
    }
   },
   {
@@ -647,6 +654,10 @@
   }
  ],
  "sources": [
+  {
+   "nom": "Fox Sports – Vikings 10-9 Patriots, feuille de match (semaine 14, 10 déc. 2026)",
+   "url": "https://www.foxsports.com/nfl/week-14-minnesota-vikings-vs-new-england-patriots-dec-10-2026-game-boxscore-11311"
+  },
   {
    "nom": "NBC Sports (PFT) – Patriots 3-0 Vikings à la mi-temps (10 déc. 2026)",
    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-patriots-lead-vikings-3-0-at-halftime"

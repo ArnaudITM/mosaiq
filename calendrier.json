@@ -1,18 +1,11 @@
 {
- "maj": "11 décembre 2026",
+ "maj": "12 décembre 2026",
  "competitions": [
   {
    "id": "ligue-1",
    "nom": "Ligue 1",
-   "journee": "14e journée (11-13 décembre)",
+   "journee": "14e journée (11-13 décembre) puis 15e journée (2-3 janvier 2027)",
    "matchs": [
-    {
-     "date": "2026-12-11",
-     "heure": "20:45",
-     "dom": "Auxerre",
-     "ext": "Toulouse",
-     "tv": "Ligue 1+"
-    },
     {
      "date": "2026-12-12",
      "heure": "17:15",
@@ -68,9 +61,72 @@
      "dom": "OL",
      "ext": "OM",
      "tv": "Ligue 1+"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "17:00",
+     "dom": "Brest",
+     "ext": "OM",
+     "tv": "Ligue 1+"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "21:00",
+     "dom": "Monaco",
+     "ext": "Nice",
+     "tv": "Ligue 1+"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "21:00",
+     "dom": "Troyes",
+     "ext": "Rennes",
+     "tv": "Ligue 1+"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "21:00",
+     "dom": "Toulouse",
+     "ext": "Angers",
+     "tv": "Ligue 1+"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "21:00",
+     "dom": "Lorient",
+     "ext": "Auxerre",
+     "tv": "Ligue 1+"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "21:00",
+     "dom": "Paris FC",
+     "ext": "Le Havre",
+     "tv": "Ligue 1+"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "15:00",
+     "dom": "Le Mans",
+     "ext": "OL",
+     "tv": "Ligue 1+"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "17:15",
+     "dom": "Lille",
+     "ext": "Strasbourg",
+     "tv": "Ligue 1+"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "20:45",
+     "dom": "Lens",
+     "ext": "PSG",
+     "tv": "Ligue 1+"
     }
    ],
-   "note": "Dimanche 6 décembre (fin de la 13e journée) : Troyes 1-2 OL, Rennes 4-3 Brest, OM 1-0 Nice, selon Foot Mercato. Programme et horaires de la 14e journée selon Maxifoot ; tous les matchs diffusés sur Ligue 1+ selon la LFP."
+   "note": "Vendredi 11 décembre (ouverture de la 14e journée) : Auxerre 1-1 Toulouse, selon Foot Mercato. Programme et horaires de la 14e journée selon Maxifoot ; 15e journée les 2 et 3 janvier 2027 selon la programmation TV publiée par la LFP ; tous les matchs diffusés sur Ligue 1+."
   },
   {
    "id": "premier-league",
@@ -146,12 +202,6 @@
    "journee": "16e journée (11-14 décembre)",
    "matchs": [
     {
-     "date": "2026-12-11",
-     "heure": "21:00",
-     "dom": "Elche",
-     "ext": "Séville"
-    },
-    {
      "date": "2026-12-12",
      "heure": "14:00",
      "dom": "Levante",
@@ -206,19 +256,13 @@
      "ext": "Celta Vigo"
     }
    ],
-   "note": "Mercredi 9 décembre (match en retard de la 8e journée, repris à huis clos) : Rayo Vallecano 0-5 Athletic Bilbao, selon LaLiga et Foot Mercato. Lundi 7 décembre (fin de la 15e journée) : Séville 6-1 Malaga. Programme et horaires de la 16e journée selon Maxifoot."
+   "note": "Vendredi 11 décembre (ouverture de la 16e journée) : Elche 0-0 Séville, selon l'AP. Programme et horaires de la 16e journée selon Maxifoot."
   },
   {
    "id": "serie-a",
    "nom": "Serie A",
    "journee": "15e journée (11-14 décembre)",
    "matchs": [
-    {
-     "date": "2026-12-11",
-     "heure": "20:45",
-     "dom": "Udinese",
-     "ext": "Frosinone"
-    },
     {
      "date": "2026-12-12",
      "heure": "15:00",
@@ -274,19 +318,13 @@
      "ext": "Monza"
     }
    ],
-   "note": "Lundi 7 décembre (fin de la 14e journée) : Venise 2-1 Sassuolo, Fiorentina 3-1 Cagliari, selon Foot Mercato et Mediagol."
+   "note": "Vendredi 11 décembre (ouverture de la 15e journée) : Udinese 2-3 Frosinone, selon l'AP. Programme et horaires selon Calcio d'Angolo et la Juventus."
   },
   {
    "id": "bundesliga",
    "nom": "Bundesliga",
    "journee": "13e journée (11-13 décembre)",
    "matchs": [
-    {
-     "date": "2026-12-11",
-     "heure": "20:30",
-     "dom": "Hambourg",
-     "ext": "Schalke 04"
-    },
     {
      "date": "2026-12-12",
      "heure": "15:30",
@@ -336,7 +374,7 @@
      "ext": "Leverkusen"
     }
    ],
-   "note": "Dimanche 6 décembre (fin de la 12e journée) : Schalke 0-1 Dortmund, Elversberg 5-2 Stuttgart, selon Foot Mercato ; Dortmund repasse en tête, selon Flashscore. Programme et horaires (heure de Paris) de la 13e journée selon Maxifoot."
+   "note": "Vendredi 11 décembre (ouverture de la 13e journée) : Hambourg 1-3 Schalke, selon l'AP. Programme et horaires (heure de Paris) de la 13e journée selon Maxifoot."
   },
   {
    "id": "ligue-des-champions",
@@ -586,6 +624,14 @@
   }
  ],
  "sources": [
+  {
+   "nom": "Foot Mercato – Auxerre 1-1 Toulouse (11 déc. 2026)",
+   "url": "https://www.footmercato.net/live/7357923738057808542-auxerre-vs-toulouse"
+  },
+  {
+   "nom": "Medicine Hat News (The Canadian Press/AP) – résultats du vendredi 11 décembre 2026 en Europe",
+   "url": "https://medicinehatnews.com/sports/national-sports/2026/12/11/schalke-and-frosinone-grab-three-goal-wins-as-struggling-elche-celebrates-point-against-sevilla/"
+  },
   {
    "nom": "Foot Mercato – résultats du jeudi 10 décembre 2026",
    "url": "https://www.footmercato.net/live/2026-12-10"
