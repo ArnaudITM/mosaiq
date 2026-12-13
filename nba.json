@@ -1,5 +1,5 @@
 {
- "maj": "au 12 décembre 2026, 5h30 (heure de Paris) – finale de la NBA Cup de la nuit du 11 au 12 décembre (Celtics 94-84 Spurs, selon The Boston Globe ; ne compte pas au classement) et cinq matchs de la côte Ouest de la nuit du 10 au 11 décembre intégrés (ESPN, Digest Sports, AP). Classements recalculés par Mosaiq à partir des bilans de la veille et de ces scores ; égalités (Mavericks-Warriors à 13-10, Pelicans-Jazz à 7-18) non départagées selon les critères officiels. Leaders et moyennes des Français selon Basketball-Reference (page révisée le 8 décembre, non mise à jour). Programme des nuits du 12 au 13 et du 13 au 14 décembre selon TeamCalendar (horaires de l'Est convertis : heure de Paris = heure de l'Est + 6 h).",
+ "maj": "au 13 décembre 2026, 5h30 (heure de Paris) – nuit du 12 au 13 décembre : seul le résultat de Grizzlies-Bucks (136-103, ESPN) a pu être vérifié et intégré ; les sept autres matchs de la nuit (Wizards-Hornets, 76ers-Magic, Cavaliers-Warriors, Heat-Knicks, Suns-Timberwolves, Jazz-Nuggets, Trail Blazers-Hawks) n'ont pas pu être confirmés à l'heure de la mise à jour et ne sont pas intégrés aux classements. Classements recalculés par Mosaiq à partir des bilans du 12 décembre et de ce score (bilans Grizzlies 17-9 et Bucks 5-21 conformes à ESPN) ; égalités non départagées selon les critères officiels. Finale de la NBA Cup (Celtics 94-84 Spurs) hors classement. Leaders et moyennes des Français selon Basketball-Reference (page révisée le 8 décembre, non mise à jour). Programme des nuits du 13 au 14 et du 14 au 15 décembre selon Basketball-Reference (calendrier 2026-27) et TeamCalendar ; heure de Paris = heure de l'Est + 6 h.",
  "est": [
   {
    "pos": 1,
@@ -146,10 +146,10 @@
    "equipe": "Bucks",
    "ville": "Milwaukee",
    "v": 5,
-   "d": 20,
-   "pct": ".200",
-   "ecart": "13",
-   "serie": "D2"
+   "d": 21,
+   "pct": ".192",
+   "ecart": "13.5",
+   "serie": "D3"
   }
  ],
  "ouest": [
@@ -197,11 +197,11 @@
    "pos": 5,
    "equipe": "Grizzlies",
    "ville": "Memphis",
-   "v": 16,
+   "v": 17,
    "d": 9,
-   "pct": ".640",
-   "ecart": "4",
-   "serie": "D1"
+   "pct": ".654",
+   "ecart": "3.5",
+   "serie": "V1"
   },
   {
    "pos": 6,
@@ -490,6 +490,13 @@
  ],
  "derniers": [
   {
+   "date": "2026-12-12",
+   "dom": "Grizzlies",
+   "ext": "Bucks",
+   "score_dom": 136,
+   "score_ext": 103
+  },
+  {
    "date": "2026-12-11",
    "dom": "Celtics",
    "ext": "Spurs",
@@ -597,54 +604,6 @@
  ],
  "a_venir": [
   {
-   "date": "2026-12-12",
-   "heure_paris": "23:00",
-   "dom": "Grizzlies",
-   "ext": "Bucks"
-  },
-  {
-   "date": "2026-12-13",
-   "heure_paris": "01:00",
-   "dom": "Wizards",
-   "ext": "Hornets"
-  },
-  {
-   "date": "2026-12-13",
-   "heure_paris": "01:30",
-   "dom": "76ers",
-   "ext": "Magic"
-  },
-  {
-   "date": "2026-12-13",
-   "heure_paris": "02:00",
-   "dom": "Cavaliers",
-   "ext": "Warriors"
-  },
-  {
-   "date": "2026-12-13",
-   "heure_paris": "02:30",
-   "dom": "Heat",
-   "ext": "Knicks"
-  },
-  {
-   "date": "2026-12-13",
-   "heure_paris": "03:00",
-   "dom": "Suns",
-   "ext": "Timberwolves"
-  },
-  {
-   "date": "2026-12-13",
-   "heure_paris": "03:30",
-   "dom": "Jazz",
-   "ext": "Nuggets"
-  },
-  {
-   "date": "2026-12-13",
-   "heure_paris": "04:00",
-   "dom": "Trail Blazers",
-   "ext": "Hawks"
-  },
-  {
    "date": "2026-12-13",
    "heure_paris": "21:00",
    "dom": "Nets",
@@ -679,9 +638,83 @@
    "heure_paris": "03:00",
    "dom": "Kings",
    "ext": "Pelicans"
+  },
+  {
+   "date": "2026-12-15",
+   "heure_paris": "01:00",
+   "dom": "Hornets",
+   "ext": "Raptors"
+  },
+  {
+   "date": "2026-12-15",
+   "heure_paris": "01:00",
+   "dom": "Pistons",
+   "ext": "Nets"
+  },
+  {
+   "date": "2026-12-15",
+   "heure_paris": "01:00",
+   "dom": "Magic",
+   "ext": "76ers"
+  },
+  {
+   "date": "2026-12-15",
+   "heure_paris": "01:30",
+   "dom": "Celtics",
+   "ext": "Wizards"
+  },
+  {
+   "date": "2026-12-15",
+   "heure_paris": "02:00",
+   "dom": "Bulls",
+   "ext": "Heat"
+  },
+  {
+   "date": "2026-12-15",
+   "heure_paris": "02:00",
+   "dom": "Mavericks",
+   "ext": "Bucks"
+  },
+  {
+   "date": "2026-12-15",
+   "heure_paris": "02:00",
+   "dom": "Grizzlies",
+   "ext": "Warriors"
+  },
+  {
+   "date": "2026-12-15",
+   "heure_paris": "02:30",
+   "dom": "Rockets",
+   "ext": "Knicks"
+  },
+  {
+   "date": "2026-12-15",
+   "heure_paris": "03:00",
+   "dom": "Suns",
+   "ext": "Hawks"
+  },
+  {
+   "date": "2026-12-15",
+   "heure_paris": "03:00",
+   "dom": "Jazz",
+   "ext": "Timberwolves"
+  },
+  {
+   "date": "2026-12-15",
+   "heure_paris": "04:00",
+   "dom": "Lakers",
+   "ext": "Pelicans"
   }
  ],
  "infos": [
+  {
+   "titre": "Memphis écrase Milwaukee, dernier de l'Est",
+   "texte": "Les Grizzlies ont battu les Bucks 136-103 samedi après-midi (heure de l'Est) au FedExForum, selon ESPN. Cam Spencer et Cedric Coward ont marqué 25 points chacun, Zach Edey 19 ; côté Milwaukee, Jaime Jaquez Jr. a inscrit 22 points et Tyler Herro 17. Memphis passe à 17-9, Milwaukee, dernier de l'Est, à 5-21 (1-11 à l'extérieur).",
+   "source": {
+    "nom": "ESPN – Grizzlies 136-103 Bucks (12 déc. 2026)",
+    "url": "https://www.espn.com/nba/recap?gameId=401910090"
+   }
+  },
   {
    "titre": "NBA Cup : Boston bat San Antonio et remporte son premier titre",
    "texte": "Les Celtics ont battu les Spurs 94-84 en finale de la NBA Cup, vendredi soir (heure de l'Est) au Hinkle Fieldhouse d'Indianapolis, et remportent le tournoi pour la première fois, selon The Boston Globe. Paul George a marqué 22 points, dont 13 dans les sept dernières minutes et demie, Derrick White 19 et Baylor Scheierman 14. Jayson Tatum, maladroit au tir (5 sur 21) mais auteur de 18 rebonds et 7 passes, a été désigné meilleur joueur du tournoi. Victor Wembanyama a marqué 30 points avec 14 rebonds. Le match ne compte pas au classement.",
@@ -756,6 +789,14 @@
   }
  ],
  "sources": [
+  {
+   "nom": "ESPN – Grizzlies 136-103 Bucks (12 déc. 2026)",
+   "url": "https://www.espn.com/nba/recap?gameId=401910090"
+  },
+  {
+   "nom": "Basketball-Reference – calendrier et résultats de décembre, saison 2026-27",
+   "url": "https://www.basketball-reference.com/leagues/NBA_2027_games-december.html"
+  },
   {
    "nom": "The Boston Globe – Celtics 94-84 Spurs, finale de la NBA Cup (11 déc. 2026)",
    "url": "https://www.bostonglobe.com/2026/12/11/sports/nba-cup-celtics-spurs-game-score/"

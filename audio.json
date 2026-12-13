@@ -1,5 +1,49 @@
 {
  "editions": {
+  "2026-12-13": {
+   "fichier": "2026-12-13.mp3",
+   "duree": "4 min 31",
+   "secondes": 271,
+   "voix": "Romain (ElevenLabs)",
+   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le dimanche 13 décembre. Au sommaire ce matin… La Belgique sans gouvernement : le roi accepte la démission de Bart De Wever, faute d'accord sur le budget. En Allemagne, 130 000 manifestants selon Campact contre le premier gouvernement régional dirigé par l'AfD, l'Alternative pour l'Allemagne. Et au Yémen, une prison de Saada frappée : 41 à 55 morts selon les Houthis.\n\nEn Belgique, le roi Philippe a accepté samedi la démission de Bart De Wever, après l'échec des négociations budgétaires de sa coalition. Le gouvernement est désormais en affaires courantes… Et les lectures divergent. À Bruxelles, le Premier ministre démissionnaire affirme : « La volonté politique d'y parvenir a fait défaut ». À gauche, le Parti du travail de Belgique l'accuse de « préférer démissionner que d'enfin agir ». Et à Kyiv, le Kyiv Independent y voit un risque de paralysie pour le budget européen et le soutien à l'Ukraine… Ailleurs dans le monde… En Allemagne, des rassemblements ont eu lieu samedi dans plus de 40 villes contre le gouvernement AfD de Saxe-Anhalt. Les organisateurs revendiquent 130 000 participants. Au Yémen, une frappe attribuée par les Houthis à l'Arabie saoudite a touché un centre de détention à Saada : 41 à 55 morts selon des sources houthies. Aucun bilan n'a pu être vérifié de manière indépendante.\n\nÀ l'Assemblée nationale, les motions de censure déposées par la gauche sur le budget de la Sécurité sociale sont examinées lundi 14 décembre au matin. Sans les voix du Rassemblement national, elles n'ont pas de majorité. En cas de rejet, le budget de la Sécurité sociale sera considéré comme adopté… Sur la ligne L du Transilien, 5 syndicats de cheminots appellent à une grève illimitée à partir de ce dimanche. Île-de-France Mobilités et la SNCF annoncent de « fortes perturbations ».\n\nEn République démocratique du Congo, l'épidémie d'Ebola dépasse 13 000 cas confirmés et a fait près de 6 500 morts, selon le gouvernement. Au Kenya, le président William Ruto a annoncé un doublement des aides aux plus vulnérables à partir de mars 2027. En Tunisie, la sécheresse menace 40 % de l'huile d'olive. Au Botswana, une centrale solaire de 100 mégawatts a été inaugurée vendredi à Jwaneng.\n\nDans les Outre-mer… En Guadeloupe, Emmanuel Macron a promis 20 millions d'euros pour l'eau et inauguré le nouveau centre hospitalier universitaire. En Polynésie, la loi d'indemnisation des essais nucléaires est envoyée au Conseil constitutionnel par le Premier ministre Sébastien Lecornu. La députée qui portait le texte dénonce un « retournement ».\n\nCôté économie, semaine noire à Wall Street : le Dow Jones a perdu 3,5 % sur la semaine. À Paris, le CAC 40 a perdu 1,6 % sur 5 séances. L'Agence internationale de l'énergie réduit sa prévision d'excédent mondial de pétrole pour 2027, à 2,5 millions de barils par jour. Et chez Ryanair, les données d'environ 500 000 clients ont été exposées chez un prestataire… En tech et sciences, Auterion, éditeur de logiciels pour drones militaires, réunit 150 millions de dollars. Et à Strasbourg, Scialytics lève 5 millions d'euros pour son logiciel d'intelligence artificielle dédié à la chirurgie.\n\nÀ Tunis, les Journées cinématographiques de Carthage fêtent leurs 60 ans, avec 160 films de 43 pays jusqu'au 19 décembre. À Paris, au Palais Galliera, l'exposition « En volume ! » explore la fabrique des silhouettes, avec plus de 300 pièces, jusqu'au 17 octobre 2027.\n\nPour finir, le sport. En Ligue 1, le PSG bat le Paris FC 2 à 0 et compte 11 points d'avance sur l'OM. En Champions Cup, Toulouse s'impose 28 à 7 face aux Lions à Johannesburg. Et en Premier League, Manchester City et Chelsea se neutralisent, 3 à 3.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
+   "chapitres": [
+    {
+     "id": "monde",
+     "debut": 32.81,
+     "fin": 89.65
+    },
+    {
+     "id": "france",
+     "debut": 89.75,
+     "fin": 121.79
+    },
+    {
+     "id": "afrique",
+     "debut": 121.89,
+     "fin": 149.93
+    },
+    {
+     "id": "outremer",
+     "debut": 150.03,
+     "fin": 173.83
+    },
+    {
+     "id": "eco",
+     "debut": 173.93,
+     "fin": 213.81
+    },
+    {
+     "id": "culture",
+     "debut": 213.91,
+     "fin": 234.67
+    },
+    {
+     "id": "sport",
+     "debut": 234.77,
+     "fin": 255.45
+    }
+   ]
+  },
   "2026-12-12": {
    "fichier": "2026-12-12.mp3",
    "duree": "4 min 37",
@@ -263,51 +307,7 @@
      "fin": 257.45
     }
    ]
-  },
-  "2026-12-06": {
-   "fichier": "2026-12-06.mp3",
-   "duree": "4 min 28",
-   "secondes": 268,
-   "voix": "Romain (ElevenLabs)",
-   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le dimanche 6 décembre. Au sommaire ce matin… Un F-16 américain s'écrase près d'Ormuz : le Pentagone soupçonne un missile iranien, Téhéran parle d'un tir ami. Au Pakistan, 8 otages tués lors de l'attaque séparatiste contre la mine de Reko Diq. Et en Gambie, le sortant Adama Barrow en tête des premiers résultats partiels de la présidentielle.\n\nUn chasseur F-16 américain s'est écrasé vendredi près du détroit d'Ormuz. Son pilote a été secouru. Le Pentagone soupçonne un missile sol-air iranien. Téhéran parle d'un tir ami. Samedi, les Gardiens de la révolution ont affirmé que 5 pétroliers avaient pris feu dans le détroit… une revendication non vérifiée. Et les lectures divergent. À Washington, on reste prudent : la cause est officiellement inconnue. À Téhéran, les médias officiels dénoncent une « grave erreur opérationnelle et d'identification » des Américains. Et à Doha, le ministre iranien des Affaires étrangères, Abbas Araghchi, plaide pour « une solution négociée ». Ailleurs dans le monde… Au Pakistan, 8 otages, dont un Australien et 2 Sud-Africains, ont été tués lors de l'attaque contre la mine de Reko Diq, au Baloutchistan. Le Front de libération du Baloutchistan revendique. Islamabad accuse des groupes soutenus par l'Inde, qui dément.\n\nAu Sénat, les élus ont retiré 79 millions d'euros à la mission « Immigration et asile » du budget 2027, dont 10 millions à l'Office français de protection des réfugiés et apatrides. L'amendement des Républicains est passé par 192 voix contre 151. À Bordeaux, la cyberattaque subie fin novembre par le CHU toucherait les données de près de 4 millions de personnes, selon la direction de l'hôpital.\n\nEn Gambie, les électeurs ont voté samedi dans le calme. Sur 4 des 53 circonscriptions, le sortant Adama Barrow obtient 38,1 %, devant Ousainou Darboe. La commission électorale doit proclamer les résultats dimanche. À Madagascar, la justice a émis des mandats d'arrêt internationaux contre l'ancien président Andry Rajoelina et son ex-Premier ministre, Christian Ntsay, dans l'affaire du transfert de 5 Boeing 777 vers l'Iran. Au Soudan, 2 frappes de drones attribuées à l'armée ont tué 35 civils au Kordofan-Occidental, selon des responsables locaux liés aux Forces de soutien rapide.\n\nDans les Outre-mer… En Nouvelle-Calédonie, un protocole signé vendredi met fin à 9 mois de blocage de l'aérodrome de Maré. Les vols d'Air Calédonie doivent reprendre la semaine prochaine. En Polynésie, faute de personnel, le service mobile d'urgence de l'hôpital d'Uturoa, à Raiatea, ne sort plus depuis le 1er décembre.\n\nCôté économie, l'aéroport Paris-Vatry, dans la Marne, va arrêter progressivement ses activités d'ici 2029. Son activité a chuté de 63 % depuis l'entrée en vigueur de la taxe sur les petits colis. Et le bitcoin a chuté jusqu'à 40 906 dollars samedi, son plus bas depuis janvier 2024. En tech et sciences, pour la première fois sur 12 mois, les voitures 100 % électriques dépassent l'essence dans l'Union européenne : 23 % des immatriculations neuves, contre 22 %.\n\nLe musée d'Orsay fête ses 40 ans : l'entrée est gratuite ce dimanche, sur réservation d'un créneau. Et à Tunis, les Journées cinématographiques de Carthage, qui fêtent leurs 60 ans du 12 au 19 décembre, ont dévoilé 20 longs métrages hors compétition.\n\nPour finir, le sport. En Formule 1, le Français Isack Hadjar partira en pole position du Grand Prix d'Abu Dhabi, ce dimanche à 14 heures. C'est la première de sa carrière. En Premier League, Chelsea a battu Liverpool 3 à 0. Et en rugby, Pau a battu le Stade Français 45 à 9, et partage la tête du Top 14 avec Toulouse.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
-   "chapitres": [
-    {
-     "id": "monde",
-     "debut": 30.17,
-     "fin": 84.93
-    },
-    {
-     "id": "france",
-     "debut": 85.03,
-     "fin": 112.91
-    },
-    {
-     "id": "afrique",
-     "debut": 113.01,
-     "fin": 154.09
-    },
-    {
-     "id": "outremer",
-     "debut": 154.19,
-     "fin": 177.19
-    },
-    {
-     "id": "eco",
-     "debut": 177.29,
-     "fin": 209.89
-    },
-    {
-     "id": "culture",
-     "debut": 209.99,
-     "fin": 227.55
-    },
-    {
-     "id": "sport",
-     "debut": 227.65,
-     "fin": 251.93
-    }
-   ]
   }
  },
- "maj": "2026-12-12"
+ "maj": "2026-12-13"
 }

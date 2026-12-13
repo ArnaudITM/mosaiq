@@ -1,46 +1,11 @@
 {
- "maj": "12 décembre 2026",
+ "maj": "13 décembre 2026",
  "competitions": [
   {
    "id": "ligue-1",
    "nom": "Ligue 1",
-   "journee": "14e journée (11-13 décembre) puis 15e journée (2-3 janvier 2027)",
+   "journee": "Fin de la 14e journée (dimanche 13 décembre) puis 15e journée (2-3 janvier 2027)",
    "matchs": [
-    {
-     "date": "2026-12-12",
-     "heure": "17:15",
-     "dom": "PSG",
-     "ext": "Paris FC",
-     "tv": "Ligue 1+"
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "20:45",
-     "dom": "Nice",
-     "ext": "Lens",
-     "tv": "Ligue 1+"
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "20:45",
-     "dom": "Angers",
-     "ext": "Strasbourg",
-     "tv": "Ligue 1+"
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "20:45",
-     "dom": "Brest",
-     "ext": "Troyes",
-     "tv": "Ligue 1+"
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "20:45",
-     "dom": "Le Havre",
-     "ext": "Le Mans",
-     "tv": "Ligue 1+"
-    },
     {
      "date": "2026-12-13",
      "heure": "15:00",
@@ -126,37 +91,13 @@
      "tv": "Ligue 1+"
     }
    ],
-   "note": "Vendredi 11 décembre (ouverture de la 14e journée) : Auxerre 1-1 Toulouse, selon Foot Mercato. Programme et horaires de la 14e journée selon Maxifoot ; 15e journée les 2 et 3 janvier 2027 selon la programmation TV publiée par la LFP ; tous les matchs diffusés sur Ligue 1+."
+   "note": "Samedi 12 décembre (14e journée) : PSG 2-0 Paris FC, Le Havre 2-0 Le Mans, Nice 1-2 Lens, Brest 0-1 Troyes, Angers 1-0 Strasbourg, selon Foot Mercato ; vendredi 11 : Auxerre 1-1 Toulouse. Coupe de France (32es de finale) le vendredi 18 décembre, dont Nice-Toulouse (18 h), Bayonne-Angers, Stade Bordelais-Lorient et Oberlauterbach-Strasbourg (20 h 45), selon Foot Mercato. Programme de la 15e journée les 2 et 3 janvier 2027 selon la programmation TV publiée par la LFP ; tous les matchs diffusés sur Ligue 1+."
   },
   {
    "id": "premier-league",
    "nom": "Premier League",
-   "journee": "15e journée (12-14 décembre)",
+   "journee": "Fin de la 15e journée (13-14 décembre) puis 16e journée (19-21 décembre)",
    "matchs": [
-    {
-     "date": "2026-12-12",
-     "heure": "16:00",
-     "dom": "Liverpool",
-     "ext": "Leeds"
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "16:00",
-     "dom": "Ipswich",
-     "ext": "Newcastle"
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "16:00",
-     "dom": "Fulham",
-     "ext": "Brentford"
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "18:30",
-     "dom": "Man City",
-     "ext": "Chelsea"
-    },
     {
      "date": "2026-12-13",
      "heure": "15:00",
@@ -192,39 +133,75 @@
      "heure": "21:00",
      "dom": "Hull City",
      "ext": "Tottenham"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "13:30",
+     "dom": "Brentford",
+     "ext": "Newcastle"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "16:00",
+     "dom": "Leeds",
+     "ext": "Fulham"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "16:00",
+     "dom": "Bournemouth",
+     "ext": "Coventry"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "16:00",
+     "dom": "Man City",
+     "ext": "Hull City"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "18:30",
+     "dom": "Liverpool",
+     "ext": "Tottenham"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "15:00",
+     "dom": "Sunderland",
+     "ext": "Crystal Palace"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "15:00",
+     "dom": "Brighton",
+     "ext": "Ipswich"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "15:00",
+     "dom": "Nottingham Forest",
+     "ext": "Everton"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "17:30",
+     "dom": "Arsenal",
+     "ext": "Man United"
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "21:00",
+     "dom": "Chelsea",
+     "ext": "Aston Villa"
     }
    ],
-   "note": "Dimanche 6 décembre (fin de la 14e journée) : Newcastle 0-1 Sunderland, Everton 2-2 Fulham, Tottenham 1-1 Arsenal, selon Foot Mercato. Programme et horaires (heure de Paris) de la 15e journée selon Maxifoot."
+   "note": "Samedi 12 décembre (15e journée) : Ipswich 0-3 Newcastle, Liverpool 0-0 Leeds, Fulham 0-2 Brentford, Man City 3-3 Chelsea, selon Foot Mercato. Programme de la 15e journée selon Maxifoot ; programme de la 16e journée (heure de Paris) selon les pages de programme de Foot Mercato des 19, 20 et 21 décembre."
   },
   {
    "id": "liga",
    "nom": "Liga",
-   "journee": "16e journée (11-14 décembre)",
+   "journee": "Fin de la 16e journée (13-14 décembre) puis 17e journée (19-21 décembre)",
    "matchs": [
-    {
-     "date": "2026-12-12",
-     "heure": "14:00",
-     "dom": "Levante",
-     "ext": "Alavés"
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "16:15",
-     "dom": "Villarreal",
-     "ext": "Rayo Vallecano"
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "18:30",
-     "dom": "Malaga",
-     "ext": "Barça"
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "21:00",
-     "dom": "Betis",
-     "ext": "Racing Santander"
-    },
     {
      "date": "2026-12-13",
      "heure": "14:00",
@@ -254,33 +231,75 @@
      "heure": "21:00",
      "dom": "Espanyol",
      "ext": "Celta Vigo"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "14:00",
+     "dom": "Séville",
+     "ext": "Racing Santander"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "16:15",
+     "dom": "Valence",
+     "ext": "Espanyol"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "18:30",
+     "dom": "Osasuna",
+     "ext": "Villarreal"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "21:00",
+     "dom": "Barça",
+     "ext": "Real Sociedad"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "14:00",
+     "dom": "Rayo Vallecano",
+     "ext": "Malaga"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "16:15",
+     "dom": "Celta Vigo",
+     "ext": "Atlético"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "18:30",
+     "dom": "Alavés",
+     "ext": "Elche"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "18:30",
+     "dom": "Getafe",
+     "ext": "Levante"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "21:00",
+     "dom": "La Corogne",
+     "ext": "Real Madrid"
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "21:00",
+     "dom": "Athletic Bilbao",
+     "ext": "Betis"
     }
    ],
-   "note": "Vendredi 11 décembre (ouverture de la 16e journée) : Elche 0-0 Séville, selon l'AP. Programme et horaires de la 16e journée selon Maxifoot."
+   "note": "Samedi 12 décembre (16e journée) : Levante 3-3 Alavés, Villarreal 2-0 Rayo Vallecano, Malaga 0-6 Barça, Betis 1-1 Racing Santander, selon Foot Mercato ; vendredi 11 : Elche 0-0 Séville. Programme de la 16e journée selon Maxifoot ; 17e journée selon Foot Mercato et Futbol24 (neuf matchs listés, le dixième n'a pas été vérifié)."
   },
   {
    "id": "serie-a",
    "nom": "Serie A",
-   "journee": "15e journée (11-14 décembre)",
+   "journee": "Fin de la 15e journée (13-14 décembre) puis 16e journée (18-20 décembre)",
    "matchs": [
-    {
-     "date": "2026-12-12",
-     "heure": "15:00",
-     "dom": "Cagliari",
-     "ext": "Venise"
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "18:00",
-     "dom": "Lecce",
-     "ext": "Sassuolo"
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "20:45",
-     "dom": "Côme",
-     "ext": "Bologne"
-    },
     {
      "date": "2026-12-13",
      "heure": "12:30",
@@ -316,45 +335,75 @@
      "heure": "20:45",
      "dom": "Juventus",
      "ext": "Monza"
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "18:30",
+     "dom": "Frosinone",
+     "ext": "Lazio"
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "20:45",
+     "dom": "Lecce",
+     "ext": "Inter"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "15:00",
+     "dom": "Sassuolo",
+     "ext": "Parme"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "18:00",
+     "dom": "Milan",
+     "ext": "Côme"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "20:45",
+     "dom": "Roma",
+     "ext": "Juventus"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "12:30",
+     "dom": "Fiorentina",
+     "ext": "Bologne"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "15:00",
+     "dom": "Torino",
+     "ext": "Cagliari"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "15:00",
+     "dom": "Venise",
+     "ext": "Monza"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "18:00",
+     "dom": "Genoa",
+     "ext": "Udinese"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "20:45",
+     "dom": "Atalanta",
+     "ext": "Naples"
     }
    ],
-   "note": "Vendredi 11 décembre (ouverture de la 15e journée) : Udinese 2-3 Frosinone, selon l'AP. Programme et horaires selon Calcio d'Angolo et la Juventus."
+   "note": "Samedi 12 décembre (15e journée) : Cagliari 0-0 Venise, Lecce 0-1 Sassuolo, Côme 2-1 Bologne, selon Foot Mercato ; vendredi 11 : Udinese 2-3 Frosinone. Programme et horaires des 15e et 16e journées selon Calcio d'Angolo, recoupés avec Foot Mercato pour la 16e."
   },
   {
    "id": "bundesliga",
    "nom": "Bundesliga",
-   "journee": "13e journée (11-13 décembre)",
+   "journee": "Fin de la 13e journée (dimanche 13 décembre) puis 14e journée (18-20 décembre)",
    "matchs": [
-    {
-     "date": "2026-12-12",
-     "heure": "15:30",
-     "dom": "Cologne",
-     "ext": "Leipzig"
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "15:30",
-     "dom": "Dortmund",
-     "ext": "Augsbourg"
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "15:30",
-     "dom": "Stuttgart",
-     "ext": "Union Berlin"
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "15:30",
-     "dom": "Paderborn",
-     "ext": "Elversberg"
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "18:30",
-     "dom": "Mönchengladbach",
-     "ext": "Francfort"
-    },
     {
      "date": "2026-12-13",
      "heure": "15:30",
@@ -372,9 +421,63 @@
      "heure": "19:30",
      "dom": "Werder Brême",
      "ext": "Leverkusen"
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "20:30",
+     "dom": "Bayern",
+     "ext": "Werder Brême"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "15:30",
+     "dom": "Mayence",
+     "ext": "Cologne"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "15:30",
+     "dom": "Augsbourg",
+     "ext": "Paderborn"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "15:30",
+     "dom": "Leverkusen",
+     "ext": "Francfort"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "15:30",
+     "dom": "Elversberg",
+     "ext": "Hambourg"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "18:30",
+     "dom": "Leipzig",
+     "ext": "Dortmund"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "15:30",
+     "dom": "Fribourg",
+     "ext": "Stuttgart"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "17:30",
+     "dom": "Union Berlin",
+     "ext": "Hoffenheim"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "19:30",
+     "dom": "Schalke",
+     "ext": "Mönchengladbach"
     }
    ],
-   "note": "Vendredi 11 décembre (ouverture de la 13e journée) : Hambourg 1-3 Schalke, selon l'AP. Programme et horaires (heure de Paris) de la 13e journée selon Maxifoot."
+   "note": "Samedi 12 décembre (13e journée) : Stuttgart 2-1 Union Berlin, Dortmund 4-2 Augsbourg, Paderborn 1-4 Elversberg, Cologne 4-1 Leipzig, Mönchengladbach 2-2 Francfort, selon Foot Mercato ; vendredi 11 : Hambourg 1-3 Schalke. Programme de la 14e journée (heure de Paris) selon Foot Mercato et Maxifoot."
   },
   {
    "id": "ligue-des-champions",
@@ -624,6 +727,26 @@
   }
  ],
  "sources": [
+  {
+   "nom": "Foot Mercato – résultats du samedi 12 décembre 2026",
+   "url": "https://www.footmercato.net/live/2026-12-12"
+  },
+  {
+   "nom": "Foot Mercato – programme du vendredi 18 décembre 2026 (Coupe de France, Bundesliga, Serie A)",
+   "url": "https://www.footmercato.net/live/2026-12-18"
+  },
+  {
+   "nom": "Foot Mercato – programme du samedi 19 décembre 2026",
+   "url": "https://www.footmercato.net/live/2026-12-19"
+  },
+  {
+   "nom": "Foot Mercato – programme du dimanche 20 décembre 2026",
+   "url": "https://www.footmercato.net/live/2026-12-20"
+  },
+  {
+   "nom": "Foot Mercato – programme du lundi 21 décembre 2026",
+   "url": "https://www.footmercato.net/live/2026-12-21"
+  },
   {
    "nom": "Foot Mercato – Auxerre 1-1 Toulouse (11 déc. 2026)",
    "url": "https://www.footmercato.net/live/7357923738057808542-auxerre-vs-toulouse"

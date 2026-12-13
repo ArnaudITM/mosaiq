@@ -1,5 +1,5 @@
 {
- "semaine": "12 – 25 décembre 2026",
+ "semaine": "13 – 26 décembre 2026",
  "fuseau": "Heures de Paris (UTC+1). null = heure non confirmée par les sources consultées.",
  "evenements": [
   {
@@ -197,6 +197,18 @@
    }
   },
   {
+   "date": "2026-12-21",
+   "heure": null,
+   "pays": "Chine",
+   "type": "banque centrale",
+   "titre": "Fixation mensuelle des taux de référence des prêts (Loan Prime Rate) en Chine",
+   "enjeu": "Taux de référence des crédits bancaires chinois, fixés chaque mois ; date indicative selon le calendrier de Matasec.",
+   "source": {
+    "nom": "Matasec – Upcoming Events, December 2026",
+    "url": "https://matasec.substack.com/p/upcoming-events-december-2026"
+   }
+  },
+  {
    "date": "2026-12-22",
    "heure": "19:00",
    "pays": "États-Unis",
@@ -247,6 +259,14 @@
  ],
  "hors_fenetre": [
   {
+   "date": "2026-12-30",
+   "titre": "Publication du compte rendu (minutes) de la réunion de la Fed des 8 et 9 décembre (14 h, heure de New York)",
+   "source": {
+    "nom": "Réserve fédérale – calendrier de décembre 2026",
+    "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+   }
+  },
+  {
    "date": "2027-01-28",
    "titre": "Prochaine décision de la Banque de réserve sud-africaine (SARB), après le maintien du taux à 7,25 % le 19 novembre",
    "source": {
@@ -263,5 +283,5 @@
    }
   }
  ],
- "non_trouve": "Aucun rendez-vous économique sourcé pour les samedi 12, dimanche 13, dimanche 20 et lundi 21 décembre ; le 19/12 ne porte que l'échéance française de la loi spéciale et le 22/12 que la statistique H.6 de la Fed. Écartés pour respecter la limite de trois rendez-vous par jour : IPC canadien de novembre (14/12), décision de la Riksbank (16/12, 9 h 30), résultats de Nike, Lennar et FedEx (16/12) ; résultats de Micron et d'Accenture (17/12) et de Carnival (18/12), selon Stockti. Non vérifiés : indice de confiance du Conference Board et commandes de biens durables américains de fin décembre, PMI flash britannique et américain (date non confirmée), éventuelle réunion de l'OPEP+ (aucune annoncée dans la fenêtre)."
+ "non_trouve": "Aucun rendez-vous économique notable sourcé pour les dimanches 13 et 20 et le samedi 26 décembre (l'enquête Tankan est publiée dans la nuit du 13 au 14, à 0 h 50 heure de Paris). Écartés pour respecter la limite de trois rendez-vous par jour : IPC canadien de novembre (14/12, 14 h 30), statistiques d'activité chinoises de novembre (production industrielle, ventes au détail, investissement ; 15/12 vers 3 h à Paris, selon FinanceCalendar), production industrielle américaine (G.17, 16/12, 15 h 15), décision de la Riksbank (16/12, 9 h 30), résultats de Nike, Lennar et FedEx (16/12) ; résultats de Micron et d'Accenture (17/12) et de Carnival (18/12), selon Stockti. Non vérifiés : indice de confiance du Conference Board et commandes de biens durables américains de fin décembre, PMI flash britannique et américain (date non confirmée), fermeture des places européennes le 26/12, éventuelle réunion de l'OPEP+ (aucune annoncée dans la fenêtre)."
 }

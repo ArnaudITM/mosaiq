@@ -3,7 +3,7 @@
  "nom": "Serie A",
  "pays": "Italie",
  "saison": "2026-27",
- "maj": "14e journée terminée ; 15e journée en cours : seul Udinese 2-3 Frosinone (vendredi 11 décembre) est intégré, Udinese et Frosinone comptent 15 matchs, les autres clubs 14. Évolution arrêtée à la 14e journée (15e incomplète). Buteurs : relevé Foot Mercato du 12 décembre (aucun buteur du vendredi au seuil de 5 buts) ; passeurs : relevé antérieur, passes décisives du vendredi non vérifiées (Ghedjemis et Schmid, buteurs vendredi, restent à 4 passes)",
+ "maj": "14e journée terminée ; 15e journée en cours : Udinese 2-3 Frosinone (vendredi 11) et les trois matchs du samedi 12 décembre (Cagliari 0-0 Venise, Lecce 0-1 Sassuolo, Côme 2-1 Bologne) sont intégrés ; ces huit clubs comptent 15 matchs, les douze autres 14. Évolution arrêtée à la 14e journée (15e incomplète). Buteurs : relevé Foot Mercato du 12 décembre au matin, aucun buteur du samedi (Thorstvedt, Jacobo Ramón, Álex Valle, Ferguson) dans la liste au seuil de 5 buts ; passeurs : relevé Foot Mercato du 8 décembre (après la 14e journée), passes décisives des 11 et 12 décembre non intégrées",
  "classement": [
   {
    "pos": 1,
@@ -56,14 +56,14 @@
   {
    "pos": 5,
    "club": "Côme",
-   "j": 14,
-   "g": 9,
+   "j": 15,
+   "g": 10,
    "n": 2,
    "p": 3,
-   "bp": 23,
-   "bc": 12,
-   "pts": 29,
-   "forme": "VDVVD"
+   "bp": 25,
+   "bc": 13,
+   "pts": 32,
+   "forme": "DVVDV"
   },
   {
    "pos": 6,
@@ -92,29 +92,17 @@
   {
    "pos": 8,
    "club": "Bologne",
-   "j": 14,
+   "j": 15,
    "g": 6,
    "n": 4,
-   "p": 4,
-   "bp": 18,
-   "bc": 15,
+   "p": 5,
+   "bp": 19,
+   "bc": 17,
    "pts": 22,
-   "forme": "VVNNV"
+   "forme": "VNNVD"
   },
   {
    "pos": 9,
-   "club": "Atalanta",
-   "j": 14,
-   "g": 5,
-   "n": 4,
-   "p": 5,
-   "bp": 25,
-   "bc": 27,
-   "pts": 19,
-   "forme": "DVNVN"
-  },
-  {
-   "pos": 10,
    "club": "Naples",
    "j": 14,
    "g": 5,
@@ -124,6 +112,18 @@
    "bc": 15,
    "pts": 19,
    "forme": "DNVND"
+  },
+  {
+   "pos": 10,
+   "club": "Atalanta",
+   "j": 14,
+   "g": 5,
+   "n": 4,
+   "p": 5,
+   "bp": 25,
+   "bc": 27,
+   "pts": 19,
+   "forme": "DVNVN"
   },
   {
    "pos": 11,
@@ -140,14 +140,14 @@
   {
    "pos": 12,
    "club": "Cagliari",
-   "j": 14,
+   "j": 15,
    "g": 5,
-   "n": 1,
+   "n": 2,
    "p": 8,
    "bp": 11,
    "bc": 21,
-   "pts": 16,
-   "forme": "DVDDD"
+   "pts": 17,
+   "forme": "VDDDN"
   },
   {
    "pos": 13,
@@ -176,14 +176,14 @@
   {
    "pos": 15,
    "club": "Lecce",
-   "j": 14,
+   "j": 15,
    "g": 4,
    "n": 1,
-   "p": 9,
+   "p": 10,
    "bp": 14,
-   "bc": 27,
+   "bc": 28,
    "pts": 13,
-   "forme": "DNDDV"
+   "forme": "NDDVD"
   },
   {
    "pos": 16,
@@ -199,27 +199,27 @@
   },
   {
    "pos": 17,
-   "club": "Venise",
-   "j": 14,
+   "club": "Sassuolo",
+   "j": 15,
    "g": 3,
-   "n": 1,
-   "p": 10,
-   "bp": 10,
-   "bc": 26,
-   "pts": 10,
-   "forme": "DVDNV"
+   "n": 3,
+   "p": 9,
+   "bp": 18,
+   "bc": 33,
+   "pts": 12,
+   "forme": "DDNDV"
   },
   {
    "pos": 18,
-   "club": "Sassuolo",
-   "j": 14,
-   "g": 2,
-   "n": 3,
-   "p": 9,
-   "bp": 17,
-   "bc": 33,
-   "pts": 9,
-   "forme": "DDDND"
+   "club": "Venise",
+   "j": 15,
+   "g": 3,
+   "n": 2,
+   "p": 10,
+   "bp": 10,
+   "bc": 26,
+   "pts": 11,
+   "forme": "VDNVN"
   },
   {
    "pos": 19,
@@ -355,6 +355,11 @@
  ],
  "passeurs": [
   {
+   "joueur": "Nicola Zalewski",
+   "club": "Atalanta",
+   "passes": 7
+  },
+  {
    "joueur": "Mattia Zaccagni",
    "club": "Lazio",
    "passes": 7
@@ -365,23 +370,18 @@
    "passes": 6
   },
   {
-   "joueur": "Nicola Zalewski",
-   "club": "Atalanta",
-   "passes": 5
-  },
-  {
    "joueur": "Juan Miranda",
    "club": "Bologne",
    "passes": 5
   },
   {
-   "joueur": "Wesley",
-   "club": "Roma",
+   "joueur": "Andy Diouf",
+   "club": "Inter",
    "passes": 5
   },
   {
-   "joueur": "Andy Diouf",
-   "club": "Inter",
+   "joueur": "Wesley",
+   "club": "Roma",
    "passes": 5
   },
   {
@@ -405,7 +405,12 @@
    "passes": 4
   },
   {
-   "joueur": "Yan Couto",
+   "joueur": "Giorgi Kvernadze",
+   "club": "Frosinone",
+   "passes": 4
+  },
+  {
+   "joueur": "Nico Paz",
    "club": "Côme",
    "passes": 4
   },
@@ -415,18 +420,33 @@
    "passes": 4
   },
   {
-   "joueur": "Giorgi Kvernadze",
-   "club": "Frosinone",
+   "joueur": "Yan Couto",
+   "club": "Côme",
    "passes": 4
   }
  ],
  "derniere_journee": {
-  "label": "15e journée (en cours, match du vendredi 11 décembre)",
+  "label": "15e journée (en cours : matchs du vendredi 11 et du samedi 12 décembre)",
   "matchs": [
    {
     "dom": "Udinese",
     "ext": "Frosinone",
     "score": "2-3"
+   },
+   {
+    "dom": "Cagliari",
+    "ext": "Venise",
+    "score": "0-0"
+   },
+   {
+    "dom": "Lecce",
+    "ext": "Sassuolo",
+    "score": "0-1"
+   },
+   {
+    "dom": "Côme",
+    "ext": "Bologne",
+    "score": "2-1"
    }
   ]
  },
@@ -514,6 +534,10 @@
  },
  "sources": [
   {
+   "nom": "Foot Mercato – résultats du samedi 12 décembre 2026 (Ligue 1, Premier League, Liga, Serie A, Bundesliga) avec buteurs",
+   "url": "https://www.footmercato.net/live/2026-12-12"
+  },
+  {
    "nom": "Medicine Hat News (The Canadian Press/AP) – Hambourg 1-3 Schalke, Udinese 2-3 Frosinone, Auxerre 1-1 Toulouse, Elche 0-0 Séville (11 déc. 2026)",
    "url": "https://medicinehatnews.com/sports/national-sports/2026/12/11/schalke-and-frosinone-grab-three-goal-wins-as-struggling-elche-celebrates-point-against-sevilla/"
   },
@@ -582,7 +606,7 @@
    "url": "https://www.footmercato.net/italie/serie-a/buteur"
   },
   {
-   "nom": "Foot Mercato – passeurs Serie A 2026/2027",
+   "nom": "Foot Mercato – passeurs Serie A 2026/2027 (relevé du 8 déc. 2026)",
    "url": "https://www.footmercato.net/italie/serie-a/passeur"
   }
  ]

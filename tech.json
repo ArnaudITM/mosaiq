@@ -1,8 +1,8 @@
 {
- "maj": "12 décembre 2026",
+ "maj": "13 décembre 2026",
  "bourse": {
   "date": "2026-12-11",
-  "note": "Séance du vendredi 11 décembre : le Nasdaq a gagné 1,09 % à 23 587,96 et le S&P 500 0,28 % à 7 066,17, tandis que le Dow Jones a cédé 0,31 % à 48 993,88, la hausse étant portée par Broadcom (+8,72 %), Meta (+5,85 %), Micron (+6,62 %) et Nvidia (+1,56 %), alors que l'énergie reculait de 4,81 % ; sur la semaine, le S&P 500 perd 3,16 %, selon Portfolio Terminal. Cours issus des pages de cotation de MarketAlleys (données Finnhub), variations recoupées par Portfolio Terminal ; Alphabet : action de catégorie A (GOOGL), et non plus C (GOOG) comme dans l'édition précédente ; TSMC : clôture du 11 décembre non trouvée sur une source fiable.",
+  "note": "Séance du vendredi 11 décembre : le Nasdaq a gagné 1,09 % à 23 587,96 et le S&P 500 0,28 % à 7 066,17, tandis que le Dow Jones a cédé 0,31 % à 48 993,88, la hausse étant portée par Broadcom (+8,72 %), Meta (+5,85 %), Micron (+6,62 %) et Nvidia (+1,56 %), alors que l'énergie reculait de 4,81 % ; sur la semaine, le S&P 500 perd 3,16 %, selon Portfolio Terminal. Cours issus des pages de cotation de MarketAlleys (données Finnhub), variations recoupées par Portfolio Terminal ; Alphabet : action de catégorie A (GOOGL), et non plus C (GOOG) comme dans l'édition précédente ; TSMC : ADR (TSM) à la Bourse de New York, clôture du 11 décembre relevée sur StockAnalysis (cours précédent 324,26 dollars).",
   "titres": [
    {
     "nom": "Nvidia",
@@ -55,9 +55,9 @@
    {
     "nom": "TSMC",
     "ticker": "TSM",
-    "cours": null,
+    "cours": 330.97,
     "devise": "USD",
-    "var": null,
+    "var": 2.07,
     "capi": null
    }
   ],
@@ -89,32 +89,14 @@
    {
     "nom": "MarketAlleys – Meta Platforms (META)",
     "url": "https://www.marketalleys.com/markets/stocks/meta"
+   },
+   {
+    "nom": "StockAnalysis – Taiwan Semiconductor (TSM), clôture du 11/12/2026",
+    "url": "https://stockanalysis.com/stocks/tsm/"
    }
   ]
  },
  "agenda": [
-  {
-   "date": "2026-12-12",
-   "titre": "IEDM 2026",
-   "lieu": "San Francisco, États-Unis",
-   "theme": "materiel",
-   "texte": "La 72e conférence internationale de l'IEEE sur les composants électroniques se tient du 12 au 16 décembre au Hilton San Francisco Union Square sur le thème « Devices at the Heart of the Intelligence Revolution », avec des interventions d'Intel Foundry, SK Hynix et STMicroelectronics, selon les organisateurs.",
-   "source": {
-    "nom": "IEEE IEDM",
-    "url": "https://ieee-iedm.org/"
-   }
-  },
-  {
-   "date": "2026-12-12",
-   "titre": "Ouganda : fin de l'amnistie pour les points d'accès Wi-Fi",
-   "lieu": "Kampala, Ouganda",
-   "theme": "telecoms",
-   "texte": "Les opérateurs de points d'accès Wi-Fi publics non enregistrés auprès de la Commission des communications de l'Ouganda (UCC) s'exposent à des poursuites après le 12 décembre, terme d'une amnistie supplémentaire de 30 jours accordée par le ministre des TIC, selon Techpoint Africa.",
-   "source": {
-    "nom": "Techpoint Africa",
-    "url": "https://techpoint.africa/news/uganda-wifi-hotspot-licensing/"
-   }
-  },
   {
    "date": "2026-12-13",
    "titre": "Nobel Week Lights : dernière soirée",
@@ -193,6 +175,17 @@
    }
   },
   {
+   "date": "2026-12-16",
+   "titre": "Starship : vol de la version 3 avec des satellites Starlink",
+   "lieu": "Starbase, Texas, États-Unis",
+   "theme": "espace",
+   "texte": "SpaceX prévoit, pas avant le 16 décembre, un lancement de Starship-Super Heavy dans sa version 3 avec la mission Starlink Group 31-3, selon le calendrier de Next Spaceflight ; l'heure n'est pas fixée.",
+   "source": {
+    "nom": "Next Spaceflight",
+    "url": "https://nextspaceflight.com/launches/"
+   }
+  },
+  {
    "date": "2026-12-17",
    "titre": "Début des soldes d'hiver de Steam",
    "lieu": "En ligne",
@@ -237,6 +230,17 @@
    }
   },
   {
+   "date": "2026-12-20",
+   "titre": "Longue Marche 8A : lancement pour la constellation SatNet",
+   "lieu": "Wenchang, Chine",
+   "theme": "espace",
+   "texte": "Une fusée Longue Marche 8A doit décoller le 20 décembre de la base de Wenchang avec des satellites de la constellation chinoise d'internet en orbite basse SatNet, selon Next Spaceflight.",
+   "source": {
+    "nom": "Next Spaceflight",
+    "url": "https://nextspaceflight.com/launches/"
+   }
+  },
+  {
    "date": "2026-12-22",
    "titre": "Avio : échéance théorique de l'examen de l'offre d'ICEYE par la Consob",
    "lieu": "Rome, Italie",
@@ -246,9 +250,33 @@
     "nom": "European Spaceflight",
     "url": "https://europeanspaceflight.com/iceye-moves-forward-with-avio-takeover-bid-submitting-key-regulatory-filing/"
    }
+  },
+  {
+   "date": "2026-12-23",
+   "titre": "Vega C : six satellites italiens IRIDE",
+   "lieu": "Kourou, Guyane (France)",
+   "theme": "espace",
+   "texte": "Le lanceur européen Vega C doit emporter, pas avant le 23 décembre, six satellites radar IRIDE-NIMBUS construits par Thales Alenia Space pour la constellation italienne d'observation de la Terre, selon Next Spaceflight ; Avio évoquait un lancement « proche de Noël ».",
+   "source": {
+    "nom": "Next Spaceflight",
+    "url": "https://nextspaceflight.com/launches/"
+   }
   }
  ],
  "modeles": [
+  {
+   "date": "2026-12-11",
+   "nom": "GPT-6.3 Astra",
+   "editeur": "OpenAI",
+   "pays": "États-Unis",
+   "type": "fermé",
+   "usage": "modèle généraliste multimodal (texte, audio, vidéo)",
+   "note": "Successeur de GPT-6.2 Astra, déployé dans ChatGPT, Codex et l'API : perception native de l'audio et de la vidéo, mode « persistant » permettant de travailler de façon autonome pendant des heures, 25 % plus rapide, au même prix (8 dollars par million de jetons en entrée, 40 en sortie) ; OpenAI maintient le niveau « critique » de son cadre de préparation pour la cybersécurité, selon VentureBeat.",
+   "source": {
+    "nom": "VentureBeat – OpenAI launches GPT-6.3 Astra (11/12/2026)",
+    "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+   }
+  },
   {
    "date": "2026-12-10",
    "nom": "QVAC TranscribePsy2",
@@ -339,19 +367,6 @@
     "nom": "BeevR – AI Model Releases December 2026",
     "url": "https://beevr.ai/blog/ai-model-releases-december-2026"
    }
-  },
-  {
-   "date": "2026-12-08",
-   "nom": "Transcribe 2 et Transcribe 2 Nano",
-   "editeur": "Cohere",
-   "pays": "Canada",
-   "type": "ouvert",
-   "usage": "reconnaissance vocale",
-   "note": "Deux modèles de transcription publiés sous licence Apache 2.0 sur Hugging Face : Transcribe 2 (2 milliards de paramètres, 14 langues), avec un taux d'erreur de 4,39 % sur sept jeux de données anglais, présenté par Cohere comme le premier modèle ouvert du classement Open ASR de Hugging Face, et Transcribe 2 Nano (450 millions de paramètres), conçu pour tourner sur des appareils grand public, selon Sam on AI.",
-   "source": {
-    "nom": "Sam on AI – AI Brief du 8 décembre 2026",
-    "url": "https://samonai.substack.com/p/ai-brief-december-8-2026"
-   }
   }
  ],
  "afrique": [
@@ -383,6 +398,32 @@
   },
   {
    "date": "2026-12-10",
+   "nom": "Valternative",
+   "pays": "Afrique du Sud",
+   "secteur": "mobilité électrique",
+   "montant": "44,4 M$",
+   "type": "levée",
+   "texte": "L'entreprise fondée en 2022, qui loue des véhicules électriques et des batteries en abonnement aux chauffeurs de VTC et aux livreurs (environ 1 200 deux-roues et 375 voitures, plus de 200 stations d'échange de batteries), lève 737 millions de rands en fonds propres et en crédit auprès de Standard Bank, Convergence Partners Energy Finance et de family offices ; elle vise 6 000 véhicules d'ici fin 2027, selon Disrupt Africa.",
+   "source": {
+    "nom": "Disrupt Africa",
+    "url": "https://disruptafrica.com/2026/12/10/sa-ev-startup-valternative-raises-44m-growth-round/"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "nom": "Stitch",
+   "pays": "Afrique du Sud",
+   "secteur": "fintech / paiements",
+   "montant": null,
+   "type": "levée",
+   "texte": "L'infrastructure de paiement fondée en 2021 (clients : Takealot, MTN, Vodacom, FlySafair, TFG) reçoit un financement d'un montant non divulgué d'Invenfin, branche de capital-risque du groupe coté Remgro, portant le total levé au-delà de 125 millions de dollars ; elle veut développer les paiements en magasin après avoir ajouté crédit et outils d'IA, selon Disrupt Africa.",
+   "source": {
+    "nom": "Disrupt Africa",
+    "url": "https://disruptafrica.com/2026/12/10/sa-fintech-startup-stitch-secures-invenfin-funding-as-it-expands-beyond-payments/"
+   }
+  },
+  {
+   "date": "2026-12-10",
    "nom": "Greenwheels Africa",
    "pays": "Kenya",
    "secteur": "mobilité électrique",
@@ -405,32 +446,6 @@
    "source": {
     "nom": "Launch Base Africa – African Startup Deal Tracker, Newest Deals (10/12/2026)",
     "url": "https://launchbaseafrica.com/2026/12/10/african-startup-deal-tracker-newest-deals-26/"
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "nom": "JUMO",
-   "pays": "Afrique du Sud",
-   "secteur": "fintech / crédit",
-   "montant": "14 M$",
-   "type": "levée",
-   "texte": "La SFI (groupe Banque mondiale) apporte jusqu'à 14 millions de dollars aux programmes de titrisation de prêts par mobile money de JUMO, fintech fondée en 2015, immatriculée à Maurice et opérant depuis Le Cap : jusqu'à 10 millions au Ghana et 4 millions en tranche mezzanine en Ouganda, pour financer le crédit aux petites entreprises ; JUMO revendique 36 millions de clients uniques, selon Launch Base Africa.",
-   "source": {
-    "nom": "Launch Base Africa",
-    "url": "https://launchbaseafrica.com/2026/12/09/ifc-backs-14m-jumo-deal-as-african-fintech-securitisation-gains-ground/"
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "nom": "Flextock et Velents",
-   "pays": "Égypte",
-   "secteur": "commerce en ligne / IA",
-   "montant": null,
-   "type": "partenariat",
-   "texte": "La plateforme égyptienne de logistique pour le commerce en ligne Flextock (fondée en 2021, 12,6 millions de dollars levés en série A en février 2026) s'associe à Velents, start-up égypto-saoudienne d'agents d'IA en arabe, pour automatiser le service client des marchands sur WhatsApp et par téléphone (confirmations de commande, retours, paiements) ; les agents ont déjà traité environ 1 900 appels en dialectes arabes et réduit de 48 % le coût moyen par conversation, selon Disrupt Africa.",
-   "source": {
-    "nom": "Disrupt Africa",
-    "url": "https://disruptafrica.com/2026/12/09/egyptian-startups-flextock-velents-partner-to-deploy-ai-agents-for-e-commerce-customer-service/"
    }
   },
   {
@@ -527,6 +542,19 @@
    }
   },
   {
+   "quand": "21 janvier 2027",
+   "date_tri": "2027-01-21",
+   "titre": "Valternative présente quatre produits pour les flottes d'entreprise",
+   "acteur": "Valternative",
+   "theme": "auto",
+   "statut": "officiel",
+   "texte": "La société sud-africaine de location de véhicules électriques doit dévoiler dans son nouveau siège de Johannesburg quatre offres destinées aux flottes d'entreprise et aux utilitaires légers, après une levée de 44,4 millions de dollars, selon Disrupt Africa.",
+   "source": {
+    "nom": "Disrupt Africa",
+    "url": "https://disruptafrica.com/2026/12/10/sa-ev-startup-valternative-raises-44m-growth-round/"
+   }
+  },
+  {
    "quand": "26 mai 2027",
    "date_tri": "2027-05-26",
    "titre": "Royaume-Uni : interdiction des réseaux sociaux aux moins de 16 ans",
@@ -542,17 +570,6 @@
  ],
  "afrique_agenda": [
   {
-   "date": "2026-12-12",
-   "date_fin": null,
-   "titre": "Ouganda : date limite d'enregistrement des points d'accès Wi-Fi",
-   "lieu": "Kampala, Ouganda",
-   "texte": "Fin de l'amnistie de 30 jours accordée aux opérateurs de Wi-Fi public pour s'enregistrer auprès de l'UCC ; au-delà, les non-enregistrés s'exposent à des poursuites, selon Techpoint Africa.",
-   "source": {
-    "nom": "Techpoint Africa",
-    "url": "https://techpoint.africa/news/uganda-wifi-hotspot-licensing/"
-   }
-  },
-  {
    "date": "2026-12-18",
    "date_fin": null,
    "titre": "Africa Tech Summit Nairobi : clôture des candidatures à l'Investment Showcase",
@@ -561,6 +578,17 @@
    "source": {
     "nom": "Disrupt Africa",
     "url": "https://disruptafrica.com/2026/12/04/africa-tech-summit-nairobi-to-return-in-february-2027-focus-on-ai-fintech/"
+   }
+  },
+  {
+   "date": "2027-01-21",
+   "date_fin": null,
+   "titre": "Valternative dévoile ses offres pour flottes d'entreprise",
+   "lieu": "Johannesburg, Afrique du Sud",
+   "texte": "Présentation de quatre nouveaux produits pour les flottes d'entreprise et les véhicules utilitaires légers électriques au nouveau siège de la société, selon Disrupt Africa.",
+   "source": {
+    "nom": "Disrupt Africa",
+    "url": "https://disruptafrica.com/2026/12/10/sa-ev-startup-valternative-raises-44m-growth-round/"
    }
   },
   {

@@ -1,5 +1,5 @@
 {
- "maj": "12 décembre 2026",
+ "maj": "13 décembre 2026",
  "fenetre": "Mercato d'hiver : ouverture le 1er janvier 2027 (dates selon les pays)",
  "dates_fenetre": [
   {
@@ -32,6 +32,34 @@
   }
  ],
  "items": [
+  {
+   "joueur": "Hamza Abdelkarim",
+   "de": "Barça",
+   "vers": "",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Plusieurs clubs de Ligue 1, non nommés, ainsi que des clubs de Bundesliga et l'Ajax, qui aurait une légère avance, s'intéresseraient à un prêt de six mois (opération envisagée) de l'attaquant de 18 ans, sous contrat jusqu'en 2030 et blessé jusqu'à la fin de l'année, selon le quotidien Sport repris par Foot Mercato (12 décembre). Rien d'officiel.",
+   "source": {
+    "nom": "Foot Mercato (d'après Sport)",
+    "url": "https://www.footmercato.net/a4495216013863729653-fc-barcelone-des-clubs-de-ligue-1-flairent-le-gros-coup-hamza-abdelkarim"
+   },
+   "date": "2026-12-12"
+  },
+  {
+   "joueur": "Breno Sales",
+   "de": "Vasco da Gama",
+   "vers": "Arsenal",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Arsenal aurait tenu de nouvelles discussions au sujet du jeune milieu défensif de Vasco da Gama, selon le Daily Mail cité par la revue de presse de Sky Sports (journaux du samedi 12 décembre). Aucune offre ni montant rapportés.",
+   "source": {
+    "nom": "Sky Sports (d'après le Daily Mail)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk"
+   },
+   "date": "2026-12-12"
+  },
   {
    "joueur": "Ludovic Blas",
    "de": "Rennes",
@@ -145,20 +173,6 @@
    "date": "2026-12-10"
   },
   {
-   "joueur": "Abde Ezzalzouli",
-   "de": "Betis",
-   "vers": "PSG",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le président du Betis, Ángel Haro, a jugé « accessible » la clause libératoire de 60 millions d'euros de l'ailier marocain et n'a pas exclu un départ cet hiver (Cadena COPE) ; le PSG s'intéresserait au joueur, selon Foot Mercato (9 décembre). Aucune offre annoncée.",
-   "source": {
-    "nom": "Foot Mercato",
-    "url": "https://www.footmercato.net/a3809867486186472068-psg-le-betis-sattend-au-depart-dabde-ezzalzouli"
-   },
-   "date": "2026-12-09"
-  },
-  {
    "joueur": "Joshua Zirkzee",
    "de": "Man United",
    "vers": "Côme",
@@ -185,34 +199,6 @@
     "url": "https://www.skysports.com/football/transfer-paper-talk"
    },
    "date": "2026-12-11"
-  },
-  {
-   "joueur": "Francesco Pio Esposito",
-   "de": "Inter",
-   "vers": "Arsenal",
-   "championnat": "serie-a",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Arsenal multiplierait les vérifications sur l'attaquant de l'Inter, selon TEAMtalk (9 décembre) ; le directeur général de l'Inter, Giuseppe Marotta, a déclaré à Calciomercato que le club ne vend pas sauf si le joueur demande à partir, et l'agent du joueur assure que son avenir est à l'Inter.",
-   "source": {
-    "nom": "TEAMtalk",
-    "url": "https://www.teamtalk.com/arsenal/transfer-news-pio-esposito-striker-target-inter-sell-one-condition"
-   },
-   "date": "2026-12-09"
-  },
-  {
-   "joueur": "Trent Alexander-Arnold",
-   "de": "Real Madrid",
-   "vers": "Chelsea",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Chelsea étudierait le latéral droit parmi quatre options pour remplacer Malo Gusto, selon le journaliste Simon Phillips ; Fabrizio Romano indique toutefois que le Real Madrid ne compte pas le vendre en janvier et que le joueur ne pousse pas pour partir (TEAMtalk, 9 décembre).",
-   "source": {
-    "nom": "TEAMtalk (d'après Simon Phillips et Fabrizio Romano)",
-    "url": "https://www.teamtalk.com/chelsea/real-madrid-reach-decision-selling-trent-alexander-arnold-chelsea-january"
-   },
-   "date": "2026-12-09"
   },
   {
    "joueur": "Pierre-Emerick Aubameyang",

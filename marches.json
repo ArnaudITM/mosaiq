@@ -1,5 +1,5 @@
 {
- "maj": "clôture du vendredi 11 décembre 2026 pour le CAC 40 ; EUR/USD : cours de référence BCE du 11 décembre ; S&P 500 : clôture du vendredi 11 décembre (7 066,17, +0,28 %, Yahoo Finance) ; Nasdaq Composite : clôture du jeudi 10 décembre (niveau du 11/12 non vérifié, +1,09 % selon Yahoo Finance)",
+ "maj": "clôture du vendredi 11 décembre 2026 pour le CAC 40, le S&P 500 (7 066,17, +0,28 %) et le Nasdaq Composite (23 587,96, +1,09 %), selon Boursorama et Yahoo Finance ; EUR/USD : cours de référence BCE du 11 décembre. Vérifié le dimanche 13 décembre : aucune séance depuis.",
  "frequence": "quotidienne",
  "series": [
   {
@@ -260,6 +260,10 @@
     [
      "2026-12-10",
      23334.34
+    ],
+    [
+     "2026-12-11",
+     23587.96
     ]
    ]
   },
@@ -356,7 +360,7 @@
    ]
   }
  ],
- "absent": "Séance du 11/12 : CAC 40 −0,37 % à 8 230,29 points, selon l'historique de Boursorama. EUR/USD BCE du 11/12 : 1,0820 (contre 1,0855 le 10/12), selon le PDF des cours de référence de la BCE. Clôtures américaines du vendredi 11/12 non trouvées dans une source vérifiable (aucune dépêche AP « How major US stock indexes fared » indexée) : Trading Economics évoquait un rebond (« Wall Street Rebounds as Chipmakers Recover », S&P 500 +0,3 % vers 7 066 points, Nasdaq 100 +1,3 %, Dow Jones en baisse d'environ 150 points), sans certitude qu'il s'agisse des niveaux de clôture ; S&P 500 et Nasdaq Composite restent donc arrêtés au 10/12 (S&P 500 7 046,57, Nasdaq Composite 23 334,34, selon AP). Séance du 10/12 : CAC 40 −1,37 % à 8 260,81 points, selon Zonebourse et BFM Bourse. Fenêtre glissante depuis le 13/11 (points du 12/11 retirés le 12/12) : 21 séances pour le CAC 40 et l'EUR/USD, 19 pour le S&P 500 et le Nasdaq (Wall Street fermée le 26/11). La valeur EUR/USD du 3/12 (1,0827) reste déduite du cours inverse publié par Euro-rates.info. Brent non fourni en série quotidienne (voir afrique_marches.json).",
+ "absent": "Séance du 11/12 : CAC 40 −0,37 % à 8 230,29 points (Boursorama) ; S&P 500 +0,28 % à 7 066,17 et Nasdaq Composite +1,09 % à 23 587,96, selon la page « Stock market today » de Yahoo Finance du 11/12 ; EUR/USD BCE 1,0820. Sur la semaine (calcul à partir des clôtures du 4/12) : CAC 40 −1,40 %, S&P 500 −3,16 %, Nasdaq −2,48 %. Fenêtre glissante depuis le 13/11 : 21 séances pour le CAC 40 et l'EUR/USD, 20 pour le S&P 500 et le Nasdaq (Wall Street fermée le 26/11). La valeur EUR/USD du 3/12 (1,0827) reste déduite du cours inverse publié par Euro-rates.info. Brent non fourni en série quotidienne (voir afrique_marches.json).",
  "sources": [
   {
    "nom": "Boursorama – historique CAC 40",
@@ -712,6 +716,10 @@
   },
   {
    "nom": "Yahoo Finance – Stock market today, 11 décembre 2026 (S&P 500 à 7 066,17)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-222517190.html"
+  },
+  {
+   "nom": "Yahoo Finance – Stock market today, 11 décembre 2026 (Nasdaq Composite à 23 587,96)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-222517190.html"
   }
  ]

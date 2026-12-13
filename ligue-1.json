@@ -3,18 +3,18 @@
  "nom": "Ligue 1",
  "pays": "France",
  "saison": "2026-27",
- "maj": "14e journée en cours : seul Auxerre 1-1 Toulouse (vendredi 11 décembre) est intégré au classement ; Auxerre et Toulouse comptent 14 matchs, les autres clubs 13. Les huit autres matchs se jouent samedi 12 et dimanche 13 décembre. Évolution arrêtée à la 13e journée (journée 14 incomplète). Buteurs et passeurs : relevés Foot Mercato du 11 décembre au soir, après Auxerre-Toulouse (aucun buteur ni passeur du match n'atteint le seuil des listes)",
+ "maj": "14e journée en cours : Auxerre 1-1 Toulouse (vendredi 11 décembre) et les cinq matchs du samedi 12 décembre (PSG 2-0 Paris FC, Le Havre 2-0 Le Mans, Nice 1-2 Lens, Brest 0-1 Troyes, Angers 1-0 Strasbourg) sont intégrés ; ces dix clubs comptent 14 matchs, les huit autres 13 (Lorient-Lille, Rennes-Monaco et OL-OM le dimanche 13 décembre). Évolution arrêtée à la 13e journée (journée 14 incomplète). Buteurs : relevé Foot Mercato du 13 décembre (Maja passe à 6 buts ; El Ouazzani reste affiché à 5 buts malgré son but de samedi, total à vérifier). Passeurs : relevé Foot Mercato du 12 décembre avant les matchs du samedi (passes décisives du samedi non intégrées)",
  "classement": [
   {
    "pos": 1,
    "club": "PSG",
-   "j": 13,
-   "g": 10,
+   "j": 14,
+   "g": 11,
    "n": 2,
    "p": 1,
-   "bp": 29,
+   "bp": 31,
    "bc": 12,
-   "pts": 32,
+   "pts": 35,
    "forme": "VVVVV"
   },
   {
@@ -32,14 +32,14 @@
   {
    "pos": 3,
    "club": "Paris FC",
-   "j": 13,
+   "j": 14,
    "g": 7,
    "n": 3,
-   "p": 3,
+   "p": 4,
    "bp": 21,
-   "bc": 11,
+   "bc": 13,
    "pts": 24,
-   "forme": "VVVDN"
+   "forme": "VVDND"
   },
   {
    "pos": 4,
@@ -80,29 +80,41 @@
   {
    "pos": 7,
    "club": "Brest",
-   "j": 13,
+   "j": 14,
    "g": 6,
    "n": 3,
-   "p": 4,
+   "p": 5,
    "bp": 23,
-   "bc": 16,
+   "bc": 17,
    "pts": 21,
-   "forme": "VVVVD"
+   "forme": "VVVDD"
   },
   {
    "pos": 8,
-   "club": "Nice",
-   "j": 13,
+   "club": "Lens",
+   "j": 14,
    "g": 6,
    "n": 2,
-   "p": 5,
-   "bp": 21,
-   "bc": 17,
+   "p": 6,
+   "bp": 25,
+   "bc": 20,
    "pts": 20,
-   "forme": "VVDVD"
+   "forme": "DNVDV"
   },
   {
    "pos": 9,
+   "club": "Nice",
+   "j": 14,
+   "g": 6,
+   "n": 2,
+   "p": 6,
+   "bp": 22,
+   "bc": 19,
+   "pts": 20,
+   "forme": "VDVDD"
+  },
+  {
+   "pos": 10,
    "club": "Rennes",
    "j": 13,
    "g": 6,
@@ -114,7 +126,7 @@
    "forme": "DDNDV"
   },
   {
-   "pos": 10,
+   "pos": 11,
    "club": "Lorient",
    "j": 13,
    "g": 5,
@@ -126,7 +138,7 @@
    "forme": "DVNDV"
   },
   {
-   "pos": 11,
+   "pos": 12,
    "club": "Toulouse",
    "j": 14,
    "g": 4,
@@ -138,43 +150,43 @@
    "forme": "VNVDN"
   },
   {
-   "pos": 12,
-   "club": "Lens",
-   "j": 13,
-   "g": 5,
-   "n": 2,
-   "p": 6,
-   "bp": 23,
-   "bc": 19,
-   "pts": 17,
-   "forme": "DDNVD"
-  },
-  {
    "pos": 13,
    "club": "Le Mans",
-   "j": 13,
+   "j": 14,
    "g": 3,
    "n": 6,
-   "p": 4,
+   "p": 5,
    "bp": 17,
-   "bc": 22,
+   "bc": 24,
    "pts": 15,
-   "forme": "DNVVN"
+   "forme": "NVVND"
   },
   {
    "pos": 14,
-   "club": "Strasbourg",
-   "j": 13,
+   "club": "Troyes",
+   "j": 14,
    "g": 4,
-   "n": 1,
+   "n": 2,
    "p": 8,
-   "bp": 21,
-   "bc": 26,
-   "pts": 13,
-   "forme": "VDDVD"
+   "bp": 13,
+   "bc": 24,
+   "pts": 14,
+   "forme": "DVDDV"
   },
   {
    "pos": 15,
+   "club": "Strasbourg",
+   "j": 14,
+   "g": 4,
+   "n": 1,
+   "p": 9,
+   "bp": 21,
+   "bc": 27,
+   "pts": 13,
+   "forme": "DDVDD"
+  },
+  {
+   "pos": 16,
    "club": "Auxerre",
    "j": 14,
    "g": 3,
@@ -186,40 +198,28 @@
    "forme": "DNDNN"
   },
   {
-   "pos": 16,
-   "club": "Troyes",
-   "j": 13,
-   "g": 3,
-   "n": 2,
-   "p": 8,
-   "bp": 12,
-   "bc": 24,
-   "pts": 11,
-   "forme": "VDVDD"
-  },
-  {
    "pos": 17,
    "club": "Angers",
-   "j": 13,
-   "g": 2,
+   "j": 14,
+   "g": 3,
    "n": 2,
    "p": 9,
-   "bp": 12,
+   "bp": 13,
    "bc": 30,
-   "pts": 8,
-   "forme": "DDDDD"
+   "pts": 11,
+   "forme": "DDDDV"
   },
   {
    "pos": 18,
    "club": "Le Havre",
-   "j": 13,
-   "g": 1,
+   "j": 14,
+   "g": 2,
    "n": 2,
    "p": 10,
-   "bp": 12,
+   "bp": 14,
    "bc": 28,
-   "pts": 5,
-   "forme": "DDDDV"
+   "pts": 8,
+   "forme": "DDDVV"
   }
  ],
  "buteurs": [
@@ -259,8 +259,13 @@
    "buts": 6
   },
   {
-   "joueur": "L. Mafouta",
-   "club": "Le Mans",
+   "joueur": "Ferran Torres",
+   "club": "PSG",
+   "buts": 6
+  },
+  {
+   "joueur": "Josh Maja",
+   "club": "Le Havre",
    "buts": 6
   },
   {
@@ -269,8 +274,8 @@
    "buts": 6
   },
   {
-   "joueur": "Ferran Torres",
-   "club": "PSG",
+   "joueur": "L. Mafouta",
+   "club": "Le Mans",
    "buts": 6
   },
   {
@@ -279,18 +284,13 @@
    "buts": 6
   },
   {
-   "joueur": "Josh Maja",
-   "club": "Le Havre",
+   "joueur": "Amine El Ouazzani",
+   "club": "Angers",
    "buts": 5
   },
   {
    "joueur": "Florian Thauvin",
    "club": "Lens",
-   "buts": 5
-  },
-  {
-   "joueur": "Amine El Ouazzani",
-   "club": "Angers",
    "buts": 5
   }
  ],
@@ -309,6 +309,11 @@
    "joueur": "Lassine Sinayoko",
    "club": "Paris FC",
    "passes": 5
+  },
+  {
+   "joueur": "Corentin Tolisso",
+   "club": "OL",
+   "passes": 4
   },
   {
    "joueur": "G. Yassine",
@@ -346,13 +351,13 @@
    "passes": 3
   },
   {
-   "joueur": "Sebastian Nanasi",
-   "club": "Strasbourg",
+   "joueur": "S. Diop",
+   "club": "Nice",
    "passes": 3
   },
   {
-   "joueur": "S. Diop",
-   "club": "Nice",
+   "joueur": "Sebastian Nanasi",
+   "club": "Strasbourg",
    "passes": 3
   },
   {
@@ -361,8 +366,8 @@
    "passes": 3
   },
   {
-   "joueur": "G. Hein",
-   "club": "Nice",
+   "joueur": "A. Ouzenadji",
+   "club": "Troyes",
    "passes": 3
   },
   {
@@ -372,12 +377,37 @@
   }
  ],
  "derniere_journee": {
-  "label": "14e journée (en cours, match du vendredi 11 décembre)",
+  "label": "14e journée (en cours : matchs du vendredi 11 et du samedi 12 décembre)",
   "matchs": [
    {
     "dom": "Auxerre",
     "ext": "Toulouse",
     "score": "1-1"
+   },
+   {
+    "dom": "PSG",
+    "ext": "Paris FC",
+    "score": "2-0"
+   },
+   {
+    "dom": "Le Havre",
+    "ext": "Le Mans",
+    "score": "2-0"
+   },
+   {
+    "dom": "Nice",
+    "ext": "Lens",
+    "score": "1-2"
+   },
+   {
+    "dom": "Brest",
+    "ext": "Troyes",
+    "score": "0-1"
+   },
+   {
+    "dom": "Angers",
+    "ext": "Strasbourg",
+    "score": "1-0"
    }
   ]
  },
@@ -486,6 +516,18 @@
  },
  "sources": [
   {
+   "nom": "Foot Mercato – résultats du samedi 12 décembre 2026 (Ligue 1, Premier League, Liga, Serie A, Bundesliga) avec buteurs",
+   "url": "https://www.footmercato.net/live/2026-12-12"
+  },
+  {
+   "nom": "Foot Mercato – buteurs Ligue 1 2026/2027 (relevé du 13 déc. 2026, nuit)",
+   "url": "https://www.footmercato.net/france/ligue-1/buteur"
+  },
+  {
+   "nom": "Foot Mercato – passeurs Ligue 1 2026/2027 (relevé du 12 déc. 2026, avant les matchs du samedi)",
+   "url": "https://www.footmercato.net/france/ligue-1/passeur"
+  },
+  {
    "nom": "Foot Mercato – Auxerre 1-1 Toulouse, 14e journée de Ligue 1 2026/2027 : Diallo (49e), Tapé c.s.c. (79e) (11 déc. 2026)",
    "url": "https://www.footmercato.net/live/7357923738057808542-auxerre-vs-toulouse"
   },
@@ -516,14 +558,6 @@
   {
    "nom": "Maxifoot – classement Ligue 1 2026-2027 après Toulouse-PSG (base du calcul)",
    "url": "https://www.maxifoot.fr/resultat-ligue-1-france.htm"
-  },
-  {
-   "nom": "Foot Mercato – buteurs Ligue 1 2026/2027 (avant le 5 déc., complété avec les buts du samedi : Archer, El Ouazzani)",
-   "url": "https://www.footmercato.net/france/ligue-1/buteur"
-  },
-  {
-   "nom": "Foot Mercato – passeurs Ligue 1 2026/2027",
-   "url": "https://www.footmercato.net/france/ligue-1/passeur"
   },
   {
    "nom": "La Nación (AP) – tour d'Europe du 6 déc. 2026 : OM-Nice 1-0 (Höjbjerg), Troyes-OL 1-2 (Gomes Rodríguez, Himbert), Rennes-Brest 4-3 (doublé de Lepaul, 11 buts)",
