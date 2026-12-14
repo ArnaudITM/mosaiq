@@ -3,7 +3,7 @@
  "nom": "Bundesliga",
  "pays": "Allemagne",
  "saison": "2026-27",
- "maj": "12e journée complète ; 13e journée en cours : Hambourg 1-3 Schalke (vendredi 11) et les cinq matchs du samedi 12 décembre (Stuttgart 2-1 Union Berlin, Dortmund 4-2 Augsbourg, Paderborn 1-4 Elversberg, Cologne 4-1 Leipzig, Gladbach 2-2 Francfort) sont intégrés ; ces douze clubs comptent 13 matchs, Bayern, Leverkusen, Fribourg, Brême, Mayence et Hoffenheim 12 (matchs du dimanche 13 décembre). Évolution arrêtée à la 12e journée (13e incomplète). Buteurs : relevé Foot Mercato du 12 décembre au matin complété avec les buts du samedi (Ebnoutalib 8, Nmecha 7, El Mala 6) ; passeurs : relevé Foot Mercato le plus récent consulté (date exacte non affichée)",
+ "maj": "13e journée complète (vendredi 11 au dimanche 13 décembre 2026) ; les 18 clubs comptent 13 matchs. Matchs du dimanche selon Foot Mercato : Mayence 1-4 Fribourg, Hoffenheim 3-1 Bayern, Brême 0-3 Leverkusen. Évolution prolongée à la 13e journée. Buteurs et passeurs : relevés Foot Mercato consultés le lundi 14 décembre au matin (intègrent le doublé de Matanović et le but de Suzuki du dimanche)",
  "classement": [
   {
    "pos": 1,
@@ -19,39 +19,39 @@
   },
   {
    "pos": 2,
-   "club": "Bayern",
-   "j": 12,
-   "g": 7,
-   "n": 5,
-   "p": 0,
-   "bp": 31,
-   "bc": 10,
-   "pts": 26,
-   "forme": "NVNNV"
+   "club": "Leverkusen",
+   "j": 13,
+   "g": 9,
+   "n": 1,
+   "p": 3,
+   "bp": 32,
+   "bc": 19,
+   "pts": 28,
+   "forme": "VVVVV"
   },
   {
    "pos": 3,
-   "club": "Leverkusen",
-   "j": 12,
+   "club": "Fribourg",
+   "j": 13,
    "g": 8,
-   "n": 1,
-   "p": 3,
-   "bp": 29,
-   "bc": 19,
-   "pts": 25,
-   "forme": "DVVVV"
+   "n": 3,
+   "p": 2,
+   "bp": 28,
+   "bc": 14,
+   "pts": 27,
+   "forme": "VVNNV"
   },
   {
    "pos": 4,
-   "club": "Fribourg",
-   "j": 12,
+   "club": "Bayern",
+   "j": 13,
    "g": 7,
-   "n": 3,
-   "p": 2,
-   "bp": 24,
+   "n": 5,
+   "p": 1,
+   "bp": 32,
    "bc": 13,
-   "pts": 24,
-   "forme": "VVVNN"
+   "pts": 26,
+   "forme": "VNNVD"
   },
   {
    "pos": 5,
@@ -80,14 +80,14 @@
   {
    "pos": 7,
    "club": "Brême",
-   "j": 12,
+   "j": 13,
    "g": 5,
    "n": 4,
-   "p": 3,
+   "p": 4,
    "bp": 25,
-   "bc": 20,
+   "bc": 23,
    "pts": 19,
-   "forme": "VDVND"
+   "forme": "DVNDD"
   },
   {
    "pos": 8,
@@ -140,17 +140,29 @@
   {
    "pos": 12,
    "club": "Mayence",
-   "j": 12,
+   "j": 13,
    "g": 5,
    "n": 1,
-   "p": 6,
-   "bp": 24,
-   "bc": 24,
+   "p": 7,
+   "bp": 25,
+   "bc": 28,
    "pts": 16,
-   "forme": "DDDVV"
+   "forme": "DDVVD"
   },
   {
    "pos": 13,
+   "club": "Hoffenheim",
+   "j": 13,
+   "g": 5,
+   "n": 1,
+   "p": 7,
+   "bp": 20,
+   "bc": 24,
+   "pts": 16,
+   "forme": "VDDNV"
+  },
+  {
+   "pos": 14,
    "club": "Hambourg",
    "j": 13,
    "g": 5,
@@ -162,7 +174,7 @@
    "forme": "VDNVD"
   },
   {
-   "pos": 14,
+   "pos": 15,
    "club": "Paderborn",
    "j": 13,
    "g": 3,
@@ -172,18 +184,6 @@
    "bc": 21,
    "pts": 13,
    "forme": "NDVDD"
-  },
-  {
-   "pos": 15,
-   "club": "Hoffenheim",
-   "j": 12,
-   "g": 4,
-   "n": 1,
-   "p": 7,
-   "bp": 17,
-   "bc": 23,
-   "pts": 13,
-   "forme": "DVDDN"
   },
   {
    "pos": 16,
@@ -234,13 +234,18 @@
    "buts": 11
   },
   {
-   "joueur": "Phillip Tietz",
-   "club": "Mayence",
+   "joueur": "Younes Ebnoutalib",
+   "club": "Francfort",
    "buts": 8
   },
   {
-   "joueur": "Younes Ebnoutalib",
-   "club": "Francfort",
+   "joueur": "Igor Matanović",
+   "club": "Fribourg",
+   "buts": 8
+  },
+  {
+   "joueur": "Phillip Tietz",
+   "club": "Mayence",
    "buts": 8
   },
   {
@@ -269,18 +274,18 @@
    "buts": 6
   },
   {
-   "joueur": "Igor Matanović",
+   "joueur": "Yuito Suzuki",
    "club": "Fribourg",
-   "buts": 6
-  },
-  {
-   "joueur": "Jonathan Burkardt",
-   "club": "Francfort",
    "buts": 6
   },
   {
    "joueur": "Said El Mala",
    "club": "Cologne",
+   "buts": 6
+  },
+  {
+   "joueur": "Jonathan Burkardt",
+   "club": "Francfort",
    "buts": 6
   },
   {
@@ -299,8 +304,8 @@
    "buts": 5
   },
   {
-   "joueur": "Yuito Suzuki",
-   "club": "Fribourg",
+   "joueur": "Serhou Guirassy",
+   "club": "Dortmund",
    "buts": 5
   },
   {
@@ -346,23 +351,43 @@
    "passes": 4
   },
   {
-   "joueur": "Sheraldo Becker",
-   "club": "Mayence",
+   "joueur": "D. Scherhant",
+   "club": "Fribourg",
    "passes": 4
   },
   {
-   "joueur": "D. Scherhant",
-   "club": "Fribourg",
+   "joueur": "Sheraldo Becker",
+   "club": "Mayence",
    "passes": 4
   },
   {
    "joueur": "Maximilian Beier",
    "club": "Dortmund",
    "passes": 4
+  },
+  {
+   "joueur": "Ibrahim Maza",
+   "club": "Leverkusen",
+   "passes": 4
+  },
+  {
+   "joueur": "Miguel Gutiérrez",
+   "club": "Leverkusen",
+   "passes": 4
+  },
+  {
+   "joueur": "L. Petkov",
+   "club": "Elversberg",
+   "passes": 4
+  },
+  {
+   "joueur": "Aleix García",
+   "club": "Leverkusen",
+   "passes": 4
   }
  ],
  "derniere_journee": {
-  "label": "13e journée (en cours : matchs du vendredi 11 et du samedi 12 décembre)",
+  "label": "13e journée (vendredi 11 au dimanche 13 décembre 2026)",
   "matchs": [
    {
     "dom": "Hambourg",
@@ -393,6 +418,21 @@
     "dom": "Gladbach",
     "ext": "Francfort",
     "score": "2-2"
+   },
+   {
+    "dom": "Mayence",
+    "ext": "Fribourg",
+    "score": "1-4"
+   },
+   {
+    "dom": "Hoffenheim",
+    "ext": "Bayern",
+    "score": "3-1"
+   },
+   {
+    "dom": "Brême",
+    "ext": "Leverkusen",
+    "score": "0-3"
    }
   ]
  },
@@ -406,7 +446,8 @@
    9,
    10,
    11,
-   12
+   12,
+   13
   ],
   "clubs": {
    "Bayern": [
@@ -417,6 +458,7 @@
     21,
     22,
     23,
+    26,
     26
    ],
    "Dortmund": [
@@ -427,7 +469,8 @@
     21,
     24,
     24,
-    27
+    27,
+    30
    ],
    "Fribourg": [
     13,
@@ -437,7 +480,8 @@
     19,
     22,
     23,
-    24
+    24,
+    27
    ],
    "Leipzig": [
     9,
@@ -446,6 +490,7 @@
     15,
     18,
     21,
+    22,
     22,
     22
    ],
@@ -457,7 +502,8 @@
     16,
     19,
     22,
-    25
+    25,
+    28
    ],
    "Brême": [
     8,
@@ -467,11 +513,24 @@
     15,
     18,
     19,
+    19,
     19
    ]
   }
  },
  "sources": [
+  {
+   "nom": "Foot Mercato – résultats du dimanche 13 décembre 2026 avec buteurs (Mayence 1-4 Fribourg, Hoffenheim 3-1 Bayern, Brême 0-3 Leverkusen)",
+   "url": "https://www.footmercato.net/live/2026-12-13"
+  },
+  {
+   "nom": "Foot Mercato – buteurs Bundesliga 2026/2027 (relevé du 14 déc. 2026)",
+   "url": "https://www.footmercato.net/allemagne/bundesliga/buteur"
+  },
+  {
+   "nom": "Foot Mercato – passeurs Bundesliga 2026/2027 (relevé du 14 déc. 2026)",
+   "url": "https://www.footmercato.net/allemagne/bundesliga/passeur"
+  },
   {
    "nom": "Foot Mercato – résultats du samedi 12 décembre 2026 (Ligue 1, Premier League, Liga, Serie A, Bundesliga) avec buteurs",
    "url": "https://www.footmercato.net/live/2026-12-12"
@@ -527,18 +586,6 @@
   {
    "nom": "ESPN Deportes – Bayern 1-0 Paderborn, résultat final (4 déc. 2026)",
    "url": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401884718"
-  },
-  {
-   "nom": "Bundesliga – statistiques buteurs 2026-2027",
-   "url": "https://www.bundesliga.com/en/bundesliga/stats/players/goals/2026-2027"
-  },
-  {
-   "nom": "Foot Mercato – buteurs Bundesliga 2026/2027 (relevé du 12 déc. 2026)",
-   "url": "https://www.footmercato.net/allemagne/bundesliga/buteur"
-  },
-  {
-   "nom": "Foot Mercato – passeurs Bundesliga 2026/2027",
-   "url": "https://www.footmercato.net/allemagne/bundesliga/passeur"
   }
  ]
 }

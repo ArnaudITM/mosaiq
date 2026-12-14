@@ -1,5 +1,5 @@
 {
- "maj": "clôture du vendredi 11 décembre 2026 pour le CAC 40, le S&P 500 (7 066,17, +0,28 %) et le Nasdaq Composite (23 587,96, +1,09 %), selon Boursorama et Yahoo Finance ; EUR/USD : cours de référence BCE du 11 décembre. Vérifié le dimanche 13 décembre : aucune séance depuis.",
+ "maj": "clôture du vendredi 11 décembre 2026 pour le CAC 40 (8 230,29, −0,37 %), le S&P 500 (7 066,17, +0,28 %) et le Nasdaq Composite (23 587,96, +1,09 %), selon Boursorama, Zonebourse, Yahoo Finance et AP ; EUR/USD : cours de référence BCE du 11 décembre (1,0820). Vérifié le lundi 14 décembre vers 5 h 30 (Paris) : aucune séance européenne ou américaine depuis ; fenêtre glissante depuis le 13 novembre.",
  "frequence": "quotidienne",
  "series": [
   {
@@ -721,6 +721,14 @@
   {
    "nom": "Yahoo Finance – Stock market today, 11 décembre 2026 (Nasdaq Composite à 23 587,96)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-222517190.html"
+  },
+  {
+   "nom": "Zone Bourse via Bourse Direct – L'Europe dans le rouge, Paris limite la casse (11/12/2026)",
+   "url": "https://www.boursedirect.fr/fr/actualites/categorie/analyse-de-la-tendance-des-marches/l-europe-dans-le-rouge-paris-limite-la-casse-zone-bourse-ea028372324c9ee2b1764e23bc1e767987290e85"
+  },
+  {
+   "nom": "AP via La Nación – How major US stock indexes fared Friday 12/11/2026",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
   }
  ]
 }

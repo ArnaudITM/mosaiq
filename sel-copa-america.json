@@ -8,7 +8,7 @@
   "dates": {"debut": "2028-06-09", "fin": "2028-07-09"},
   "statut": "a_venir",
   "tenant": "Argentine (2024)",
-  "maj": "7 décembre 2026",
+  "maj": "14 décembre 2026",
   "resume": "La CONMEBOL et la CONCACAF ont officialisé le 24 novembre 2026 l'organisation de la 49e Copa América aux États-Unis, du 9 juin au 9 juillet 2028, déjà hôtes en 2016 et 2024. Le tournoi réunira 16 équipes : les 10 sélections sud-américaines et six équipes de la CONCACAF, qualifiées sur le plan sportif via la Gold Cup 2027 (17 juin - 11 juillet 2027), selon le communiqué commun. Les villes hôtes et les stades doivent être annoncés ultérieurement. L'Argentine, double tenante du titre (2021 et 2024), détient le record de 16 sacres.",
   "etapes": [
     {"date": "2024-06-20", "titre": "Ouverture de la 48e édition aux États-Unis (16 équipes : 10 de la CONMEBOL, 6 de la CONCACAF)", "fait": true},
@@ -22,7 +22,7 @@
     {"date": "2028-07-09", "titre": "Finale de la Copa América 2028", "fait": false}
   ],
   "qualifications": {
-    "format": "Les 10 sélections de la CONMEBOL sont qualifiées d'office. Les six équipes de la CONCACAF se qualifieront sur le plan sportif lors de la Gold Cup 2027 (17 juin - 11 juillet 2027), selon le communiqué commun CONMEBOL-CONCACAF du 24 novembre 2026 ; les critères précis n'ont pas été détaillés.",
+    "format": "Les 10 sélections de la CONMEBOL sont qualifiées d'office. Les six équipes de la CONCACAF se qualifieront sur le plan sportif lors de la Gold Cup 2027 (17 juin - 11 juillet 2027), selon le communiqué commun CONMEBOL-CONCACAF du 24 novembre 2026. Selon Inside World Football (11 décembre 2026), les quatre demi-finalistes de la Gold Cup seront qualifiés et les deux dernières places iront aux meilleurs quarts-de-finalistes éliminés ; la CONCACAF n'a pas détaillé ce mode de départage dans son communiqué du 10 décembre.",
     "qualifies": ["Argentine", "Bolivie", "Brésil", "Chili", "Colombie", "Équateur", "Paraguay", "Pérou", "Uruguay", "Venezuela"],
     "groupes": [],
     "matchs": [],
@@ -49,6 +49,7 @@
     "texte": "Vainqueure en 2021 au Maracanã puis en 2024 à Miami Gardens grâce à un but de Lautaro Martínez à la 112e minute, l'Argentine compte 16 titres, un record. Lautaro Martínez avait aussi terminé meilleur buteur de l'édition 2024 avec 5 buts, et le Colombien James Rodríguez avait été élu meilleur joueur."
   },
   "sources": [
+    {"nom": "Inside World Football – Gold Cup 2027 : 17 stades, places pour la Copa América (11 décembre 2026)", "url": "https://www.insideworldfootball.com/2026/12/11/concacaf-names-17-stadia-for-39-game-2027-gold-cup/"},
     {"nom": "CONCACAF – CONMEBOL et Concacaf organiseront la Copa América 2028 aux États-Unis (24 novembre 2026)", "url": "https://www.concacaf.com/competitions/concacaf/news/conmebol-and-concacaf-extend-strategic-partnership-to-jointly-organize-conmebol-copa-america-2028-in-the-united-states"},
     {"nom": "CONMEBOL Copa América – Estados Unidos, sede de la Copa América 2028", "url": "https://copaamerica.com/es/novedades/estados-unidos-sede-conmebol-copa-america-2028"},
     {"nom": "Wikipédia (EN) – 2028 Copa América", "url": "https://en.wikipedia.org/wiki/2028_Copa_Am%C3%A9rica"},

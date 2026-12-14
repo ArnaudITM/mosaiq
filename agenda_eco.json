@@ -1,5 +1,5 @@
 {
- "semaine": "13 – 26 décembre 2026",
+ "semaine": "14 – 27 décembre 2026",
  "fuseau": "Heures de Paris (UTC+1). null = heure non confirmée par les sources consultées.",
  "evenements": [
   {
@@ -163,18 +163,6 @@
   {
    "date": "2026-12-18",
    "heure": null,
-   "pays": "Japon",
-   "type": "indicateur",
-   "titre": "Indice des prix à la consommation de novembre",
-   "enjeu": "Publié le jour de la décision de la Banque du Japon.",
-   "source": {
-    "nom": "Matasec – Upcoming Events, December 2026",
-    "url": "https://matasec.substack.com/p/upcoming-events-december-2026"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "heure": null,
    "pays": "Union européenne",
    "type": "politique",
    "titre": "Conseil européen à Bruxelles (17 et 18 décembre)",
@@ -182,6 +170,18 @@
    "source": {
     "nom": "Eunews – agenda des dirigeants 2026 ; Conseil de l'UE – calendrier des réunions",
     "url": "https://www.eunews.it/wp-content/uploads/2026/10/leaders-agenda_2026.pdf"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "heure": null,
+   "pays": "Russie",
+   "type": "banque centrale",
+   "titre": "Réunion de la Banque de Russie sur le taux directeur, suivie d'une conférence de presse de la gouverneure",
+   "enjeu": "Dernière réunion de l'année de la banque centrale russe ; le résumé des débats sera publié le 30 décembre, selon son calendrier officiel.",
+   "source": {
+    "nom": "Banque de Russie – calendrier des décisions de taux directeur 2026",
+    "url": "https://cbr.ru/eng/dkp/cal_mp/"
    }
   },
   {
@@ -198,6 +198,18 @@
   },
   {
    "date": "2026-12-21",
+   "heure": "14:30",
+   "pays": "États-Unis",
+   "type": "indicateur",
+   "titre": "Indice d'activité nationale de la Fed de Chicago (novembre)",
+   "enjeu": "Indicateur composite de l'activité américaine, en début d'une semaine raccourcie par Noël ; l'Insee n'a aucune publication prévue du 21 au 24 décembre.",
+   "source": {
+    "nom": "Finviz – calendrier économique (semaine du 21 décembre 2026)",
+    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-21"
+   }
+  },
+  {
+   "date": "2026-12-21",
    "heure": null,
    "pays": "Chine",
    "type": "banque centrale",
@@ -210,11 +222,23 @@
   },
   {
    "date": "2026-12-22",
+   "heure": "16:00",
+   "pays": "États-Unis",
+   "type": "indicateur",
+   "titre": "Confiance des consommateurs du Conference Board (décembre)",
+   "enjeu": "Moral des ménages américains après la hausse des taux de la Fed du 9 décembre et la baisse de Wall Street.",
+   "source": {
+    "nom": "Finviz – calendrier économique (semaine du 21 décembre 2026)",
+    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-21"
+   }
+  },
+  {
+   "date": "2026-12-22",
    "heure": "19:00",
    "pays": "États-Unis",
    "type": "indicateur",
    "titre": "Masse monétaire (statistique H.6 de la Réserve fédérale)",
-   "enjeu": "Publication statistique hebdomadaire de la Fed, seul rendez-vous sourcé de la journée dans les calendriers consultés.",
+   "enjeu": "Publication statistique de la Fed (13 h, heure de New York).",
    "source": {
     "nom": "Réserve fédérale – calendrier de décembre 2026 (13 h, heure de New York)",
     "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
@@ -222,14 +246,38 @@
   },
   {
    "date": "2026-12-23",
-   "heure": null,
+   "heure": "14:30",
    "pays": "États-Unis",
    "type": "indicateur",
    "titre": "Indice des prix PCE de novembre et PIB du 3e trimestre (troisième estimation)",
    "enjeu": "Mesure d'inflation privilégiée par la Fed, deux semaines après la hausse de taux du 9 décembre (PCE à 3,8 % sur douze mois au dernier relevé, selon Latin Times).",
    "source": {
-    "nom": "Markets Unpacked – calendrier économique de décembre 2026 ; Admiral Markets",
-    "url": "https://www.marketsunpacked.com/2026/11/december-2026-economic-calendar-dates.html"
+    "nom": "Finviz – calendrier économique ; Matasec – Upcoming Events, December 2026",
+    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-21"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "heure": "14:30",
+   "pays": "États-Unis",
+   "type": "indicateur",
+   "titre": "Commandes de biens durables, revenus et dépenses des ménages (novembre), puis ventes de logements neufs à 16 h",
+   "enjeu": "Série de statistiques avancée avant Noël, publiée le même matin que l'indice PCE et le PIB.",
+   "source": {
+    "nom": "Finviz – calendrier économique (semaine du 21 décembre 2026)",
+    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-21"
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "heure": "14:30",
+   "pays": "États-Unis",
+   "type": "indicateur",
+   "titre": "Inscriptions hebdomadaires au chômage",
+   "enjeu": "Seul indicateur majeur d'une séance écourtée à Wall Street.",
+   "source": {
+    "nom": "Finviz – calendrier économique (semaine du 21 décembre 2026)",
+    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-21"
    }
   },
   {
@@ -283,5 +331,5 @@
    }
   }
  ],
- "non_trouve": "Aucun rendez-vous économique notable sourcé pour les dimanches 13 et 20 et le samedi 26 décembre (l'enquête Tankan est publiée dans la nuit du 13 au 14, à 0 h 50 heure de Paris). Écartés pour respecter la limite de trois rendez-vous par jour : IPC canadien de novembre (14/12, 14 h 30), statistiques d'activité chinoises de novembre (production industrielle, ventes au détail, investissement ; 15/12 vers 3 h à Paris, selon FinanceCalendar), production industrielle américaine (G.17, 16/12, 15 h 15), décision de la Riksbank (16/12, 9 h 30), résultats de Nike, Lennar et FedEx (16/12) ; résultats de Micron et d'Accenture (17/12) et de Carnival (18/12), selon Stockti. Non vérifiés : indice de confiance du Conference Board et commandes de biens durables américains de fin décembre, PMI flash britannique et américain (date non confirmée), fermeture des places européennes le 26/12, éventuelle réunion de l'OPEP+ (aucune annoncée dans la fenêtre)."
+ "non_trouve": "Aucun rendez-vous économique notable sourcé pour le dimanche 20 et le week-end des 26 et 27 décembre ; l'Insee n'annonce aucune publication du 21 au 24 décembre. Écartés pour respecter la limite de trois rendez-vous par jour : IPC canadien de novembre (14/12, 14 h 30), statistiques d'activité chinoises de novembre (15/12 vers 3 h à Paris, selon FinanceCalendar), indice du coût du travail du 3e trimestre (Insee, 15/12, 8 h 45), production industrielle américaine (16/12, 15 h 15), décision de la Riksbank (16/12, 9 h 30), Note de conjoncture de décembre de l'Insee (16/12, embargo à 17 h), climat des affaires Insee (17/12, 8 h 45), indice des prix à la consommation japonais de novembre, dette de Maastricht du 3e trimestre et indices de prix de production (Insee, 18/12, 8 h 45), résultats de Nike, Lennar, FedEx, Micron, Accenture et Carnival (16-18/12, selon Stockti). Non vérifiés : PMI flash britannique et américain (date non confirmée), fermeture des places européennes le 28/12 (Boxing Day reporté), éventuelle réunion de l'OPEP+ (aucune annoncée dans la fenêtre)."
 }

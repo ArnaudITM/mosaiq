@@ -1,8 +1,8 @@
 {
- "maj": "13 décembre 2026",
+ "maj": "14 décembre 2026",
  "bourse": {
   "date": "2026-12-11",
-  "note": "Séance du vendredi 11 décembre : le Nasdaq a gagné 1,09 % à 23 587,96 et le S&P 500 0,28 % à 7 066,17, tandis que le Dow Jones a cédé 0,31 % à 48 993,88, la hausse étant portée par Broadcom (+8,72 %), Meta (+5,85 %), Micron (+6,62 %) et Nvidia (+1,56 %), alors que l'énergie reculait de 4,81 % ; sur la semaine, le S&P 500 perd 3,16 %, selon Portfolio Terminal. Cours issus des pages de cotation de MarketAlleys (données Finnhub), variations recoupées par Portfolio Terminal ; Alphabet : action de catégorie A (GOOGL), et non plus C (GOOG) comme dans l'édition précédente ; TSMC : ADR (TSM) à la Bourse de New York, clôture du 11 décembre relevée sur StockAnalysis (cours précédent 324,26 dollars).",
+  "note": "Séance du vendredi 11 décembre : le Nasdaq a gagné 1,09 % à 23 587,96 et le S&P 500 0,28 % à 7 066,17, tandis que le Dow Jones a cédé 0,31 % à 48 993,88, la hausse étant portée par Broadcom (+8,72 %), Meta (+5,85 %), Micron (+6,62 %) et Nvidia (+1,56 %), alors que l'énergie reculait de 4,81 % ; sur la semaine, le S&P 500 perd 3,16 %, selon Portfolio Terminal. Cours issus des pages de cotation de MarketAlleys (données Finnhub), variations recoupées par Portfolio Terminal ; Alphabet : action de catégorie A (GOOGL) ; TSMC : ADR (TSM) à la Bourse de New York, clôture du 11 décembre relevée sur StockAnalysis (cours précédent 324,26 dollars).",
   "titres": [
    {
     "nom": "Nvidia",
@@ -97,17 +97,6 @@
   ]
  },
  "agenda": [
-  {
-   "date": "2026-12-13",
-   "titre": "Nobel Week Lights : dernière soirée",
-   "lieu": "Stockholm, Suède",
-   "theme": "grandpublic",
-   "texte": "Les installations lumineuses en plein air de la Nobel Week Lights, visibles à Stockholm depuis le 5 décembre de 16 h à 22 h, s'achèvent le 13 décembre, selon la Fondation Nobel.",
-   "source": {
-    "nom": "Nobel Prize",
-    "url": "https://www.nobelprize.org/press-programme-for-nobel-week-2026/"
-   }
-  },
   {
    "date": "2026-12-14",
    "titre": "Rivian : accès anticipé à la conduite assistée « Point to Point »",
@@ -241,6 +230,17 @@
    }
   },
   {
+   "date": "2026-12-21",
+   "titre": "Falcon 9 : lancement de satellites Starlink depuis la Californie",
+   "lieu": "Vandenberg, Californie, États-Unis",
+   "theme": "espace",
+   "texte": "Une Falcon 9 de SpaceX doit emporter le lot Starlink Group 15-19 depuis la base de Vandenberg, avec un décollage annoncé le 21 décembre à 20 h 30, selon le calendrier de Next Spaceflight ; horaire susceptible d'évoluer.",
+   "source": {
+    "nom": "Next Spaceflight",
+    "url": "https://nextspaceflight.com/launches/"
+   }
+  },
+  {
    "date": "2026-12-22",
    "titre": "Avio : échéance théorique de l'examen de l'offre d'ICEYE par la Consob",
    "lieu": "Rome, Italie",
@@ -261,6 +261,17 @@
     "nom": "Next Spaceflight",
     "url": "https://nextspaceflight.com/launches/"
    }
+  },
+  {
+   "date": "2026-12-27",
+   "titre": "Ouverture du 40e Chaos Communication Congress (40C3)",
+   "lieu": "Hambourg, Allemagne",
+   "theme": "cyber",
+   "texte": "Le congrès annuel du Chaos Computer Club, consacré à la sécurité informatique, aux libertés numériques et à la culture hacker, se tient du 27 au 30 décembre, pour la première fois au parc des expositions Hamburg Messe, selon les organisateurs.",
+   "source": {
+    "nom": "Chaos Computer Club – events.ccc.de",
+    "url": "https://events.ccc.de/"
+   }
   }
  ],
  "modeles": [
@@ -278,6 +289,32 @@
    }
   },
   {
+   "date": "2026-12-11",
+   "nom": "Clef 2",
+   "editeur": "Cloudflare",
+   "pays": "États-Unis",
+   "type": "ouvert",
+   "usage": "modèle de décision multimodal (classification, scores)",
+   "note": "Modèle de deuxième génération qui renvoie des probabilités à des questions typées (oui/non, choix, score) plutôt que du texte, accepte texte, JSON et jusqu'à 32 images par requête ; 57 milliards de paramètres au total sur une base Qwen4-35B-A3B, poids sous licence Apache 2.0 sur Hugging Face, proposé sur Workers AI à 0,24 dollar par million de jetons en entrée ; Cloudflare revendique la tête sur 9 de ses 12 tests, sans évaluation indépendante citée, selon MarkTechPost.",
+   "source": {
+    "nom": "MarkTechPost – Cloudflare Clef 2 (12/12/2026)",
+    "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "nom": "Kanana-2-o-1.3b",
+   "editeur": "Kakao",
+   "pays": "Corée du Sud",
+   "type": "ouvert",
+   "usage": "modèle omnimodal embarqué (texte, image, voix)",
+   "note": "Modèle léger de 1,3 milliard de paramètres conçu pour fonctionner sur l'appareil et comprendre texte, images et parole, publié en source ouverte sur Hugging Face avec une version quantifiée 4 bits, sous licence Kanana Open License autorisant l'usage commercial sous conditions, selon Kakao.",
+   "source": {
+    "nom": "Kakao – communiqué (11/12/2026)",
+    "url": "https://www.kakaocorp.com/page/detail/12224?lang=ENG"
+   }
+  },
+  {
    "date": "2026-12-10",
    "nom": "QVAC TranscribePsy2",
    "editeur": "Tether",
@@ -292,15 +329,15 @@
   },
   {
    "date": "2026-12-10",
-   "nom": "gemini-transcribe-1 et gemini-transcribe-live-1",
-   "editeur": "Google",
-   "pays": "États-Unis",
-   "type": "fermé",
-   "usage": "reconnaissance vocale",
-   "note": "Nouveaux modèles de transcription succédant à la famille 3.5, facturés 1,25 dollar par million de jetons audio en entrée et 7,50 dollars en sortie texte, soit 37 % de moins que gemini-3.5-transcribe, selon le suivi des sorties de BeevR.",
+   "nom": "AlphaFold Kinome",
+   "editeur": "Google DeepMind",
+   "pays": "Royaume-Uni",
+   "type": "ouvert",
+   "usage": "biologie : prédiction des kinases",
+   "note": "Outil d'IA qui prédit quelle kinase ajoute un groupe phosphate à un site donné d'une protéine, pour six organismes modèles (humain, souris, drosophile, ver, deux levures) ; les prédictions sont intégrées à la base AlphaFold de l'EMBL-EBI, en accès libre pour la recherche académique sous licence CC-BY-NC, selon l'EMBL.",
    "source": {
-    "nom": "BeevR – AI Model Releases December 2026",
-    "url": "https://beevr.ai/blog/ai-model-releases-december-2026"
+    "nom": "EMBL – AlphaFold database to integrate kinase data (10/12/2026)",
+    "url": "https://www.embl.org/news/science-technology/alphafold-database-to-integrate-kinase-data/"
    }
   },
   {
@@ -340,32 +377,6 @@
    "source": {
     "nom": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
-   }
-  },
-  {
-   "date": "2026-12-08",
-   "nom": "qwen-audio-3.1-understanding",
-   "editeur": "Alibaba",
-   "pays": "Chine",
-   "type": "fermé",
-   "usage": "compréhension audio",
-   "note": "Modèle de compréhension audio proposé par API sur la plateforme Model Studio d'Alibaba ; tarif non précisé, selon le suivi des sorties de BeevR.",
-   "source": {
-    "nom": "BeevR – AI Model Releases December 2026",
-    "url": "https://beevr.ai/blog/ai-model-releases-december-2026"
-   }
-  },
-  {
-   "date": "2026-12-08",
-   "nom": "SPECTER3",
-   "editeur": "Ai2",
-   "pays": "États-Unis",
-   "type": "ouvert",
-   "usage": "plongements pour articles scientifiques et brevets",
-   "note": "Famille de quatre modèles ouverts de 270 millions à 4 milliards de paramètres, aux poids gratuits, destinés à représenter articles scientifiques et brevets pour la recherche documentaire, selon le suivi des sorties de BeevR.",
-   "source": {
-    "nom": "BeevR – AI Model Releases December 2026",
-    "url": "https://beevr.ai/blog/ai-model-releases-december-2026"
    }
   }
  ],
@@ -600,6 +611,17 @@
    "source": {
     "nom": "Disrupt Africa",
     "url": "https://disruptafrica.com/2026/12/04/africa-tech-summit-nairobi-to-return-in-february-2027-focus-on-ai-fintech/"
+   }
+  },
+  {
+   "date": "2027-02-22",
+   "date_fin": "2027-02-23",
+   "titre": "Lagos Tech Fest 2027",
+   "lieu": "Lagos, Nigeria",
+   "texte": "Le festival, sur le thème « Building a Winning Playbook for Nigeria's Tech », prévoit une table ronde le 22 février au Civic Centre puis la journée principale le 23 février au Landmark Event Centre, avec plus de 4 000 participants et 1 000 entreprises de 25 pays attendus selon l'organisateur Eventhive, dans un communiqué sponsorisé publié par Techpoint Africa.",
+   "source": {
+    "nom": "Techpoint Africa",
+    "url": "https://techpoint.africa/brandpress/lagos-tech-fest-2027-to-bring-1000-companies-from-25-countries-to-nigerias-tech-capital/"
    }
   },
   {

@@ -3,7 +3,7 @@
  "nom": "Liga",
  "pays": "Espagne",
  "saison": "2026-27",
- "maj": "15e journée terminée et match en retard Rayo Vallecano 0-5 Athletic Bilbao (9 décembre) intégrés ; 16e journée en cours : Elche 0-0 Séville (vendredi 11) et les quatre matchs du samedi 12 décembre (Levante 3-3 Alavés, Villarreal 2-0 Rayo Vallecano, Malaga 0-6 Barça, Betis 1-1 Racing Santander) sont intégrés. Barça compte 17 matchs ; Real Madrid, Atlético, Real Sociedad, Séville, Elche, Betis, Villarreal, Alavés, Racing, Levante, Rayo et Malaga 16 ; les autres clubs 15. Évolution arrêtée à la 15e journée (16e incomplète). Buteurs et passeurs : relevés Foot Mercato du 13 décembre (après Malaga-Barça : Raphinha 22, Fermín López 10, Zabiri 13)",
+ "maj": "16e journée en cours : Elche 0-0 Séville (vendredi 11), les quatre matchs du samedi 12 et les quatre du dimanche 13 décembre (Atlético 2-2 Valence, La Corogne 1-1 Athletic Bilbao, Real Sociedad 2-0 Getafe, Real Madrid 5-0 Osasuna) sont intégrés ; reste Espanyol-Celta Vigo lundi 14 décembre au soir. Barça, Real Madrid, Atlético et Real Sociedad comptent 17 matchs ; Espanyol et Celta 15 ; les autres clubs 16. Évolution prolongée à la 16e journée (les six clubs suivis, qui forment le top 6, l'ont jouée). À points égaux, ordre à la différence de buts (la Liga départage d'abord par les confrontations directes). Buteurs : relevé Foot Mercato du 13 décembre complété avec les buts du dimanche selon Foot Mercato (Mbappé 15, Grimaldo 8). Passeurs : relevé Foot Mercato du 13 décembre, passes décisives du dimanche non intégrées",
  "classement": [
   {
    "pos": 1,
@@ -20,26 +20,26 @@
   {
    "pos": 2,
    "club": "Real Madrid",
-   "j": 16,
-   "g": 12,
+   "j": 17,
+   "g": 13,
    "n": 1,
    "p": 3,
-   "bp": 39,
+   "bp": 44,
    "bc": 14,
-   "pts": 37,
-   "forme": "VVDVN"
+   "pts": 40,
+   "forme": "VDVNV"
   },
   {
    "pos": 3,
    "club": "Atlético",
-   "j": 16,
+   "j": 17,
    "g": 11,
-   "n": 1,
+   "n": 2,
    "p": 4,
-   "bp": 35,
-   "bc": 20,
-   "pts": 34,
-   "forme": "DVVDD"
+   "bp": 37,
+   "bc": 22,
+   "pts": 35,
+   "forme": "VVDDN"
   },
   {
    "pos": 4,
@@ -67,6 +67,30 @@
   },
   {
    "pos": 6,
+   "club": "Real Sociedad",
+   "j": 17,
+   "g": 8,
+   "n": 1,
+   "p": 8,
+   "bp": 28,
+   "bc": 34,
+   "pts": 25,
+   "forme": "DDDDV"
+  },
+  {
+   "pos": 7,
+   "club": "Athletic Bilbao",
+   "j": 16,
+   "g": 6,
+   "n": 6,
+   "p": 4,
+   "bp": 26,
+   "bc": 17,
+   "pts": 24,
+   "forme": "DVNVN"
+  },
+  {
+   "pos": 8,
    "club": "Villarreal",
    "j": 16,
    "g": 7,
@@ -76,30 +100,6 @@
    "bc": 20,
    "pts": 24,
    "forme": "VDVVV"
-  },
-  {
-   "pos": 7,
-   "club": "Athletic Bilbao",
-   "j": 15,
-   "g": 6,
-   "n": 5,
-   "p": 4,
-   "bp": 25,
-   "bc": 16,
-   "pts": 23,
-   "forme": "NDVNV"
-  },
-  {
-   "pos": 8,
-   "club": "Real Sociedad",
-   "j": 16,
-   "g": 7,
-   "n": 1,
-   "p": 8,
-   "bp": 26,
-   "bc": 34,
-   "pts": 22,
-   "forme": "VDDDD"
   },
   {
    "pos": 9,
@@ -127,27 +127,27 @@
   },
   {
    "pos": 11,
-   "club": "Osasuna",
-   "j": 15,
-   "g": 5,
-   "n": 4,
-   "p": 6,
-   "bp": 16,
+   "club": "La Corogne",
+   "j": 16,
+   "g": 4,
+   "n": 7,
+   "p": 5,
+   "bp": 20,
    "bc": 24,
    "pts": 19,
-   "forme": "DNVNV"
+   "forme": "NDDVN"
   },
   {
    "pos": 12,
-   "club": "La Corogne",
-   "j": 15,
-   "g": 4,
-   "n": 6,
-   "p": 5,
-   "bp": 19,
-   "bc": 23,
-   "pts": 18,
-   "forme": "VNDDV"
+   "club": "Osasuna",
+   "j": 16,
+   "g": 5,
+   "n": 4,
+   "p": 7,
+   "bp": 16,
+   "bc": 29,
+   "pts": 19,
+   "forme": "NVNVD"
   },
   {
    "pos": 13,
@@ -174,14 +174,14 @@
   {
    "pos": 15,
    "club": "Valence",
-   "j": 15,
+   "j": 16,
    "g": 4,
-   "n": 4,
+   "n": 5,
    "p": 7,
-   "bp": 13,
-   "bc": 21,
-   "pts": 16,
-   "forme": "VDVNV"
+   "bp": 15,
+   "bc": 23,
+   "pts": 17,
+   "forme": "DVNVN"
   },
   {
    "pos": 16,
@@ -210,14 +210,14 @@
   {
    "pos": 18,
    "club": "Getafe",
-   "j": 15,
+   "j": 16,
    "g": 3,
    "n": 4,
-   "p": 8,
+   "p": 9,
    "bp": 8,
-   "bc": 24,
+   "bc": 26,
    "pts": 13,
-   "forme": "VDDND"
+   "forme": "DDNDD"
   },
   {
    "pos": 19,
@@ -252,7 +252,7 @@
   {
    "joueur": "Kylian Mbappé",
    "club": "Real Madrid",
-   "buts": 14
+   "buts": 15
   },
   {
    "joueur": "Yassir Zabiri",
@@ -280,6 +280,11 @@
    "buts": 8
   },
   {
+   "joueur": "Alejandro Grimaldo",
+   "club": "Atlético",
+   "buts": 8
+  },
+  {
    "joueur": "Adrián Niño",
    "club": "Malaga",
    "buts": 7
@@ -302,11 +307,6 @@
   {
    "joueur": "Lucas Boyé",
    "club": "Alavés",
-   "buts": 7
-  },
-  {
-   "joueur": "Alejandro Grimaldo",
-   "club": "Atlético",
    "buts": 7
   },
   {
@@ -413,7 +413,7 @@
   }
  ],
  "derniere_journee": {
-  "label": "16e journée (en cours : matchs du vendredi 11 et du samedi 12 décembre)",
+  "label": "16e journée (en cours : matchs du 11 au 13 décembre ; Espanyol-Celta Vigo lundi 14 décembre)",
   "matchs": [
    {
     "dom": "Elche",
@@ -439,6 +439,26 @@
     "dom": "Betis",
     "ext": "Racing Santander",
     "score": "1-1"
+   },
+   {
+    "dom": "Atlético",
+    "ext": "Valence",
+    "score": "2-2"
+   },
+   {
+    "dom": "La Corogne",
+    "ext": "Athletic Bilbao",
+    "score": "1-1"
+   },
+   {
+    "dom": "Real Sociedad",
+    "ext": "Getafe",
+    "score": "2-0"
+   },
+   {
+    "dom": "Real Madrid",
+    "ext": "Osasuna",
+    "score": "5-0"
    }
   ]
  },
@@ -452,7 +472,8 @@
    12,
    13,
    14,
-   15
+   15,
+   16
   ],
   "clubs": {
    "Barça": [
@@ -463,7 +484,8 @@
     33,
     36,
     39,
-    45
+    45,
+    48
    ],
    "Real Madrid": [
     18,
@@ -473,7 +495,8 @@
     30,
     33,
     33,
-    37
+    37,
+    40
    ],
    "Atlético": [
     19,
@@ -483,7 +506,8 @@
     28,
     31,
     34,
-    34
+    34,
+    35
    ],
    "Betis": [
     19,
@@ -493,7 +517,8 @@
     26,
     27,
     27,
-    30
+    30,
+    31
    ],
    "Real Sociedad": [
     13,
@@ -503,7 +528,8 @@
     22,
     22,
     22,
-    22
+    22,
+    25
    ],
    "Séville": [
     14,
@@ -513,18 +539,23 @@
     18,
     19,
     22,
-    25
+    25,
+    26
    ]
   }
  },
  "sources": [
   {
-   "nom": "Foot Mercato – résultats du samedi 12 décembre 2026 (Ligue 1, Premier League, Liga, Serie A, Bundesliga) avec buteurs",
-   "url": "https://www.footmercato.net/live/2026-12-12"
+   "nom": "Foot Mercato – résultats du dimanche 13 décembre 2026 (Ligue 1, Premier League, Liga) avec buteurs",
+   "url": "https://www.footmercato.net/live/2026-12-13"
   },
   {
-   "nom": "Maxifoot – Liga 2026-2027, 16e journée (Villarreal 2-0 Rayo, Levante 3-3 Alavés)",
+   "nom": "Maxifoot – Liga 2026-2027, 16e journée : calendrier (dont Espanyol-Celta lundi 14 déc., 21 h) et classement avant les matchs du dimanche",
    "url": "https://www.maxifoot.fr/resultat-liga-espagne.htm"
+  },
+  {
+   "nom": "Foot Mercato – résultats du samedi 12 décembre 2026 (Ligue 1, Premier League, Liga, Serie A, Bundesliga) avec buteurs",
+   "url": "https://www.footmercato.net/live/2026-12-12"
   },
   {
    "nom": "Foot Mercato – buteurs Liga 2026/2027 (relevé du 13 déc. 2026)",

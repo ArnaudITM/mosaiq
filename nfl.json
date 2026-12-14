@@ -1,5 +1,5 @@
 {
- "maj": "13 décembre 2026, 5h30 (aucun match samedi 12 décembre ; données inchangées depuis la veille) – semaine 14 (10 au 14 décembre, heure de l'Est, selon ESPN et Sportradar ; et non semaine 15). Thursday Night Football (nuit du 10 au 11 décembre) : Minnesota a gagné 10-9 à New England selon Fox Sports ; bilans des Vikings (10-3) et des Patriots (7-6) mis à jour. Bilans et scores de la semaine 13 confirmés par le tableau des scores ESPN ; ordre dans les divisions selon le fil de données Sportradar consulté le 8 décembre ; égalités (Steelers-Bengals et Broncos-Chiefs à 8-4/9-3, Seahawks-Rams à 7-5, Falcons-Saints à 3-9) départagées selon le rang Sportradar. Chargers, Dolphins et Titans sont éliminés de la course aux play-offs selon Sportradar. Leaders statistiques selon ESPN (chiffres relevés le 30 novembre, non revérifiés). Programme du reste de la semaine 14 et diffuseurs selon ESPN ; Cowboys et Cardinals exempts. Heure de Paris = heure de l'Est + 6 h.",
+ "maj": "14 décembre 2026, 5h30 (heure de Paris) – semaine 14 (10 au 14 décembre, heure de l'Est ; la semaine 15 débute jeudi 17 décembre). Résultats et bilans de la journée du dimanche 13 décembre selon le fil de données Sportradar consulté à 5h20 ; Packers-Bills (Sunday Night Football) était encore en cours (37-34 pour Green Bay à 5 min 25 de la fin) et n'est pas intégré. Jaguars-Steelers (Monday Night Football) se joue dans la nuit du 14 au 15 décembre. Ordre dans les divisions selon Sportradar ; 49ers champions de la NFC Ouest ; Chargers, Dolphins, Titans, Falcons, Saints et Cardinals éliminés de la course aux play-offs selon Sportradar. Leaders statistiques selon ESPN (relevés le 30 novembre, non revérifiés). Programme de la semaine 15 selon Sportradar ; diffuseurs américains à confirmer sauf TNF, SNF et MNF. Heure de Paris = heure de l'Est + 6 h.",
  "divisions": [
   {
    "nom": "AFC Est",
@@ -19,13 +19,13 @@
     {
      "equipe": "Jets",
      "v": 4,
-     "d": 8,
+     "d": 9,
      "n": 0
     },
     {
      "equipe": "Dolphins",
      "v": 1,
-     "d": 11,
+     "d": 12,
      "n": 0
     }
    ]
@@ -34,27 +34,27 @@
    "nom": "AFC Nord",
    "equipes": [
     {
+     "equipe": "Bengals",
+     "v": 9,
+     "d": 4,
+     "n": 0
+    },
+    {
      "equipe": "Steelers",
      "v": 8,
      "d": 4,
      "n": 0
     },
     {
-     "equipe": "Bengals",
-     "v": 8,
-     "d": 4,
-     "n": 0
-    },
-    {
      "equipe": "Browns",
-     "v": 7,
+     "v": 8,
      "d": 5,
      "n": 0
     },
     {
      "equipe": "Ravens",
      "v": 4,
-     "d": 8,
+     "d": 9,
      "n": 0
     }
    ]
@@ -71,19 +71,19 @@
     {
      "equipe": "Texans",
      "v": 5,
-     "d": 7,
+     "d": 8,
      "n": 0
     },
     {
      "equipe": "Colts",
-     "v": 3,
+     "v": 4,
      "d": 9,
      "n": 0
     },
     {
      "equipe": "Titans",
      "v": 2,
-     "d": 10,
+     "d": 11,
      "n": 0
     }
    ]
@@ -93,25 +93,25 @@
    "equipes": [
     {
      "equipe": "Broncos",
-     "v": 9,
+     "v": 10,
      "d": 3,
      "n": 0
     },
     {
      "equipe": "Chiefs",
      "v": 9,
-     "d": 3,
+     "d": 4,
      "n": 0
     },
     {
      "equipe": "Raiders",
      "v": 5,
-     "d": 7,
+     "d": 8,
      "n": 0
     },
     {
      "equipe": "Chargers",
-     "v": 1,
+     "v": 2,
      "d": 11,
      "n": 0
     }
@@ -123,12 +123,12 @@
     {
      "equipe": "Giants",
      "v": 7,
-     "d": 4,
+     "d": 5,
      "n": 1
     },
     {
      "equipe": "Commanders",
-     "v": 5,
+     "v": 6,
      "d": 6,
      "n": 1
     },
@@ -141,7 +141,7 @@
     {
      "equipe": "Eagles",
      "v": 4,
-     "d": 8,
+     "d": 9,
      "n": 0
     }
    ]
@@ -151,19 +151,19 @@
    "equipes": [
     {
      "equipe": "Bears",
-     "v": 10,
+     "v": 11,
      "d": 2,
      "n": 0
     },
     {
-     "equipe": "Vikings",
+     "equipe": "Lions",
      "v": 10,
      "d": 3,
      "n": 0
     },
     {
-     "equipe": "Lions",
-     "v": 9,
+     "equipe": "Vikings",
+     "v": 10,
      "d": 3,
      "n": 0
     },
@@ -180,26 +180,26 @@
    "equipes": [
     {
      "equipe": "Panthers",
-     "v": 6,
+     "v": 7,
      "d": 6,
      "n": 0
     },
     {
      "equipe": "Buccaneers",
-     "v": 4,
+     "v": 5,
      "d": 8,
      "n": 0
     },
     {
      "equipe": "Falcons",
      "v": 3,
-     "d": 9,
+     "d": 10,
      "n": 0
     },
     {
      "equipe": "Saints",
      "v": 3,
-     "d": 9,
+     "d": 10,
      "n": 0
     }
    ]
@@ -209,20 +209,20 @@
    "equipes": [
     {
      "equipe": "49ers",
-     "v": 11,
+     "v": 12,
      "d": 1,
      "n": 0
     },
     {
      "equipe": "Seahawks",
-     "v": 7,
+     "v": 8,
      "d": 5,
      "n": 0
     },
     {
      "equipe": "Rams",
      "v": 7,
-     "d": 5,
+     "d": 6,
      "n": 0
     },
     {
@@ -346,6 +346,90 @@
  },
  "derniers": [
   {
+   "date": "2026-12-13",
+   "dom": "49ers",
+   "ext": "Rams",
+   "score_dom": 27,
+   "score_ext": 12
+  },
+  {
+   "date": "2026-12-13",
+   "dom": "Seahawks",
+   "ext": "Giants",
+   "score_dom": 38,
+   "score_ext": 10
+  },
+  {
+   "date": "2026-12-13",
+   "dom": "Raiders",
+   "ext": "Chargers",
+   "score_dom": 18,
+   "score_ext": 41
+  },
+  {
+   "date": "2026-12-13",
+   "dom": "Bengals",
+   "ext": "Chiefs",
+   "score_dom": 30,
+   "score_ext": 20
+  },
+  {
+   "date": "2026-12-13",
+   "dom": "Ravens",
+   "ext": "Buccaneers",
+   "score_dom": 32,
+   "score_ext": 33
+  },
+  {
+   "date": "2026-12-13",
+   "dom": "Commanders",
+   "ext": "Texans",
+   "score_dom": 22,
+   "score_ext": 19
+  },
+  {
+   "date": "2026-12-13",
+   "dom": "Browns",
+   "ext": "Falcons",
+   "score_dom": 27,
+   "score_ext": 13
+  },
+  {
+   "date": "2026-12-13",
+   "dom": "Jets",
+   "ext": "Broncos",
+   "score_dom": 22,
+   "score_ext": 24
+  },
+  {
+   "date": "2026-12-13",
+   "dom": "Dolphins",
+   "ext": "Bears",
+   "score_dom": 23,
+   "score_ext": 29
+  },
+  {
+   "date": "2026-12-13",
+   "dom": "Eagles",
+   "ext": "Colts",
+   "score_dom": 0,
+   "score_ext": 27
+  },
+  {
+   "date": "2026-12-13",
+   "dom": "Panthers",
+   "ext": "Saints",
+   "score_dom": 52,
+   "score_ext": 35
+  },
+  {
+   "date": "2026-12-13",
+   "dom": "Lions",
+   "ext": "Titans",
+   "score_dom": 31,
+   "score_ext": 24
+  },
+  {
    "date": "2026-12-10",
    "dom": "Patriots",
    "ext": "Vikings",
@@ -375,13 +459,6 @@
   },
   {
    "date": "2026-12-06",
-   "dom": "Vikings",
-   "ext": "Panthers",
-   "score_dom": 30,
-   "score_ext": 17
-  },
-  {
-   "date": "2026-12-06",
    "dom": "Cardinals",
    "ext": "Eagles",
    "score_dom": 39,
@@ -393,193 +470,167 @@
    "ext": "Dolphins",
    "score_dom": 41,
    "score_ext": 10
-  },
-  {
-   "date": "2026-12-06",
-   "dom": "Titans",
-   "ext": "Commanders",
-   "score_dom": 27,
-   "score_ext": 20
-  },
-  {
-   "date": "2026-12-06",
-   "dom": "Saints",
-   "ext": "Packers",
-   "score_dom": 20,
-   "score_ext": 33
-  },
-  {
-   "date": "2026-12-06",
-   "dom": "Giants",
-   "ext": "49ers",
-   "score_dom": 23,
-   "score_ext": 33
-  },
-  {
-   "date": "2026-12-06",
-   "dom": "Bears",
-   "ext": "Jaguars",
-   "score_dom": 27,
-   "score_ext": 9
-  },
-  {
-   "date": "2026-12-06",
-   "dom": "Buccaneers",
-   "ext": "Chargers",
-   "score_dom": 20,
-   "score_ext": 12
-  },
-  {
-   "date": "2026-12-06",
-   "dom": "Falcons",
-   "ext": "Lions",
-   "score_dom": 12,
-   "score_ext": 20
-  },
-  {
-   "date": "2026-12-06",
-   "dom": "Browns",
-   "ext": "Bengals",
-   "score_dom": 27,
-   "score_ext": 10
-  },
-  {
-   "date": "2026-12-03",
-   "dom": "Rams",
-   "ext": "Chiefs",
-   "score_dom": 10,
-   "score_ext": 17
-  },
-  {
-   "date": "2026-11-30",
-   "dom": "Buccaneers",
-   "ext": "Panthers",
-   "score_dom": 20,
-   "score_ext": 38
-  },
-  {
-   "date": "2026-11-29",
-   "dom": "Browns",
-   "ext": "Raiders",
-   "score_dom": 13,
-   "score_ext": 16
-  },
-  {
-   "date": "2026-11-29",
-   "dom": "49ers",
-   "ext": "Seahawks",
-   "score_dom": 20,
-   "score_ext": 17
   }
  ],
  "a_venir": {
-  "semaine": "Semaine 14 (suite, 13 au 15 décembre, heure de Paris) – dates et heures de Paris ; Patriots-Vikings joué dans la nuit du 10 au 11 décembre",
+  "semaine": "Fin de la semaine 14 (Monday Night, nuit du 14 au 15 décembre) et semaine 15 (17 au 21 décembre) – dates et heures de Paris",
   "matchs": [
-   {
-    "date": "2026-12-13",
-    "heure_paris": "19:00",
-    "dom": "Ravens",
-    "ext": "Buccaneers",
-    "tv_us": "Fox"
-   },
-   {
-    "date": "2026-12-13",
-    "heure_paris": "19:00",
-    "dom": "Bengals",
-    "ext": "Chiefs",
-    "tv_us": "Fox"
-   },
-   {
-    "date": "2026-12-13",
-    "heure_paris": "19:00",
-    "dom": "Commanders",
-    "ext": "Texans",
-    "tv_us": "CBS"
-   },
-   {
-    "date": "2026-12-13",
-    "heure_paris": "19:00",
-    "dom": "Browns",
-    "ext": "Falcons",
-    "tv_us": "CBS"
-   },
-   {
-    "date": "2026-12-13",
-    "heure_paris": "19:00",
-    "dom": "Jets",
-    "ext": "Broncos",
-    "tv_us": "CBS"
-   },
-   {
-    "date": "2026-12-13",
-    "heure_paris": "19:00",
-    "dom": "Dolphins",
-    "ext": "Bears",
-    "tv_us": "CBS"
-   },
-   {
-    "date": "2026-12-13",
-    "heure_paris": "19:00",
-    "dom": "Eagles",
-    "ext": "Colts",
-    "tv_us": "Fox"
-   },
-   {
-    "date": "2026-12-13",
-    "heure_paris": "19:00",
-    "dom": "Panthers",
-    "ext": "Saints",
-    "tv_us": "CBS"
-   },
-   {
-    "date": "2026-12-13",
-    "heure_paris": "19:00",
-    "dom": "Lions",
-    "ext": "Titans",
-    "tv_us": "Fox"
-   },
-   {
-    "date": "2026-12-13",
-    "heure_paris": "22:05",
-    "dom": "Raiders",
-    "ext": "Chargers",
-    "tv_us": "CBS"
-   },
-   {
-    "date": "2026-12-13",
-    "heure_paris": "22:25",
-    "dom": "Seahawks",
-    "ext": "Giants",
-    "tv_us": "Fox"
-   },
-   {
-    "date": "2026-12-13",
-    "heure_paris": "22:25",
-    "dom": "49ers",
-    "ext": "Rams",
-    "tv_us": "Fox"
-   },
-   {
-    "date": "2026-12-14",
-    "heure_paris": "02:20",
-    "dom": "Packers",
-    "ext": "Bills",
-    "tv_us": "NBC (SNF)"
-   },
    {
     "date": "2026-12-15",
     "heure_paris": "02:15",
     "dom": "Jaguars",
     "ext": "Steelers",
     "tv_us": "ESPN (MNF)"
+   },
+   {
+    "date": "2026-12-18",
+    "heure_paris": "02:15",
+    "dom": "Chargers",
+    "ext": "49ers",
+    "tv_us": "Prime Video (TNF)"
+   },
+   {
+    "date": "2026-12-19",
+    "heure_paris": "23:00",
+    "dom": "Eagles",
+    "ext": "Seahawks",
+    "tv_us": "à confirmer"
+   },
+   {
+    "date": "2026-12-20",
+    "heure_paris": "02:20",
+    "dom": "Bills",
+    "ext": "Bears",
+    "tv_us": "à confirmer"
+   },
+   {
+    "date": "2026-12-20",
+    "heure_paris": "19:00",
+    "dom": "Packers",
+    "ext": "Dolphins",
+    "tv_us": "à confirmer"
+   },
+   {
+    "date": "2026-12-20",
+    "heure_paris": "19:00",
+    "dom": "Buccaneers",
+    "ext": "Saints",
+    "tv_us": "à confirmer"
+   },
+   {
+    "date": "2026-12-20",
+    "heure_paris": "19:00",
+    "dom": "Titans",
+    "ext": "Colts",
+    "tv_us": "à confirmer"
+   },
+   {
+    "date": "2026-12-20",
+    "heure_paris": "19:00",
+    "dom": "Commanders",
+    "ext": "Falcons",
+    "tv_us": "à confirmer"
+   },
+   {
+    "date": "2026-12-20",
+    "heure_paris": "19:00",
+    "dom": "Panthers",
+    "ext": "Bengals",
+    "tv_us": "à confirmer"
+   },
+   {
+    "date": "2026-12-20",
+    "heure_paris": "19:00",
+    "dom": "Giants",
+    "ext": "Browns",
+    "tv_us": "à confirmer"
+   },
+   {
+    "date": "2026-12-20",
+    "heure_paris": "19:00",
+    "dom": "Steelers",
+    "ext": "Ravens",
+    "tv_us": "à confirmer"
+   },
+   {
+    "date": "2026-12-20",
+    "heure_paris": "19:00",
+    "dom": "Texans",
+    "ext": "Jaguars",
+    "tv_us": "à confirmer"
+   },
+   {
+    "date": "2026-12-20",
+    "heure_paris": "22:05",
+    "dom": "Cardinals",
+    "ext": "Jets",
+    "tv_us": "à confirmer"
+   },
+   {
+    "date": "2026-12-20",
+    "heure_paris": "22:25",
+    "dom": "Raiders",
+    "ext": "Broncos",
+    "tv_us": "à confirmer"
+   },
+   {
+    "date": "2026-12-20",
+    "heure_paris": "22:25",
+    "dom": "Rams",
+    "ext": "Cowboys",
+    "tv_us": "à confirmer"
+   },
+   {
+    "date": "2026-12-21",
+    "heure_paris": "02:20",
+    "dom": "Vikings",
+    "ext": "Lions",
+    "tv_us": "NBC (SNF)"
    }
   ],
-  "exempts": [
-   "Cowboys",
-   "Cardinals"
-  ]
+  "exempts": []
  },
  "infos": [
+  {
+   "titre": "Sunday Night Football : Packers-Bills non terminé à l'heure de la mise à jour",
+   "texte": "À 5 min 25 de la fin, Green Bay menait Buffalo 37-34 au Lambeau Field, selon le fil Sportradar consulté à 5h20 (données provisoires). Jordan Love avait lancé trois passes de touchdown, dont deux pour Matthew Golden (38 et 30 yards) ; Josh Allen en avait lancé quatre. Le résultat final n'est pas intégré aux classements (Bills 10-2, Packers 7-5 avant le match).",
+   "source": {
+    "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 14 déc. 2026 à 5h20)",
+    "url": "https://www.nfl.com/standings/league/2026/reg"
+   }
+  },
+  {
+   "titre": "Cincinnati bat Kansas City et prend la tête de l'AFC Nord",
+   "texte": "Les Bengals ont battu les Chiefs 30-20, selon la feuille de match Sportradar. À 20-20 dans le dernier quart-temps, Evan McPherson a donné l'avantage à Cincinnati (field goal de 48 yards, son troisième du match après un de 56 yards), puis Dexter Lawrence II a sacké Patrick Mahomes dans sa zone d'en-but et récupéré le ballon pour un touchdown à 11 secondes de la fin. Mahomes a lancé deux touchdowns (Travis Kelce, 7 réceptions pour 100 yards, et Cyrus Allen) et deux interceptions ; Kansas City a été pénalisé 14 fois pour 129 yards. Les Bengals (9-4) passent devant Pittsburgh (8-4), qui joue lundi ; les Chiefs (9-4) sont désormais à un match de Denver.",
+   "source": {
+    "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 14 déc. 2026 à 5h20)",
+    "url": "https://www.nfl.com/standings/league/2026/reg"
+   }
+  },
+  {
+   "titre": "San Francisco remporte la NFC Ouest",
+   "texte": "Les 49ers ont battu les Rams 27-12 et s'assurent le titre de la NFC Ouest, selon les données Sportradar. Brock Purdy a complété 20 passes sur 28 pour 217 yards et deux touchdowns (George Kittle, Kyle Juszczyk), Kaelon Black a marqué sur une course de 24 yards et la défense a réussi quatre sacks et deux interceptions de Matthew Stafford. Les Rams n'ont inscrit que quatre field goals de Brandon McManus. San Francisco (12-1) conserve le meilleur bilan de la NFL ; Los Angeles tombe à 7-6.",
+   "source": {
+    "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 14 déc. 2026 à 5h20)",
+    "url": "https://www.nfl.com/standings/league/2026/reg"
+   }
+  },
+  {
+   "titre": "Indianapolis blanchit Philadelphie, Carolina en tête de la NFC Sud",
+   "texte": "Les Colts ont gagné 27-0 à Philadelphie, selon les données Sportradar ; les Eagles tombent à 4-9. Les Panthers ont battu les Saints 52-35 et passent à 7-6, seuls en tête de la NFC Sud ; Falcons et Saints (3-10), comme les Cardinals (4-9), sont éliminés de la course aux play-offs selon Sportradar. Tampa Bay s'est imposé 33-32 à Baltimore.",
+   "source": {
+    "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 14 déc. 2026 à 5h20)",
+    "url": "https://www.nfl.com/standings/league/2026/reg"
+   }
+  },
+  {
+   "titre": "Denver, Chicago et Seattle gagnent ; les Chargers explosent les Raiders",
+   "texte": "Les Broncos ont gagné 24-22 chez les Jets et passent à 10-3, seuls en tête de l'AFC Ouest ; les Bears se sont imposés 29-23 à Miami (11-2) et les Seahawks ont battu les Giants 38-10 (8-5), selon les données Sportradar. Les Chargers ont gagné 41-18 à Las Vegas, Detroit a battu Tennessee 31-24, Washington a dominé Houston 22-19 et Cleveland a battu Atlanta 27-13.",
+   "source": {
+    "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 14 déc. 2026 à 5h20)",
+    "url": "https://www.nfl.com/standings/league/2026/reg"
+   }
+  },
   {
    "titre": "TNF : Minnesota s'impose 10-9 à New England",
    "texte": "Les Vikings ont battu les Patriots 10-9 à Foxborough en ouverture de la semaine 14, selon Fox Sports. Jordan Mason a inscrit le seul touchdown du match, Justin Jefferson a capté 7 ballons pour 83 yards, tandis qu'Andy Borregales a réussi les trois field goals de New England. Minnesota a perdu trois ballons, New England deux. Kirk Cousins a dépassé Joe Flacco au 14e rang de l'histoire pour les yards à la passe (48 200), selon la même source. Les Vikings passent à 10-3, les Patriots à 7-6.",
@@ -587,232 +638,34 @@
     "nom": "Fox Sports – Vikings 10-9 Patriots, feuille de match (semaine 14, 10 déc. 2026)",
     "url": "https://www.foxsports.com/nfl/week-14-minnesota-vikings-vs-new-england-patriots-dec-10-2026-game-boxscore-11311"
    }
-  },
-  {
-   "titre": "Seattle corrige Dallas au Monday Night Football",
-   "texte": "Les Seahawks ont battu les Cowboys 36-10 lundi soir à Seattle, selon les données Sportradar. Menés 0-7 après une passe de touchdown de 67 yards de Dak Prescott pour CeeDee Lamb, puis 7-10, ils ont inscrit les 29 derniers points du match : Zach Charbonnet (23 courses, 111 yards) et le tight end AJ Barner ont marqué chacun deux touchdowns à la course, et Jason Myers a réussi trois field goals. Sam Darnold a complété 10 passes sur 14 pour 137 yards. La défense de Seattle a provoqué trois pertes de balle (interceptions d'Uchenna Nwosu et Devon Witherspoon, fumble de Prescott forcé par Dante Fowler Jr.). Les Seahawks (7-5) passent devant les Rams au 2e rang de la NFC Ouest ; Dallas tombe à 5-8.",
-   "source": {
-    "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 8 déc. 2026)",
-    "url": "https://www.nfl.com/standings/league/2026/reg"
-   }
-  },
-  {
-   "titre": "Arizona renverse Philadelphie sur un field goal à 1 min 16 de la fin",
-   "texte": "Les Cardinals ont battu les Eagles 39-38 dimanche à Glendale, selon les données Sportradar. Menés 27-38 au quatrième quart-temps, ils sont revenus grâce à une passe de touchdown de 91 yards de Kedon Slovis pour Reggie Virgil (conversion à deux points manquée), avant que Chad Ryland ne réussisse son quatrième field goal (32 yards) à 1 min 16 de la fin. Slovis a lancé pour 309 yards et trois touchdowns, Tyler Allgeier a couru 141 yards. Côté Philadelphie, Saquon Barkley a couru 100 yards avec deux touchdowns et Jalen Carter a marqué sur un retour d'interception. Les Eagles tombent à 4-8.",
-   "source": {
-    "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 7 déc. 2026)",
-    "url": "https://www.nfl.com/standings/league/2026/reg"
-   }
-  },
-  {
-   "titre": "New England fait tomber Buffalo au pied",
-   "texte": "Les Patriots ont battu les Bills 26-24 à Foxborough, selon les données Sportradar : Andy Borregales a réussi ses quatre field goals, dont un de 54 yards et celui de la victoire (41 yards) à 7 min 17 de la fin. Tommy DeVito a complété 19 passes sur 25 pour 265 yards et deux touchdowns, malgré six sacks subis ; Josh Allen a lancé deux touchdowns (dont 61 yards pour Khalil Shakir) et une interception. Buffalo (10-2) reste en tête de l'AFC, New England remonte à 7-5.",
-   "source": {
-    "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 7 déc. 2026)",
-    "url": "https://www.nfl.com/standings/league/2026/reg"
-   }
-  },
-  {
-   "titre": "Pittsburgh bat Houston sur le fil au Sunday Night Football",
-   "texte": "Les Steelers ont battu les Texans 13-10 dans la nuit de dimanche à lundi, sur un field goal de 32 yards de Chris Boswell à trois secondes de la fin, selon les données Sportradar. Mason Rudolph a lancé pour 286 yards et un touchdown (5 yards pour Pat Freiermuth) ; C. J. Stroud a trouvé Marlin Klein pour le seul touchdown de Houston, et Ka'imi Fairbairn a manqué un field goal de plus de 50 yards. Pittsburgh (8-4) partage la tête de l'AFC Nord avec Cincinnati, battu 27-10 à Cleveland ; Houston tombe à 5-7.",
-   "source": {
-    "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 7 déc. 2026)",
-    "url": "https://www.nfl.com/standings/league/2026/reg"
-   }
-  },
-  {
-   "titre": "Denver écrase Miami et rejoint Kansas City à 9-3",
-   "texte": "Les Broncos ont battu les Dolphins 41-10, selon les données Sportradar : Bo Nix a complété 23 passes sur 27 pour 258 yards et trois touchdowns, dont deux pour Pat Bryant (8 réceptions, 115 yards), et la défense a réussi quatre sacks. Denver (9-3) est à égalité avec Kansas City en tête de l'AFC Ouest ; Miami (1-11) est éliminé.",
-   "source": {
-    "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 7 déc. 2026)",
-    "url": "https://www.nfl.com/standings/league/2026/reg"
-   }
-  },
-  {
-   "titre": "San Francisco, Chicago et Detroit s'imposent",
-   "texte": "Les 49ers ont gagné 33-23 chez les Giants et passent à 11-1, meilleur bilan de la NFL, selon les données Sportradar. Chicago a battu Jacksonville 27-9 (10-2), Detroit s'est imposé 20-12 à Atlanta et Minnesota a battu Carolina 30-17 : Lions et Vikings sont à 9-3 derrière les Bears en NFC Nord. Green Bay a gagné 33-20 à La Nouvelle-Orléans, Tampa Bay a battu les Chargers 20-12 et Tennessee a dominé Washington 27-20.",
-   "source": {
-    "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 7 déc. 2026)",
-    "url": "https://www.nfl.com/standings/league/2026/reg"
-   }
-  },
-  {
-   "titre": "Semaine 14 : Patriots-Vikings en ouverture jeudi",
-   "texte": "La semaine 14 s'ouvre avec Patriots-Vikings dans la nuit de jeudi à vendredi (2h15, heure de Paris, sur Prime Video), selon ESPN. Dimanche 13 décembre, Packers-Bills est programmé au Sunday Night Football sur NBC (2h20 dans la nuit de dimanche à lundi), et Jaguars-Steelers clôturera la semaine au Monday Night Football sur ESPN (2h15 dans la nuit du 14 au 15 décembre). Cowboys et Cardinals sont exempts, selon ESPN.",
-   "source": {
-    "nom": "ESPN – Programme NFL 2026, semaine 14",
-    "url": "https://www.espn.com/nfl/schedule?week=14"
-   }
-  },
-  {
-   "titre": "Kansas City s'impose chez les Rams et prend seul la tête de l'AFC Ouest",
-   "texte": "Les Chiefs ont battu les Rams 17-10 dans la nuit de jeudi à vendredi à Los Angeles, selon les données Sportradar. Menés 9-10 au troisième quart-temps, ils ont pris l'avantage à 11 minutes de la fin sur un touchdown de 5 yards à la course de Kenneth Walker III, suivi d'une conversion à deux points de Patrick Mahomes pour Travis Kelce ; Justin Tucker avait réussi trois field goals (49, 34 et 32 yards). Mahomes a complété 28 passes sur 43 pour 315 yards, sans touchdown et avec deux interceptions (Quentin Lake, Kamren Kinchens). Côté Rams, Matthew Stafford (14 sur 22, 126 yards) a trouvé Max Klare pour un touchdown de 16 yards, Blake Corum a couru 107 yards et Chris Jones a réussi deux des trois sacks de Kansas City. Les Chiefs (9-3) devancent Denver (8-3), qui joue dimanche ; les Rams tombent à 7-5.",
-   "source": {
-    "nom": "FOX Sports – Chiefs-Rams, feuille de match semaine 13 (3 déc. 2026)",
-    "url": "https://www.foxsports.com/nfl/week-13-kansas-city-chiefs-vs-los-angeles-rams-dec-03-2026-game-boxscore-11297"
-   }
   }
  ],
  "sources": [
+  {
+   "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 14 déc. 2026 à 5h20)",
+   "url": "https://www.nfl.com/standings/league/2026/reg"
+  },
   {
    "nom": "Fox Sports – Vikings 10-9 Patriots, feuille de match (semaine 14, 10 déc. 2026)",
    "url": "https://www.foxsports.com/nfl/week-14-minnesota-vikings-vs-new-england-patriots-dec-10-2026-game-boxscore-11311"
   },
   {
-   "nom": "NBC Sports (PFT) – Patriots 3-0 Vikings à la mi-temps (10 déc. 2026)",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-patriots-lead-vikings-3-0-at-halftime"
-  },
-  {
-   "nom": "ESPN – Vikings-Patriots, déroulé du match (10 déc. 2026)",
-   "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873109"
-  },
-  {
-   "nom": "Patriots.com – Rapport des blessures avant Patriots-Vikings (9 déc. 2026)",
-   "url": "https://www.patriots.com/news/injury-report-analysis-cb-carlton-davis-iii-dt-christian-barmore-expected-to-return-for-thursday-night-football-vs-the-vikings"
-  },
-  {
-   "nom": "ESPN – Tableau des scores NFL 2026, semaine 13",
-   "url": "https://www.espn.co.uk/nfl/scoreboard/_/week/13"
+   "nom": "NFL.com – Classement 2026 de la saison régulière (avant la journée du 13 décembre)",
+   "url": "https://www.nfl.com/standings/league/2026/reg"
   },
   {
    "nom": "ESPN – Programme NFL 2026, semaine 14",
    "url": "https://www.espn.com/nfl/schedule?week=14"
   },
   {
-   "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 8 déc. 2026)",
-   "url": "https://www.nfl.com/standings/league/2026/reg"
-  },
-  {
-   "nom": "FOX Sports – Chiefs-Rams, feuille de match semaine 13 (3 déc. 2026)",
-   "url": "https://www.foxsports.com/nfl/week-13-kansas-city-chiefs-vs-los-angeles-rams-dec-03-2026-game-boxscore-11297"
-  },
-  {
-   "nom": "theScore – Chiefs-Rams (3 déc. 2026)",
-   "url": "https://www.thescore.com/nfl/event/140756"
-  },
-  {
-   "nom": "FOX Sports – Panthers 38-20 Buccaneers, feuille de match (30 nov. 2026 ; statistiques selon Sportradar)",
-   "url": "https://www.foxsports.com/nfl/week-12-carolina-panthers-vs-tampa-bay-buccaneers-nov-30-2026-game-boxscore-11296"
-  },
-  {
-   "nom": "ESPN – Programme et résultats semaine 12 2026 (scores selon Sportradar)",
-   "url": "https://www.espn.com/nfl/schedule/_/week/12"
-  },
-  {
    "nom": "ESPN – Leaders statistiques 2026 (consultés le 30 novembre)",
    "url": "https://www.espn.com/nfl/stats"
-  },
-  {
-   "nom": "theScore – Steelers 27-5 Broncos (27 nov. 2026)",
-   "url": "https://www.thescore.com/nfl/event/140744"
-  },
-  {
-   "nom": "FOX Sports – Bills 13-10 Chiefs, feuille de match (26 nov. 2026)",
-   "url": "https://www.foxsports.com/nfl/week-12-kansas-city-chiefs-vs-buffalo-bills-nov-26-2026-game-boxscore-11284"
-  },
-  {
-   "nom": "Packers.com – Rams 26-13 Packers (25 nov. 2026)",
-   "url": "https://www.packers.com/news/in-game-updates-week-12-rams-2026"
-  },
-  {
-   "nom": "VAVEL – Packers 13-26 Rams (25 nov. 2026)",
-   "url": "https://www.vavel.com/en-us/nfl/2026/11/25/1280600-packers-vs-rams-live-score-nfl.html"
-  },
-  {
-   "nom": "ClickOnDetroit (WDIV) – Bears 39-35 Lions (26 nov. 2026)",
-   "url": "https://www.clickondetroit.com/sports/2026/11/26/bears-stun-detroit-lions-on-thanksgiving-with-last-second-touchdown-to-take-control-of-nfc-north/"
-  },
-  {
-   "nom": "CBS Texas – Eagles 39-38 Cowboys (26 nov. 2026)",
-   "url": "https://www.cbsnews.com/texas/news/cowboys-blow-21-point-lead-eagles-thanksgiving-november-2026/"
-  },
-  {
-   "nom": "Philadelphia Eagles (site officiel) – Eagles 39-38 Cowboys",
-   "url": "https://www.philadelphiaeagles.com/news/game-recap-eagles-at-cowboys-thanksgiving-2026-nfl-week-12-saquon-barkley-devonta-smith-joe-milton-dak-prescott"
-  },
-  {
-   "nom": "NBC Sports (PFT) – Bills 7-3 Chiefs à la mi-temps",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-lead-chiefs-7-3-at-halftime-on-thanksgiving-night"
-  },
-  {
-   "nom": "Bengals.com – Commanders 22-20 Bengals",
-   "url": "https://www.bengals.com/news/bengals-commanders-recap-postgame-notes-quotes-stats-week-11-2026-monday-night-football"
-  },
-  {
-   "nom": "Heavy – MNF : Bengals-Commanders",
-   "url": "https://heavy.com/sports/nfl/cleveland-browns/mnf-result-bengals-blow-lead-commanders/"
-  },
-  {
-   "nom": "theScore – Broncos 38-24 Raiders",
-   "url": "https://www.thescore.com/nfl/event/140736"
-  },
-  {
-   "nom": "ESPN – Jets 27-24 Chargers",
-   "url": "https://www.espn.com/nfl/game/_/gameId/401873074/jets-chargers"
-  },
-  {
-   "nom": "NFL.com – Semaine 11 2026, ce qu'il faut retenir",
-   "url": "https://www.nfl.com/news/2026-nfl-season-week-11-what-we-learned-from-sunday-s-games"
-  },
-  {
-   "nom": "theScore – 49ers 35-10 Vikings",
-   "url": "https://www.thescore.com/nfl/event/140738"
-  },
-  {
-   "nom": "theScore – Giants 23-18 Jaguars",
-   "url": "https://www.thescore.com/nfl/event/140733"
-  },
-  {
-   "nom": "theScore – Bills 26-9 Dolphins",
-   "url": "https://www.thescore.com/nfl/event/140734"
-  },
-  {
-   "nom": "theScore – Eagles 19-16 Steelers",
-   "url": "https://www.thescore.com/nfl/event/140737"
-  },
-  {
-   "nom": "theScore – Cowboys 51-30 Titans",
-   "url": "https://www.thescore.com/nfl/event/140731"
-  },
-  {
-   "nom": "theScore – Lions 31-21 Buccaneers",
-   "url": "https://www.thescore.com/nfl/event/140730"
-  },
-  {
-   "nom": "theScore – Bears 21-13 Saints",
-   "url": "https://www.thescore.com/nfl/event/140729"
-  },
-  {
-   "nom": "theScore – Chiefs 34-7 Cardinals",
-   "url": "https://www.thescore.com/nfl/event/140728"
-  },
-  {
-   "nom": "Yahoo Sports – NFL, nouvelles du 19 au 21 novembre",
-   "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-131219200.html"
-  },
-  {
-   "nom": "NFL.com – Colts-Texans, ce qu'il faut retenir",
-   "url": "https://www.nfl.com/news/colts-texans-on-thursday-night-football-what-we-learned-from-houston-s-26-3-win"
-  },
-  {
-   "nom": "FOX Sports – Classement NFL par division",
-   "url": "https://www.foxsports.com/nfl/standings"
-  },
-  {
-   "nom": "FOX Sports – Leaders passes",
-   "url": "https://www.foxsports.com/nfl/stats?category=passing&sort=p_yds&season=2026&seasonType=reg&sortOrder=desc"
-  },
-  {
-   "nom": "FOX Sports – Leaders course",
-   "url": "https://www.foxsports.com/nfl/stats?category=rushing&season=2026&seasonType=reg"
-  },
-  {
-   "nom": "FOX Sports – Leaders réception",
-   "url": "https://www.foxsports.com/nfl/stats?category=receiving&season=2026&seasonType=reg"
-  },
-  {
-   "nom": "FOX Sports – Leaders sacks",
-   "url": "https://www.foxsports.com/nfl/stats?category=defense&sort=def_sck&season=2026&seasonType=reg&sortOrder=desc"
   }
+ ],
+ "a_verifier": [
+  "Score final de Packers-Bills (Sunday Night Football), en cours à 5h20.",
+  "Semaine 15 : Chiefs et Patriots n'apparaissent pas dans le programme consulté (exemptés ou match à une autre date) ; liste des équipes exemptes non confirmée.",
+  "Diffuseurs américains de la semaine 15 hors TNF/SNF/MNF.",
+  "Le brief évoquait une « semaine 15 » le 13 décembre : selon ESPN et Sportradar, il s'agit de la semaine 14."
  ]
 }

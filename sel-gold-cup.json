@@ -4,15 +4,15 @@
   "nom_court": "Gold Cup 2027",
   "confederation": "CONCACAF",
   "edition": "19e édition",
-  "hote": null,
+  "hote": "États-Unis, Canada",
   "dates": {
     "debut": "2027-06-17",
     "fin": "2027-07-11"
   },
   "statut": "qualifications",
   "tenant": "Mexique (2025)",
-  "maj": "7 décembre 2026",
-  "resume": "La Gold Cup 2027 (17 juin - 11 juillet 2027) étrennera une nouvelle formule à 16 équipes réparties en deux groupes de huit ; le ou les pays hôtes et les stades n'ont pas encore été annoncés par la CONCACAF. Huit sélections sont qualifiées (États-Unis, Mexique, Canada, Panama, Guyana, Sainte-Lucie, Cuba, Saint-Vincent-et-les-Grenadines), auxquelles s'ajoute l'Arabie saoudite, invitée. Les sept dernières places se joueront en mars 2027 lors d'un tour préliminaire aller-retour dont la CONCACAF a publié les affiches le 18 novembre : Jamaïque - Aruba, Costa Rica - Porto Rico, Haïti - Nicaragua, Honduras - Guyane, Guatemala - République dominicaine, Curaçao - Salvador et Suriname - Trinité-et-Tobago. Le 24 novembre 2026, la CONMEBOL et la CONCACAF ont annoncé que la Gold Cup 2027 attribuera les six places de la CONCACAF pour la Copa América 2028, organisée aux États-Unis du 9 juin au 9 juillet 2028. Le Final Four de la Ligue des nations se jouera les 25 et 28 mars 2027 au SoFi Stadium de Los Angeles.",
+  "maj": "14 décembre 2026",
+  "resume": "La Gold Cup 2027 (17 juin - 11 juillet 2027) étrennera une nouvelle formule à 16 équipes réparties en deux groupes de huit ; la CONCACAF a dévoilé le 10 décembre 2026 dix-sept des dix-huit stades retenus, seize aux États-Unis et un au Canada (BMO Field, Toronto) ; le stade de la finale doit être annoncé le 17 décembre. Huit sélections sont qualifiées (États-Unis, Mexique, Canada, Panama, Guyana, Sainte-Lucie, Cuba, Saint-Vincent-et-les-Grenadines), auxquelles s'ajoute l'Arabie saoudite, invitée. Les sept dernières places se joueront en mars 2027 lors d'un tour préliminaire aller-retour dont la CONCACAF a publié les affiches le 18 novembre : Jamaïque - Aruba, Costa Rica - Porto Rico, Haïti - Nicaragua, Honduras - Guyane, Guatemala - République dominicaine, Curaçao - Salvador et Suriname - Trinité-et-Tobago. Le 24 novembre 2026, la CONMEBOL et la CONCACAF ont annoncé que la Gold Cup 2027 attribuera les six places de la CONCACAF pour la Copa América 2028, organisée aux États-Unis du 9 juin au 9 juillet 2028. Le Final Four de la Ligue des nations se jouera les 25 et 28 mars 2027 au SoFi Stadium de Los Angeles. Selon Inside World Football, les quatre demi-finalistes seront qualifiés pour la Copa América, les deux autres places revenant aux meilleurs quarts-de-finalistes éliminés.",
   "etapes": [
     {
       "date": "2026-08-24",
@@ -48,6 +48,16 @@
       "date": "2026-11-24",
       "titre": "La CONMEBOL et la CONCACAF annoncent que la Gold Cup 2027 qualifiera six équipes pour la Copa América 2028 aux États-Unis",
       "fait": true
+    },
+    {
+      "date": "2026-12-10",
+      "titre": "La CONCACAF annonce 17 des 18 stades de la phase finale (16 aux États-Unis, 1 au Canada)",
+      "fait": true
+    },
+    {
+      "date": "2026-12-17",
+      "titre": "Annonce du stade de la finale (18e stade)",
+      "fait": false
     },
     {
       "date": "2027-03-25",
@@ -922,9 +932,78 @@
     ]
   },
   "phase_finale": {
-    "format": "16 équipes en deux groupes de huit, tirés au sort à partir de huit chapeaux de deux équipes ; chaque équipe dispute quatre matchs de groupe contre quatre adversaires différents, les quatre premiers de chaque groupe accèdent aux quarts de finale, puis demi-finales et finale sur un match.",
+    "format": "16 équipes en deux groupes de huit, tirés au sort à partir de huit chapeaux de deux équipes ; chaque équipe dispute quatre matchs de groupe contre quatre adversaires différents, les quatre premiers de chaque groupe accèdent aux quarts de finale, puis demi-finales et finale sur un match. Phase de groupes du 17 au 30 juin, quarts de finale les 3 et 4 juillet, demi-finales les 7 et 8 juillet, finale le 11 juillet 2027 (39 matchs, selon Inside World Football). La répartition des matchs par stade sera fixée après le tirage.",
     "tirage": "2027-04-08 (lieu non annoncé)",
-    "stades": []
+    "stades": [
+      {
+        "ville": "San Diego",
+        "stade": "Snapdragon Stadium"
+      },
+      {
+        "ville": "Carson (Los Angeles)",
+        "stade": "Dignity Health Sports Park"
+      },
+      {
+        "ville": "Santa Clara",
+        "stade": "Levi's Stadium"
+      },
+      {
+        "ville": "Las Vegas",
+        "stade": "Allegiant Stadium"
+      },
+      {
+        "ville": "Glendale",
+        "stade": "State Farm Stadium"
+      },
+      {
+        "ville": "Denver",
+        "stade": "Empower Field at Mile High"
+      },
+      {
+        "ville": "Mansfield",
+        "stade": "Texas Health Mansfield Stadium"
+      },
+      {
+        "ville": "Houston",
+        "stade": "Shell Energy Stadium"
+      },
+      {
+        "ville": "Houston",
+        "stade": "Reliant Stadium"
+      },
+      {
+        "ville": "Saint-Louis",
+        "stade": "Energizer Park"
+      },
+      {
+        "ville": "Cincinnati",
+        "stade": "TQL Stadium"
+      },
+      {
+        "ville": "Columbus",
+        "stade": "ScottsMiracle-Gro Field"
+      },
+      {
+        "ville": "Chester (Philadelphie)",
+        "stade": "Subaru Park"
+      },
+      {
+        "ville": "Baltimore",
+        "stade": "M&T Bank Stadium"
+      },
+      {
+        "ville": "Harrison",
+        "stade": "Sports Illustrated Stadium"
+      },
+      {
+        "ville": "New York",
+        "stade": "Etihad Park"
+      },
+      {
+        "ville": "Toronto",
+        "stade": "BMO Field"
+      }
+    ]
   },
   "buteurs": [
     {
@@ -1126,6 +1205,14 @@
     {
       "nom": "CONCACAF – Demi-finales et programme du Final Four de la Ligue des nations 2027",
       "url": "https://www.concacaf.com/competitions/nations-league/news/2027-concacaf-nations-league-semifinal-matchups-and-schedule-confirmed"
+    },
+    {
+      "nom": "CONCACAF – Villes hôtes et stades de la Gold Cup 2027 (10 décembre 2026)",
+      "url": "https://concacaf.com/competitions/gold-cup/news/concacaf-announces-host-cities-and-stadiums-for-2027-gold-cup"
+    },
+    {
+      "nom": "Inside World Football – 17 stades pour 39 matchs (11 décembre 2026)",
+      "url": "https://www.insideworldfootball.com/2026/12/11/concacaf-names-17-stadia-for-39-game-2027-gold-cup/"
     }
   ]
 }

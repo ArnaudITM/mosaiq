@@ -1,5 +1,5 @@
 {
- "maj": "13 décembre 2026 – Pas de nouveau classement depuis celui du 7 décembre (prochaine publication attendue lundi 14) (atptour.com) : top 20 ATP et Français du top 100 inchangés (Fils 6e, Van Assche 33e, Humbert 38e, Halys 45e, Géa 48e, Rinderknech 57e, Mannarino 59e, Atmane 75e, Droguet 80e, Jacquet 86e, Bonzi 93e). Top 20 WTA tel que consulté sur wtatennis.com le 7 décembre ; Françaises du top 100 : Parry (34e) confirmée, Jeanjean et Ferro non revérifiées. Next Gen ATP Finals du 9 au 13 décembre à Reggio de Calabre : Moïse Kouamé éliminé en phase de groupes (une victoire, deux défaites, selon Tennis Majors) ; demi-finales samedi 12 décembre (Landaluce-Sakamoto, Kumstat-Blanch, selon l'ATP ; résultats non vérifiés), finale dimanche 13 décembre. Six Kings Slam : 27, 28 et 30 décembre à Riyad, sans Jannik Sinner, remplacé par Daniil Medvedev, selon Tennis Uptodate (29 nov.) et A Digital Boom (5 déc.). Calendrier : exhibition Alcaraz-Fonseca jouée le 12 décembre à São Paulo (résultat non vérifié, retirée du calendrier) ; ATP Awards à partir du 14 décembre ; puis United Cup et Open d'Australie.",
+ "maj": "14 décembre 2026, 5h30 – Classement ATP : la page officielle (atptour.com) affichait encore, lors de la dernière consultation, le classement du 7 décembre ; aucune nouvelle publication vérifiée à l'heure de la mise à jour : top 20 ATP et Français du top 100 inchangés (Fils 6e, Van Assche 33e, Humbert 38e, Halys 45e, Géa 48e, Rinderknech 57e, Mannarino 59e, Atmane 75e, Droguet 80e, Jacquet 86e, Bonzi 93e). Top 20 WTA tel que consulté sur wtatennis.com le 7 décembre ; Françaises du top 100 : Parry (34e) confirmée, Jeanjean et Ferro non revérifiées. Next Gen ATP Finals (9-13 décembre, Reggio de Calabre) : Martin Landaluce titré dimanche en battant Darwin Blanch 4-0, 4-2, 3-4 (4), 4-2, invaincu de la semaine, selon l'ATP ; demi-finales samedi : Landaluce bat Sakamoto, Blanch bat Kumstat (ATP). Six Kings Slam : 27, 28 et 30 décembre à Riyad, Medvedev remplaçant Sinner (Tennis Uptodate, A Digital Boom). Exhibition Alcaraz-Fonseca du 12 décembre à São Paulo : résultat non vérifié. Prochaines échéances : ATP Awards à partir du 14 décembre, Six Kings Slam, United Cup (1er-10 janvier) et Open d'Australie (17-31 janvier).",
  "atp": {
   "date": "7 décembre 2026 (classement officiel ATP)",
   "top": [
@@ -327,98 +327,83 @@
   ]
  },
  "evenement": {
-  "nom": "Coupe Davis – Final 8",
-  "lieu": "Bologne (Italie)",
-  "dates": "24-29 novembre 2026",
+  "nom": "Next Gen ATP Finals 2026",
+  "lieu": "PalaCalafiore, Reggio de Calabre (Italie)",
+  "dates": "9-13 décembre 2026",
   "groupes": [
    {
-    "nom": "Haut de tableau",
+    "nom": "Groupe Rouge",
     "joueurs": [
-     "Tchéquie",
-     "Canada",
-     "Italie",
-     "Corée du Sud"
+     "Martin Landaluce (ESP)",
+     "Federico Cina (ITA)",
+     "Darwin Blanch (USA)",
+     "Joel Schwaerzler (AUT)"
     ]
    },
    {
-    "nom": "Bas de tableau",
+    "nom": "Groupe Bleu",
     "joueurs": [
-     "Grande-Bretagne",
-     "Allemagne",
-     "Autriche",
-     "Espagne"
+     "Moïse Kouamé (FRA)",
+     "Rei Sakamoto (JPN)",
+     "Jan Kumstat (CZE)",
+     "Pierluigi Basile (ITA)"
     ]
    }
   ],
-  "groupes_note": "Phase finale à élimination directe entre huit nations ; demi-finales : Italie 2-1 Tchéquie (27 novembre) et Espagne 2-0 Grande-Bretagne (28 novembre) ; finale : Italie 2-1 Espagne (29 novembre), selon Univers Tennis. L'Italie conserve son titre. La France n'était pas qualifiée.",
+  "groupes_note": "Composition des groupes selon Last Word on Tennis ; huit joueurs de 20 ans et moins, matchs en sets de 4 jeux. Qualifiés pour les demi-finales : Landaluce et Blanch (Rouge), Kumstat et Sakamoto (Bleu), selon l'ATP et Tennis Majors. Seul Français, Moïse Kouamé a été éliminé en phase de groupes (une victoire, deux défaites).",
   "qualifies": [
-   "Tchéquie",
-   "Canada",
-   "Italie",
-   "Corée du Sud",
-   "Grande-Bretagne",
-   "Allemagne",
-   "Autriche",
-   "Espagne"
+   "Martin Landaluce",
+   "Darwin Blanch",
+   "Jan Kumstat",
+   "Rei Sakamoto"
   ],
   "remplacants": [],
   "programme": [
    {
-    "date": "24 novembre",
+    "date": "9 décembre",
     "matchs": [
-     "Quart de finale : Tchéquie 2-0 Canada"
+     "Groupe Bleu : Kouamé bat Basile (huit balles de match sauvées, selon l'ATP)"
     ]
    },
    {
-    "date": "25 novembre",
+    "date": "10 décembre",
     "matchs": [
-     "Quart de finale : Italie 2-1 Corée du Sud"
+     "Groupe Bleu : Kumstat bat Kouamé 4-0, 4-1, 4-2"
     ]
    },
    {
-    "date": "26 novembre",
+    "date": "11 décembre",
     "matchs": [
-     "Quart de finale : Grande-Bretagne 2-1 Allemagne",
-     "Quart de finale : Espagne 2-0 Autriche"
+     "Groupe Bleu : Sakamoto bat Kouamé 4-3 (4), 4-2, 4-1",
+     "Groupe Rouge : Blanch bat Schwaerzler 4-1, 2-4, 4-3, 4-3"
     ]
    },
    {
-    "date": "27 novembre",
+    "date": "12 décembre",
     "matchs": [
-     "Demi-finale 1 : Italie 2-1 Tchéquie"
+     "Demi-finale : Landaluce bat Sakamoto 4-0, 3-4 (4), 4-2, 4-3 (4)",
+     "Demi-finale : Blanch bat Kumstat 1-4, 4-1, 4-3 (7), 4-2"
     ]
    },
    {
-    "date": "28 novembre",
+    "date": "13 décembre",
     "matchs": [
-     "Demi-finale 2 : Espagne 2-0 Grande-Bretagne"
-    ]
-   },
-   {
-    "date": "29 novembre",
-    "matchs": [
-     "Finale : Italie 2-1 Espagne"
+     "Finale : Landaluce bat Blanch 4-0, 4-2, 3-4 (4), 4-2"
     ]
    }
   ],
   "resultats": [
-   "29 novembre – Finale : Italie 2-1 Espagne (Musetti bat Jódar 6-7, 6-2, 6-1 ; Alcaraz bat Cobolli 6-2, 7-6 ; Musetti/Vavassori battent Alcaraz/Granollers 6-2, 7-5)",
-   "28 novembre – Demi-finale : Espagne 2-0 Grande-Bretagne (Jódar bat Norrie 6-2, 7-5 ; Alcaraz bat Fery 6-2, 6-1 ; double non joué)",
-   "27 novembre – Demi-finale : Italie 2-1 Tchéquie (Musetti bat Menšík 6-3, 6-4 ; Lehečka bat Cobolli 6-2, 1-6, 6-3 ; Musetti/Vavassori battent Lehečka/Macháč 3-6, 6-1, 7-6 (4))",
-   "26 novembre – Quart de finale : Espagne 2-0 Autriche (Mérida bat Schwärzler 6-4, 6-4 ; Jódar bat Rodionov 2-6, 6-0, 6-1 ; double non joué)",
-   "26 novembre – Quart de finale : Grande-Bretagne 2-1 Allemagne (Norrie bat Struff 6-3, 3-6, 6-2 ; Zverev bat Fery 6-3, 6-2 ; Patten/Skupski battent Krawietz/Pütz 6-2, 7-6 (6))",
-   "25 novembre – Quart de finale : Italie 2-1 Corée du Sud (Musetti bat Hong Seong-chan 6-0, 7-6 (5) ; Kwon Soon-woo bat Cobolli 3-6, 7-6 (3), 7-6 (5) ; Berrettini/Vavassori battent Chung Hyeon/Kwon Soon-woo 7-6 (2), 7-6 (11))",
-   "24 novembre – Quart de finale : Tchéquie 2-0 Canada (Macháč bat Draxl 6-2, 3-6, 6-2 ; Lehečka bat Auger-Aliassime 7-6 (4), 6-2 ; double non joué)"
+   "13 décembre – Finale : Martin Landaluce bat Darwin Blanch 4-0, 4-2, 3-4 (4), 4-2 en 89 minutes (ATP)",
+   "12 décembre – Demi-finale : Darwin Blanch bat Jan Kumstat 1-4, 4-1, 4-3 (7), 4-2 (ATP)",
+   "12 décembre – Demi-finale : Martin Landaluce bat Rei Sakamoto 4-0, 3-4 (4), 4-2, 4-3 (4) (ATP)",
+   "11 décembre – Groupe Bleu : Rei Sakamoto bat Moïse Kouamé 4-3 (4), 4-2, 4-1 (Tennis Majors)",
+   "11 décembre – Groupe Rouge : Darwin Blanch bat Joel Schwaerzler 4-1, 2-4, 4-3, 4-3 (ATP)",
+   "10 décembre – Groupe Bleu : Jan Kumstat bat Moïse Kouamé 4-0, 4-1, 4-2 (ATP)",
+   "9 décembre – Groupe Bleu : Moïse Kouamé bat Pierluigi Basile (ATP)"
   ],
-  "texte": "L'Italie a remporté la Coupe Davis pour la quatrième année consécutive en battant l'Espagne 2-1 dimanche en finale à Bologne, selon Univers Tennis : Lorenzo Musetti a battu Rafael Jódar 6-7, 6-2, 6-1, Carlos Alcaraz a égalisé face à Flavio Cobolli (6-2, 7-6), puis Musetti et Andrea Vavassori ont gagné le double décisif 6-2, 7-5 contre Alcaraz et Marcel Granollers. Privée de Jannik Sinner, l'Italie devient la première nation depuis les États-Unis (1968-1972) à s'imposer quatre fois de suite, selon la même source ; Musetti termine la semaine invaincu en cinq matchs."
+  "texte": "L'Espagnol Martin Landaluce, tête de série n°1, a remporté dimanche les Next Gen ATP Finals à Reggio de Calabre en battant l'Américain Darwin Blanch 4-0, 4-2, 3-4 (4), 4-2 en 89 minutes, selon l'ATP, qui souligne qu'il a traversé la semaine sans perdre un match. Il avait déjà battu Blanch en phase de groupes (4-1, 4-2, 4-3), selon Tennis Temple. En demi-finales samedi, Landaluce avait éliminé le Japonais Rei Sakamoto et Blanch le Tchèque Jan Kumstat, selon l'ATP. Il succède à l'Américain Learner Tien, vainqueur en 2025."
  },
  "calendrier": [
-  {
-   "dates": "9-13 décembre 2026",
-   "nom": "Next Gen ATP Finals (demi-finales Landaluce-Sakamoto et Kumstat-Blanch le 12 décembre ; finale le 13 décembre)",
-   "lieu": "Reggio de Calabre (Italie)",
-   "type": "Next Gen ATP Finals"
-  },
   {
    "dates": "à partir du 14 décembre 2026",
    "nom": "Semaine des ATP Awards (dont le prix Stefan Edberg du fair-play)",
@@ -446,11 +431,11 @@
  ],
  "infos": [
   {
-   "titre": "Next Gen ATP Finals : finale dimanche à Reggio de Calabre",
-   "texte": "Les demi-finales des Next Gen ATP Finals opposaient samedi Martin Landaluce à Rei Sakamoto et Jan Kumstat à Darwin Blanch, selon l'ATP : Landaluce et Kumstat ont terminé la phase de groupes invaincus, Blanch s'est qualifié en battant Joel Schwaerzler vendredi (4-1, 2-4, 4-3, 4-3). Les résultats des demi-finales n'avaient pas pu être vérifiés au moment de la mise à jour ; la finale est prévue dimanche 13 décembre.",
+   "titre": "Next Gen ATP Finals : Landaluce sacré, invaincu",
+   "texte": "Martin Landaluce a remporté dimanche les Next Gen ATP Finals à Reggio de Calabre en battant Darwin Blanch 4-0, 4-2, 3-4 (4), 4-2, selon l'ATP, qui précise que l'Espagnol de 20 ans a terminé la semaine invaincu. La veille, il avait battu Rei Sakamoto 4-0, 3-4 (4), 4-2, 4-3 (4) en demi-finale, tandis que Blanch avait renversé Jan Kumstat 1-4, 4-1, 4-3 (7), 4-2, selon l'ATP et Tennis Majors. Le Français Moïse Kouamé avait été éliminé en phase de groupes.",
    "source": {
-    "nom": "ATP Tour – Next Gen ATP Finals 2026, résultats (11 déc. 2026)",
-    "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-results"
+    "nom": "ATP Tour – Landaluce remporte les Next Gen ATP Finals (13 déc. 2026)",
+    "url": "https://www.atptour.com/en/news/landaluce-blanch-next-gen-atp-finals-2026-final-sunday"
    }
   },
   {
@@ -656,16 +641,24 @@
  ],
  "sources": [
   {
-   "nom": "ATP Tour – Next Gen ATP Finals 2026, résultats (11 déc. 2026)",
+   "nom": "ATP Tour – Landaluce remporte les Next Gen ATP Finals (13 déc. 2026)",
+   "url": "https://www.atptour.com/en/news/landaluce-blanch-next-gen-atp-finals-2026-final-sunday"
+  },
+  {
+   "nom": "Tennis Majors – Blanch bat Kumstat et rejoint Landaluce en finale (13 déc. 2026)",
+   "url": "https://www.tennismajors.com/atp/next-gen-atp-finals/blanch-stuns-kumstat-to-reach-the-next-gen-atp-finals-final-where-landaluce-awaits-868314.html"
+  },
+  {
+   "nom": "Tennis Temple – Landaluce remporte les Next Gen ATP Finals (13 déc. 2026)",
+   "url": "https://en.tennistemple.com/actu/martin-landaluce-wins-next-gen-atp-finals-after/EcpYa"
+  },
+  {
+   "nom": "ATP Tour – Next Gen ATP Finals 2026, demi-finales (12 déc. 2026)",
    "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-results"
   },
   {
    "nom": "Tennis Majors – Sakamoto bat Kouamé et rejoint les demi-finales (11 déc. 2026)",
    "url": "https://www.tennismajors.com/atp/next-gen-atp-finals/sakamoto-beats-kouame-to-reach-next-gen-atp-finals-semi-finals-will-face-landaluce-868255.html"
-  },
-  {
-   "nom": "ATP – Next Gen ATP Finals 2026 : résultats",
-   "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-results"
   },
   {
    "nom": "ATP – Next Gen ATP Finals 2026 : programme",

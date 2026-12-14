@@ -3,55 +3,55 @@
  "nom": "Serie A",
  "pays": "Italie",
  "saison": "2026-27",
- "maj": "14e journée terminée ; 15e journée en cours : Udinese 2-3 Frosinone (vendredi 11) et les trois matchs du samedi 12 décembre (Cagliari 0-0 Venise, Lecce 0-1 Sassuolo, Côme 2-1 Bologne) sont intégrés ; ces huit clubs comptent 15 matchs, les douze autres 14. Évolution arrêtée à la 14e journée (15e incomplète). Buteurs : relevé Foot Mercato du 12 décembre au matin, aucun buteur du samedi (Thorstvedt, Jacobo Ramón, Álex Valle, Ferguson) dans la liste au seuil de 5 buts ; passeurs : relevé Foot Mercato du 8 décembre (après la 14e journée), passes décisives des 11 et 12 décembre non intégrées",
+ "maj": "15e journée en cours : 18 des 20 clubs ont joué leur 15e match (vendredi 11, samedi 12 et dimanche 13 décembre intégrés : Lazio 2-1 Roma, Inter 3-3 Torino, Parme 1-0 Fiorentina, Naples 1-1 Milan le dimanche) ; restent Atalanta-Genoa (lundi 14, 18 h 30) et Juventus-Monza (lundi 14, 20 h 45), ces quatre clubs comptent 14 matchs. Évolution arrêtée à la 14e journée (15e incomplète). Buteurs et passeurs : relevés Foot Mercato consultés le lundi 14 décembre au matin (intègrent les buts du dimanche : Malen 14, Lautaro Martínez 7, Noslin 7, Pulisic 6, Adams 6)",
  "classement": [
   {
    "pos": 1,
    "club": "Lazio",
-   "j": 14,
-   "g": 11,
+   "j": 15,
+   "g": 12,
    "n": 3,
    "p": 0,
-   "bp": 32,
-   "bc": 12,
-   "pts": 36,
-   "forme": "VNVVN"
+   "bp": 34,
+   "bc": 13,
+   "pts": 39,
+   "forme": "NVVNV"
   },
   {
    "pos": 2,
-   "club": "Roma",
-   "j": 14,
+   "club": "Inter",
+   "j": 15,
    "g": 10,
-   "n": 3,
+   "n": 4,
    "p": 1,
-   "bp": 40,
-   "bc": 12,
-   "pts": 33,
-   "forme": "VVVVD"
+   "bp": 43,
+   "bc": 24,
+   "pts": 34,
+   "forme": "VNVNN"
   },
   {
    "pos": 3,
-   "club": "Inter",
-   "j": 14,
+   "club": "Milan",
+   "j": 15,
    "g": 10,
-   "n": 3,
+   "n": 4,
    "p": 1,
-   "bp": 40,
-   "bc": 21,
-   "pts": 33,
-   "forme": "DVNVN"
+   "bp": 31,
+   "bc": 15,
+   "pts": 34,
+   "forme": "VVVVN"
   },
   {
    "pos": 4,
-   "club": "Milan",
-   "j": 14,
+   "club": "Roma",
+   "j": 15,
    "g": 10,
    "n": 3,
-   "p": 1,
-   "bp": 30,
+   "p": 2,
+   "bp": 41,
    "bc": 14,
    "pts": 33,
-   "forme": "VVVVV"
+   "forme": "VVVDD"
   },
   {
    "pos": 5,
@@ -104,14 +104,14 @@
   {
    "pos": 9,
    "club": "Naples",
-   "j": 14,
+   "j": 15,
    "g": 5,
-   "n": 4,
+   "n": 5,
    "p": 5,
-   "bp": 19,
-   "bc": 15,
-   "pts": 19,
-   "forme": "DNVND"
+   "bp": 20,
+   "bc": 16,
+   "pts": 20,
+   "forme": "NVNDN"
   },
   {
    "pos": 10,
@@ -152,14 +152,14 @@
   {
    "pos": 13,
    "club": "Torino",
-   "j": 14,
+   "j": 15,
    "g": 4,
-   "n": 3,
+   "n": 4,
    "p": 7,
-   "bp": 18,
-   "bc": 22,
-   "pts": 15,
-   "forme": "DNDDN"
+   "bp": 21,
+   "bc": 25,
+   "pts": 16,
+   "forme": "NDDNN"
   },
   {
    "pos": 14,
@@ -188,14 +188,14 @@
   {
    "pos": 16,
    "club": "Fiorentina",
-   "j": 14,
+   "j": 15,
    "g": 3,
    "n": 3,
-   "p": 8,
+   "p": 9,
    "bp": 20,
-   "bc": 30,
+   "bc": 31,
    "pts": 12,
-   "forme": "VNDDV"
+   "forme": "NDDVD"
   },
   {
    "pos": 17,
@@ -211,6 +211,18 @@
   },
   {
    "pos": 18,
+   "club": "Parme",
+   "j": 15,
+   "g": 3,
+   "n": 2,
+   "p": 10,
+   "bp": 11,
+   "bc": 26,
+   "pts": 11,
+   "forme": "DDDDV"
+  },
+  {
+   "pos": 19,
    "club": "Venise",
    "j": 15,
    "g": 3,
@@ -222,7 +234,7 @@
    "forme": "VDNVN"
   },
   {
-   "pos": 19,
+   "pos": 20,
    "club": "Udinese",
    "j": 15,
    "g": 2,
@@ -232,25 +244,13 @@
    "bc": 33,
    "pts": 9,
    "forme": "DNVDD"
-  },
-  {
-   "pos": 20,
-   "club": "Parme",
-   "j": 14,
-   "g": 2,
-   "n": 2,
-   "p": 10,
-   "bp": 10,
-   "bc": 26,
-   "pts": 8,
-   "forme": "VDDDD"
   }
  ],
  "buteurs": [
   {
    "joueur": "Donyell Malen",
    "club": "Roma",
-   "buts": 13
+   "buts": 14
   },
   {
    "joueur": "Gustavo Varela",
@@ -278,6 +278,16 @@
    "buts": 8
   },
   {
+   "joueur": "Lautaro Martínez",
+   "club": "Inter",
+   "buts": 7
+  },
+  {
+   "joueur": "Tijjani Noslin",
+   "club": "Lazio",
+   "buts": 7
+  },
+  {
    "joueur": "Anastasios Douvikas",
    "club": "Côme",
    "buts": 7
@@ -288,13 +298,8 @@
    "buts": 6
   },
   {
-   "joueur": "Tijjani Noslin",
-   "club": "Lazio",
-   "buts": 6
-  },
-  {
-   "joueur": "Mirko Osmajić",
-   "club": "Genoa",
+   "joueur": "Christian Pulisic",
+   "club": "Milan",
    "buts": 6
   },
   {
@@ -303,33 +308,23 @@
    "buts": 6
   },
   {
+   "joueur": "Ché Adams",
+   "club": "Torino",
+   "buts": 6
+  },
+  {
+   "joueur": "Mirko Osmajić",
+   "club": "Genoa",
+   "buts": 6
+  },
+  {
    "joueur": "Mateo Pellegrino",
    "club": "Fiorentina",
    "buts": 6
   },
   {
-   "joueur": "Lautaro Martínez",
-   "club": "Inter",
-   "buts": 5
-  },
-  {
    "joueur": "Rodrigo Mora",
    "club": "Roma",
-   "buts": 5
-  },
-  {
-   "joueur": "Christian Pulisic",
-   "club": "Milan",
-   "buts": 5
-  },
-  {
-   "joueur": "Ché Adams",
-   "club": "Torino",
-   "buts": 5
-  },
-  {
-   "joueur": "Daniel Maldini",
-   "club": "Cagliari",
    "buts": 5
   },
   {
@@ -340,6 +335,11 @@
   {
    "joueur": "Matías Soulé",
    "club": "Roma",
+   "buts": 5
+  },
+  {
+   "joueur": "Daniel Maldini",
+   "club": "Cagliari",
    "buts": 5
   },
   {
@@ -365,13 +365,18 @@
    "passes": 7
   },
   {
+   "joueur": "Juan Miranda",
+   "club": "Bologne",
+   "passes": 6
+  },
+  {
    "joueur": "Adrien Rabiot",
    "club": "Milan",
    "passes": 6
   },
   {
-   "joueur": "Juan Miranda",
-   "club": "Bologne",
+   "joueur": "Gvidas Gineitis",
+   "club": "Torino",
    "passes": 5
   },
   {
@@ -390,6 +395,21 @@
    "passes": 5
   },
   {
+   "joueur": "Fares Ghedjemis",
+   "club": "Frosinone",
+   "passes": 5
+  },
+  {
+   "joueur": "Nico Paz",
+   "club": "Côme",
+   "passes": 5
+  },
+  {
+   "joueur": "Alessio Zerbin",
+   "club": "Frosinone",
+   "passes": 4
+  },
+  {
    "joueur": "Paulo Dybala",
    "club": "Roma",
    "passes": 4
@@ -400,22 +420,7 @@
    "passes": 4
   },
   {
-   "joueur": "Fares Ghedjemis",
-   "club": "Frosinone",
-   "passes": 4
-  },
-  {
    "joueur": "Giorgi Kvernadze",
-   "club": "Frosinone",
-   "passes": 4
-  },
-  {
-   "joueur": "Nico Paz",
-   "club": "Côme",
-   "passes": 4
-  },
-  {
-   "joueur": "Romano Schmid",
    "club": "Frosinone",
    "passes": 4
   },
@@ -423,10 +428,15 @@
    "joueur": "Yan Couto",
    "club": "Côme",
    "passes": 4
+  },
+  {
+   "joueur": "Romano Schmid",
+   "club": "Frosinone",
+   "passes": 4
   }
  ],
  "derniere_journee": {
-  "label": "15e journée (en cours : matchs du vendredi 11 et du samedi 12 décembre)",
+  "label": "15e journée (en cours : matchs du vendredi 11 au dimanche 13 décembre ; Atalanta-Genoa et Juventus-Monza le lundi 14)",
   "matchs": [
    {
     "dom": "Udinese",
@@ -447,6 +457,26 @@
     "dom": "Côme",
     "ext": "Bologne",
     "score": "2-1"
+   },
+   {
+    "dom": "Lazio",
+    "ext": "Roma",
+    "score": "2-1"
+   },
+   {
+    "dom": "Inter",
+    "ext": "Torino",
+    "score": "3-3"
+   },
+   {
+    "dom": "Parme",
+    "ext": "Fiorentina",
+    "score": "1-0"
+   },
+   {
+    "dom": "Naples",
+    "ext": "Milan",
+    "score": "1-1"
    }
   ]
  },
@@ -534,16 +564,28 @@
  },
  "sources": [
   {
+   "nom": "Foot Mercato – résultats du dimanche 13 décembre 2026 avec buteurs (Lazio 2-1 Roma, Inter 3-3 Torino, Parme 1-0 Fiorentina, Naples 1-1 Milan)",
+   "url": "https://www.footmercato.net/live/2026-12-13"
+  },
+  {
+   "nom": "Foot Mercato – programme du lundi 14 décembre 2026 (Atalanta-Genoa, Juventus-Monza)",
+   "url": "https://www.footmercato.net/live/2026-12-14"
+  },
+  {
+   "nom": "Foot Mercato – buteurs Serie A 2026/2027 (relevé du 14 déc. 2026)",
+   "url": "https://www.footmercato.net/italie/serie-a/buteur"
+  },
+  {
+   "nom": "Foot Mercato – passeurs Serie A 2026/2027 (relevé du 14 déc. 2026)",
+   "url": "https://www.footmercato.net/italie/serie-a/passeur"
+  },
+  {
    "nom": "Foot Mercato – résultats du samedi 12 décembre 2026 (Ligue 1, Premier League, Liga, Serie A, Bundesliga) avec buteurs",
    "url": "https://www.footmercato.net/live/2026-12-12"
   },
   {
    "nom": "Medicine Hat News (The Canadian Press/AP) – Hambourg 1-3 Schalke, Udinese 2-3 Frosinone, Auxerre 1-1 Toulouse, Elche 0-0 Séville (11 déc. 2026)",
    "url": "https://medicinehatnews.com/sports/national-sports/2026/12/11/schalke-and-frosinone-grab-three-goal-wins-as-struggling-elche-celebrates-point-against-sevilla/"
-  },
-  {
-   "nom": "Foot Mercato – buteurs Serie A 2026/2027 (relevé du 12 déc. 2026)",
-   "url": "https://www.footmercato.net/italie/serie-a/buteur"
   },
   {
    "nom": "Foot Mercato – résultats du lundi 7 décembre 2026 (Venise 2-1 Sassuolo, Fiorentina 3-1 Cagliari)",
@@ -600,14 +642,6 @@
   {
    "nom": "Sky Sport – Bologne-Roma 1-0, notes du match (4 déc. 2026)",
    "url": "https://sport.sky.it/calcio/serie-a/2026/12/04/bologna-roma-pagelle"
-  },
-  {
-   "nom": "Foot Mercato – buteurs Serie A 2026/2027",
-   "url": "https://www.footmercato.net/italie/serie-a/buteur"
-  },
-  {
-   "nom": "Foot Mercato – passeurs Serie A 2026/2027 (relevé du 8 déc. 2026)",
-   "url": "https://www.footmercato.net/italie/serie-a/passeur"
   }
  ]
 }

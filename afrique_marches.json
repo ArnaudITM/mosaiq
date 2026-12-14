@@ -1,15 +1,15 @@
 {
- "maj": "Mise à jour du samedi 12 décembre 2026 (Paris), séance du vendredi 11/12. Cours : Brent, or, cuivre, cacao et café arabica au 11/12 (Trading Economics, cotations relevées en soirée, chiffres parfois divergents entre tableau et texte) ; cobalt au 3/12 (cotation inchangée au 9/12) ; rand, shilling kényan, livre égyptienne et cedi (début de séance) au 11/12 (Trading Economics) ; franc CFA au 11/12 (cours de référence BCE) ; naira (NFEM) et dirham au 9/12 ; birr au 8/12 (enchère NBE n° 34) ; shilling tanzanien au 4/12. Taux directeurs : aucune nouvelle décision depuis le 11/12 ; la CBK (Kenya) a maintenu son taux à 8,75 % le 9/12 ; BCEAO 3 % et 5 % (2/12), CBN 23 % (24/11), SARB 7,25 % (19/11), Banque du Ghana 11 % (18/11) ; aucune nouvelle décision BEAC trouvée depuis le 28/9 ; Bank Al-Maghrib se réunit le 15/12 et la Banque centrale d'Égypte le 17/12. La suspension des exportations congolaises de cobalt est en vigueur depuis le 30/11. Vérifié le dimanche 13/12 : pas de séance depuis le 11/12 (week-end), aucune nouvelle décision de banque centrale africaine relevée.",
+ "maj": "Mise à jour du lundi 14 décembre 2026 (vers 5 h 30, Paris). Cours : Brent (règlement de 84,77 dollars confirmé par Kaohoon International), or, cuivre, cacao et café arabica au vendredi 11/12 (Trading Economics), avec indication des cours de lundi matin en Asie pour le Brent et l'or ; cobalt au 3/12 ; rand, shilling kényan, livre égyptienne et cedi au 11/12 (Trading Economics) ; franc CFA au 11/12 (cours de référence BCE) ; naira (NFEM) au 10/12 (WithinNigeria) ; dirham au 9/12 ; birr au 8/12 ; shilling tanzanien au 4/12. Taux directeurs : aucune nouvelle décision depuis le 11/12 ; CBK (Kenya) 8,75 % le 9/12 ; BCEAO 3 % (2/12) ; CBN 23 % (24/11) ; SARB 7,25 % (19/11) ; Banque du Ghana 11 % (18/11) ; Bank Al-Maghrib se réunit le 15/12 et la Banque centrale d'Égypte le 17/12. Pas de séance de change ni de matières premières depuis vendredi (week-end).",
  "convention": "Cours en unités de monnaie locale pour 1 dollar. La variation sur un mois est négative quand la monnaie locale s'est affaiblie face au dollar.",
  "devises": [
   {
    "code": "NGN",
    "nom": "naira nigérian",
    "pays": "Nigeria",
-   "usd": 1393.67,
-   "date": "2026-12-09",
-   "var_1m": "-4,4 %",
-   "note": "Clôture du marché officiel (NFEM) du mercredi 9/12 selon Nairametrics : 1 393,67 nairas pour 1 dollar en moyenne pondérée (environ 1 393), contre environ 1 390 lors de la séance précédente, le naira cédant 3 nairas dans le sillage du raffermissement du dollar après la hausse des taux de la Fed. WithinNigeria indique le même cours officiel (1 393,67) et un marché parallèle à 1 515 nairas le 10/12. Clôture NFEM du 10/12 non trouvée. Variation calculée par rapport à la clôture NFEM du 9 octobre (1 332,49), soit sur environ deux mois. Trading Economics affiche par ailleurs 1 367,79 nairas pour 1 dollar le 11/12 (−1,74 % sur un mois), une cotation qui ne correspond pas au marché officiel NFEM et n'a pas été retenue."
+   "usd": 1395.29,
+   "date": "2026-12-10",
+   "var_1m": "-4,5 %",
+   "note": "Moyenne pondérée du marché officiel (NFEM) du jeudi 10/12 selon WithinNigeria : 1 395,29 nairas pour 1 dollar (clôture à 1 395,50, fourchette de 1 393,05 à 1 400 ; taux central de la CBN : 1 394,79), contre 1 393,67 le 9/12 (Nairametrics). Aucun cours officiel du vendredi 11/12 n'était publié au moment de la rédaction de l'article. Sur le marché parallèle, les cambistes vendaient le dollar entre 1 500 et 1 515 nairas le 11/12 au matin, selon le même site. Variation calculée par rapport à la clôture NFEM du 9 octobre (1 332,49), soit sur environ deux mois."
   },
   {
    "code": "ZAR",
@@ -99,7 +99,7 @@
    "valeur": 3726,
    "date": "2026-12-11",
    "var_1m": "-3,9 %",
-   "enjeu": "Ressource clé du Ghana, du Mali, du Burkina Faso, de l'Afrique du Sud et du Soudan. L'once a rebondi le vendredi 11/12 à 3 725,94 dollars (+1,15 %, +42,37 dollars) après la forte baisse de la veille, selon Trading Economics, qui attribue ce mouvement à un léger repli du dollar et aux turbulences boursières ; le métal reste en voie de perdre environ 2 % sur la semaine, le dollar évoluant près d'un plus haut de 21 mois sur fond d'anticipations de nouveaux resserrements de la Fed. Variation de −3,88 % sur un mois et de −13,31 % sur un an selon le même site."
+   "enjeu": "Ressource clé du Ghana, du Mali, du Burkina Faso, de l'Afrique du Sud et du Soudan. L'once a rebondi le vendredi 11/12 à 3 725,94 dollars (+1,15 %, +42,37 dollars) après la forte baisse de la veille, selon Trading Economics, qui attribue ce mouvement à un léger repli du dollar et aux turbulences boursières ; le métal reste en voie de perdre environ 2 % sur la semaine, le dollar évoluant près d'un plus haut de 21 mois sur fond d'anticipations de nouveaux resserrements de la Fed. Variation de −3,88 % sur un mois et de −13,31 % sur un an selon le même site. Lundi 14/12 au matin, l'once progressait de 0,4 % à 3 744 dollars, selon Reuters (via Business Standard)."
   },
   {
    "nom": "Pétrole Brent",
@@ -107,7 +107,7 @@
    "valeur": 84.77,
    "date": "2026-12-11",
    "var_1m": "-11,5 %",
-   "enjeu": "Concerne directement le Nigeria, l'Angola, l'Algérie et la Libye. Le Brent a chuté d'environ 6 % le vendredi 11/12, vers 85 dollars le baril (84,77 dollars, −5,41 dollars, dans le tableau de Trading Economics ; 84,49 dans le texte du même site), au plus bas depuis le 10 août, selon Trading Economics : des développements politiques aux États-Unis et en Israël ont ravivé l'espoir d'un apaisement du conflit avec l'Iran, malgré un avertissement de l'AIE sur les perturbations de l'offre. Le Brent perd environ 7 % sur la semaine et 11,5 % sur un mois. L'OPEP+ a reporté le 29/11 sa décision sur la production de 2027 à sa réunion du 6 juin 2027."
+   "enjeu": "Concerne directement le Nigeria, l'Angola, l'Algérie et la Libye. Le Brent a chuté d'environ 6 % le vendredi 11/12, vers 85 dollars le baril (84,77 dollars, −5,41 dollars, dans le tableau de Trading Economics ; 84,49 dans le texte du même site), au plus bas depuis le 10 août, selon Trading Economics : des développements politiques aux États-Unis et en Israël ont ravivé l'espoir d'un apaisement du conflit avec l'Iran, malgré un avertissement de l'AIE sur les perturbations de l'offre. Le Brent perd environ 7 % sur la semaine et 11,5 % sur un mois. L'OPEP+ a reporté le 29/11 sa décision sur la production de 2027 à sa réunion du 6 juin 2027. Lundi 14/12 au matin (Asie), le Brent remontait à environ 85,4 dollars (+0,74 % par rapport au règlement de vendredi), selon Kaohoon International ; Reuters indiquait 85,01 dollars (+0,3 %)."
   },
   {
    "nom": "Cuivre (COMEX)",
@@ -1251,6 +1251,18 @@
   {
    "nom": "Trading Economics – café arabica (11/12/2026)",
    "url": "https://tradingeconomics.com/commodity/coffee"
+  },
+  {
+   "nom": "WithinNigeria – Dollar to Naira Today, December 11, 2026 (NFEM du 10/12)",
+   "url": "https://www.withinnigeria.com/2026/12/11/dollar-to-naira-today-december-11-2026-official-cbn-and-black-market-rates/"
+  },
+  {
+   "nom": "Kaohoon International – Japan Leads Asian Stock Rebound (14/12/2026 ; Brent, WTI, or)",
+   "url": "https://www.kaohooninternational.com/markets/596412"
+  },
+  {
+   "nom": "Reuters via Business Standard – Asian markets bounce after Wall Street rebound (14/12/2026)",
+   "url": "https://www.business-standard.com/markets/news/asian-markets-bounce-after-wall-street-rebound-eases-ai-led-sell-off-fears-126121400058_1.html"
   }
  ]
 }

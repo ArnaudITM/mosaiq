@@ -11,8 +11,8 @@
   },
   "statut": "qualifications",
   "tenant": "Sénégal (2025, titre rétabli par le TAS le 24 novembre 2026)",
-  "maj": "30 novembre 2026",
-  "resume": "Après quatre des six journées de la phase de groupes des éliminatoires, neuf des 24 places sont attribuées : les trois pays hôtes (Kenya, Ouganda, Tanzanie) et six qualifiés sur le terrain (Maroc, Sénégal, Cameroun, Bénin, Burkina Faso, Mali). Les 5e et 6e journées, prévues du 22 au 30 mars 2027, attribueront les 15 places restantes. Le 24 novembre 2026, le Tribunal arbitral du sport a rendu au Sénégal le titre de la CAN 2025, que la CAF avait attribué au Maroc sur tapis vert. La Fédération royale marocaine a indiqué « explorer les voies de recours » contre cette sentence ; au 29 novembre, aucun recours devant le Tribunal fédéral suisse (délai de 30 jours après notification de la sentence motivée) n'avait été officiellement annoncé, selon Senego.",
+  "maj": "14 décembre 2026",
+  "resume": "Après quatre des six journées de la phase de groupes des éliminatoires, neuf des 24 places sont attribuées : les trois pays hôtes (Kenya, Ouganda, Tanzanie) et six qualifiés sur le terrain (Maroc, Sénégal, Cameroun, Bénin, Burkina Faso, Mali). Les 5e et 6e journées, prévues du 22 au 30 mars 2027, attribueront les 15 places restantes. Le 24 novembre 2026, le Tribunal arbitral du sport a rendu au Sénégal le titre de la CAN 2025, que la CAF avait attribué au Maroc sur tapis vert. La Fédération royale marocaine a indiqué « explorer les voies de recours » contre cette sentence ; au 29 novembre, aucun recours devant le Tribunal fédéral suisse (délai de 30 jours après notification de la sentence motivée) n'avait été officiellement annoncé, selon Senego. La CAF a désigné le 21 novembre 2026 six villes hôtes (Nairobi au Kenya ; Dar es Salaam, Arusha et Zanzibar en Tanzanie ; Kampala et Hoima en Ouganda), selon Afrik-Foot, puis annoncé le 11 décembre que chacun des trois pays organiserait une cérémonie d'ouverture ; les lieux du match d'ouverture, de la finale et du tirage au sort restent à annoncer.",
   "etapes": [
     {
       "date": "2026-03-25",
@@ -35,8 +35,18 @@
       "fait": true
     },
     {
+      "date": "2026-11-21",
+      "titre": "La CAF désigne les six villes hôtes (Nairobi, Dar es Salaam, Arusha, Zanzibar, Kampala, Hoima)",
+      "fait": true
+    },
+    {
       "date": "2026-11-24",
       "titre": "Le TAS rend le titre de la CAN 2025 au Sénégal",
+      "fait": true
+    },
+    {
+      "date": "2026-12-11",
+      "titre": "La CAF annonce une cérémonie d'ouverture dans chacun des trois pays hôtes",
       "fait": true
     },
     {
@@ -1625,7 +1635,7 @@
     ]
   },
   "phase_finale": {
-    "format": "24 équipes du 19 juin au 17 juillet 2027, première CAN co-organisée par trois pays et première en Afrique de l'Est depuis 1976. Liste des stades et villes du match d'ouverture et de la finale non encore confirmées par la CAF ; les stades ci-dessous sont les sites candidats.",
+    "format": "24 équipes du 19 juin au 17 juillet 2027, première CAN co-organisée par trois pays et première en Afrique de l'Est depuis 1976. Six villes hôtes désignées par la CAF le 21 novembre 2026 : Nairobi (Kenya, deux stades), Dar es Salaam, Arusha et Zanzibar (Tanzanie, quatre stades), Kampala et Hoima (Ouganda, deux stades). Trois cérémonies d'ouverture, une par pays hôte (CAF, 11 décembre 2026). La liste officielle des stades, les sites du match d'ouverture et de la finale et le lieu du tirage au sort n'ont pas encore été publiés ; les stades ci-dessous sont les sites candidats situés dans les villes retenues.",
     "tirage": null,
     "stades": [
       {
@@ -1637,20 +1647,12 @@
         "stade": "Talanta Sports Stadium (Raila Odinga International Stadium)"
       },
       {
-        "ville": "Nairobi",
-        "stade": "Nyayo National Stadium"
-      },
-      {
         "ville": "Kampala",
         "stade": "Mandela National Stadium (Namboole)"
       },
       {
         "ville": "Hoima",
         "stade": "Hoima City Stadium"
-      },
-      {
-        "ville": "Lira",
-        "stade": "Akii Bua Stadium"
       },
       {
         "ville": "Dar es Salaam",
@@ -1876,6 +1878,18 @@
     {
       "nom": "Médias24 – Me Ezzouate préconise un recours contre la sentence du TAS",
       "url": "https://medias24.com/2026/11/24/can-2025-me-ezzouate-preconise-un-recours-contre-la-sentence-du-tas-1794559/"
+    },
+    {
+      "nom": "Afrik-Foot – CAN 2027 : les 6 villes hôtes annoncées (21 novembre 2026)",
+      "url": "https://www.afrik-foot.com/can-2027-les-6-villes-hotes-annoncees"
+    },
+    {
+      "nom": "AllAfrica – La CAF dévoile les six villes hôtes (21 novembre 2026)",
+      "url": "https://fr.allafrica.com/stories/202611210271.html"
+    },
+    {
+      "nom": "CAF – Une cérémonie d'ouverture dans chacun des trois pays hôtes (11 décembre 2026)",
+      "url": "https://www.cafonline.com/fr/afcon/news/le-kenya-la-tanzanie-et-l-ouganda-accueilleront-chacun-une-ceremonie-d-ouverture-de-l-historique-totalenergies-caf-can-pamoja-2027/"
     }
   ]
 }
