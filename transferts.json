@@ -1,5 +1,5 @@
 {
- "maj": "14 décembre 2026",
+ "maj": "15 décembre 2026",
  "fenetre": "Mercato d'hiver : ouverture le 1er janvier 2027 (dates selon les pays)",
  "dates_fenetre": [
   {
@@ -33,6 +33,136 @@
  ],
  "items": [
   {
+   "joueur": "Walid Regragui",
+   "de": "",
+   "vers": "Rennes",
+   "championnat": "ligue-1",
+   "type": "entraîneur",
+   "statut": "officiel",
+   "texte": "Walid Regragui devient le nouvel entraîneur du Stade Rennais, annonce Foot Mercato, qui présente l'information comme officielle (lundi 14 décembre). La durée du contrat n'a pas été vérifiée.",
+   "source": {
+    "nom": "Foot Mercato",
+    "url": "https://www.footmercato.net/a3649800651020703997-walid-regragui-devient-le-nouvel-entraineur-du-stade-rennais"
+   },
+   "date": "2026-12-14"
+  },
+  {
+   "joueur": "Dario Osorio",
+   "de": "",
+   "vers": "Crystal Palace",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "avancé",
+   "texte": "Le prêt du joueur à Crystal Palace devrait devenir définitif, une obligation d'achat conditionnelle étant en jeu, selon l'Evening Standard cité par la revue de presse de Sky Sports (journaux du lundi 14 décembre). Montant non précisé ; pas d'annonce officielle vue.",
+   "source": {
+    "nom": "Sky Sports (d'après l'Evening Standard)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk"
+   },
+   "date": "2026-12-14"
+  },
+  {
+   "joueur": "Hamza Abdelkarim",
+   "de": "Barça",
+   "vers": "OL",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "L'OL serait passé à l'offensive pour l'attaquant de 18 ans, selon Foot Mercato (14 décembre). Le quotidien Sport, repris par Foot Mercato le 12 décembre, évoquait déjà un prêt de six mois, l'intérêt de plusieurs clubs de Ligue 1 et de Bundesliga, et une légère avance de l'Ajax ; le joueur, sous contrat jusqu'en 2030, est blessé jusqu'à la fin de l'année. Rien d'officiel.",
+   "source": {
+    "nom": "Foot Mercato",
+    "url": "https://www.footmercato.net/a8659411613008401947-lolympique-lyonnais-fonce-sur-la-pepite-du-barca-hamza-abdelkarim"
+   },
+   "date": "2026-12-14"
+  },
+  {
+   "joueur": "Yanis Messaoudi",
+   "de": "",
+   "vers": "Arsenal",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Arsenal serait « très chaud » sur le joueur, selon une information présentée comme exclusive par Foot Mercato (14 décembre), qui la classe dans son actualité de Serie A. Ni offre ni montant vérifiés.",
+   "source": {
+    "nom": "Foot Mercato",
+    "url": "https://www.footmercato.net/a6737353968531098766-arsenal-tres-chaud-sur-yanis-messaoudi"
+   },
+   "date": "2026-12-14",
+   "a_verifier": "Club actuel non vérifié (titre de l'article seul consulté)"
+  },
+  {
+   "joueur": "Julián Álvarez",
+   "de": "Atlético",
+   "vers": "PSG",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "La presse espagnole relance la piste menant l'attaquant argentin au PSG, rapporte Foot Mercato (14 décembre). Aucune offre vérifiée ; rien d'officiel.",
+   "source": {
+    "nom": "Foot Mercato",
+    "url": "https://www.footmercato.net/a640856837649944023-mercato-psg-la-presse-espagnole-relance-la-piste-julian-alvarez"
+   },
+   "date": "2026-12-14"
+  },
+  {
+   "joueur": "Jérémy Doku",
+   "de": "Man City",
+   "vers": "PSG",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le PSG proposerait un contrat important à l'ailier belge, selon Walid Acherchour (RMC), cité par Sport.fr et relayé par Mercato Minute (14 décembre). Aucun montant ni accord entre clubs rapporté ; rien d'officiel.",
+   "source": {
+    "nom": "Mercato Minute (Sport.fr, d'après RMC)",
+    "url": "https://mercatominute.fr/mercato-paris-pose-un-gros-contrat-sur-la-table-de-cette-star-de-manchestercity/"
+   },
+   "date": "2026-12-14",
+   "a_verifier": "Titre relayé par un agrégateur ; article d'origine non consulté"
+  },
+  {
+   "joueur": "Ibrahim Rabbaj",
+   "de": "Chelsea",
+   "vers": "PSG",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le PSG s'intéresserait au joueur de 17 ans de Chelsea, selon le journaliste Ben Jacobs (GiveMeSport), cité par Sport.fr et relayé par Mercato Minute (14 décembre). Aucune offre rapportée.",
+   "source": {
+    "nom": "Mercato Minute (Sport.fr, d'après GiveMeSport)",
+    "url": "https://mercatominute.fr/un-prodige-de-17-ans-de-chelsea-affole-enrique/"
+   },
+   "date": "2026-12-14",
+   "a_verifier": "Titre relayé par un agrégateur ; article d'origine non consulté"
+  },
+  {
+   "joueur": "Pierre-Emerick Aubameyang",
+   "de": "La Corogne",
+   "vers": "",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Deux clubs de Ligue 1, non identifiés, auraient fait une proposition à l'attaquant gabonais de 37 ans, selon Sport.fr citant Foot Mercato, relayé par Mercato Minute (14 décembre). Le 9 décembre, Foot Mercato parlait seulement de deux clubs qui le suivent, La Corogne pouvant se montrer réticente à un départ cet hiver. Rien d'officiel.",
+   "source": {
+    "nom": "Mercato Minute (Sport.fr, d'après Foot Mercato)",
+    "url": "https://mercatominute.fr/mercato-deux-clubs-de-ligue-1-font-une-proposition-a-aubameyang/"
+   },
+   "date": "2026-12-14",
+   "a_verifier": "La « proposition » n'est vue que dans le titre relayé ; Foot Mercato évoquait un simple suivi le 9 décembre"
+  },
+  {
+   "joueur": "Kevin De Bruyne",
+   "de": "Naples",
+   "vers": "PSV",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "avancé",
+   "texte": "Le milieu belge de 35 ans pourrait rejoindre le PSV Eindhoven, dont l'entraîneur Peter Bosz a dit à ESPN lui avoir « déjà parlé » ; le club néerlandais aurait formulé une offre de 5 millions d'euros, bonus compris, selon La Dernière Heure citée par Foot Mercato (13 décembre). Rien d'officiel.",
+   "source": {
+    "nom": "Foot Mercato (d'après La Dernière Heure)",
+    "url": "https://www.footmercato.net/a221425192265543799-naples-transfert-imminent-pour-kevin-de-bruyne"
+   },
+   "date": "2026-12-13"
+  },
+  {
    "joueur": "Senny Mayulu",
    "de": "PSG",
    "vers": "",
@@ -60,20 +190,6 @@
     "url": "https://www.skysports.com/football/transfer-paper-talk"
    },
    "date": "2026-12-13"
-  },
-  {
-   "joueur": "Hamza Abdelkarim",
-   "de": "Barça",
-   "vers": "",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Plusieurs clubs de Ligue 1, non nommés, ainsi que des clubs de Bundesliga et l'Ajax, qui aurait une légère avance, s'intéresseraient à un prêt de six mois (opération envisagée) de l'attaquant de 18 ans, sous contrat jusqu'en 2030 et blessé jusqu'à la fin de l'année, selon le quotidien Sport repris par Foot Mercato (12 décembre). Rien d'officiel.",
-   "source": {
-    "nom": "Foot Mercato (d'après Sport)",
-    "url": "https://www.footmercato.net/a4495216013863729653-fc-barcelone-des-clubs-de-ligue-1-flairent-le-gros-coup-hamza-abdelkarim"
-   },
-   "date": "2026-12-12"
   },
   {
    "joueur": "Breno Sales",
@@ -116,118 +232,6 @@
     "url": "https://www.skysports.com/football/transfer-paper-talk"
    },
    "date": "2026-12-11"
-  },
-  {
-   "joueur": "David Raum",
-   "de": "Leipzig",
-   "vers": "Milan",
-   "championnat": "bundesliga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "L'AC Milan voudrait devancer Manchester United pour le latéral gauche allemand dès janvier, selon TEAMtalk cité par la revue de presse de Sky Sports (11 décembre). Manchester United pensait pouvoir le recruter à prix réduit, selon Football Insider (FootballTransfers, 8 décembre). Aucune offre officielle.",
-   "source": {
-    "nom": "Sky Sports (d'après TEAMtalk)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk"
-   },
-   "date": "2026-12-11"
-  },
-  {
-   "joueur": "Joshua Zirkzee",
-   "de": "Man United",
-   "vers": "Côme",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Côme aurait entamé des discussions avec l'entourage de l'attaquant néerlandais et préparerait une offre de prêt avec option d'achat, Manchester United en demandant environ 25 millions d'euros, selon le journaliste Nicolò Schira cité par Football365 (11 décembre). Naples était aussi cité, Il Roma ayant rapporté le 8 décembre un accord du joueur pour un départ en Campanie (FootballTransfers). Rien d'officiel.",
-   "source": {
-    "nom": "Football365 (d'après Nicolò Schira)",
-    "url": "https://www.football365.com/news/man-utd-striker-transfer-given-green-light-pochettino-overruled-21m-offer-seal-deal"
-   },
-   "date": "2026-12-11"
-  },
-  {
-   "joueur": "Alex Scott",
-   "de": "Bournemouth",
-   "vers": "Chelsea",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "avancé",
-   "texte": "Chelsea se rapprocherait d'un accord pour le milieu de Bournemouth en vue du mercato de janvier, le journaliste Simon Phillips affirmant que l'opération est « pratiquement conclue », selon FootballTransfers (10 décembre) ; Bournemouth s'intéresserait à un prêt de Valentín Barco. Aucun montant ni annonce officielle.",
-   "source": {
-    "nom": "FootballTransfers (d'après Simon Phillips)",
-    "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/chelsea-transfer-news-today-antonio-nusa-alex-scott-10-december"
-   },
-   "date": "2026-12-10"
-  },
-  {
-   "joueur": "Lamine Camara",
-   "de": "Monaco",
-   "vers": "Liverpool",
-   "championnat": "ligue-1",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Liverpool aurait ouvert des discussions pour le milieu international sénégalais de 22 ans, selon le journaliste Nicolò Schira, cité par EPL Index (10 décembre) ; Monaco en demanderait 70 millions d'euros. Aucune offre officielle annoncée.",
-   "source": {
-    "nom": "EPL Index (d'après Nicolò Schira)",
-    "url": "https://eplindex.com/153330/journalist-liverpool-in-talks-over-e70m-january-deal.html"
-   },
-   "date": "2026-12-10"
-  },
-  {
-   "joueur": "Antonio Nusa",
-   "de": "Leipzig",
-   "vers": "Chelsea",
-   "championnat": "bundesliga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Chelsea suivrait l'ailier norvégien de 21 ans, valorisé autour de 100 millions d'euros, et pourrait concurrencer Arsenal, selon le Daily Mail cité par FootballTransfers (10 décembre). Aucune approche rapportée.",
-   "source": {
-    "nom": "FootballTransfers (d'après le Daily Mail)",
-    "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/chelsea-transfer-news-today-antonio-nusa-alex-scott-10-december"
-   },
-   "date": "2026-12-10"
-  },
-  {
-   "joueur": "Alejandro Balde",
-   "de": "Barça",
-   "vers": "Man United",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Manchester United souhaiterait recruter le latéral gauche en janvier, le Barça étant prêt à vendre pour environ 40 millions d'euros, selon TEAMtalk (10 décembre) ; le journaliste espagnol Juan Jesus évoque une vente cet hiver poussée par Deco. Aucun accord rapporté.",
-   "source": {
-    "nom": "TEAMtalk",
-    "url": "https://www.teamtalk.com/manchester-united/alejandro-balde-manchester-united-barcelona-january-transfer-latest"
-   },
-   "date": "2026-12-10"
-  },
-  {
-   "joueur": "Jarrad Branthwaite",
-   "de": "Everton",
-   "vers": "Man United",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Une piste hivernale serait écartée : de faux agents du défenseur ont approché Manchester United, et sa clause de 75 millions de livres ne serait activable qu'en été, selon le Daily Mail cité par Football365 (10 décembre).",
-   "source": {
-    "nom": "Football365 (d'après le Daily Mail)",
-    "url": "https://www.football365.com/news/man-utd-fooled-fake-agents-75m-transfer-target-january-deal-called-off"
-   },
-   "date": "2026-12-10"
-  },
-  {
-   "joueur": "Pierre-Emerick Aubameyang",
-   "de": "La Corogne",
-   "vers": "",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Deux clubs de Ligue 1, non identifiés, suivent l'attaquant gabonais de 37 ans (7 buts en 12 matchs de Liga), selon Foot Mercato (9 décembre) ; La Corogne pourrait se montrer réticente à le laisser partir cet hiver.",
-   "source": {
-    "nom": "Foot Mercato",
-    "url": "https://www.footmercato.net/a9209416930897971772-mercato-pierre-emerick-aubameyang-ne-laisse-pas-insensible-2-clubs-de-ligue-1"
-   },
-   "date": "2026-12-09"
   }
  ]
 }

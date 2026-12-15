@@ -1,8 +1,8 @@
 {
- "maj": "14 décembre 2026",
+ "maj": "15 décembre 2026",
  "bourse": {
   "date": "2026-12-11",
-  "note": "Séance du vendredi 11 décembre : le Nasdaq a gagné 1,09 % à 23 587,96 et le S&P 500 0,28 % à 7 066,17, tandis que le Dow Jones a cédé 0,31 % à 48 993,88, la hausse étant portée par Broadcom (+8,72 %), Meta (+5,85 %), Micron (+6,62 %) et Nvidia (+1,56 %), alors que l'énergie reculait de 4,81 % ; sur la semaine, le S&P 500 perd 3,16 %, selon Portfolio Terminal. Cours issus des pages de cotation de MarketAlleys (données Finnhub), variations recoupées par Portfolio Terminal ; Alphabet : action de catégorie A (GOOGL) ; TSMC : ADR (TSM) à la Bourse de New York, clôture du 11 décembre relevée sur StockAnalysis (cours précédent 324,26 dollars).",
+  "note": "Cours de clôture du vendredi 11 décembre, ceux du lundi 14 décembre n'ayant pas pu être vérifiés titre par titre ; lundi, le Nasdaq a reculé de 1,18 % à 23 308,75, le S&P 500 de 1,15 % à 6 984,58 et le Dow Jones de 1,01 % à 48 499,55, selon Portfolio Terminal (Alphabet : action GOOGL ; TSMC : ADR coté à New York).",
   "titres": [
    {
     "nom": "Nvidia",
@@ -63,6 +63,10 @@
   ],
   "sources": [
    {
+    "nom": "Portfolio Terminal – Stock Market Close December 14, 2026",
+    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-14-2026"
+   },
+   {
     "nom": "Portfolio Terminal – Stock Market Close December 11, 2026",
     "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
    },
@@ -97,28 +101,6 @@
   ]
  },
  "agenda": [
-  {
-   "date": "2026-12-14",
-   "titre": "Rivian : accès anticipé à la conduite assistée « Point to Point »",
-   "lieu": "États-Unis",
-   "theme": "auto",
-   "texte": "Rivian ouvre « la semaine prochaine » à un groupe restreint de clients l'accès anticipé à sa conduite assistée mains libres, concurrente du FSD de Tesla, avant un déploiement plus large attendu mi-2027, selon TechCrunch ; date exacte non communiquée.",
-   "source": {
-    "nom": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/"
-   }
-  },
-  {
-   "date": "2026-12-14",
-   "titre": "Oracle publie ses résultats trimestriels",
-   "lieu": "États-Unis",
-   "theme": "ia",
-   "texte": "Oracle doit présenter le 14 décembre après la clôture de Wall Street les résultats de son deuxième trimestre de l'exercice 2027, scrutés pour ses investissements dans les centres de données d'IA ; le consensus attend un bénéfice par action de 1,93 dollar, selon MarketAlleys.",
-   "source": {
-    "nom": "MarketAlleys",
-    "url": "https://www.marketalleys.com/post/nvidia-closes-at-127-53-after-1-56-rise-on-dec-11-2026-12-12"
-   }
-  },
   {
    "date": "2026-12-15",
    "titre": "Perspectives du marché solaire européen 2026-2030",
@@ -276,6 +258,19 @@
  ],
  "modeles": [
   {
+   "date": "2026-12-14",
+   "nom": "DeepSeek V4.1-Flash-1214",
+   "editeur": "DeepSeek",
+   "pays": "Chine",
+   "type": "ouvert",
+   "usage": "modèle de langage, pilotage autonome d'un ordinateur",
+   "note": "Nouvelle version du modèle Flash de DeepSeek, publiée avec des poids ouverts sous licence MIT et capable de piloter un ordinateur de bureau de façon autonome, selon VentureBeat.",
+   "source": {
+    "nom": "VentureBeat – DeepSeek V4.1-Flash-1214",
+    "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"
+   }
+  },
+  {
    "date": "2026-12-11",
    "nom": "GPT-6.3 Astra",
    "editeur": "OpenAI",
@@ -364,19 +359,6 @@
    "source": {
     "nom": "The Defiant – Midjourney V9 adds live image previews and 4K upscaling",
     "url": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling"
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "nom": "RM-1",
-   "editeur": "Reflection Robotics",
-   "pays": "États-Unis",
-   "type": "fermé",
-   "usage": "robotique industrielle",
-   "note": "Premier modèle de fondation de la start-up, fondé sur les transformeurs, destiné à piloter les bras robotisés existants et à apprendre des tâches d'usine (tri, vissage) après une courte démonstration, entraîné sur des dizaines de milliers d'heures de vidéo réelle sans simulation ; testé chez des industriels non nommés, sans publication des poids annoncée, selon TechCrunch.",
-   "source": {
-    "nom": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
    }
   }
  ],
@@ -514,16 +496,16 @@
    }
   },
   {
-   "quand": "15 décembre",
-   "date_tri": "2026-12-15",
-   "titre": "Publication du Quality Jobs Act européen",
-   "acteur": "Commission européenne",
-   "theme": "regulation",
+   "quand": "semaine du 14 décembre",
+   "date_tri": "2026-12-18",
+   "titre": "Rivian : accès anticipé à la conduite assistée « Point to Point »",
+   "acteur": "Rivian",
+   "theme": "auto",
    "statut": "officiel",
-   "texte": "La commissaire à l'Emploi Roxana Mînzatu a présenté au Financial Times ce texte ciblé sur la gestion algorithmique, la sous-traitance et les risques pour la santé au travail ; des projets prévoient qu'un humain, et non une IA, décide des licenciements, selon AI Weekly.",
+   "texte": "Rivian devait ouvrir cette semaine à un groupe restreint de clients l'accès anticipé à sa conduite assistée mains libres, concurrente du FSD de Tesla, avant un déploiement plus large attendu mi-2027, selon TechCrunch ; date exacte non communiquée.",
    "source": {
-    "nom": "AI Weekly",
-    "url": "https://aiweekly.co/alerts/eus-mnzatu-warns-firms-not-to-hand-hr-to-ai-ahead-of-dec-15-act"
+    "nom": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/"
    }
   },
   {

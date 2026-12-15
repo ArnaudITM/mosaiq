@@ -3,7 +3,7 @@
  "nom": "Liga",
  "pays": "Espagne",
  "saison": "2026-27",
- "maj": "16e journée en cours : Elche 0-0 Séville (vendredi 11), les quatre matchs du samedi 12 et les quatre du dimanche 13 décembre (Atlético 2-2 Valence, La Corogne 1-1 Athletic Bilbao, Real Sociedad 2-0 Getafe, Real Madrid 5-0 Osasuna) sont intégrés ; reste Espanyol-Celta Vigo lundi 14 décembre au soir. Barça, Real Madrid, Atlético et Real Sociedad comptent 17 matchs ; Espanyol et Celta 15 ; les autres clubs 16. Évolution prolongée à la 16e journée (les six clubs suivis, qui forment le top 6, l'ont jouée). À points égaux, ordre à la différence de buts (la Liga départage d'abord par les confrontations directes). Buteurs : relevé Foot Mercato du 13 décembre complété avec les buts du dimanche selon Foot Mercato (Mbappé 15, Grimaldo 8). Passeurs : relevé Foot Mercato du 13 décembre, passes décisives du dimanche non intégrées",
+ "maj": "16e journée terminée (vendredi 11 au lundi 14 décembre 2026). Dernier match intégré : Espanyol 1-1 Celta Vigo (lundi 14 décembre, Javi Hernández 16e, I. Moriba 84e), selon Foot Mercato. Barça, Real Madrid, Atlético et Real Sociedad comptent 17 matchs, les autres clubs 16. Évolution à jour jusqu'à la 16e journée. À points égaux, ordre à la différence de buts (la Liga départage d'abord par les confrontations directes). Buteurs : relevé Foot Mercato du 13 décembre complété avec les buts du dimanche selon Foot Mercato (Mbappé 15, Grimaldo 8) ; les buteurs du lundi ne figuraient pas dans cette liste et leur total n'a pas été vérifié. Passeurs : relevé Foot Mercato du 13 décembre, passes décisives du dimanche et du lundi non intégrées",
  "classement": [
   {
    "pos": 1,
@@ -151,6 +151,17 @@
   },
   {
    "pos": 13,
+   "club": "Espanyol",
+   "j": 16,
+   "g": 4,
+   "n": 6,
+   "p": 6,
+   "bp": 17,
+   "bc": 17,
+   "pts": 18
+  },
+  {
+   "pos": 14,
    "club": "Rayo Vallecano",
    "j": 16,
    "g": 5,
@@ -159,17 +170,6 @@
    "bp": 18,
    "bc": 30,
    "pts": 18
-  },
-  {
-   "pos": 14,
-   "club": "Espanyol",
-   "j": 15,
-   "g": 4,
-   "n": 5,
-   "p": 6,
-   "bp": 16,
-   "bc": 16,
-   "pts": 17
   },
   {
    "pos": 15,
@@ -186,14 +186,14 @@
   {
    "pos": 16,
    "club": "Celta Vigo",
-   "j": 15,
+   "j": 16,
    "g": 2,
-   "n": 7,
+   "n": 8,
    "p": 6,
-   "bp": 13,
-   "bc": 18,
-   "pts": 13,
-   "forme": "DNDDD"
+   "bp": 14,
+   "bc": 19,
+   "pts": 14,
+   "forme": "NDDDN"
   },
   {
    "pos": 17,
@@ -413,7 +413,7 @@
   }
  ],
  "derniere_journee": {
-  "label": "16e journée (en cours : matchs du 11 au 13 décembre ; Espanyol-Celta Vigo lundi 14 décembre)",
+  "label": "16e journée (vendredi 11 au lundi 14 décembre 2026)",
   "matchs": [
    {
     "dom": "Elche",
@@ -459,6 +459,11 @@
     "dom": "Real Madrid",
     "ext": "Osasuna",
     "score": "5-0"
+   },
+   {
+    "dom": "Espanyol",
+    "ext": "Celta Vigo",
+    "score": "1-1"
    }
   ]
  },
@@ -545,6 +550,10 @@
   }
  },
  "sources": [
+  {
+   "nom": "Foot Mercato – résultats du lundi 14 décembre 2026 avec buteurs (Hull 2-0 Tottenham, Espanyol 1-1 Celta Vigo, Atalanta 3-0 Genoa, Juventus 1-2 Monza)",
+   "url": "https://www.footmercato.net/live/2026-12-14"
+  },
   {
    "nom": "Foot Mercato – résultats du dimanche 13 décembre 2026 (Ligue 1, Premier League, Liga) avec buteurs",
    "url": "https://www.footmercato.net/live/2026-12-13"

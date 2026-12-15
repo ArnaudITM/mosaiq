@@ -1,56 +1,7 @@
 {
- "semaine": "14 – 27 décembre 2026",
+ "semaine": "15 – 29 décembre 2026",
  "fuseau": "Heures de Paris (UTC+1). null = heure non confirmée par les sources consultées.",
  "evenements": [
-  {
-   "date": "2026-12-14",
-   "heure": "00:50",
-   "pays": "Japon",
-   "type": "indicateur",
-   "titre": "Enquête Tankan de la Banque du Japon (4e trimestre)",
-   "attendu": "Indice des grands industriels : 24 au 3e trimestre, selon LiteFinance",
-   "enjeu": "Baromètre du moral des entreprises japonaises, quatre jours avant la décision de la Banque du Japon du 18 décembre.",
-   "source": {
-    "nom": "LiteFinance – calendrier de la semaine du 7 au 13 décembre 2026",
-    "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-07122026-13122026/"
-   }
-  },
-  {
-   "date": "2026-12-14",
-   "heure": null,
-   "pays": "États-Unis",
-   "type": "politique",
-   "titre": "Ouverture du sommet du G20 à Miami (Doral, Floride), les 14 et 15 décembre",
-   "enjeu": "Sommet annuel des principales économies, sous présidence américaine.",
-   "source": {
-    "nom": "Wikipédia – sommet du G20 de 2026",
-    "url": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"
-   }
-  },
-  {
-   "date": "2026-12-14",
-   "heure": null,
-   "pays": "États-Unis",
-   "type": "résultats",
-   "titre": "Résultats trimestriels d'Oracle (après la clôture de Wall Street)",
-   "enjeu": "Premier test de la semaine pour les valeurs liées à l'intelligence artificielle, après la forte baisse de la tech américaine le 10 décembre.",
-   "source": {
-    "nom": "Stockti – calendrier des résultats du 14 au 18 décembre 2026",
-    "url": "https://stockti.com/earnings-calendar/dec-14-18-2026"
-   }
-  },
-  {
-   "date": "2026-12-15",
-   "heure": "08:00",
-   "pays": "Royaume-Uni",
-   "type": "indicateur",
-   "titre": "Rapport sur le marché du travail (Office for National Statistics)",
-   "enjeu": "Emploi et salaires britanniques, deux jours avant la décision de la Banque d'Angleterre du 17 décembre.",
-   "source": {
-    "nom": "FinanceCalendar – décembre 2026",
-    "url": "https://www.financecalendar.com/events/month/2026-12/"
-   }
-  },
   {
    "date": "2026-12-15",
    "heure": "14:30",
@@ -61,6 +12,18 @@
    "source": {
     "nom": "FinanceCalendar – décembre 2026",
     "url": "https://www.financecalendar.com/events/month/2026-12/"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "heure": null,
+   "pays": "États-Unis",
+   "type": "politique",
+   "titre": "Deuxième et dernier jour du sommet du G20 à Miami (Doral, Floride)",
+   "enjeu": "Sommet annuel des principales économies, sous présidence américaine.",
+   "source": {
+    "nom": "Wikipédia – sommet du G20 de 2026",
+    "url": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"
    }
   },
   {
@@ -198,18 +161,6 @@
   },
   {
    "date": "2026-12-21",
-   "heure": "14:30",
-   "pays": "États-Unis",
-   "type": "indicateur",
-   "titre": "Indice d'activité nationale de la Fed de Chicago (novembre)",
-   "enjeu": "Indicateur composite de l'activité américaine, en début d'une semaine raccourcie par Noël ; l'Insee n'a aucune publication prévue du 21 au 24 décembre.",
-   "source": {
-    "nom": "Finviz – calendrier économique (semaine du 21 décembre 2026)",
-    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-21"
-   }
-  },
-  {
-   "date": "2026-12-21",
    "heure": null,
    "pays": "Chine",
    "type": "banque centrale",
@@ -233,50 +184,14 @@
    }
   },
   {
-   "date": "2026-12-22",
-   "heure": "19:00",
-   "pays": "États-Unis",
-   "type": "indicateur",
-   "titre": "Masse monétaire (statistique H.6 de la Réserve fédérale)",
-   "enjeu": "Publication statistique de la Fed (13 h, heure de New York).",
-   "source": {
-    "nom": "Réserve fédérale – calendrier de décembre 2026 (13 h, heure de New York)",
-    "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
-   }
-  },
-  {
    "date": "2026-12-23",
    "heure": "14:30",
    "pays": "États-Unis",
    "type": "indicateur",
    "titre": "Indice des prix PCE de novembre et PIB du 3e trimestre (troisième estimation)",
-   "enjeu": "Mesure d'inflation privilégiée par la Fed, deux semaines après la hausse de taux du 9 décembre (PCE à 3,8 % sur douze mois au dernier relevé, selon Latin Times).",
+   "enjeu": "Mesure d'inflation privilégiée par la Fed, deux semaines après la hausse de taux du 9 décembre (PCE à 3,8 % sur douze mois au dernier relevé, selon Latin Times). Commandes de biens durables, revenus et dépenses des ménages paraissent à la même heure, puis les ventes de logements neufs à 16 h.",
    "source": {
     "nom": "Finviz – calendrier économique ; Matasec – Upcoming Events, December 2026",
-    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-21"
-   }
-  },
-  {
-   "date": "2026-12-23",
-   "heure": "14:30",
-   "pays": "États-Unis",
-   "type": "indicateur",
-   "titre": "Commandes de biens durables, revenus et dépenses des ménages (novembre), puis ventes de logements neufs à 16 h",
-   "enjeu": "Série de statistiques avancée avant Noël, publiée le même matin que l'indice PCE et le PIB.",
-   "source": {
-    "nom": "Finviz – calendrier économique (semaine du 21 décembre 2026)",
-    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-21"
-   }
-  },
-  {
-   "date": "2026-12-24",
-   "heure": "14:30",
-   "pays": "États-Unis",
-   "type": "indicateur",
-   "titre": "Inscriptions hebdomadaires au chômage",
-   "enjeu": "Seul indicateur majeur d'une séance écourtée à Wall Street.",
-   "source": {
-    "nom": "Finviz – calendrier économique (semaine du 21 décembre 2026)",
     "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-21"
    }
   },
@@ -286,7 +201,7 @@
    "pays": "États-Unis",
    "type": "marchés",
    "titre": "Veille de Noël : clôture anticipée de Wall Street (13 h, heure de New York)",
-   "enjeu": "Séance écourtée et volumes réduits avant la fermeture du 25 décembre.",
+   "enjeu": "Séance écourtée avant la fermeture du 25 décembre ; les inscriptions hebdomadaires au chômage sont publiées à 14 h 30, selon Finviz.",
    "source": {
     "nom": "Markets Unpacked – calendrier économique de décembre 2026",
     "url": "https://www.marketsunpacked.com/2026/11/december-2026-economic-calendar-dates.html"
@@ -331,5 +246,5 @@
    }
   }
  ],
- "non_trouve": "Aucun rendez-vous économique notable sourcé pour le dimanche 20 et le week-end des 26 et 27 décembre ; l'Insee n'annonce aucune publication du 21 au 24 décembre. Écartés pour respecter la limite de trois rendez-vous par jour : IPC canadien de novembre (14/12, 14 h 30), statistiques d'activité chinoises de novembre (15/12 vers 3 h à Paris, selon FinanceCalendar), indice du coût du travail du 3e trimestre (Insee, 15/12, 8 h 45), production industrielle américaine (16/12, 15 h 15), décision de la Riksbank (16/12, 9 h 30), Note de conjoncture de décembre de l'Insee (16/12, embargo à 17 h), climat des affaires Insee (17/12, 8 h 45), indice des prix à la consommation japonais de novembre, dette de Maastricht du 3e trimestre et indices de prix de production (Insee, 18/12, 8 h 45), résultats de Nike, Lennar, FedEx, Micron, Accenture et Carnival (16-18/12, selon Stockti). Non vérifiés : PMI flash britannique et américain (date non confirmée), fermeture des places européennes le 28/12 (Boxing Day reporté), éventuelle réunion de l'OPEP+ (aucune annoncée dans la fenêtre)."
+ "non_trouve": "Aucun rendez-vous économique notable sourcé pour le dimanche 20 ni du 26 au 29 décembre ; l'Insee n'annonce aucune publication du 21 au 24 décembre. Écartés pour respecter la limite de trois rendez-vous par jour et de dix-huit au total : indice d'activité de la Fed de Chicago (21/12, 14 h 30), masse monétaire américaine (22/12, 19 h), rapport britannique sur le marché du travail (15/12, 8 h, selon FinanceCalendar), statistiques d'activité chinoises de novembre (15/12 vers 3 h à Paris, selon FinanceCalendar), indice du coût du travail du 3e trimestre (Insee, 15/12, 8 h 45), production industrielle américaine (16/12, 15 h 15), décision de la Riksbank (16/12, 9 h 30), Note de conjoncture de décembre de l'Insee (16/12, embargo à 17 h), climat des affaires Insee (17/12, 8 h 45), indice des prix à la consommation japonais de novembre, dette de Maastricht du 3e trimestre et indices de prix de production (Insee, 18/12, 8 h 45), résultats de Nike, Lennar, FedEx, Micron, Accenture et Carnival (16-18/12, selon Stockti). Non vérifiés : PMI flash britannique et américain (date non confirmée), fermeture des places européennes le 28/12 (Boxing Day reporté), éventuelle réunion de l'OPEP+ (aucune annoncée dans la fenêtre)."
 }

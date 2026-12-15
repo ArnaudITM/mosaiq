@@ -3,7 +3,7 @@
  "nom": "Serie A",
  "pays": "Italie",
  "saison": "2026-27",
- "maj": "15e journée en cours : 18 des 20 clubs ont joué leur 15e match (vendredi 11, samedi 12 et dimanche 13 décembre intégrés : Lazio 2-1 Roma, Inter 3-3 Torino, Parme 1-0 Fiorentina, Naples 1-1 Milan le dimanche) ; restent Atalanta-Genoa (lundi 14, 18 h 30) et Juventus-Monza (lundi 14, 20 h 45), ces quatre clubs comptent 14 matchs. Évolution arrêtée à la 14e journée (15e incomplète). Buteurs et passeurs : relevés Foot Mercato consultés le lundi 14 décembre au matin (intègrent les buts du dimanche : Malen 14, Lautaro Martínez 7, Noslin 7, Pulisic 6, Adams 6)",
+ "maj": "15e journée terminée (vendredi 11 au lundi 14 décembre 2026) ; les 20 clubs comptent 15 matchs. Derniers matchs intégrés, lundi 14 décembre, selon Foot Mercato : Atalanta 3-0 Genoa (Elmas 28e, Krstović 56e, Scamacca 90e+1) et Juventus 1-2 Monza (Woltemade 35e ; I. Touré 77e, Gatti contre son camp 87e). Évolution prolongée à la 15e journée. À points égaux, ordre à la différence de buts puis aux buts marqués. Buteurs : relevé Foot Mercato du lundi 14 décembre au matin complété avec le but de Krstović (10) ; les totaux d'Elmas, Scamacca, Woltemade et I. Touré n'ont pas été vérifiés. Passeurs : relevé Foot Mercato du 14 décembre au matin, passes décisives du lundi non intégrées",
  "classement": [
   {
    "pos": 1,
@@ -80,14 +80,14 @@
   {
    "pos": 7,
    "club": "Juventus",
-   "j": 14,
+   "j": 15,
    "g": 7,
    "n": 3,
-   "p": 4,
-   "bp": 23,
-   "bc": 15,
+   "p": 5,
+   "bp": 24,
+   "bc": 17,
    "pts": 24,
-   "forme": "VNVDV"
+   "forme": "NVDVD"
   },
   {
    "pos": 8,
@@ -103,6 +103,18 @@
   },
   {
    "pos": 9,
+   "club": "Atalanta",
+   "j": 15,
+   "g": 6,
+   "n": 4,
+   "p": 5,
+   "bp": 28,
+   "bc": 27,
+   "pts": 22,
+   "forme": "VNVNV"
+  },
+  {
+   "pos": 10,
    "club": "Naples",
    "j": 15,
    "g": 5,
@@ -114,28 +126,16 @@
    "forme": "NVNDN"
   },
   {
-   "pos": 10,
-   "club": "Atalanta",
-   "j": 14,
-   "g": 5,
-   "n": 4,
-   "p": 5,
-   "bp": 25,
-   "bc": 27,
-   "pts": 19,
-   "forme": "DVNVN"
-  },
-  {
    "pos": 11,
    "club": "Genoa",
-   "j": 14,
+   "j": 15,
    "g": 5,
    "n": 2,
-   "p": 7,
+   "p": 8,
    "bp": 15,
-   "bc": 22,
+   "bc": 25,
    "pts": 17,
-   "forme": "VDVDN"
+   "forme": "DVDND"
   },
   {
    "pos": 12,
@@ -164,14 +164,14 @@
   {
    "pos": 14,
    "club": "Monza",
-   "j": 14,
-   "g": 4,
+   "j": 15,
+   "g": 5,
    "n": 1,
    "p": 9,
-   "bp": 22,
-   "bc": 29,
-   "pts": 13,
-   "forme": "DDVDV"
+   "bp": 24,
+   "bc": 30,
+   "pts": 16,
+   "forme": "DVDVV"
   },
   {
    "pos": 15,
@@ -258,13 +258,13 @@
    "buts": 12
   },
   {
-   "joueur": "Marcus Thuram",
-   "club": "Inter",
-   "buts": 9
-  },
-  {
    "joueur": "Nikola Krstović",
    "club": "Atalanta",
+   "buts": 10
+  },
+  {
+   "joueur": "Marcus Thuram",
+   "club": "Inter",
    "buts": 9
   },
   {
@@ -436,7 +436,7 @@
   }
  ],
  "derniere_journee": {
-  "label": "15e journée (en cours : matchs du vendredi 11 au dimanche 13 décembre ; Atalanta-Genoa et Juventus-Monza le lundi 14)",
+  "label": "15e journée (vendredi 11 au lundi 14 décembre 2026)",
   "matchs": [
    {
     "dom": "Udinese",
@@ -477,6 +477,16 @@
     "dom": "Naples",
     "ext": "Milan",
     "score": "1-1"
+   },
+   {
+    "dom": "Atalanta",
+    "ext": "Genoa",
+    "score": "3-0"
+   },
+   {
+    "dom": "Juventus",
+    "ext": "Monza",
+    "score": "1-2"
    }
   ]
  },
@@ -491,7 +501,8 @@
    11,
    12,
    13,
-   14
+   14,
+   15
   ],
   "clubs": {
    "Lazio": [
@@ -503,7 +514,8 @@
     29,
     32,
     35,
-    36
+    36,
+    39
    ],
    "Inter": [
     16,
@@ -514,7 +526,8 @@
     28,
     29,
     32,
-    33
+    33,
+    34
    ],
    "Roma": [
     14,
@@ -524,6 +537,7 @@
     24,
     27,
     30,
+    33,
     33,
     33
    ],
@@ -536,7 +550,8 @@
     24,
     27,
     30,
-    33
+    33,
+    34
    ],
    "Côme": [
     11,
@@ -547,7 +562,8 @@
     23,
     26,
     29,
-    29
+    29,
+    32
    ],
    "Frosinone": [
     10,
@@ -558,18 +574,19 @@
     20,
     20,
     23,
-    24
+    24,
+    27
    ]
   }
  },
  "sources": [
   {
-   "nom": "Foot Mercato – résultats du dimanche 13 décembre 2026 avec buteurs (Lazio 2-1 Roma, Inter 3-3 Torino, Parme 1-0 Fiorentina, Naples 1-1 Milan)",
-   "url": "https://www.footmercato.net/live/2026-12-13"
+   "nom": "Foot Mercato – résultats du lundi 14 décembre 2026 avec buteurs (Hull 2-0 Tottenham, Espanyol 1-1 Celta Vigo, Atalanta 3-0 Genoa, Juventus 1-2 Monza)",
+   "url": "https://www.footmercato.net/live/2026-12-14"
   },
   {
-   "nom": "Foot Mercato – programme du lundi 14 décembre 2026 (Atalanta-Genoa, Juventus-Monza)",
-   "url": "https://www.footmercato.net/live/2026-12-14"
+   "nom": "Foot Mercato – résultats du dimanche 13 décembre 2026 avec buteurs (Lazio 2-1 Roma, Inter 3-3 Torino, Parme 1-0 Fiorentina, Naples 1-1 Milan)",
+   "url": "https://www.footmercato.net/live/2026-12-13"
   },
   {
    "nom": "Foot Mercato – buteurs Serie A 2026/2027 (relevé du 14 déc. 2026)",

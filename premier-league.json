@@ -3,7 +3,7 @@
  "nom": "Premier League",
  "pays": "Angleterre",
  "saison": "2026-27",
- "maj": "15e journée en cours : aux quatre matchs du samedi 12 décembre s'ajoutent les cinq du dimanche 13 (Sunderland 2-2 Nottingham Forest, Brighton 2-1 Everton, Arsenal 4-1 Bournemouth, Coventry 0-6 Aston Villa, Crystal Palace 2-1 Man United). Dix-huit clubs comptent 15 matchs ; Hull et Tottenham 14 (Hull-Tottenham lundi 14 décembre au soir, non joué à l'heure de la mise à jour). Évolution prolongée à la 15e journée (tous les clubs suivis l'ont jouée) ; Brentford et Leeds, désormais dans le top 6, n'ont pas de série (historique non sourcé). À points égaux, classement à la différence de buts. Buteurs : relevé Foot Mercato du 13 décembre au soir (inclut le triplé de N. Jackson ; le doublé de J.-P. Mateta et le but de B. Mbeumo en fin de soirée peuvent ne pas y figurer). Passeurs : relevé antérieur, passes décisives des 12 et 13 décembre non intégrées",
+ "maj": "15e journée terminée (samedi 12 au lundi 14 décembre 2026) ; les 20 clubs comptent 15 matchs. Dernier match intégré : Hull 2-0 Tottenham (lundi 14 décembre, A. Kinský contre son camp 10e, O. McBurnie sur penalty 21e), selon Foot Mercato. À points égaux, classement à la différence de buts puis aux buts marqués (Hull 6e devant Leeds à ce titre). Évolution à jour jusqu'à la 15e journée ; Brentford et Hull, dans le top 6, n'ont pas de série (historique non sourcé). Buteurs : relevé Foot Mercato du 13 décembre au soir complété avec le but de McBurnie (7) ; le doublé de J.-P. Mateta et le but de B. Mbeumo du dimanche peuvent ne pas y figurer. Passeurs : relevé antérieur, passes décisives des 12, 13 et 14 décembre non intégrées",
  "classement": [
   {
    "pos": 1,
@@ -67,6 +67,18 @@
   },
   {
    "pos": 6,
+   "club": "Hull",
+   "j": 15,
+   "g": 6,
+   "n": 6,
+   "p": 3,
+   "bp": 21,
+   "bc": 14,
+   "pts": 24,
+   "forme": "VVNVV"
+  },
+  {
+   "pos": 7,
    "club": "Leeds",
    "j": 15,
    "g": 6,
@@ -78,7 +90,7 @@
    "forme": "VVDVN"
   },
   {
-   "pos": 7,
+   "pos": 8,
    "club": "Chelsea",
    "j": 15,
    "g": 7,
@@ -90,7 +102,7 @@
    "forme": "DDVVN"
   },
   {
-   "pos": 8,
+   "pos": 9,
    "club": "Aston Villa",
    "j": 15,
    "g": 5,
@@ -102,7 +114,7 @@
    "forme": "NNVNV"
   },
   {
-   "pos": 9,
+   "pos": 10,
    "club": "Newcastle",
    "j": 15,
    "g": 6,
@@ -114,7 +126,7 @@
    "forme": "NVVDV"
   },
   {
-   "pos": 10,
+   "pos": 11,
    "club": "Bournemouth",
    "j": 15,
    "g": 6,
@@ -126,28 +138,16 @@
    "forme": "VVNDD"
   },
   {
-   "pos": 11,
-   "club": "Hull",
-   "j": 14,
-   "g": 5,
-   "n": 6,
-   "p": 3,
-   "bp": 19,
-   "bc": 14,
-   "pts": 21,
-   "forme": "DVVNV"
-  },
-  {
    "pos": 12,
    "club": "Tottenham",
-   "j": 14,
+   "j": 15,
    "g": 5,
    "n": 5,
-   "p": 4,
+   "p": 5,
    "bp": 16,
-   "bc": 13,
+   "bc": 15,
    "pts": 20,
-   "forme": "DVVNN"
+   "forme": "VVNND"
   },
   {
    "pos": 13,
@@ -273,6 +273,11 @@
    "buts": 7
   },
   {
+   "joueur": "Oli McBurnie",
+   "club": "Hull",
+   "buts": 7
+  },
+  {
    "joueur": "Alysson",
    "club": "Aston Villa",
    "buts": 6
@@ -295,11 +300,6 @@
   {
    "joueur": "Harvey Barnes",
    "club": "Newcastle",
-   "buts": 6
-  },
-  {
-   "joueur": "Oli McBurnie",
-   "club": "Hull",
    "buts": 6
   },
   {
@@ -411,7 +411,7 @@
   }
  ],
  "derniere_journee": {
-  "label": "15e journée (en cours : matchs des samedi 12 et dimanche 13 décembre ; Hull-Tottenham lundi 14 décembre)",
+  "label": "15e journée (samedi 12 au lundi 14 décembre 2026)",
   "matchs": [
    {
     "dom": "Ipswich",
@@ -457,6 +457,11 @@
     "dom": "Crystal Palace",
     "ext": "Man United",
     "score": "2-1"
+   },
+   {
+    "dom": "Hull",
+    "ext": "Tottenham",
+    "score": "2-0"
    }
   ]
  },
@@ -578,6 +583,10 @@
   }
  },
  "sources": [
+  {
+   "nom": "Foot Mercato – résultats du lundi 14 décembre 2026 avec buteurs (Hull 2-0 Tottenham, Espanyol 1-1 Celta Vigo, Atalanta 3-0 Genoa, Juventus 1-2 Monza)",
+   "url": "https://www.footmercato.net/live/2026-12-14"
+  },
   {
    "nom": "Foot Mercato – résultats du dimanche 13 décembre 2026 (Ligue 1, Premier League, Liga) avec buteurs",
    "url": "https://www.footmercato.net/live/2026-12-13"

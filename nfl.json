@@ -1,12 +1,12 @@
 {
- "maj": "14 décembre 2026, 5h30 (heure de Paris) – semaine 14 (10 au 14 décembre, heure de l'Est ; la semaine 15 débute jeudi 17 décembre). Résultats et bilans de la journée du dimanche 13 décembre selon le fil de données Sportradar consulté à 5h20 ; Packers-Bills (Sunday Night Football) était encore en cours (37-34 pour Green Bay à 5 min 25 de la fin) et n'est pas intégré. Jaguars-Steelers (Monday Night Football) se joue dans la nuit du 14 au 15 décembre. Ordre dans les divisions selon Sportradar ; 49ers champions de la NFC Ouest ; Chargers, Dolphins, Titans, Falcons, Saints et Cardinals éliminés de la course aux play-offs selon Sportradar. Leaders statistiques selon ESPN (relevés le 30 novembre, non revérifiés). Programme de la semaine 15 selon Sportradar ; diffuseurs américains à confirmer sauf TNF, SNF et MNF. Heure de Paris = heure de l'Est + 6 h.",
+ "maj": "15 décembre 2026, 5h30 (heure de Paris) – semaine 14 terminée (10 au 14 décembre, heure de l'Est) ; la semaine 15 débute jeudi 17 décembre. Résultats selon le fil de données Sportradar consulté à 5h20, dont Bills-Packers (40-37) et Jaguars-Steelers (27-9). Bilans calculés par Mosaiq à partir de ceux du 14 décembre et de ces deux résultats ; égalité Steelers-Browns (8-5) non départagée. 49ers champions de la NFC Ouest ; Chargers, Dolphins, Titans, Falcons, Saints et Cardinals éliminés de la course aux play-offs selon Sportradar (situation au 14 décembre). Leaders statistiques selon ESPN (relevés le 30 novembre, non revérifiés). Programme de la semaine 15 selon Sportradar ; diffuseurs américains à confirmer sauf TNF et SNF. Heure de Paris = heure de l'Est + 6 h.",
  "divisions": [
   {
    "nom": "AFC Est",
    "equipes": [
     {
      "equipe": "Bills",
-     "v": 10,
+     "v": 11,
      "d": 2,
      "n": 0
     },
@@ -42,7 +42,7 @@
     {
      "equipe": "Steelers",
      "v": 8,
-     "d": 4,
+     "d": 5,
      "n": 0
     },
     {
@@ -64,7 +64,7 @@
    "equipes": [
     {
      "equipe": "Jaguars",
-     "v": 8,
+     "v": 9,
      "d": 4,
      "n": 0
     },
@@ -170,7 +170,7 @@
     {
      "equipe": "Packers",
      "v": 7,
-     "d": 5,
+     "d": 6,
      "n": 0
     }
    ]
@@ -346,6 +346,20 @@
  },
  "derniers": [
   {
+   "date": "2026-12-14",
+   "dom": "Jaguars",
+   "ext": "Steelers",
+   "score_dom": 27,
+   "score_ext": 9
+  },
+  {
+   "date": "2026-12-13",
+   "dom": "Packers",
+   "ext": "Bills",
+   "score_dom": 37,
+   "score_ext": 40
+  },
+  {
    "date": "2026-12-13",
    "dom": "49ers",
    "ext": "Rams",
@@ -473,15 +487,8 @@
   }
  ],
  "a_venir": {
-  "semaine": "Fin de la semaine 14 (Monday Night, nuit du 14 au 15 décembre) et semaine 15 (17 au 21 décembre) – dates et heures de Paris",
+  "semaine": "Semaine 15 (17 au 21 décembre, heure de l'Est) – dates et heures de Paris",
   "matchs": [
-   {
-    "date": "2026-12-15",
-    "heure_paris": "02:15",
-    "dom": "Jaguars",
-    "ext": "Steelers",
-    "tv_us": "ESPN (MNF)"
-   },
    {
     "date": "2026-12-18",
     "heure_paris": "02:15",
@@ -586,22 +593,39 @@
     "dom": "Vikings",
     "ext": "Lions",
     "tv_us": "NBC (SNF)"
+   },
+   {
+    "date": "2026-12-22",
+    "heure_paris": "02:15",
+    "dom": "Chiefs",
+    "ext": "Patriots",
+    "tv_us": "à confirmer (MNF)"
    }
   ],
-  "exempts": []
+  "exempts": [
+   "aucune équipe"
+  ]
  },
  "infos": [
   {
-   "titre": "Sunday Night Football : Packers-Bills non terminé à l'heure de la mise à jour",
-   "texte": "À 5 min 25 de la fin, Green Bay menait Buffalo 37-34 au Lambeau Field, selon le fil Sportradar consulté à 5h20 (données provisoires). Jordan Love avait lancé trois passes de touchdown, dont deux pour Matthew Golden (38 et 30 yards) ; Josh Allen en avait lancé quatre. Le résultat final n'est pas intégré aux classements (Bills 10-2, Packers 7-5 avant le match).",
+   "titre": "Monday Night Football : Jacksonville bat Pittsburgh 27-9",
+   "texte": "Les Jaguars ont battu les Steelers 27-9 lundi soir (heure de l'Est) à Jacksonville, en clôture de la semaine 14, selon les données Sportradar. Les deux équipes avaient le même bilan (8-4) avant le match, selon ESPN. Jacksonville passe à 9-4 et garde quatre victoires d'avance sur Houston (5-8) dans l'AFC Sud. Pittsburgh tombe à 8-5, à égalité avec Cleveland et derrière Cincinnati (9-4) dans l'AFC Nord.",
    "source": {
-    "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 14 déc. 2026 à 5h20)",
+    "nom": "Sportradar – fil de données NFL (scores et programme, consultés le 15 déc. 2026 à 5h20)",
+    "url": "https://www.nfl.com/standings/league/2026/reg"
+   }
+  },
+  {
+   "titre": "Buffalo s'impose 40-37 à Green Bay",
+   "texte": "Les Bills ont battu les Packers 40-37 dimanche soir (heure de l'Est) au Lambeau Field, selon les données Sportradar, alors que Green Bay menait encore 37-34 à 5 min 25 de la fin. Buffalo passe à 11-2 et compte quatre victoires d'avance sur New England (7-6) dans l'AFC Est ; les Packers tombent à 7-6.",
+   "source": {
+    "nom": "Sportradar – fil de données NFL (scores et programme, consultés le 15 déc. 2026 à 5h20)",
     "url": "https://www.nfl.com/standings/league/2026/reg"
    }
   },
   {
    "titre": "Cincinnati bat Kansas City et prend la tête de l'AFC Nord",
-   "texte": "Les Bengals ont battu les Chiefs 30-20, selon la feuille de match Sportradar. À 20-20 dans le dernier quart-temps, Evan McPherson a donné l'avantage à Cincinnati (field goal de 48 yards, son troisième du match après un de 56 yards), puis Dexter Lawrence II a sacké Patrick Mahomes dans sa zone d'en-but et récupéré le ballon pour un touchdown à 11 secondes de la fin. Mahomes a lancé deux touchdowns (Travis Kelce, 7 réceptions pour 100 yards, et Cyrus Allen) et deux interceptions ; Kansas City a été pénalisé 14 fois pour 129 yards. Les Bengals (9-4) passent devant Pittsburgh (8-4), qui joue lundi ; les Chiefs (9-4) sont désormais à un match de Denver.",
+   "texte": "Les Bengals ont battu les Chiefs 30-20, selon la feuille de match Sportradar. À 20-20 dans le dernier quart-temps, Evan McPherson a donné l'avantage à Cincinnati (field goal de 48 yards, son troisième du match après un de 56 yards), puis Dexter Lawrence II a sacké Patrick Mahomes dans sa zone d'en-but et récupéré le ballon pour un touchdown à 11 secondes de la fin. Mahomes a lancé deux touchdowns (Travis Kelce, 7 réceptions pour 100 yards, et Cyrus Allen) et deux interceptions ; Kansas City a été pénalisé 14 fois pour 129 yards. Les Bengals (9-4) sont en tête de la division ; les Chiefs (9-4) sont désormais à un match de Denver.",
    "source": {
     "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 14 déc. 2026 à 5h20)",
     "url": "https://www.nfl.com/standings/league/2026/reg"
@@ -642,6 +666,14 @@
  ],
  "sources": [
   {
+   "nom": "Sportradar – fil de données NFL (scores et programme, consultés le 15 déc. 2026 à 5h20)",
+   "url": "https://www.nfl.com/standings/league/2026/reg"
+  },
+  {
+   "nom": "ESPN – scores NFL du 14 décembre 2026 (bilans avant match)",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261214"
+  },
+  {
    "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 14 déc. 2026 à 5h20)",
    "url": "https://www.nfl.com/standings/league/2026/reg"
   },
@@ -663,9 +695,10 @@
   }
  ],
  "a_verifier": [
-  "Score final de Packers-Bills (Sunday Night Football), en cours à 5h20.",
-  "Semaine 15 : Chiefs et Patriots n'apparaissent pas dans le programme consulté (exemptés ou match à une autre date) ; liste des équipes exemptes non confirmée.",
-  "Diffuseurs américains de la semaine 15 hors TNF/SNF/MNF.",
-  "Le brief évoquait une « semaine 15 » le 13 décembre : selon ESPN et Sportradar, il s'agit de la semaine 14."
+  "Statistiques individuelles de Jaguars-Steelers et de Bills-Packers (feuilles de match finales non consultées).",
+  "Ordre entre Steelers et Browns (8-5) dans l'AFC Nord.",
+  "Qualifications et éliminations éventuelles après les matchs de dimanche soir et lundi.",
+  "Diffuseurs américains de la semaine 15 hors TNF et SNF.",
+  "Leaders statistiques : relevés le 30 novembre."
  ]
 }

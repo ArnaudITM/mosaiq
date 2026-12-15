@@ -102,57 +102,42 @@
    }
   ],
   "prochaine": {
-   "journee": "Coupes d'Europe, 2e journée (clubs français ; Champions Cup, plus Vannes et Perpignan en Challenge Cup dimanche ; scores selon RugbyPass) – heure de Paris (horaires RugbyPass convertis par Mosaiq, recoupés avec les horaires France 2). 11e journée de Top 14 : Toulon 20-6 Bordeaux-Bègles le 6 décembre (Rugbyscope, Orange Sports), après Toulouse 29-12 Racing 92, Castres 18-20 Lyon, Montpellier 45-25 La Rochelle, Perpignan 16-17 Clermont, Vannes 38-22 Bayonne et Pau 45-9 Stade Français le 5 décembre (RugbyPass, Sud Radio)",
+   "journee": "12e journée de Top 14 (19 et 20 décembre), selon le calendrier de la LNR – heure de Paris",
    "matchs": [
     {
-     "date": "vendredi 11 décembre, 21h – score final 31-38",
+     "date": "samedi 19 décembre, 14h30",
+     "dom": "Lyon",
+     "ext": "Toulon"
+    },
+    {
+     "date": "samedi 19 décembre, 16h35",
+     "dom": "Bayonne",
+     "ext": "Perpignan"
+    },
+    {
+     "date": "samedi 19 décembre, 16h35",
+     "dom": "Clermont",
+     "ext": "Montpellier"
+    },
+    {
+     "date": "samedi 19 décembre, 16h35",
+     "dom": "La Rochelle",
+     "ext": "Castres"
+    },
+    {
+     "date": "samedi 19 décembre, 16h35",
+     "dom": "Racing 92",
+     "ext": "Vannes"
+    },
+    {
+     "date": "samedi 19 décembre, 21h",
      "dom": "Stade Français",
-     "ext": "Northampton"
-    },
-    {
-     "date": "vendredi 11 décembre, 21h – score final 43-12",
-     "dom": "Glasgow",
-     "ext": "Pau"
-    },
-    {
-     "date": "samedi 12 décembre, 14h – score final 7-28",
-     "dom": "Lions",
      "ext": "Toulouse"
     },
     {
-     "date": "samedi 12 décembre, 16h15 – score final 28-14",
-     "dom": "Leicester",
-     "ext": "Clermont"
-    },
-    {
-     "date": "samedi 12 décembre, 16h15 (France 2) – score final 26-29",
-     "dom": "Montpellier",
-     "ext": "Bulls"
-    },
-    {
-     "date": "samedi 12 décembre, 18h30 – score final 26-29",
-     "dom": "Saracens",
-     "ext": "La Rochelle"
-    },
-    {
-     "date": "dimanche 13 décembre, 16h15 (France 2) – score final 31-17",
+     "date": "dimanche 20 décembre, 21h05",
      "dom": "Bordeaux-Bègles",
-     "ext": "Stormers"
-    },
-    {
-     "date": "dimanche 13 décembre, 18h30 – score final 52-24",
-     "dom": "Racing 92",
-     "ext": "Gloucester"
-    },
-    {
-     "date": "dimanche 13 décembre, 14h (Challenge Cup) – score final 22-20",
-     "dom": "Vannes",
-     "ext": "Edinburgh"
-    },
-    {
-     "date": "dimanche 13 décembre, 16h15 (Challenge Cup) – score final 54-19",
-     "dom": "Perpignan",
-     "ext": "Zebre"
+     "ext": "Pau"
     }
    ]
   }
@@ -241,7 +226,7 @@
   },
   {
    "titre": "Champions Cup : Pau lourdement battu à Glasgow, le Stade Français s'incline contre Northampton",
-   "texte": "La 2e journée de Champions Cup a mal commencé pour les clubs français vendredi : Pau, coleader du Top 14, a été battu 43-12 par Glasgow à Scotstoun, et le Stade Français s'est incliné 31-38 face à Northampton au stade Jean-Bouin, selon RugbyPass. Samedi, Toulouse joue chez les Lions (14h), Clermont à Leicester et Montpellier contre les Bulls (16h15), La Rochelle chez les Saracens (18h30) ; dimanche, Bordeaux-Bègles reçoit les Stormers (16h15) et le Racing 92 Gloucester (18h30).",
+   "texte": "La 2e journée de Champions Cup a mal commencé pour les clubs français vendredi : Pau, coleader du Top 14, a été battu 43-12 par Glasgow à Scotstoun, et le Stade Français s'est incliné 31-38 face à Northampton au stade Jean-Bouin, selon RugbyPass.",
    "source": {
     "nom": "RugbyPass – Glasgow 43-12 Pau, Champions Cup, 2e journée (11 déc. 2026)",
     "url": "https://www.rugbypass.com/fr/live/glasgow-vs-pau/"
