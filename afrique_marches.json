@@ -1,5 +1,5 @@
 {
- "maj": "Mise à jour du mardi 15 décembre 2026 au matin (Paris). Actualisés au lundi 14/12 : franc CFA et rand (calculés à partir des cours de référence BCE). Faute de source datée du 14/12 consultée, les autres valeurs sont conservées avec leur date : Brent, or, cuivre, cacao, café arabica, shilling kényan, livre égyptienne et cedi au 11/12 (Trading Economics) ; naira (NFEM) au 10/12 (WithinNigeria) ; dirham au 9/12 ; birr au 8/12 ; shilling tanzanien au 4/12 ; cobalt au 3/12. Pour le Brent et l'or, les notes indiquent aussi les cours du lundi 14/12 au matin en Asie, qui ne sont pas des clôtures. Taux directeurs : dernières décisions relevées, sans nouvelle vérification ce matin ; CBK (Kenya) 8,75 % le 9/12 ; BCEAO 3 % (2/12) ; CBN 23 % (24/11) ; SARB 7,25 % (19/11) ; Banque du Ghana 11 % (18/11) ; Bank Al-Maghrib se réunit ce 15/12 et la Banque centrale d'Égypte le 17/12.",
+ "maj": "Mise à jour du mercredi 16 décembre 2026 au matin (Paris). Actualisés au mardi 15/12 : franc CFA et rand (calculés à partir des cours de référence BCE), Brent (cours à la clôture européenne, Reuters via Boursorama) ; or au lundi 14/12 (Babypips). Faute de source plus récente consultée, les autres valeurs sont conservées avec leur date : cuivre, cacao, café arabica, shilling kényan, livre égyptienne et cedi au 11/12 (Trading Economics) ; naira (NFEM) au 10/12 (WithinNigeria) ; dirham au 9/12 ; birr au 8/12 ; shilling tanzanien au 4/12 ; cobalt au 3/12. Taux directeurs : Bank Al-Maghrib a maintenu le sien à 2,25 % le 15/12 ; les autres sont les dernières décisions relevées, sans nouvelle vérification ce matin : CBK (Kenya) 8,75 % le 9/12 ; BCEAO 3 % (2/12) ; CBN 23 % (24/11) ; SARB 7,25 % (19/11) ; Banque du Ghana 11 % (18/11). La Banque centrale d'Égypte se réunit le 17/12.",
  "convention": "Cours en unités de monnaie locale pour 1 dollar. La variation sur un mois est négative quand la monnaie locale s'est affaiblie face au dollar.",
  "devises": [
   {
@@ -15,10 +15,10 @@
    "code": "ZAR",
    "nom": "rand sud-africain",
    "pays": "Afrique du Sud",
-   "usd": 17.57,
-   "date": "2026-12-14",
+   "usd": 17.58,
+   "date": "2026-12-15",
    "var_1m": null,
-   "note": "Calculé à partir des cours de référence BCE du lundi 14/12 (18,8983 rands et 1,0754 dollar pour 1 euro, soit 17,57 rands pour 1 dollar). Ce cours, relevé en début d'après-midi, n'est pas directement comparable à celui de Trading Economics du vendredi 11/12 au soir (17,456), quand le site calculait un affaiblissement du rand de 4,11 % sur un mois. La SARB a maintenu son taux à 7,25 % en novembre ; l'inflation est montée à 5,2 % en octobre."
+   "note": "Calculé à partir des cours de référence BCE du mardi 15/12 (18,8728 rands et 1,0733 dollar pour 1 euro, soit 17,58 rands pour 1 dollar, contre 17,57 le 14/12). Ce cours est relevé en début d'après-midi et n'est pas une clôture de marché. La SARB a maintenu son taux à 7,25 % en novembre ; l'inflation est montée à 5,2 % en octobre."
   },
   {
    "code": "GHS",
@@ -54,16 +54,16 @@
    "usd": 10.143,
    "date": "2026-12-09",
    "var_1m": null,
-   "note": "Cours de virement moyen de Bank Al-Maghrib du mercredi 9/12 (10,1430 dirhams pour 1 dollar, contre 10,1600 le 8/12). L'euro s'échangeait à 11,0221 dirhams. Le dirham est rattaché à un panier euro/dollar. Cours postérieurs non lus. Réunion du Conseil de Bank Al-Maghrib ce mardi 15/12."
+   "note": "Cours de virement moyen de Bank Al-Maghrib du mercredi 9/12 (10,1430 dirhams pour 1 dollar, contre 10,1600 le 8/12). L'euro s'échangeait à 11,0221 dirhams. Le dirham est rattaché à un panier euro/dollar. Cours postérieurs non lus. Le 15/12, Bank Al-Maghrib a maintenu son taux directeur à 2,25 %."
   },
   {
    "code": "XOF",
    "nom": "franc CFA (UEMOA)",
    "pays": "Bénin, Burkina Faso, Côte d'Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo",
-   "usd": 609.97,
-   "date": "2026-12-14",
-   "var_1m": "-2,7 %",
-   "note": "Calculé à partir de la parité fixe de 655,957 FCFA pour 1 euro et du cours de référence BCE du 14/12 (1,0754 dollar pour 1 euro, contre 1,0820 le 11/12). Variation calculée par rapport au cours BCE du 13/11 (1,1052, soit 593,52 FCFA). Le franc CFA suit mécaniquement l'euro face au dollar. La BCEAO a maintenu ses taux le 2/12."
+   "usd": 611.16,
+   "date": "2026-12-15",
+   "var_1m": "-2,9 %",
+   "note": "Calculé à partir de la parité fixe de 655,957 FCFA pour 1 euro et du cours de référence BCE du 15/12 (1,0733 dollar pour 1 euro, contre 1,0754 le 14/12). Variation calculée par rapport au cours BCE du 13/11 (1,1052, soit 593,52 FCFA). Le franc CFA suit mécaniquement l'euro face au dollar. La BCEAO a maintenu ses taux le 2/12."
   },
   {
    "code": "ETB",
@@ -96,18 +96,18 @@
   {
    "nom": "Or",
    "unite": "USD/once",
-   "valeur": 3726,
-   "date": "2026-12-11",
-   "var_1m": "-3,9 %",
-   "enjeu": "Ressource clé du Ghana, du Mali, du Burkina Faso, de l'Afrique du Sud et du Soudan. L'once a rebondi le vendredi 11/12 à 3 725,94 dollars (+1,15 %, +42,37 dollars) après la forte baisse de la veille, selon Trading Economics, qui attribue ce mouvement à un léger repli du dollar et aux turbulences boursières ; le métal reste en voie de perdre environ 2 % sur la semaine, le dollar évoluant près d'un plus haut de 21 mois sur fond d'anticipations de nouveaux resserrements de la Fed. Variation de −3,88 % sur un mois et de −13,31 % sur un an selon le même site. Lundi 14/12 au matin, l'once progressait de 0,4 % à 3 744 dollars, selon Reuters (via Business Standard)."
+   "valeur": 3661,
+   "date": "2026-12-14",
+   "var_1m": null,
+   "enjeu": "Ressource clé du Ghana, du Mali, du Burkina Faso, de l'Afrique du Sud et du Soudan. L'once cotait environ 3 661 dollars le lundi 14/12 à 22 h (heure de Paris), en baisse de 1,83 %, selon Babypips. Mardi 15/12, Eurasia Business News la donnait à 3 695 dollars (titre seul consulté, heure du cours non connue)."
   },
   {
    "nom": "Pétrole Brent",
    "unite": "USD/baril",
-   "valeur": 84.77,
-   "date": "2026-12-11",
-   "var_1m": "-11,5 %",
-   "enjeu": "Concerne directement le Nigeria, l'Angola, l'Algérie et la Libye. Le Brent a chuté d'environ 6 % le vendredi 11/12, vers 85 dollars le baril (84,77 dollars, −5,41 dollars, dans le tableau de Trading Economics ; 84,49 dans le texte du même site), au plus bas depuis le 10 août, selon Trading Economics : des développements politiques aux États-Unis et en Israël ont ravivé l'espoir d'un apaisement du conflit avec l'Iran, malgré un avertissement de l'AIE sur les perturbations de l'offre. Le Brent perd environ 7 % sur la semaine et 11,5 % sur un mois. L'OPEP+ a reporté le 29/11 sa décision sur la production de 2027 à sa réunion du 6 juin 2027. Lundi 14/12 au matin (Asie), le Brent remontait à environ 85,4 dollars (+0,74 % par rapport au règlement de vendredi), selon Kaohoon International ; Reuters indiquait 85,01 dollars (+0,3 %)."
+   "valeur": 82.86,
+   "date": "2026-12-15",
+   "var_1m": null,
+   "enjeu": "Concerne directement le Nigeria, l'Angola, l'Algérie et la Libye. Le Brent cédait 2,31 %, à 82,86 dollars le baril, le mardi 15/12 à la clôture des Bourses européennes, selon Reuters (via Boursorama), qui évoque un plus bas de quatre mois pour le pétrole et des craintes pour la demande. Ce cours n'est pas un règlement de fin de séance. Il s'établissait à 84,89 dollars la veille à la même heure, selon la même source. L'OPEP+ a reporté le 29/11 sa décision sur la production de 2027 à sa réunion du 6 juin 2027."
   },
   {
    "nom": "Cuivre (COMEX)",
@@ -195,8 +195,8 @@
    "pays": "Maroc",
    "banque": "Bank Al-Maghrib",
    "taux": "2,25 %",
-   "derniere": "2026-09-22 (maintien)",
-   "prochaine": "2026-12-15"
+   "derniere": "2026-12-15 (maintien, dernier conseil de l'année ; prévision d'inflation pour 2027 relevée, selon TelQuel)",
+   "prochaine": null
   },
   {
    "pays": "Maurice",
@@ -1267,6 +1267,34 @@
   {
    "nom": "BCE – cours de référence du 14/12/2026 (USD, ZAR)",
    "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "Reuters via Boursorama – L'Europe finit dans le rouge dans un contexte d'aversion au risque (15/12/2026)",
+   "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-dans-un-contexte-d-aversion-au-risque-fbe2742c070c2344fe965b3b922cae0b"
+  },
+  {
+   "nom": "BCE – cours de référence du 15/12/2026 (USD, ZAR)",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "Babypips – Financial & Forex Market Recap: Dec. 14, 2026",
+   "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-14"
+  },
+  {
+   "nom": "Eurasia Business News – Stock Market today, December 15, 2026 (or à 3 695 dollars ; titre seul consulté)",
+   "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/"
+  },
+  {
+   "nom": "Médias24 – Au dernier conseil de l'année, Bank Al-Maghrib maintient le taux directeur inchangé à 2,25 % (15/12/2026 ; titre seul consulté)",
+   "url": "https://medias24.com/2026/12/15/au-dernier-conseil-de-lannee-bank-al-maghrib-maintient-le-taux-directeur-inchange-a-225-1802992"
+  },
+  {
+   "nom": "TelQuel – Bank Al-Maghrib maintient son taux directeur à 2,25 % et relève sa prévision d'inflation pour 2027 (15/12/2026 ; titre seul consulté)",
+   "url": "https://telquel.ma/instant-t/2026/12/15/bank-al-maghrib-maintient-son-taux-directeur-a-225-et-releve-sa-prevision-dinflation-pour-2027_2022993"
+  },
+  {
+   "nom": "Financial Afrik – Bank Al-Maghrib laisse son taux directeur inchangé et prévoit une croissance de 3 % en 2027 (15/12/2026 ; titre seul consulté)",
+   "url": "https://www.financialafrik.com/2026/12/15/bank-al-maghrib-laisse-son-taux-directeur-inchange-a-225-et-prevoit-une-croissance-de-3-en-2027/"
   }
  ]
 }

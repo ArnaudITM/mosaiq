@@ -1,44 +1,7 @@
 {
- "semaine": "15 – 29 décembre 2026",
+ "semaine": "16 – 30 décembre 2026",
  "fuseau": "Heures de Paris (UTC+1). null = heure non confirmée par les sources consultées.",
  "evenements": [
-  {
-   "date": "2026-12-15",
-   "heure": "14:30",
-   "pays": "États-Unis",
-   "type": "indicateur",
-   "titre": "Indice des prix à la production de novembre (BLS)",
-   "enjeu": "Pression sur les prix en amont, après la décision de la Fed et l'indice des prix à la consommation du 10 décembre.",
-   "source": {
-    "nom": "FinanceCalendar – décembre 2026",
-    "url": "https://www.financecalendar.com/events/month/2026-12/"
-   }
-  },
-  {
-   "date": "2026-12-15",
-   "heure": null,
-   "pays": "États-Unis",
-   "type": "politique",
-   "titre": "Deuxième et dernier jour du sommet du G20 à Miami (Doral, Floride)",
-   "enjeu": "Sommet annuel des principales économies, sous présidence américaine.",
-   "source": {
-    "nom": "Wikipédia – sommet du G20 de 2026",
-    "url": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"
-   }
-  },
-  {
-   "date": "2026-12-15",
-   "heure": null,
-   "pays": "Maroc",
-   "type": "banque centrale",
-   "titre": "Réunion trimestrielle du Conseil de Bank Al-Maghrib (décision de taux directeur)",
-   "enjeu": "Dernière réunion de l'année de la banque centrale marocaine, qui a maintenu son taux directeur à 2,25 % le 22 septembre.",
-   "source": {
-    "nom": "Bank Al-Maghrib – agenda (réunion du Conseil du 15/12/2026) ; Le Matin (22/09/2026)",
-    "url": "https://www.bkam.ma/Agenda/Reunion-du-conseil-de-bank-al-maghrib"
-   },
-   "attendu": "Taux actuel : 2,25 % (maintien du 22/09)"
-  },
   {
    "date": "2026-12-16",
    "heure": "08:00",
@@ -81,7 +44,7 @@
    "pays": "Royaume-Uni",
    "type": "banque centrale",
    "titre": "Décision de politique monétaire de la Banque d'Angleterre",
-   "enjeu": "Dernière décision de l'année, deux jours après le rapport sur le marché du travail et un jour après l'inflation de novembre.",
+   "enjeu": "Dernière décision de l'année, un jour après la publication de l'inflation de novembre.",
    "source": {
     "nom": "Admiral Markets – décisions des banques centrales en décembre 2026",
     "url": "https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times"
@@ -218,17 +181,33 @@
     "nom": "Markets Unpacked – calendrier économique de décembre 2026",
     "url": "https://www.marketsunpacked.com/2026/11/december-2026-economic-calendar-dates.html"
    }
-  }
- ],
- "hors_fenetre": [
+  },
   {
    "date": "2026-12-30",
-   "titre": "Publication du compte rendu (minutes) de la réunion de la Fed des 8 et 9 décembre (14 h, heure de New York)",
+   "heure": "20:00",
+   "pays": "États-Unis",
+   "type": "banque centrale",
+   "titre": "Compte rendu (minutes) de la réunion de la Fed des 8 et 9 décembre",
+   "enjeu": "Détail des débats qui ont conduit à la hausse de taux du 9 décembre ; publication à 14 h, heure de New York.",
    "source": {
     "nom": "Réserve fédérale – calendrier de décembre 2026",
     "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
    }
   },
+  {
+   "date": "2026-12-30",
+   "heure": null,
+   "pays": "Russie",
+   "type": "banque centrale",
+   "titre": "Résumé des débats de la Banque de Russie sur le taux directeur",
+   "enjeu": "Éclairage sur la décision attendue le 18 décembre, dernière réunion de l'année de la banque centrale russe.",
+   "source": {
+    "nom": "Banque de Russie – calendrier des décisions de taux directeur 2026",
+    "url": "https://cbr.ru/eng/dkp/cal_mp/"
+   }
+  }
+ ],
+ "hors_fenetre": [
   {
    "date": "2027-01-28",
    "titre": "Prochaine décision de la Banque de réserve sud-africaine (SARB), après le maintien du taux à 7,25 % le 19 novembre",
@@ -246,5 +225,5 @@
    }
   }
  ],
- "non_trouve": "Aucun rendez-vous économique notable sourcé pour le dimanche 20 ni du 26 au 29 décembre ; l'Insee n'annonce aucune publication du 21 au 24 décembre. Écartés pour respecter la limite de trois rendez-vous par jour et de dix-huit au total : indice d'activité de la Fed de Chicago (21/12, 14 h 30), masse monétaire américaine (22/12, 19 h), rapport britannique sur le marché du travail (15/12, 8 h, selon FinanceCalendar), statistiques d'activité chinoises de novembre (15/12 vers 3 h à Paris, selon FinanceCalendar), indice du coût du travail du 3e trimestre (Insee, 15/12, 8 h 45), production industrielle américaine (16/12, 15 h 15), décision de la Riksbank (16/12, 9 h 30), Note de conjoncture de décembre de l'Insee (16/12, embargo à 17 h), climat des affaires Insee (17/12, 8 h 45), indice des prix à la consommation japonais de novembre, dette de Maastricht du 3e trimestre et indices de prix de production (Insee, 18/12, 8 h 45), résultats de Nike, Lennar, FedEx, Micron, Accenture et Carnival (16-18/12, selon Stockti). Non vérifiés : PMI flash britannique et américain (date non confirmée), fermeture des places européennes le 28/12 (Boxing Day reporté), éventuelle réunion de l'OPEP+ (aucune annoncée dans la fenêtre)."
+ "non_trouve": "Aucun rendez-vous économique notable sourcé pour le dimanche 20 ni du 26 au 29 décembre ; l'Insee n'annonce aucune publication du 21 au 24 décembre. Écartés pour respecter la limite de trois rendez-vous par jour et de dix-huit au total : indice d'activité de la Fed de Chicago (21/12, 14 h 30), masse monétaire américaine (22/12, 19 h), production industrielle américaine (16/12, 15 h 15), décision de la Riksbank (16/12, 9 h 30), Note de conjoncture de décembre de l'Insee (16/12, embargo à 17 h), climat des affaires Insee (17/12, 8 h 45), indice des prix à la consommation japonais de novembre, dette de Maastricht du 3e trimestre et indices de prix de production (Insee, 18/12, 8 h 45), résultats de Nike, Lennar, FedEx, Micron, Accenture et Carnival (16-18/12, selon Stockti). Non vérifiés : PMI flash britannique et américain (date non confirmée), fermeture des places européennes le 28/12 (Boxing Day reporté), éventuelle réunion de l'OPEP+ (aucune annoncée dans la fenêtre). Afrique : un seul rendez-vous sourcé dans la fenêtre (Banque centrale d'Égypte, 17/12) ; aucun second rendez-vous confirmé."
 }

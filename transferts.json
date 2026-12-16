@@ -1,5 +1,5 @@
 {
- "maj": "15 décembre 2026",
+ "maj": "16 décembre 2026",
  "fenetre": "Mercato d'hiver : ouverture le 1er janvier 2027 (dates selon les pays)",
  "dates_fenetre": [
   {
@@ -47,6 +47,76 @@
    "date": "2026-12-14"
   },
   {
+   "joueur": "Antonio Nusa",
+   "de": "Leipzig",
+   "vers": "",
+   "championnat": "bundesliga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le PSG serait désormais en concurrence avec Arsenal pour l'ailier norvégien de 21 ans, en vue d'un transfert en janvier, selon l'Evening Standard cité par la revue de presse de Sky Sports (journaux du mardi 15 décembre). Ni offre ni montant rapportés.",
+   "source": {
+    "nom": "Sky Sports (d'après l'Evening Standard)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk"
+   },
+   "date": "2026-12-15"
+  },
+  {
+   "joueur": "Lisandro Martínez",
+   "de": "Man United",
+   "vers": "",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le contrat du défenseur central argentin de 28 ans n'est toujours pas prolongé, ce qui laisserait envisager un départ dès janvier, selon The Sun cité par la revue de presse de Sky Sports (journaux du mardi 15 décembre). Aucun club acheteur ni offre rapportés.",
+   "source": {
+    "nom": "Sky Sports (d'après The Sun)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk"
+   },
+   "date": "2026-12-15"
+  },
+  {
+   "joueur": "Ardon Jashari",
+   "de": "Milan",
+   "vers": "Man United",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Manchester United s'intéresserait au milieu suisse de 24 ans, qui serait ouvert à un départ en janvier, selon la Gazzetta dello Sport, citée par la revue de presse de Sky Sports (journaux du mardi 15 décembre). Aucune offre rapportée.",
+   "source": {
+    "nom": "Sky Sports (d'après la Gazzetta dello Sport)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk"
+   },
+   "date": "2026-12-15"
+  },
+  {
+   "joueur": "Kai Havertz",
+   "de": "Arsenal",
+   "vers": "",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le Bayern Munich envisagerait de recruter l'international allemand, selon The Sun cité par la revue de presse de Sky Sports (journaux du mardi 15 décembre). Aucune offre rapportée.",
+   "source": {
+    "nom": "Sky Sports (d'après The Sun)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk"
+   },
+   "date": "2026-12-15"
+  },
+  {
+   "joueur": "Amar Memic",
+   "de": "Viktoria Plzeň",
+   "vers": "",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Manchester United et plusieurs autres clubs de Premier League, dont Everton, suivraient le latéral bosnien, selon The Mirror cité par la revue de presse de Sky Sports (journaux du mardi 15 décembre). Aucune offre rapportée.",
+   "source": {
+    "nom": "Sky Sports (d'après The Mirror)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk"
+   },
+   "date": "2026-12-15"
+  },
+  {
    "joueur": "Dario Osorio",
    "de": "",
    "vers": "Crystal Palace",
@@ -75,21 +145,6 @@
    "date": "2026-12-14"
   },
   {
-   "joueur": "Yanis Messaoudi",
-   "de": "",
-   "vers": "Arsenal",
-   "championnat": "serie-a",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Arsenal serait « très chaud » sur le joueur, selon une information présentée comme exclusive par Foot Mercato (14 décembre), qui la classe dans son actualité de Serie A. Ni offre ni montant vérifiés.",
-   "source": {
-    "nom": "Foot Mercato",
-    "url": "https://www.footmercato.net/a6737353968531098766-arsenal-tres-chaud-sur-yanis-messaoudi"
-   },
-   "date": "2026-12-14",
-   "a_verifier": "Club actuel non vérifié (titre de l'article seul consulté)"
-  },
-  {
    "joueur": "Julián Álvarez",
    "de": "Atlético",
    "vers": "PSG",
@@ -114,21 +169,6 @@
    "source": {
     "nom": "Mercato Minute (Sport.fr, d'après RMC)",
     "url": "https://mercatominute.fr/mercato-paris-pose-un-gros-contrat-sur-la-table-de-cette-star-de-manchestercity/"
-   },
-   "date": "2026-12-14",
-   "a_verifier": "Titre relayé par un agrégateur ; article d'origine non consulté"
-  },
-  {
-   "joueur": "Ibrahim Rabbaj",
-   "de": "Chelsea",
-   "vers": "PSG",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le PSG s'intéresserait au joueur de 17 ans de Chelsea, selon le journaliste Ben Jacobs (GiveMeSport), cité par Sport.fr et relayé par Mercato Minute (14 décembre). Aucune offre rapportée.",
-   "source": {
-    "nom": "Mercato Minute (Sport.fr, d'après GiveMeSport)",
-    "url": "https://mercatominute.fr/un-prodige-de-17-ans-de-chelsea-affole-enrique/"
    },
    "date": "2026-12-14",
    "a_verifier": "Titre relayé par un agrégateur ; article d'origine non consulté"
@@ -163,21 +203,6 @@
    "date": "2026-12-13"
   },
   {
-   "joueur": "Senny Mayulu",
-   "de": "PSG",
-   "vers": "",
-   "championnat": "ligue-1",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le Bayern Munich et Chelsea feraient partie des clubs intéressés par le milieu offensif parisien, prolongé jusqu'en juin 2031, selon Top Mercato (13 décembre), qui rappelle une offre antérieure de Newcastle d'environ 30 millions d'euros, avant cette prolongation. Le site ne cite pas de source pour ces intérêts ; aucune offre pour janvier rapportée. Rien d'officiel.",
-   "source": {
-    "nom": "Top Mercato",
-    "url": "https://topmercato.com/2162179-mercato-psg-quel-juste-prix-pour-une-future-vente-de-mayulu-attaque-de-toutes-parts"
-   },
-   "date": "2026-12-13",
-   "a_verifier": "Intérêts du Bayern et de Chelsea non sourcés par l'article"
-  },
-  {
    "joueur": "Vinicius Jr",
    "de": "Real Madrid",
    "vers": "",
@@ -192,20 +217,6 @@
    "date": "2026-12-13"
   },
   {
-   "joueur": "Breno Sales",
-   "de": "Vasco da Gama",
-   "vers": "Arsenal",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Arsenal aurait tenu de nouvelles discussions au sujet du jeune milieu défensif de Vasco da Gama, selon le Daily Mail cité par la revue de presse de Sky Sports (journaux du samedi 12 décembre). Aucune offre ni montant rapportés.",
-   "source": {
-    "nom": "Sky Sports (d'après le Daily Mail)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk"
-   },
-   "date": "2026-12-12"
-  },
-  {
    "joueur": "Ludovic Blas",
    "de": "Rennes",
    "vers": "OM",
@@ -216,20 +227,6 @@
    "source": {
     "nom": "La Gazzetta Express (d'après QuatreTroisTrois)",
     "url": "https://www.lagazzettaexpress.com/fr/om-stade-rennais-mercato-ludovic-blas-dit-oui-a-marseille-pour-environ-5-me-261072/"
-   },
-   "date": "2026-12-11"
-  },
-  {
-   "joueur": "Richarlison",
-   "de": "Tottenham",
-   "vers": "Man United",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Mauricio Pochettino étudierait un transfert de l'attaquant brésilien en janvier, le joueur souhaitant rejoindre Old Trafford, selon The Sun cité par la revue de presse de Sky Sports (11 décembre). Aucune offre rapportée.",
-   "source": {
-    "nom": "Sky Sports (d'après The Sun)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk"
    },
    "date": "2026-12-11"
   }

@@ -1,98 +1,74 @@
 {
- "maj": "15 décembre 2026",
+ "maj": "16 décembre 2026",
  "bourse": {
-  "date": "2026-12-11",
-  "note": "Cours de clôture du vendredi 11 décembre, ceux du lundi 14 décembre n'ayant pas pu être vérifiés titre par titre ; lundi, le Nasdaq a reculé de 1,18 % à 23 308,75, le S&P 500 de 1,15 % à 6 984,58 et le Dow Jones de 1,01 % à 48 499,55, selon Portfolio Terminal (Alphabet : action GOOGL ; TSMC : ADR coté à New York).",
+  "date": "2026-12-15",
+  "note": "Cours de clôture du mardi 15 décembre. Celui de TSMC (ADR coté à New York) n'a pas pu être vérifié pour cette séance et n'est donc pas affiché ; dernière clôture vérifiée : 330,97 $ le 11 décembre. Mardi, le Nasdaq a reculé de 0,87 % à 23 106,43, le S&P 500 de 1,30 % à 6 893,46 et le Dow Jones de 1,62 % à 47 713,51, selon Portfolio Terminal (Alphabet : action GOOGL).",
   "titres": [
    {
     "nom": "Nvidia",
     "ticker": "NVDA",
-    "cours": 127.53,
+    "cours": 119.22,
     "devise": "USD",
-    "var": 1.56,
+    "var": -3.56,
     "capi": null
    },
    {
     "nom": "Apple",
     "ticker": "AAPL",
-    "cours": 338.65,
+    "cours": 327.68,
     "devise": "USD",
-    "var": -0.81,
+    "var": -1.5,
     "capi": null
    },
    {
     "nom": "Microsoft",
     "ticker": "MSFT",
-    "cours": 439.91,
+    "cours": 422.28,
     "devise": "USD",
-    "var": -0.38,
+    "var": -1.38,
     "capi": null
    },
    {
     "nom": "Alphabet",
     "ticker": "GOOGL",
-    "cours": 268.85,
+    "cours": 262.57,
     "devise": "USD",
-    "var": -1.15,
+    "var": -1.51,
     "capi": null
    },
    {
     "nom": "Amazon",
     "ticker": "AMZN",
-    "cours": 252.39,
+    "cours": 250.87,
     "devise": "USD",
-    "var": 1.0,
+    "var": -0.95,
     "capi": null
    },
    {
     "nom": "Meta",
     "ticker": "META",
-    "cours": 687.34,
+    "cours": 657.72,
     "devise": "USD",
-    "var": 5.85,
+    "var": -0.22,
     "capi": null
    },
    {
     "nom": "TSMC",
     "ticker": "TSM",
-    "cours": 330.97,
+    "cours": null,
     "devise": "USD",
-    "var": 2.07,
+    "var": null,
     "capi": null
    }
   ],
   "sources": [
    {
-    "nom": "Portfolio Terminal – Stock Market Close December 14, 2026",
-    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-14-2026"
+    "nom": "MarketAlleys – Stocks, clôtures du 15/12/2026",
+    "url": "https://www.marketalleys.com/markets/stocks"
    },
    {
-    "nom": "Portfolio Terminal – Stock Market Close December 11, 2026",
-    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
-   },
-   {
-    "nom": "MarketAlleys – NVIDIA closes at $127.53 after 1.56% rise on Dec 11",
-    "url": "https://www.marketalleys.com/post/nvidia-closes-at-127-53-after-1-56-rise-on-dec-11-2026-12-12"
-   },
-   {
-    "nom": "MarketAlleys – Apple (AAPL)",
-    "url": "https://www.marketalleys.com/markets/stocks/aapl"
-   },
-   {
-    "nom": "MarketAlleys – Microsoft (MSFT)",
-    "url": "https://www.marketalleys.com/markets/stocks/msft"
-   },
-   {
-    "nom": "MarketAlleys – Alphabet (GOOGL)",
-    "url": "https://www.marketalleys.com/markets/stocks/googl"
-   },
-   {
-    "nom": "MarketAlleys – Amazon (AMZN)",
-    "url": "https://www.marketalleys.com/markets/stocks/amzn"
-   },
-   {
-    "nom": "MarketAlleys – Meta Platforms (META)",
-    "url": "https://www.marketalleys.com/markets/stocks/meta"
+    "nom": "Portfolio Terminal – Stock Market Close December 15, 2026",
+    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-15-2026"
    },
    {
     "nom": "StockAnalysis – Taiwan Semiconductor (TSM), clôture du 11/12/2026",
@@ -101,39 +77,6 @@
   ]
  },
  "agenda": [
-  {
-   "date": "2026-12-15",
-   "titre": "Perspectives du marché solaire européen 2026-2030",
-   "lieu": "En ligne",
-   "theme": "energie",
-   "texte": "SolarPower Europe présente en webinaire son rapport EU Market Outlook for Solar Power 2026-2030 sur les tendances du déploiement solaire dans l'Union européenne, selon l'agenda de l'association.",
-   "source": {
-    "nom": "SolarPower Europe",
-    "url": "https://www.solarpowereurope.org/events"
-   }
-  },
-  {
-   "date": "2026-12-15",
-   "titre": "Réunion ministérielle intermédiaire de l'ESA",
-   "lieu": "Rome, Italie",
-   "theme": "espace",
-   "texte": "Les ministres des États membres de l'Agence spatiale européenne se réunissent le 15 décembre à Rome pour fixer une orientation commune sur l'exploration (orbite basse, Lune, Mars) ; l'ESA doit y demander la réaffectation de 260 millions d'euros, dont 100 millions pour les études d'un véhicule d'équipage européen, selon Orbital Wire.",
-   "source": {
-    "nom": "ESA",
-    "url": "https://www.esa.int/fr/events/esa-intermediate-ministerial-meeting-2026"
-   }
-  },
-  {
-   "date": "2026-12-15",
-   "titre": "Bruxelles présente le Quality Jobs Act",
-   "lieu": "Bruxelles, Belgique",
-   "theme": "regulation",
-   "texte": "La Commission européenne doit publier son projet de texte sur la qualité de l'emploi, avec un chapitre sur la gestion algorithmique exigeant une supervision humaine des décisions RH prises avec l'IA, selon AI Weekly, d'après le Financial Times.",
-   "source": {
-    "nom": "AI Weekly",
-    "url": "https://aiweekly.co/alerts/eus-mnzatu-warns-firms-not-to-hand-hr-to-ai-ahead-of-dec-15-act"
-   }
-  },
   {
    "date": "2026-12-16",
    "titre": "Conférence IEEE ROBIO 2026",
@@ -150,7 +93,7 @@
    "titre": "Starship : vol de la version 3 avec des satellites Starlink",
    "lieu": "Starbase, Texas, États-Unis",
    "theme": "espace",
-   "texte": "SpaceX prévoit, pas avant le 16 décembre, un lancement de Starship-Super Heavy dans sa version 3 avec la mission Starlink Group 31-3, selon le calendrier de Next Spaceflight ; l'heure n'est pas fixée.",
+   "texte": "SpaceX prévoit, pas avant le 16 décembre, un lancement de Starship-Super Heavy dans sa version 3 avec la mission Starlink Group 31-3, selon le calendrier de Next Spaceflight ; l'heure n'est pas fixée ; date non reconfirmée au 16 décembre.",
    "source": {
     "nom": "Next Spaceflight",
     "url": "https://nextspaceflight.com/launches/"
@@ -172,7 +115,7 @@
    "titre": "Ariane 6 : lancement du satellite météorologique Metop-SG B1",
    "lieu": "Kourou, Guyane (France)",
    "theme": "espace",
-   "texte": "Une Ariane 62 doit emporter le satellite européen Metop-SG B1 depuis le Centre spatial guyanais, avec un décollage prévu le 18 décembre à 0 h 36, selon le calendrier de Next Spaceflight ; date susceptible d'évoluer.",
+   "texte": "Une Ariane 62 doit emporter le satellite européen Metop-SG B1 depuis le Centre spatial guyanais, avec un décollage prévu le 18 décembre à 0 h 36, selon le calendrier de Next Spaceflight ; date susceptible d'évoluer ; date non reconfirmée au 16 décembre.",
    "source": {
     "nom": "Next Spaceflight",
     "url": "https://nextspaceflight.com/launches/"
@@ -205,7 +148,7 @@
    "titre": "Longue Marche 8A : lancement pour la constellation SatNet",
    "lieu": "Wenchang, Chine",
    "theme": "espace",
-   "texte": "Une fusée Longue Marche 8A doit décoller le 20 décembre de la base de Wenchang avec des satellites de la constellation chinoise d'internet en orbite basse SatNet, selon Next Spaceflight.",
+   "texte": "Une fusée Longue Marche 8A doit décoller le 20 décembre de la base de Wenchang avec des satellites de la constellation chinoise d'internet en orbite basse SatNet, selon Next Spaceflight ; date non reconfirmée au 16 décembre.",
    "source": {
     "nom": "Next Spaceflight",
     "url": "https://nextspaceflight.com/launches/"
@@ -216,7 +159,7 @@
    "titre": "Falcon 9 : lancement de satellites Starlink depuis la Californie",
    "lieu": "Vandenberg, Californie, États-Unis",
    "theme": "espace",
-   "texte": "Une Falcon 9 de SpaceX doit emporter le lot Starlink Group 15-19 depuis la base de Vandenberg, avec un décollage annoncé le 21 décembre à 20 h 30, selon le calendrier de Next Spaceflight ; horaire susceptible d'évoluer.",
+   "texte": "Une Falcon 9 de SpaceX doit emporter le lot Starlink Group 15-19 depuis la base de Vandenberg, avec un décollage annoncé le 21 décembre à 20 h 30, selon le calendrier de Next Spaceflight ; horaire susceptible d'évoluer ; date non reconfirmée au 16 décembre.",
    "source": {
     "nom": "Next Spaceflight",
     "url": "https://nextspaceflight.com/launches/"
@@ -254,6 +197,17 @@
     "nom": "Chaos Computer Club – events.ccc.de",
     "url": "https://events.ccc.de/"
    }
+  },
+  {
+   "date": "2026-12-30",
+   "titre": "Dernier jour du Chaos Communication Congress (40C3)",
+   "lieu": "Hambourg, Allemagne",
+   "theme": "cyber",
+   "texte": "Le 40e congrès du Chaos Computer Club, ouvert le 27 décembre au parc des expositions Hamburg Messe, s'achève le 30 décembre, selon les organisateurs.",
+   "source": {
+    "nom": "Chaos Computer Club – events.ccc.de",
+    "url": "https://events.ccc.de/"
+   }
   }
  ],
  "modeles": [
@@ -268,6 +222,19 @@
    "source": {
     "nom": "VentureBeat – DeepSeek V4.1-Flash-1214",
     "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "nom": "Bienenelfe-Mini",
+   "editeur": "Aleph Alpha",
+   "pays": "Allemagne",
+   "type": "ouvert",
+   "usage": "modèle de langage anglais-allemand à héberger soi-même",
+   "note": "Petit modèle à « mélange d'experts » de 11,9 milliards de paramètres, dont 0,65 milliard actifs, avec quatre niveaux de raisonnement et l'appel d'outils ; poids sur Hugging Face sous licence Apache 2.0. Aleph Alpha revendique 65,5 sur ses propres tests, contre 59,4 pour Qwen3.5 4B et 77,5 pour Inkling 2 Mini, sans évaluation indépendante citée, selon MarkTechPost.",
+   "source": {
+    "nom": "MarkTechPost – Aleph Alpha Bienenelfe-Mini (13/12/2026)",
+    "url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/"
    }
   },
   {
@@ -347,22 +314,22 @@
     "nom": "GIGAZINE – FLUX 3.1 Video (10/12/2026)",
     "url": "https://gigazine.net/gsc_news/en/20261210-flux-3-1-video"
    }
-  },
-  {
-   "date": "2026-12-09",
-   "nom": "Midjourney V9",
-   "editeur": "Midjourney",
-   "pays": "États-Unis",
-   "type": "fermé",
-   "usage": "génération d'images",
-   "note": "Nouvelle version par défaut du générateur d'images, avec aperçu en direct pendant la saisie de la requête, agrandissement jusqu'à 4K (contre 2K auparavant), un mode « réflexion » pour les requêtes difficiles et une meilleure prise en charge des longues requêtes ; réservée aux abonnés, la V8.2 restant disponible, selon The Defiant.",
-   "source": {
-    "nom": "The Defiant – Midjourney V9 adds live image previews and 4K upscaling",
-    "url": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling"
-   }
   }
  ],
  "afrique": [
+  {
+   "date": "2026-12-14",
+   "nom": "NALA",
+   "pays": "Tanzanie",
+   "secteur": "fintech / paiements",
+   "montant": null,
+   "type": "rachat",
+   "texte": "La start-up de paiements transfrontaliers fondée par le Tanzanien Benjamin Fernandes rachète Mon Remit, société londonienne de transfert d'argent agréée par le régulateur britannique (FCA) depuis 2020, pour un montant non divulgué ; la FCA avait approuvé le changement de contrôle en octobre. NALA a levé plus de 60 millions de dollars et emploie plus de 160 personnes, selon Disrupt Africa.",
+   "source": {
+    "nom": "Disrupt Africa",
+    "url": "https://disruptafrica.com/2026/12/14/nala-acquires-fca-authorised-uk-payment-institution-mon-remit/"
+   }
+  },
   {
    "date": "2026-12-11",
    "nom": "Zuri Health",
@@ -429,19 +396,6 @@
    }
   },
   {
-   "date": "2026-12-10",
-   "nom": "HealthFriend",
-   "pays": "Nigeria",
-   "secteur": "e-santé / IA",
-   "montant": null,
-   "type": "levée",
-   "texte": "La start-up nigériane d'orientation médicale par IA à partir des symptômes reçoit un investissement non divulgué de Cornerstone Venture Capital, selon le suivi des opérations de Launch Base Africa du 10 décembre.",
-   "source": {
-    "nom": "Launch Base Africa – African Startup Deal Tracker, Newest Deals (10/12/2026)",
-    "url": "https://launchbaseafrica.com/2026/12/10/african-startup-deal-tracker-newest-deals-26/"
-   }
-  },
-  {
    "date": "2026-12-07",
    "nom": "Shekel Mobility",
    "pays": "Nigeria",
@@ -470,32 +424,6 @@
  ],
  "attendus": [
   {
-   "quand": "décembre",
-   "date_tri": "2026-12-15",
-   "titre": "Premières livraisons du Cybercab de Tesla à des particuliers",
-   "acteur": "Tesla",
-   "theme": "auto",
-   "statut": "officiel",
-   "texte": "Tesla a ouvert des commandes sur invitation à 29 990 dollars avant taxes, plus un abonnement de 299 dollars par mois, avec une livraison estimée en décembre à Austin ; le NHTSA a interrogé Tesla sur la conformité du véhicule sans pédale de frein et n'a pas statué.",
-   "source": {
-    "nom": "Electrek",
-    "url": "https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/"
-   }
-  },
-  {
-   "quand": "décembre",
-   "date_tri": "2026-12-15",
-   "titre": "Mise en vente de la borne bidirectionnelle Elli BiDi Charger en Allemagne",
-   "acteur": "Volkswagen (Elli)",
-   "theme": "energie",
-   "statut": "officiel",
-   "texte": "La borne de 11 kW permettant aux voitures électriques du groupe de réinjecter du courant dans le réseau doit être commercialisée en décembre en Allemagne à 1 995 euros hors installation, d'autres pays européens étant prévus en 2027, selon newmobility.news.",
-   "source": {
-    "nom": "newmobility.news",
-    "url": "https://newmobility.news/en/2026/11/27/vw-brings-v2g-to-the-masses-with-e1995-bidirectional-wallbox/"
-   }
-  },
-  {
    "quand": "semaine du 14 décembre",
    "date_tri": "2026-12-18",
    "titre": "Rivian : accès anticipé à la conduite assistée « Point to Point »",
@@ -522,29 +450,42 @@
    }
   },
   {
-   "quand": "vers Noël",
-   "date_tri": "2026-12-24",
+   "quand": "23 décembre",
+   "date_tri": "2026-12-23",
    "titre": "Vega C : lancement de six satellites IRIDE",
    "acteur": "Avio",
    "theme": "espace",
    "statut": "officiel",
-   "texte": "Le PDG d'Avio, Giulio Ranzo, a indiqué le 11 novembre que le vol, prévu début décembre, était retardé par la livraison tardive des satellites ; European Spaceflight situe désormais le lancement vers Noël, sans date officielle.",
+   "texte": "Retardé par la livraison tardive des satellites, selon le PDG d'Avio, Giulio Ranzo, le vol est désormais inscrit au 23 décembre dans le calendrier de Next Spaceflight ; date susceptible d'évoluer.",
    "source": {
-    "nom": "European Spaceflight",
-    "url": "https://europeanspaceflight.com/next-vega-c-launch-edges-closer-to-christmas-day-as-satellites-arrive-late/"
+    "nom": "Next Spaceflight",
+    "url": "https://nextspaceflight.com/launches/"
    }
   },
   {
-   "quand": "21 janvier 2027",
-   "date_tri": "2027-01-21",
-   "titre": "Valternative présente quatre produits pour les flottes d'entreprise",
-   "acteur": "Valternative",
+   "quand": "d'ici fin décembre",
+   "date_tri": "2026-12-31",
+   "titre": "Premières livraisons du Cybercab de Tesla à des particuliers",
+   "acteur": "Tesla",
    "theme": "auto",
    "statut": "officiel",
-   "texte": "La société sud-africaine de location de véhicules électriques doit dévoiler dans son nouveau siège de Johannesburg quatre offres destinées aux flottes d'entreprise et aux utilitaires légers, après une levée de 44,4 millions de dollars, selon Disrupt Africa.",
+   "texte": "Tesla a ouvert des commandes sur invitation à 29 990 dollars avant taxes, plus un abonnement de 299 dollars par mois, avec une livraison estimée en décembre à Austin ; le NHTSA a interrogé Tesla sur la conformité du véhicule sans pédale de frein et n'a pas statué.",
    "source": {
-    "nom": "Disrupt Africa",
-    "url": "https://disruptafrica.com/2026/12/10/sa-ev-startup-valternative-raises-44m-growth-round/"
+    "nom": "Electrek",
+    "url": "https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/"
+   }
+  },
+  {
+   "quand": "d'ici fin décembre",
+   "date_tri": "2026-12-31",
+   "titre": "Mise en vente de la borne bidirectionnelle Elli BiDi Charger en Allemagne",
+   "acteur": "Volkswagen (Elli)",
+   "theme": "energie",
+   "statut": "officiel",
+   "texte": "La borne de 11 kW permettant aux voitures électriques du groupe de réinjecter du courant dans le réseau doit être commercialisée en décembre en Allemagne à 1 995 euros hors installation, d'autres pays européens étant prévus en 2027, selon newmobility.news.",
+   "source": {
+    "nom": "newmobility.news",
+    "url": "https://newmobility.news/en/2026/11/27/vw-brings-v2g-to-the-masses-with-e1995-bidirectional-wallbox/"
    }
   },
   {
@@ -558,6 +499,19 @@
    "source": {
     "nom": "MyJoyOnline (reprise de la BBC)",
     "url": "https://www.myjoyonline.com/more-kids-on-instagram-and-tiktok-than-before-australias-social-media-ban-survey-shows/"
+   }
+  },
+  {
+   "quand": "deuxième trimestre 2028",
+   "date_tri": "2028-04-01",
+   "titre": "Premier vol du démonstrateur de fusée réutilisable Callisto",
+   "acteur": "Cnes, DLR et JAXA",
+   "theme": "espace",
+   "statut": "officiel",
+   "texte": "Les agences française, allemande et japonaise travaillent à un report du premier essai à avril 2028 au plus tôt, après des études supplémentaires sur la structure, selon une présentation de la JAXA citée par European Spaceflight.",
+   "source": {
+    "nom": "European Spaceflight",
+    "url": "https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/"
    }
   }
  ],

@@ -1,5 +1,5 @@
 {
- "maj": "15 décembre 2026",
+ "maj": "16 décembre 2026",
  "competitions": [
   {
    "id": "ligue-1",
@@ -338,7 +338,7 @@
      "ext": "Aston Villa"
     }
    ],
-   "note": "Lundi 14 décembre (fin de la 15e journée) : Hull City 2-0 Tottenham, selon Foot Mercato. Programme de la 16e journée (heure de Paris) selon les pages de programme de Foot Mercato des 19, 20 et 21 décembre."
+   "note": "Lundi 14 décembre (fin de la 15e journée) : Hull City 2-0 Tottenham, selon Foot Mercato. Programme de la 16e journée (heure de Paris) selon les pages de programme de Foot Mercato des 19, 20 et 21 décembre. En Coupe de la Ligue anglaise (Carabao Cup, quarts de finale), Crystal Palace-Sunderland est annoncé le mercredi 16 décembre par Sport Flash (horaire non précisé)."
   },
   {
    "id": "liga",
@@ -786,6 +786,10 @@
   }
  ],
  "sources": [
+  {
+   "nom": "Sport Flash – Carabao Cup 2026-2027, calendrier du 15 décembre 2026",
+   "url": "https://www.sport-flash.com/sports/football/fr/calendar/2026-12-15/carabao-cup-2026-2027"
+  },
   {
    "nom": "Foot Mercato – résultats du lundi 14 décembre 2026 avec buteurs (Hull 2-0 Tottenham, Espanyol 1-1 Celta Vigo, Atalanta 3-0 Genoa, Juventus 1-2 Monza)",
    "url": "https://www.footmercato.net/live/2026-12-14"

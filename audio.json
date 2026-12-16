@@ -1,5 +1,49 @@
 {
  "editions": {
+  "2026-12-16": {
+   "fichier": "2026-12-16.mp3",
+   "duree": "4 min 49",
+   "secondes": 289,
+   "voix": "Romain (ElevenLabs)",
+   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le mercredi 16 décembre. Au sommaire ce matin… À Ormuz, 4 navires attaqués lundi, dont un méthanier qatari. Au G20, Donald Trump et Xi Jinping se quittent sans accord majeur. Et en Ukraine, Moscou et Kyiv confirment 3 trêves pour les fêtes.\n\nL'agence britannique de sécurité maritime a signalé mardi 2 attaques supplémentaires contre des navires dans le détroit d'Ormuz. Le total confirmé atteint 4 pour la seule journée de lundi, rapporte ABC News. La compagnie qatarie Nakilat fait état de dégâts sur un méthanier, mais d'aucun blessé. Et les lectures divergent. À Téhéran, la marine iranienne affirme que 4 pétroliers ont heurté des mines, après avoir coupé leurs systèmes d'identification. À Londres, l'agence maritime parle d'attaques, et d'un pétrolier touché par un « projectile inconnu », sans désigner d'auteur. À Riyad, le prince héritier Mohammed ben Salmane défend la liberté de navigation dans un détroit qu'il qualifie de « pilier fondamental » de l'économie mondiale. Ailleurs dans le monde… En Floride, Donald Trump et Xi Jinping ont clos le G20 sans accord majeur, ni sur le commerce, ni sur l'intelligence artificielle, rapporte l'Associated Press. Leur trêve commerciale expire le 10 janvier. Et la Russie et l'Ukraine observeront 3 cessez-le-feu de 48 heures, entre le 24 décembre et le 8 janvier, selon l'Agence France-Presse.\n\nEn France, les budgets 2027 doivent revenir au Sénat ce mercredi. La majorité sénatoriale s'orientait vers un rejet sans nouvelle discussion, selon Public Sénat. Un dernier 49.3 est ensuite attendu à l'Assemblée nationale. Réseaux sociaux : la Commission européenne ne s'oppose pas au projet français d'interdiction aux moins de 15 ans, rapporte LCP. Emmanuel Macron veut l'appliquer « le plus vite possible »… mais aucune date n'est fixée.\n\nAu Ghana, les députés ont de nouveau adopté un texte révisé visant les personnes LGBT. Il attend l'approbation du président John Mahama, rapporte AllAfrica. Au Zimbabwe, 20 millions de dollars supplémentaires ont été versés aux fermiers blancs dont les terres avaient été saisies. Le total atteint 60 millions. Au Soudan, la présidente de l'organisation humanitaire War Child décrit Khartoum comme une « ville fantôme », après 3 semaines dans le pays. Et au Nigeria, plus de 15 400 personnes ont été tuées dans des violences liées aux conflits entre le début de l'année et le 30 novembre, selon l'ACLED, une organisation qui recense les conflits armés.\n\nDans les Outre-mer… En Polynésie, Air Tahiti Nui relie de nouveau Papeete à Sydney, une ligne directe fermée depuis 2009. Et en Guyane, les pompiers sont désormais habilités à intervenir à l'étranger après une catastrophe, notamment dans la Caraïbe, rapporte Outremers360.\n\nCôté économie, les Bourses européennes ont toutes terminé en baisse mardi, sur fond de doutes liés à l'intelligence artificielle. À Paris, le CAC 40 a cédé 1,12 %, à 8 124 points. À New York, le Dow Jones a perdu 786 points et efface ses gains de 2026. Au Maroc, la banque centrale maintient son taux directeur à 2,25 %. En tech et sciences, le premier vol de Callisto, démonstrateur de fusée réutilisable de la France, de l'Allemagne et du Japon, glisse à 2028, selon le site European Spaceflight.\n\nEn culture, les fleurs de la photographe japonaise Mika Ninagawa s'exposent à partir d'aujourd'hui au Grand Palais, à Paris, jusqu'au 21 mars. Et au Maroc, le Festival international de cinéma et mémoire commune se poursuit à Nador jusqu'à jeudi, avec 28 films en compétition officielle.\n\nPour finir, le sport. En basket, dans le championnat nord-américain, la NBA, San Antonio s'impose 117 à 113 à Cleveland. Victor Wembanyama a marqué 39 points et pris 12 rebonds. La nuit précédente, Charlotte a battu Toronto 110 à 99, avec 16 rebonds de Moussa Diabaté. Et Dallas a dominé Milwaukee 119 à 104, avec 18 points de Zaccharie Risacher.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
+   "chapitres": [
+    {
+     "id": "monde",
+     "debut": 25.77,
+     "fin": 92.05
+    },
+    {
+     "id": "france",
+     "debut": 92.15,
+     "fin": 122.27
+    },
+    {
+     "id": "afrique",
+     "debut": 122.37,
+     "fin": 164.97
+    },
+    {
+     "id": "outremer",
+     "debut": 165.07,
+     "fin": 186.15
+    },
+    {
+     "id": "eco",
+     "debut": 186.25,
+     "fin": 223.81
+    },
+    {
+     "id": "culture",
+     "debut": 223.91,
+     "fin": 243.79
+    },
+    {
+     "id": "sport",
+     "debut": 243.89,
+     "fin": 272.57
+    }
+   ]
+  },
   "2026-12-15": {
    "fichier": "2026-12-15.mp3",
    "duree": "4 min 39",
@@ -263,51 +307,7 @@
      "fin": 271.13
     }
    ]
-  },
-  "2026-12-09": {
-   "fichier": "2026-12-09.mp3",
-   "duree": "4 min 22",
-   "secondes": 262,
-   "voix": "Romain (ElevenLabs)",
-   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le mercredi 9 décembre. Au sommaire ce matin… L'AfD prend la Saxe-Anhalt, une première pour l'extrême droite allemande depuis la Seconde Guerre mondiale. Premier 49-3 de Sébastien Lecornu, sur le budget de la Sécurité sociale. Et Donald Trump menace l'aide à Kyiv.\n\nEn Allemagne, Ulrich Siegmund, de l'AfD, l'Alternative pour l'Allemagne, a été élu mardi ministre-président de la Saxe-Anhalt. 44 voix sur 83, à bulletin secret. Son parti ne compte que 39 sièges… au moins 5 élus d'autres groupes ont donc voté pour lui. Et les lectures divergent. À Berlin, le chancelier Friedrich Merz parle d'une « profonde rupture ». Dans le camp AfD, Alice Weidel salue un « jour historique » et une « victoire de la démocratie ». Pour Josef Schuster, président du Conseil central des Juifs, les députés qui ont voté pour Ulrich Siegmund portent une responsabilité historique. Ailleurs dans le monde… Donald Trump menace de retirer des troupes d'Europe et de suspendre toute aide étrangère, « y compris à l'Ukraine », si le Congrès ne vote pas de budget avant le 11 décembre. Et le Trésor américain sanctionne un nouveau réseau pétrolier lié aux Gardiens de la révolution iraniens. Téhéran dénonce un « terrorisme économique ».\n\nSébastien Lecornu a engagé la responsabilité du gouvernement sur le budget de la Sécurité sociale pour 2027. C'est son premier 49-3. La France insoumise et ses alliés, puis le Parti socialiste, ont déposé 2 motions de censure, débattues vendredi 11 décembre. Il faut 289 voix pour renverser le gouvernement. Au Sénat, ce mercredi, vote solennel sur l'ensemble du budget de l'État pour 2027, à partir de 16 heures 30.\n\nAu Kenya, la Haute Cour annule l'accord de santé conclu avec Washington, faute de transparence et de participation du public. En République démocratique du Congo, 13 des 15 anciens militaires français arrêtés à Kolwezi sont rentrés à Paris, selon RFI et l'AFP. 2 restent détenus à Kinshasa. Au Ghana, les évêques catholiques s'opposent à un troisième mandat du président John Mahama. En Afrique du Sud, Johannesburg ne dispose que de 8 jours de trésorerie… son maire lance un plan de redressement de 100 jours.\n\nDans les Outre-mer… En Guadeloupe, l'aide de 20 millions d'euros votée au Sénat pour l'eau est contestée : elle exige une contribution au moins égale des collectivités. À La Réunion, le cyclone intense Bertrand est surveillé, à 3 050 kilomètres, sans menace pour l'île.\n\nCôté économie, le CAC 40 a reculé mardi de 0,43 %. Stellantis a chuté de près de 6 %, à son plus bas historique. À New York, le Nasdaq a gagné 0,84 %. La Réserve fédérale américaine se prononce ce soir : une hausse de taux est largement attendue. En tech et sciences, Bruxelles soumet les clouds d'Amazon et de Microsoft au règlement européen sur les marchés numériques… Amazon annonce un recours. Et à Paris, une clinique annule ses opérations après une cyberattaque.\n\nAu cinéma ce mercredi, Jean-Pierre Jeunet adapte Valérie Perrin avec « Changer l'eau des fleurs ». Christophe Honoré filme une noce nantaise dans « Mariage au goût d'orange ». Et Dakar accueillera en 2027 une exposition mondiale sur l'esclavage, au Musée des civilisations noires.\n\nPour finir, le sport. En Ligue des champions, Barcelone bat Manchester City 2 à 1 et passe en tête. Le PSG concède le nul 1 à 1 à Aston Villa. Le Bayern Munich chute 3 à 5 à domicile contre le Slavia Prague. En basket, Boston bat Atlanta 111 à 97 et rejoint la finale de la NBA Cup.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
-   "chapitres": [
-    {
-     "id": "monde",
-     "debut": 26.01,
-     "fin": 84.29
-    },
-    {
-     "id": "france",
-     "debut": 84.39,
-     "fin": 115.87
-    },
-    {
-     "id": "afrique",
-     "debut": 115.97,
-     "fin": 150.97
-    },
-    {
-     "id": "outremer",
-     "debut": 151.07,
-     "fin": 170.39
-    },
-    {
-     "id": "eco",
-     "debut": 170.49,
-     "fin": 204.37
-    },
-    {
-     "id": "culture",
-     "debut": 204.47,
-     "fin": 222.99
-    },
-    {
-     "id": "sport",
-     "debut": 223.09,
-     "fin": 245.77
-    }
-   ]
   }
  },
- "maj": "2026-12-15"
+ "maj": "2026-12-16"
 }
