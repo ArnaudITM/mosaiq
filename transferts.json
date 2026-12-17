@@ -1,5 +1,5 @@
 {
- "maj": "16 décembre 2026",
+ "maj": "17 décembre 2026",
  "fenetre": "Mercato d'hiver : ouverture le 1er janvier 2027 (dates selon les pays)",
  "dates_fenetre": [
   {
@@ -53,12 +53,82 @@
    "championnat": "bundesliga",
    "type": "transfert",
    "statut": "rumeur",
-   "texte": "Le PSG serait désormais en concurrence avec Arsenal pour l'ailier norvégien de 21 ans, en vue d'un transfert en janvier, selon l'Evening Standard cité par la revue de presse de Sky Sports (journaux du mardi 15 décembre). Ni offre ni montant rapportés.",
+   "texte": "Arsenal devrait battre son record de transfert, avec une offre de 108 millions de livres, pour que Leipzig envisage de vendre l'ailier norvégien de 21 ans en janvier, selon The Times, cité par la revue de presse de Sky Sports (journaux du mercredi 16 décembre). La veille, l'Evening Standard évoquait aussi la concurrence du PSG. Aucune offre rapportée.",
    "source": {
-    "nom": "Sky Sports (d'après l'Evening Standard)",
+    "nom": "Sky Sports (d'après The Times)",
     "url": "https://www.skysports.com/football/transfer-paper-talk"
    },
-   "date": "2026-12-15"
+   "date": "2026-12-16"
+  },
+  {
+   "joueur": "Will Lankshear",
+   "de": "Middlesbrough",
+   "vers": "Man United",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Manchester United envisagerait un transfert de 70 millions de livres pour l'attaquant en janvier, selon The Sun, cité par la revue de presse de Sky Sports (journaux du mercredi 16 décembre). Aucune offre rapportée.",
+   "source": {
+    "nom": "Sky Sports (d'après The Sun)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk"
+   },
+   "date": "2026-12-16"
+  },
+  {
+   "joueur": "Joshua Zirkzee",
+   "de": "Man United",
+   "vers": "",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Manchester United voudrait vendre l'attaquant néerlandais de 25 ans, ainsi que le défenseur Ayden Heaven (20 ans), pour financer des recrues en janvier, selon The Mirror, cité par la revue de presse de Sky Sports (journaux du mercredi 16 décembre). Aucun acheteur rapporté.",
+   "source": {
+    "nom": "Sky Sports (d'après The Mirror)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk"
+   },
+   "date": "2026-12-16"
+  },
+  {
+   "joueur": "Amad Diallo",
+   "de": "Man United",
+   "vers": "",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "L'ailier ivoirien voudrait quitter Manchester United et deux coéquipiers pourraient le suivre en janvier, selon le Daily Express, cité par la revue de presse de Sky Sports (journaux du mercredi 16 décembre). Aucun club acheteur rapporté.",
+   "source": {
+    "nom": "Sky Sports (d'après le Daily Express)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk"
+   },
+   "date": "2026-12-16"
+  },
+  {
+   "joueur": "Samu Aghehowa",
+   "de": "Porto",
+   "vers": "Tottenham",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Tottenham s'intéresserait à l'attaquant espagnol de 22 ans, ainsi qu'à l'attaquant grec de Benfica Vangelis Pavlidis (28 ans), selon The Times, cité par la revue de presse de Sky Sports (journaux du mercredi 16 décembre). Aucune offre rapportée.",
+   "source": {
+    "nom": "Sky Sports (d'après The Times)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk"
+   },
+   "date": "2026-12-16"
+  },
+  {
+   "joueur": "Ronald Araújo",
+   "de": "Barça",
+   "vers": "",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le Barça envisagerait de conserver le défenseur uruguayen de 27 ans, actuellement prêté à Liverpool, plutôt que de le remplacer, selon El Nacional, cité par la revue de presse de Sky Sports (journaux du mercredi 16 décembre). Rien d'officiel.",
+   "source": {
+    "nom": "Sky Sports (d'après El Nacional)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk"
+   },
+   "date": "2026-12-16"
   },
   {
    "joueur": "Lisandro Martínez",
@@ -89,48 +159,6 @@
    "date": "2026-12-15"
   },
   {
-   "joueur": "Kai Havertz",
-   "de": "Arsenal",
-   "vers": "",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le Bayern Munich envisagerait de recruter l'international allemand, selon The Sun cité par la revue de presse de Sky Sports (journaux du mardi 15 décembre). Aucune offre rapportée.",
-   "source": {
-    "nom": "Sky Sports (d'après The Sun)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk"
-   },
-   "date": "2026-12-15"
-  },
-  {
-   "joueur": "Amar Memic",
-   "de": "Viktoria Plzeň",
-   "vers": "",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Manchester United et plusieurs autres clubs de Premier League, dont Everton, suivraient le latéral bosnien, selon The Mirror cité par la revue de presse de Sky Sports (journaux du mardi 15 décembre). Aucune offre rapportée.",
-   "source": {
-    "nom": "Sky Sports (d'après The Mirror)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk"
-   },
-   "date": "2026-12-15"
-  },
-  {
-   "joueur": "Dario Osorio",
-   "de": "",
-   "vers": "Crystal Palace",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "avancé",
-   "texte": "Le prêt du joueur à Crystal Palace devrait devenir définitif, une obligation d'achat conditionnelle étant en jeu, selon l'Evening Standard cité par la revue de presse de Sky Sports (journaux du lundi 14 décembre). Montant non précisé ; pas d'annonce officielle vue.",
-   "source": {
-    "nom": "Sky Sports (d'après l'Evening Standard)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk"
-   },
-   "date": "2026-12-14"
-  },
-  {
    "joueur": "Hamza Abdelkarim",
    "de": "Barça",
    "vers": "OL",
@@ -159,21 +187,6 @@
    "date": "2026-12-14"
   },
   {
-   "joueur": "Jérémy Doku",
-   "de": "Man City",
-   "vers": "PSG",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le PSG proposerait un contrat important à l'ailier belge, selon Walid Acherchour (RMC), cité par Sport.fr et relayé par Mercato Minute (14 décembre). Aucun montant ni accord entre clubs rapporté ; rien d'officiel.",
-   "source": {
-    "nom": "Mercato Minute (Sport.fr, d'après RMC)",
-    "url": "https://mercatominute.fr/mercato-paris-pose-un-gros-contrat-sur-la-table-de-cette-star-de-manchestercity/"
-   },
-   "date": "2026-12-14",
-   "a_verifier": "Titre relayé par un agrégateur ; article d'origine non consulté"
-  },
-  {
    "joueur": "Pierre-Emerick Aubameyang",
    "de": "La Corogne",
    "vers": "",
@@ -199,20 +212,6 @@
    "source": {
     "nom": "Foot Mercato (d'après La Dernière Heure)",
     "url": "https://www.footmercato.net/a221425192265543799-naples-transfert-imminent-pour-kevin-de-bruyne"
-   },
-   "date": "2026-12-13"
-  },
-  {
-   "joueur": "Vinicius Jr",
-   "de": "Real Madrid",
-   "vers": "",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Arsenal aurait renoncé à la piste de l'ailier brésilien et cherchera un ailier gauche ailleurs en janvier, selon The Athletic cité par la revue de presse de Sky Sports (11 décembre). Le Real Madrid serait ouvert à des offres autour de 130 millions d'euros, selon la COPE citée par FootballTransfers (8 décembre) ; Foot Mercato (10 décembre) décrit une situation qui « se dégrade fortement ». Le Mail on Sunday, cité par la revue de presse de Sky Sports (journaux du dimanche 13 décembre), affirme à son tour qu'Arsenal a écarté une arrivée du Brésilien et dresse une liste de huit attaquants ciblés pour janvier. Aucune offre rapportée.",
-   "source": {
-    "nom": "Sky Sports (d'après le Mail on Sunday et The Athletic)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk"
    },
    "date": "2026-12-13"
   },

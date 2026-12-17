@@ -1,5 +1,5 @@
 {
- "maj": "clôture du mardi 15 décembre 2026 : CAC 40 à 8 124,02 (−1,12 %, Reuters via Boursorama), S&P 500 à 6 893,46 (−1,30 %) et Nasdaq Composite à 23 106,43 (−0,87 %), selon Portfolio Terminal ; EUR/USD : cours de référence BCE du 15 décembre (1,0733, −0,20 %). Mis à jour le mercredi 16 décembre au matin (Paris) ; fenêtre glissante depuis le 16 novembre.",
+ "maj": "clôture du mercredi 16 décembre 2026 : CAC 40 à 8 012,95 (−1,37 %, Reuters via Boursorama), S&P 500 à 6 974,08 (+1,17 %) et Nasdaq Composite à 23 448,50 (+1,48 %), selon Portfolio Terminal ; EUR/USD : cours de référence du 16 décembre (1,0704, −0,27 %), déduit du cours inverse publié par Euro-rates.info. Mis à jour le jeudi 17 décembre au matin (Paris) ; fenêtre depuis le 16 novembre.",
  "frequence": "quotidienne",
  "series": [
   {
@@ -94,6 +94,10 @@
     [
      "2026-12-15",
      8124.02
+    ],
+    [
+     "2026-12-16",
+     8012.95
     ]
    ]
   },
@@ -185,6 +189,10 @@
     [
      "2026-12-15",
      6893.46
+    ],
+    [
+     "2026-12-16",
+     6974.08
     ]
    ]
   },
@@ -276,6 +284,10 @@
     [
      "2026-12-15",
      23106.43
+    ],
+    [
+     "2026-12-16",
+     23448.5
     ]
    ]
   },
@@ -372,12 +384,28 @@
     [
      "2026-12-15",
      1.0733
+    ],
+    [
+     "2026-12-16",
+     1.0704
     ]
    ]
   }
  ],
- "absent": "La valeur EUR/USD du 3/12 (1,0827) reste déduite du cours inverse publié par Euro-rates.info. Brent non fourni en série quotidienne (voir la page Afrique · marchés).",
+ "absent": "Les valeurs EUR/USD du 3/12 (1,0827) et du 16/12 (1,0704) sont déduites du cours inverse publié par Euro-rates.info (0,9342 euro pour 1 dollar le 16/12, soit une précision d'environ 0,0001). Brent non fourni en série quotidienne (voir la page Afrique · marchés).",
  "sources": [
+  {
+   "nom": "Portfolio Terminal – Stock Market Close December 16, 2026",
+   "url": "https://portfolio-terminal.com/markets/stock-market-close/december-16-2026"
+  },
+  {
+   "nom": "Reuters via Boursorama – L'Europe finit dans le rouge, plombée par les craintes sur la croissance (16/12/2026)",
+   "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-plombee-par-les-craintes-sur-la-croissance-e49933dd41b5659c174efa063257dd63"
+  },
+  {
+   "nom": "Euro-rates.info – cours de référence du 16/12/2026 (USD, ZAR)",
+   "url": "https://euro-rates.info/en/home/USD/2026-12-16"
+  },
   {
    "nom": "Portfolio Terminal – Stock Market Close December 15, 2026",
    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-15-2026"

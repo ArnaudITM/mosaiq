@@ -1,5 +1,5 @@
 {
- "maj": "15 décembre 2026, 5h30 (heure de Paris) – semaine 14 terminée (10 au 14 décembre, heure de l'Est) ; la semaine 15 débute jeudi 17 décembre. Résultats selon le fil de données Sportradar consulté à 5h20, dont Bills-Packers (40-37) et Jaguars-Steelers (27-9). Bilans calculés par Mosaiq à partir de ceux du 14 décembre et de ces deux résultats ; égalité Steelers-Browns (8-5) non départagée. 49ers champions de la NFC Ouest ; Chargers, Dolphins, Titans, Falcons, Saints et Cardinals éliminés de la course aux play-offs selon Sportradar (situation au 14 décembre). Leaders statistiques selon ESPN (relevés le 30 novembre, non revérifiés). Programme de la semaine 15 selon Sportradar ; diffuseurs américains à confirmer sauf TNF et SNF. Heure de Paris = heure de l'Est + 6 h.",
+ "maj": "17 décembre 2026, 5h20 (heure de Paris) – aucun match depuis la fin de la semaine 14 (lundi 14 décembre, heure de l'Est) ; la semaine 15 débute ce jeudi 17 décembre avec Chargers-49ers (2h15 vendredi, heure de Paris). Bilans et ordre des équipes selon le classement Sportradar (Browns devant Steelers à 8-5 dans l'AFC Nord). 49ers champions de la NFC Ouest ; Chargers, Dolphins, Titans, Falcons, Saints et Cardinals éliminés de la course aux play-offs, selon Sportradar. Leaders statistiques selon ESPN (relevés le 30 novembre, non revérifiés). Programme de la semaine 15 selon Sportradar ; diffuseurs américains à confirmer sauf TNF et SNF. Heure de Paris = heure de l'Est + 6 h.",
  "divisions": [
   {
    "nom": "AFC Est",
@@ -40,13 +40,13 @@
      "n": 0
     },
     {
-     "equipe": "Steelers",
+     "equipe": "Browns",
      "v": 8,
      "d": 5,
      "n": 0
     },
     {
-     "equipe": "Browns",
+     "equipe": "Steelers",
      "v": 8,
      "d": 5,
      "n": 0
@@ -608,6 +608,14 @@
  },
  "infos": [
   {
+   "titre": "Semaine 15 : San Francisco ouvre chez les Chargers, choc Bills-Bears samedi",
+   "texte": "Les 49ers (12-1), déjà champions de la NFC Ouest, jouent chez les Chargers (2-11), éliminés, dans la nuit de jeudi à vendredi (2h15, heure de Paris), selon Sportradar. Samedi, les Eagles (4-9) reçoivent les Seahawks (8-5) à 23h, puis Buffalo accueille Chicago à 2h20 dimanche, entre deux équipes à 11-2. Vikings et Lions, tous deux à 10-3, s'affrontent dans la nuit de dimanche à lundi (2h20).",
+   "source": {
+    "nom": "Sportradar – fil de données NFL (classements, scores et programme, consultés le 17 déc. 2026 à 5h20)",
+    "url": "https://www.nfl.com/standings/league/2026/reg"
+   }
+  },
+  {
    "titre": "Monday Night Football : Jacksonville bat Pittsburgh 27-9",
    "texte": "Les Jaguars ont battu les Steelers 27-9 lundi soir (heure de l'Est) à Jacksonville, en clôture de la semaine 14, selon les données Sportradar. Les deux équipes avaient le même bilan (8-4) avant le match, selon ESPN. Jacksonville passe à 9-4 et garde quatre victoires d'avance sur Houston (5-8) dans l'AFC Sud. Pittsburgh tombe à 8-5, à égalité avec Cleveland et derrière Cincinnati (9-4) dans l'AFC Nord.",
    "source": {
@@ -666,6 +674,10 @@
  ],
  "sources": [
   {
+   "nom": "Sportradar – fil de données NFL (classements, scores et programme, consultés le 17 déc. 2026 à 5h20)",
+   "url": "https://www.nfl.com/standings/league/2026/reg"
+  },
+  {
    "nom": "Sportradar – fil de données NFL (scores et programme, consultés le 15 déc. 2026 à 5h20)",
    "url": "https://www.nfl.com/standings/league/2026/reg"
   },
@@ -696,8 +708,6 @@
  ],
  "a_verifier": [
   "Statistiques individuelles de Jaguars-Steelers et de Bills-Packers (feuilles de match finales non consultées).",
-  "Ordre entre Steelers et Browns (8-5) dans l'AFC Nord.",
-  "Qualifications et éliminations éventuelles après les matchs de dimanche soir et lundi.",
   "Diffuseurs américains de la semaine 15 hors TNF et SNF.",
   "Leaders statistiques : relevés le 30 novembre."
  ]

@@ -1,50 +1,14 @@
 {
- "semaine": "16 – 30 décembre 2026",
+ "semaine": "17 – 30 décembre 2026",
  "fuseau": "Heures de Paris (UTC+1). null = heure non confirmée par les sources consultées.",
  "evenements": [
-  {
-   "date": "2026-12-16",
-   "heure": "08:00",
-   "pays": "Royaume-Uni",
-   "type": "indicateur",
-   "titre": "Indice des prix à la consommation de novembre (Office for National Statistics)",
-   "enjeu": "Dernière mesure de l'inflation britannique avant la décision de la Banque d'Angleterre du 17 décembre.",
-   "source": {
-    "nom": "FinanceCalendar – décembre 2026",
-    "url": "https://www.financecalendar.com/events/month/2026-12/"
-   }
-  },
-  {
-   "date": "2026-12-16",
-   "heure": "10:00",
-   "pays": "Zone euro",
-   "type": "indicateur",
-   "titre": "Indices PMI flash de décembre (S&P Global / HCOB)",
-   "enjeu": "Première mesure de l'activité de fin d'année dans le secteur privé, la veille de la décision de la BCE.",
-   "source": {
-    "nom": "FinanceCalendar – calendrier de la zone euro",
-    "url": "https://www.financecalendar.com/euro-area/"
-   }
-  },
-  {
-   "date": "2026-12-16",
-   "heure": "14:30",
-   "pays": "États-Unis",
-   "type": "indicateur",
-   "titre": "Ventes au détail de novembre (Census Bureau)",
-   "enjeu": "Consommation des ménages américains pendant la période du Black Friday, une semaine après la décision de la Fed.",
-   "source": {
-    "nom": "FinanceCalendar – décembre 2026",
-    "url": "https://www.financecalendar.com/events/month/2026-12/"
-   }
-  },
   {
    "date": "2026-12-17",
    "heure": "13:00",
    "pays": "Royaume-Uni",
    "type": "banque centrale",
    "titre": "Décision de politique monétaire de la Banque d'Angleterre",
-   "enjeu": "Dernière décision de l'année, un jour après la publication de l'inflation de novembre.",
+   "enjeu": "Dernière décision de l'année, au lendemain de la publication d'une inflation stable à 3,6 % en novembre et d'un PMI composite tombé à 50,5 en décembre, selon Reuters.",
    "source": {
     "nom": "Admiral Markets – décisions des banques centrales en décembre 2026",
     "url": "https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times"
@@ -56,7 +20,7 @@
    "pays": "Zone euro",
    "type": "banque centrale",
    "titre": "Décision de politique monétaire de la BCE (réunion des 16 et 17 décembre)",
-   "enjeu": "Première réunion depuis octobre, aucune n'ayant eu lieu en novembre ; nouvelles projections économiques de l'Eurosystème. Le même jour, Eurostat publie l'inflation de novembre de la zone euro (11 h, selon FinanceCalendar) et l'institut Ifo son indice du climat des affaires allemand de décembre (10 h 30, selon l'Ifo).",
+   "enjeu": "Une hausse d'un quart de point est attendue, selon Reuters. Première réunion depuis octobre, aucune n'ayant eu lieu en novembre ; nouvelles projections économiques de l'Eurosystème. Le même jour, Eurostat publie l'inflation de novembre de la zone euro (11 h, selon FinanceCalendar) et l'institut Ifo son indice du climat des affaires allemand de décembre (10 h 30, selon l'Ifo).",
    "source": {
     "nom": "Admiral Markets – décisions des banques centrales en décembre 2026",
     "url": "https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times"
@@ -116,7 +80,7 @@
    "pays": "France",
    "type": "politique",
    "titre": "Échéance pour le dépôt d'un éventuel projet de loi spéciale, qui permettrait de continuer à percevoir les impôts au 1er janvier faute de budget 2027 adopté",
-   "enjeu": "Solution de repli si le projet de loi de finances n'est ni adopté ni mis en œuvre par ordonnance après la fin du délai de 70 jours, le 17 décembre ; le dépôt doit intervenir avant le 19 décembre, selon Public Sénat.",
+   "enjeu": "Solution de repli si le projet de loi de finances n'est ni adopté ni mis en œuvre par ordonnance après la fin du délai de 70 jours, le 17 décembre ; le dépôt doit intervenir avant le 19 décembre, selon Public Sénat. Les deux derniers 49.3 ont été engagés le 16 décembre et l'adoption définitive des budgets est espérée vendredi 18, selon Ouest-France.",
    "source": {
     "nom": "Public Sénat – Budget 2027 : calendrier, 49.3, ordonnances… (03/11/2026)",
     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-calendrier-49-3-ordonnancesquelles-sont-les-echeances-a-venir-et-les-scenarios-possibles"
@@ -225,5 +189,5 @@
    }
   }
  ],
- "non_trouve": "Aucun rendez-vous économique notable sourcé pour le dimanche 20 ni du 26 au 29 décembre ; l'Insee n'annonce aucune publication du 21 au 24 décembre. Écartés pour respecter la limite de trois rendez-vous par jour et de dix-huit au total : indice d'activité de la Fed de Chicago (21/12, 14 h 30), masse monétaire américaine (22/12, 19 h), production industrielle américaine (16/12, 15 h 15), décision de la Riksbank (16/12, 9 h 30), Note de conjoncture de décembre de l'Insee (16/12, embargo à 17 h), climat des affaires Insee (17/12, 8 h 45), indice des prix à la consommation japonais de novembre, dette de Maastricht du 3e trimestre et indices de prix de production (Insee, 18/12, 8 h 45), résultats de Nike, Lennar, FedEx, Micron, Accenture et Carnival (16-18/12, selon Stockti). Non vérifiés : PMI flash britannique et américain (date non confirmée), fermeture des places européennes le 28/12 (Boxing Day reporté), éventuelle réunion de l'OPEP+ (aucune annoncée dans la fenêtre). Afrique : un seul rendez-vous sourcé dans la fenêtre (Banque centrale d'Égypte, 17/12) ; aucun second rendez-vous confirmé."
+ "non_trouve": "Aucun rendez-vous économique notable sourcé pour le dimanche 20 ni du 26 au 29 décembre ; l'Insee n'annonce aucune publication du 21 au 24 décembre. Calendrier établi à partir des sources déjà consultées, non rouvertes le 17 décembre. Écartés, notamment pour respecter la limite de trois rendez-vous par jour : climat des affaires Insee (17/12, 8 h 45), adoption définitive espérée des budgets français (18/12), indice des prix à la consommation japonais de novembre, dette de Maastricht du 3e trimestre et indices de prix de production (Insee, 18/12, 8 h 45), indice d'activité de la Fed de Chicago (21/12, 14 h 30), masse monétaire américaine (22/12, 19 h), résultats d'entreprises américaines. Non vérifiés : fermeture des places européennes le 28/12 (Boxing Day reporté), éventuelle réunion de l'OPEP+ (aucune annoncée dans la fenêtre). Afrique : un seul rendez-vous sourcé dans la fenêtre (Banque centrale d'Égypte, 17/12)."
 }

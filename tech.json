@@ -1,55 +1,55 @@
 {
- "maj": "16 décembre 2026",
+ "maj": "17 décembre 2026",
  "bourse": {
-  "date": "2026-12-15",
-  "note": "Cours de clôture du mardi 15 décembre. Celui de TSMC (ADR coté à New York) n'a pas pu être vérifié pour cette séance et n'est donc pas affiché ; dernière clôture vérifiée : 330,97 $ le 11 décembre. Mardi, le Nasdaq a reculé de 0,87 % à 23 106,43, le S&P 500 de 1,30 % à 6 893,46 et le Dow Jones de 1,62 % à 47 713,51, selon Portfolio Terminal (Alphabet : action GOOGL).",
+  "date": "2026-12-16",
+  "note": "Cours de clôture du mercredi 16 décembre, selon MarketAlleys (Alphabet : action GOOGL) ; celui de TSMC (ADR coté à New York) n'a pas pu être vérifié pour cette séance et n'est donc pas affiché, le Nasdaq gagnant 1,48 % à 23 448 et le S&P 500 1,17 % à 6 974, selon The Motley Fool.",
   "titres": [
    {
     "nom": "Nvidia",
     "ticker": "NVDA",
-    "cours": 119.22,
+    "cours": 123.28,
     "devise": "USD",
-    "var": -3.56,
+    "var": 3.41,
     "capi": null
    },
    {
     "nom": "Apple",
     "ticker": "AAPL",
-    "cours": 327.68,
+    "cours": 326.57,
     "devise": "USD",
-    "var": -1.5,
+    "var": -0.34,
     "capi": null
    },
    {
     "nom": "Microsoft",
     "ticker": "MSFT",
-    "cours": 422.28,
+    "cours": 422.29,
     "devise": "USD",
-    "var": -1.38,
+    "var": 0.0,
     "capi": null
    },
    {
     "nom": "Alphabet",
     "ticker": "GOOGL",
-    "cours": 262.57,
+    "cours": 266.0,
     "devise": "USD",
-    "var": -1.51,
+    "var": 1.31,
     "capi": null
    },
    {
     "nom": "Amazon",
     "ticker": "AMZN",
-    "cours": 250.87,
+    "cours": 250.29,
     "devise": "USD",
-    "var": -0.95,
+    "var": -0.23,
     "capi": null
    },
    {
     "nom": "Meta",
     "ticker": "META",
-    "cours": 657.72,
+    "cours": 677.91,
     "devise": "USD",
-    "var": -0.22,
+    "var": 3.07,
     "capi": null
    },
    {
@@ -63,42 +63,16 @@
   ],
   "sources": [
    {
-    "nom": "MarketAlleys – Stocks, clôtures du 15/12/2026",
+    "nom": "MarketAlleys – Stocks, clôtures du 16/12/2026",
     "url": "https://www.marketalleys.com/markets/stocks"
    },
    {
-    "nom": "Portfolio Terminal – Stock Market Close December 15, 2026",
-    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-15-2026"
-   },
-   {
-    "nom": "StockAnalysis – Taiwan Semiconductor (TSM), clôture du 11/12/2026",
-    "url": "https://stockanalysis.com/stocks/tsm/"
+    "nom": "The Motley Fool – Stock Market Today, Dec. 16 (16/12/2026)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/"
    }
   ]
  },
  "agenda": [
-  {
-   "date": "2026-12-16",
-   "titre": "Conférence IEEE ROBIO 2026",
-   "lieu": "Tengchong, Chine",
-   "theme": "robotique",
-   "texte": "La conférence internationale de l'IEEE sur la robotique et la biomimétique se tient du 16 au 20 décembre, selon le calendrier de l'IEEE Robotics and Automation Society.",
-   "source": {
-    "nom": "IEEE Robotics and Automation Society",
-    "url": "https://www.ieee-ras.org/event/2026-ieee-international-conference-on-robotics-and-biomimetics-robio-70439/"
-   }
-  },
-  {
-   "date": "2026-12-16",
-   "titre": "Starship : vol de la version 3 avec des satellites Starlink",
-   "lieu": "Starbase, Texas, États-Unis",
-   "theme": "espace",
-   "texte": "SpaceX prévoit, pas avant le 16 décembre, un lancement de Starship-Super Heavy dans sa version 3 avec la mission Starlink Group 31-3, selon le calendrier de Next Spaceflight ; l'heure n'est pas fixée ; date non reconfirmée au 16 décembre.",
-   "source": {
-    "nom": "Next Spaceflight",
-    "url": "https://nextspaceflight.com/launches/"
-   }
-  },
   {
    "date": "2026-12-17",
    "titre": "Début des soldes d'hiver de Steam",
@@ -115,7 +89,7 @@
    "titre": "Ariane 6 : lancement du satellite météorologique Metop-SG B1",
    "lieu": "Kourou, Guyane (France)",
    "theme": "espace",
-   "texte": "Une Ariane 62 doit emporter le satellite européen Metop-SG B1 depuis le Centre spatial guyanais, avec un décollage prévu le 18 décembre à 0 h 36, selon le calendrier de Next Spaceflight ; date susceptible d'évoluer ; date non reconfirmée au 16 décembre.",
+   "texte": "Une Ariane 62 doit emporter le satellite européen Metop-SG B1 depuis le Centre spatial guyanais, avec un décollage prévu le 18 décembre à 0 h 36, selon le calendrier de Next Spaceflight ; date susceptible d'évoluer ; date non reconfirmée au 17 décembre.",
    "source": {
     "nom": "Next Spaceflight",
     "url": "https://nextspaceflight.com/launches/"
@@ -145,10 +119,21 @@
   },
   {
    "date": "2026-12-20",
+   "titre": "Dernier jour de la conférence IEEE ROBIO 2026",
+   "lieu": "Tengchong, Chine",
+   "theme": "robotique",
+   "texte": "La conférence internationale de l'IEEE sur la robotique et la biomimétique, ouverte le 16 décembre, s'achève le 20 décembre, selon le calendrier de l'IEEE Robotics and Automation Society.",
+   "source": {
+    "nom": "IEEE Robotics and Automation Society",
+    "url": "https://www.ieee-ras.org/event/2026-ieee-international-conference-on-robotics-and-biomimetics-robio-70439/"
+   }
+  },
+  {
+   "date": "2026-12-20",
    "titre": "Longue Marche 8A : lancement pour la constellation SatNet",
    "lieu": "Wenchang, Chine",
    "theme": "espace",
-   "texte": "Une fusée Longue Marche 8A doit décoller le 20 décembre de la base de Wenchang avec des satellites de la constellation chinoise d'internet en orbite basse SatNet, selon Next Spaceflight ; date non reconfirmée au 16 décembre.",
+   "texte": "Une fusée Longue Marche 8A doit décoller le 20 décembre de la base de Wenchang avec des satellites de la constellation chinoise d'internet en orbite basse SatNet, selon Next Spaceflight ; date non reconfirmée au 17 décembre.",
    "source": {
     "nom": "Next Spaceflight",
     "url": "https://nextspaceflight.com/launches/"
@@ -159,7 +144,7 @@
    "titre": "Falcon 9 : lancement de satellites Starlink depuis la Californie",
    "lieu": "Vandenberg, Californie, États-Unis",
    "theme": "espace",
-   "texte": "Une Falcon 9 de SpaceX doit emporter le lot Starlink Group 15-19 depuis la base de Vandenberg, avec un décollage annoncé le 21 décembre à 20 h 30, selon le calendrier de Next Spaceflight ; horaire susceptible d'évoluer ; date non reconfirmée au 16 décembre.",
+   "texte": "Une Falcon 9 de SpaceX doit emporter le lot Starlink Group 15-19 depuis la base de Vandenberg, avec un décollage annoncé le 21 décembre à 20 h 30, selon le calendrier de Next Spaceflight ; horaire susceptible d'évoluer ; date non reconfirmée au 17 décembre.",
    "source": {
     "nom": "Next Spaceflight",
     "url": "https://nextspaceflight.com/launches/"
@@ -212,6 +197,45 @@
  ],
  "modeles": [
   {
+   "date": "2026-12-15",
+   "nom": "Nemotron 3.5 Decision",
+   "editeur": "Nvidia",
+   "pays": "États-Unis",
+   "type": "ouvert",
+   "usage": "modèle de décision pour agents d'IA",
+   "note": "Modèle de 8 milliards de paramètres, à poids ouverts et adaptable, destiné à prendre des décisions au sein de tâches menées par des agents d'IA ; CrowdStrike, SAP ou ServiceNow figurent parmi les premiers utilisateurs cités ; nom de la licence et prix non précisés, selon SixSix AI.",
+   "source": {
+    "nom": "SixSix AI – AI briefing, 16 December 2026",
+    "url": "https://sixsixai.com/news/2026-12-16-ai-news/"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "nom": "Gemini Decision 2",
+   "editeur": "Google DeepMind",
+   "pays": "États-Unis",
+   "type": "fermé",
+   "usage": "modèle de décision multimodal (probabilités)",
+   "note": "Modèle qui renvoie des probabilités à des questions structurées à partir de texte, d'images, de son, de vidéo ou de PDF, jusqu'à 1 000 questions par passage ; 0,10 dollar par million de jetons en entrée, sans facturation en sortie ; accessible dans Google AI Studio et en préversion publique par API, licence non précisée, selon SixSix AI.",
+   "source": {
+    "nom": "SixSix AI – AI briefing, 16 December 2026",
+    "url": "https://sixsixai.com/news/2026-12-16-ai-news/"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "nom": "Lyria 4",
+   "editeur": "Google DeepMind",
+   "pays": "États-Unis",
+   "type": "fermé",
+   "usage": "génération et retouche de musique",
+   "note": "Modèle de création musicale produisant jusqu'à cinq minutes de son à 48 kHz, avec retouche par section ou par piste et traduction des paroles ; morceaux marqués par le filigrane SynthID ; déploiement dans Flow Music, Google AI Studio, l'API Gemini et l'application Gemini pour des abonnés AI Ultra, licence non précisée, selon SixSix AI.",
+   "source": {
+    "nom": "SixSix AI – AI briefing, 16 December 2026",
+    "url": "https://sixsixai.com/news/2026-12-16-ai-news/"
+   }
+  },
+  {
    "date": "2026-12-14",
    "nom": "DeepSeek V4.1-Flash-1214",
    "editeur": "DeepSeek",
@@ -252,19 +276,6 @@
   },
   {
    "date": "2026-12-11",
-   "nom": "Clef 2",
-   "editeur": "Cloudflare",
-   "pays": "États-Unis",
-   "type": "ouvert",
-   "usage": "modèle de décision multimodal (classification, scores)",
-   "note": "Modèle de deuxième génération qui renvoie des probabilités à des questions typées (oui/non, choix, score) plutôt que du texte, accepte texte, JSON et jusqu'à 32 images par requête ; 57 milliards de paramètres au total sur une base Qwen4-35B-A3B, poids sous licence Apache 2.0 sur Hugging Face, proposé sur Workers AI à 0,24 dollar par million de jetons en entrée ; Cloudflare revendique la tête sur 9 de ses 12 tests, sans évaluation indépendante citée, selon MarkTechPost.",
-   "source": {
-    "nom": "MarkTechPost – Cloudflare Clef 2 (12/12/2026)",
-    "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai"
-   }
-  },
-  {
-   "date": "2026-12-11",
    "nom": "Kanana-2-o-1.3b",
    "editeur": "Kakao",
    "pays": "Corée du Sud",
@@ -288,35 +299,35 @@
     "nom": "Tether – Tether introduces TranscribePsy2 (10/12/2026)",
     "url": "https://tether.io/news/tether-introduces-transcribepsy2-for-offline-speech-recognition-across-25-european-languages/"
    }
-  },
-  {
-   "date": "2026-12-10",
-   "nom": "AlphaFold Kinome",
-   "editeur": "Google DeepMind",
-   "pays": "Royaume-Uni",
-   "type": "ouvert",
-   "usage": "biologie : prédiction des kinases",
-   "note": "Outil d'IA qui prédit quelle kinase ajoute un groupe phosphate à un site donné d'une protéine, pour six organismes modèles (humain, souris, drosophile, ver, deux levures) ; les prédictions sont intégrées à la base AlphaFold de l'EMBL-EBI, en accès libre pour la recherche académique sous licence CC-BY-NC, selon l'EMBL.",
-   "source": {
-    "nom": "EMBL – AlphaFold database to integrate kinase data (10/12/2026)",
-    "url": "https://www.embl.org/news/science-technology/alphafold-database-to-integrate-kinase-data/"
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "nom": "FLUX 3.1 Video",
-   "editeur": "Black Forest Labs",
-   "pays": "Allemagne",
-   "type": "fermé",
-   "usage": "génération de vidéo avec son",
-   "note": "Modèle de génération de vidéos avec audio jusqu'à 20 secondes à partir d'images, de vidéos et d'enregistrements de référence, proposé par API en versions Quality (0,12 à 0,41 dollar la seconde selon la résolution) et Fast (0,10 à 0,39 dollar), selon GIGAZINE ; mise à disposition des poids non indiquée.",
-   "source": {
-    "nom": "GIGAZINE – FLUX 3.1 Video (10/12/2026)",
-    "url": "https://gigazine.net/gsc_news/en/20261210-flux-3-1-video"
-   }
   }
  ],
  "afrique": [
+  {
+   "date": "2026-12-16",
+   "nom": "Bokra",
+   "pays": "Égypte",
+   "secteur": "fintech / épargne islamique",
+   "montant": "7,4 M$",
+   "type": "levée",
+   "texte": "La start-up fondée en 2023 par Ayman El-Sawy, qui propose sur téléphone des produits d'épargne conformes à la charia (sukuk, fonds or, fonds immobilier), lève 7,4 millions de dollars auprès de Sawari Ventures et Ventures Platform, co-chefs de file, d'Ingressive Capital, de M-Empire et de DisrupTech Ventures ; elle compte 300 000 inscrits et vise le Nigeria au premier semestre 2027, sous réserve d'autorisations, selon Disrupt Africa.",
+   "source": {
+    "nom": "Disrupt Africa",
+    "url": "https://disruptafrica.com/2026/12/16/egyptian-islamic-fintech-bokra-raises-7-4m-pre-series-a-round-ahead-of-nigeria-launch/"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "nom": "Nixacom",
+   "pays": "Sénégal",
+   "secteur": "application / finances personnelles",
+   "montant": null,
+   "type": "lancement",
+   "texte": "L'entreprise sénégalaise lance une application gratuite de gestion de budget par l'intermédiaire d'une nouvelle fondation, selon Disrupt Africa.",
+   "source": {
+    "nom": "Disrupt Africa",
+    "url": "https://disruptafrica.com/2026/12/16/senegals-nixacom-launches-free-budgeting-app-through-new-foundation/"
+   }
+  },
   {
    "date": "2026-12-14",
    "nom": "NALA",
@@ -367,32 +378,6 @@
    "source": {
     "nom": "Disrupt Africa",
     "url": "https://disruptafrica.com/2026/12/10/sa-ev-startup-valternative-raises-44m-growth-round/"
-   }
-  },
-  {
-   "date": "2026-12-10",
-   "nom": "Stitch",
-   "pays": "Afrique du Sud",
-   "secteur": "fintech / paiements",
-   "montant": null,
-   "type": "levée",
-   "texte": "L'infrastructure de paiement fondée en 2021 (clients : Takealot, MTN, Vodacom, FlySafair, TFG) reçoit un financement d'un montant non divulgué d'Invenfin, branche de capital-risque du groupe coté Remgro, portant le total levé au-delà de 125 millions de dollars ; elle veut développer les paiements en magasin après avoir ajouté crédit et outils d'IA, selon Disrupt Africa.",
-   "source": {
-    "nom": "Disrupt Africa",
-    "url": "https://disruptafrica.com/2026/12/10/sa-fintech-startup-stitch-secures-invenfin-funding-as-it-expands-beyond-payments/"
-   }
-  },
-  {
-   "date": "2026-12-10",
-   "nom": "Greenwheels Africa",
-   "pays": "Kenya",
-   "secteur": "mobilité électrique",
-   "montant": "12 M$",
-   "type": "levée",
-   "texte": "La société de mobilité électrique, présente au Kenya et au Ghana, obtient une facilité de dette senior garantie de 12 millions de dollars auprès de l'Africa Go Green Fund, géré par Cygnum Capital, selon le suivi des opérations de Launch Base Africa du 10 décembre.",
-   "source": {
-    "nom": "Launch Base Africa – African Startup Deal Tracker, Newest Deals (10/12/2026)",
-    "url": "https://launchbaseafrica.com/2026/12/10/african-startup-deal-tracker-newest-deals-26/"
    }
   },
   {
@@ -502,16 +487,16 @@
    }
   },
   {
-   "quand": "deuxième trimestre 2028",
-   "date_tri": "2028-04-01",
-   "titre": "Premier vol du démonstrateur de fusée réutilisable Callisto",
-   "acteur": "Cnes, DLR et JAXA",
-   "theme": "espace",
+   "quand": "premier semestre 2027",
+   "date_tri": "2027-06-30",
+   "titre": "Lancement de l'application d'épargne islamique Bokra au Nigeria",
+   "acteur": "Bokra",
+   "theme": "startups",
    "statut": "officiel",
-   "texte": "Les agences française, allemande et japonaise travaillent à un report du premier essai à avril 2028 au plus tôt, après des études supplémentaires sur la structure, selon une présentation de la JAXA citée par European Spaceflight.",
+   "texte": "La start-up égyptienne vise un lancement au Nigeria, son premier marché étranger, au premier semestre 2027, sous réserve des autorisations des régulateurs, selon Disrupt Africa.",
    "source": {
-    "nom": "European Spaceflight",
-    "url": "https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/"
+    "nom": "Disrupt Africa",
+    "url": "https://disruptafrica.com/2026/12/16/egyptian-islamic-fintech-bokra-raises-7-4m-pre-series-a-round-ahead-of-nigeria-launch/"
    }
   }
  ],
