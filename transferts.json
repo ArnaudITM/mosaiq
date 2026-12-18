@@ -1,5 +1,5 @@
 {
- "maj": "17 décembre 2026",
+ "maj": "18 décembre 2026",
  "fenetre": "Mercato d'hiver : ouverture le 1er janvier 2027 (dates selon les pays)",
  "dates_fenetre": [
   {
@@ -47,18 +47,103 @@
    "date": "2026-12-14"
   },
   {
+   "joueur": "Erling Haaland",
+   "de": "Man City",
+   "vers": "Real Madrid",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "L'attaquant norvégien de 26 ans, sous contrat avec Manchester City jusqu'en 2032, aurait conclu un accord avec le Real Madrid : en cas de départ de City, le club madrilène pourrait s'aligner sur toute offre, selon le média espagnol The Objective, cité par Foot Mercato (15 décembre) ; sa clause libératoire serait de 150 millions d'euros. Le même jour, Foot Mercato rapportait que le Barça avait signifié à son agent son intention de le recruter l'été prochain si City était lourdement sanctionné. Pas de mouvement attendu en janvier ; rien d'officiel.",
+   "source": {
+    "nom": "Foot Mercato (d'après The Objective)",
+    "url": "https://www.footmercato.net/a5938893895451327604-mercato-erling-haaland-a-conclu-un-accord-avec-le-real-madrid"
+   },
+   "date": "2026-12-15"
+  },
+  {
+   "joueur": "Nico Schlotterbeck",
+   "de": "Dortmund",
+   "vers": "Man United",
+   "championnat": "bundesliga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le défenseur central de Dortmund serait désormais une cible prioritaire de Manchester United pour janvier, selon The Independent, cité par la revue de presse de Sky Sports (journaux du jeudi 17 décembre). Aucune offre rapportée.",
+   "source": {
+    "nom": "Sky Sports (d'après The Independent)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk"
+   },
+   "date": "2026-12-17"
+  },
+  {
+   "joueur": "Mahamadou Nagida",
+   "de": "Rennes",
+   "vers": "Milan",
+   "championnat": "ligue-1",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le Milan, en quête d'un latéral gauche, aurait formulé une offre de 10 millions d'euros pour l'international camerounais de 21 ans, selon la Gazzetta dello Sport citée par Foot Mercato (16 décembre) ; Rennes ne souhaiterait pas le vendre cet hiver. Rien d'officiel.",
+   "source": {
+    "nom": "Foot Mercato (d'après la Gazzetta dello Sport)",
+    "url": "https://www.footmercato.net/a1605127865701460554-mercato-rennes-pret-a-negocier-un-transfert-a-20-meur-avec-lac-milan"
+   },
+   "date": "2026-12-16",
+   "a_verifier": "Montant : le titre de Foot Mercato évoque plus de 20 millions d'euros, le corps de l'article une offre de 10 millions"
+  },
+  {
+   "joueur": "Alejandro Balde",
+   "de": "Barça",
+   "vers": "",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le latéral gauche, peu utilisé cette saison, n'exclut pas un départ en janvier : « J'ai un contrat ici, mais ce qui doit arriver arrivera », a-t-il déclaré à Marca, cité par Foot Mercato (16 décembre). Son agent Jorge Mendes a indiqué que plusieurs clubs, non nommés, étaient intéressés.",
+   "source": {
+    "nom": "Foot Mercato (d'après Marca)",
+    "url": "https://www.footmercato.net/a3404350728887340387-barcelone-alejandro-balde-ouvre-la-porte-a-un-depart-cet-hiver"
+   },
+   "date": "2026-12-16"
+  },
+  {
+   "joueur": "Gaëtan Laborde",
+   "de": "Al Diriyah",
+   "vers": "OM",
+   "championnat": "ligue-1",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "L'OM s'intéresserait à l'attaquant français de 32 ans, écarté de la liste de son club saoudien, qui serait prêt à le laisser partir libre, selon une information de Foot Mercato (16 décembre). D'autres clubs de Ligue 1 seraient sur les rangs. Rien d'officiel.",
+   "source": {
+    "nom": "Foot Mercato",
+    "url": "https://www.footmercato.net/a6645885005172672136-lom-sinteresse-a-gaetan-laborde"
+   },
+   "date": "2026-12-16"
+  },
+  {
    "joueur": "Antonio Nusa",
    "de": "Leipzig",
    "vers": "",
    "championnat": "bundesliga",
    "type": "transfert",
    "statut": "rumeur",
-   "texte": "Arsenal devrait battre son record de transfert, avec une offre de 108 millions de livres, pour que Leipzig envisage de vendre l'ailier norvégien de 21 ans en janvier, selon The Times, cité par la revue de presse de Sky Sports (journaux du mercredi 16 décembre). La veille, l'Evening Standard évoquait aussi la concurrence du PSG. Aucune offre rapportée.",
+   "texte": "Arsenal devrait battre son record de transfert, avec une offre de 108 millions de livres, pour que Leipzig envisage de vendre l'ailier norvégien de 21 ans en janvier, selon The Times, cité par la revue de presse de Sky Sports (journaux du mercredi 16 décembre). Foot Mercato (16 décembre) évoque aussi la concurrence du PSG. Aucune offre rapportée.",
    "source": {
     "nom": "Sky Sports (d'après The Times)",
     "url": "https://www.skysports.com/football/transfer-paper-talk"
    },
    "date": "2026-12-16"
+  },
+  {
+   "joueur": "Ibrahim Rabbaj",
+   "de": "Chelsea",
+   "vers": "",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Quatre clubs européens, non nommés, se seraient renseignés sur le jeune Marocain de Chelsea, selon talkSPORT, cité par la revue de presse de Sky Sports (journaux du jeudi 17 décembre).",
+   "source": {
+    "nom": "Sky Sports (d'après talkSPORT)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk"
+   },
+   "date": "2026-12-17"
   },
   {
    "joueur": "Will Lankshear",
@@ -89,76 +174,6 @@
    "date": "2026-12-16"
   },
   {
-   "joueur": "Amad Diallo",
-   "de": "Man United",
-   "vers": "",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "L'ailier ivoirien voudrait quitter Manchester United et deux coéquipiers pourraient le suivre en janvier, selon le Daily Express, cité par la revue de presse de Sky Sports (journaux du mercredi 16 décembre). Aucun club acheteur rapporté.",
-   "source": {
-    "nom": "Sky Sports (d'après le Daily Express)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk"
-   },
-   "date": "2026-12-16"
-  },
-  {
-   "joueur": "Samu Aghehowa",
-   "de": "Porto",
-   "vers": "Tottenham",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Tottenham s'intéresserait à l'attaquant espagnol de 22 ans, ainsi qu'à l'attaquant grec de Benfica Vangelis Pavlidis (28 ans), selon The Times, cité par la revue de presse de Sky Sports (journaux du mercredi 16 décembre). Aucune offre rapportée.",
-   "source": {
-    "nom": "Sky Sports (d'après The Times)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk"
-   },
-   "date": "2026-12-16"
-  },
-  {
-   "joueur": "Ronald Araújo",
-   "de": "Barça",
-   "vers": "",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le Barça envisagerait de conserver le défenseur uruguayen de 27 ans, actuellement prêté à Liverpool, plutôt que de le remplacer, selon El Nacional, cité par la revue de presse de Sky Sports (journaux du mercredi 16 décembre). Rien d'officiel.",
-   "source": {
-    "nom": "Sky Sports (d'après El Nacional)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk"
-   },
-   "date": "2026-12-16"
-  },
-  {
-   "joueur": "Lisandro Martínez",
-   "de": "Man United",
-   "vers": "",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le contrat du défenseur central argentin de 28 ans n'est toujours pas prolongé, ce qui laisserait envisager un départ dès janvier, selon The Sun cité par la revue de presse de Sky Sports (journaux du mardi 15 décembre). Aucun club acheteur ni offre rapportés.",
-   "source": {
-    "nom": "Sky Sports (d'après The Sun)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk"
-   },
-   "date": "2026-12-15"
-  },
-  {
-   "joueur": "Ardon Jashari",
-   "de": "Milan",
-   "vers": "Man United",
-   "championnat": "serie-a",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Manchester United s'intéresserait au milieu suisse de 24 ans, qui serait ouvert à un départ en janvier, selon la Gazzetta dello Sport, citée par la revue de presse de Sky Sports (journaux du mardi 15 décembre). Aucune offre rapportée.",
-   "source": {
-    "nom": "Sky Sports (d'après la Gazzetta dello Sport)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk"
-   },
-   "date": "2026-12-15"
-  },
-  {
    "joueur": "Hamza Abdelkarim",
    "de": "Barça",
    "vers": "OL",
@@ -171,35 +186,6 @@
     "url": "https://www.footmercato.net/a8659411613008401947-lolympique-lyonnais-fonce-sur-la-pepite-du-barca-hamza-abdelkarim"
    },
    "date": "2026-12-14"
-  },
-  {
-   "joueur": "Julián Álvarez",
-   "de": "Atlético",
-   "vers": "PSG",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "La presse espagnole relance la piste menant l'attaquant argentin au PSG, rapporte Foot Mercato (14 décembre). Aucune offre vérifiée ; rien d'officiel.",
-   "source": {
-    "nom": "Foot Mercato",
-    "url": "https://www.footmercato.net/a640856837649944023-mercato-psg-la-presse-espagnole-relance-la-piste-julian-alvarez"
-   },
-   "date": "2026-12-14"
-  },
-  {
-   "joueur": "Pierre-Emerick Aubameyang",
-   "de": "La Corogne",
-   "vers": "",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Deux clubs de Ligue 1, non identifiés, auraient fait une proposition à l'attaquant gabonais de 37 ans, selon Sport.fr citant Foot Mercato, relayé par Mercato Minute (14 décembre). Le 9 décembre, Foot Mercato parlait seulement de deux clubs qui le suivent, La Corogne pouvant se montrer réticente à un départ cet hiver. Rien d'officiel.",
-   "source": {
-    "nom": "Mercato Minute (Sport.fr, d'après Foot Mercato)",
-    "url": "https://mercatominute.fr/mercato-deux-clubs-de-ligue-1-font-une-proposition-a-aubameyang/"
-   },
-   "date": "2026-12-14",
-   "a_verifier": "La « proposition » n'est vue que dans le titre relayé ; Foot Mercato évoquait un simple suivi le 9 décembre"
   },
   {
    "joueur": "Kevin De Bruyne",
@@ -227,7 +213,8 @@
     "nom": "La Gazzetta Express (d'après QuatreTroisTrois)",
     "url": "https://www.lagazzettaexpress.com/fr/om-stade-rennais-mercato-ludovic-blas-dit-oui-a-marseille-pour-environ-5-me-261072/"
    },
-   "date": "2026-12-11"
+   "date": "2026-12-11",
+   "a_verifier": "Décision de la DNCG concernant l'OM (audition prévue le 17 décembre) non vérifiée"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "maj": "clôture du mercredi 16 décembre 2026 : CAC 40 à 8 012,95 (−1,37 %, Reuters via Boursorama), S&P 500 à 6 974,08 (+1,17 %) et Nasdaq Composite à 23 448,50 (+1,48 %), selon Portfolio Terminal ; EUR/USD : cours de référence du 16 décembre (1,0704, −0,27 %), déduit du cours inverse publié par Euro-rates.info. Mis à jour le jeudi 17 décembre au matin (Paris) ; fenêtre depuis le 16 novembre.",
+ "maj": "clôture du jeudi 17 décembre 2026 : CAC 40 à 8 074,45 (+0,77 %, AFP via Boursorama), S&P 500 à 7 196,60 (+3,19 %) et Nasdaq Composite à 24 420,18 (+4,14 %), selon Reuters via Boursorama ; EUR/USD : cours de référence BCE du 17 décembre (1,0711). Mis à jour le vendredi 18 décembre au matin (Paris) ; fenêtre depuis le 17 novembre.",
  "frequence": "quotidienne",
  "series": [
   {
@@ -7,10 +7,6 @@
    "nom": "CAC 40",
    "unite": "pts",
    "points": [
-    [
-     "2026-11-16",
-     8352.0
-    ],
     [
      "2026-11-17",
      8216.78
@@ -98,6 +94,10 @@
     [
      "2026-12-16",
      8012.95
+    ],
+    [
+     "2026-12-17",
+     8074.45
     ]
    ]
   },
@@ -106,10 +106,6 @@
    "nom": "S&P 500",
    "unite": "pts",
    "points": [
-    [
-     "2026-11-16",
-     7416.59
-    ],
     [
      "2026-11-17",
      7340.53
@@ -193,6 +189,10 @@
     [
      "2026-12-16",
      6974.08
+    ],
+    [
+     "2026-12-17",
+     7196.6
     ]
    ]
   },
@@ -201,10 +201,6 @@
    "nom": "Nasdaq Composite",
    "unite": "pts",
    "points": [
-    [
-     "2026-11-16",
-     24509.76
-    ],
     [
      "2026-11-17",
      24328.38
@@ -288,6 +284,10 @@
     [
      "2026-12-16",
      23448.5
+    ],
+    [
+     "2026-12-17",
+     24420.18
     ]
    ]
   },
@@ -297,10 +297,6 @@
    "unite": "USD pour 1 EUR",
    "note": "Cours de référence quotidien de la BCE (fixing vers 14h15 CET), et non cours de clôture de marché.",
    "points": [
-    [
-     "2026-11-16",
-     1.1014
-    ],
     [
      "2026-11-17",
      1.0989
@@ -388,11 +384,15 @@
     [
      "2026-12-16",
      1.0704
+    ],
+    [
+     "2026-12-17",
+     1.0711
     ]
    ]
   }
  ],
- "absent": "Les valeurs EUR/USD du 3/12 (1,0827) et du 16/12 (1,0704) sont déduites du cours inverse publié par Euro-rates.info (0,9342 euro pour 1 dollar le 16/12, soit une précision d'environ 0,0001). Brent non fourni en série quotidienne (voir la page Afrique · marchés).",
+ "absent": "La valeur EUR/USD du 3/12 (1,0827) et celle du 16/12 (1,0704) sont déduites du cours inverse publié par Euro-rates.info (précision d'environ 0,0001). Brent non fourni en série quotidienne (voir la page Afrique · marchés).",
  "sources": [
   {
    "nom": "Portfolio Terminal – Stock Market Close December 16, 2026",
@@ -784,6 +784,18 @@
   },
   {
    "nom": "BCE – cours de référence du 15/12/2026 (USD, ZAR)",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "AFP via Boursorama – La Bourse de Paris finit en hausse, entre IA et BCE (17/12/2026)",
+   "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-finit-en-hausse-entre-ia-et-bce-7b59269c9ee0fe7a47c1c1afa2fb6e22"
+  },
+  {
+   "nom": "Reuters via Boursorama – Wall Street termine en nette hausse, portée par la « tech » (17/12/2026)",
+   "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-nette-hausse-portee-par-la-tech-f9397dcb22d2fb92891275c785ea2686"
+  },
+  {
+   "nom": "BCE – cours de référence du 17/12/2026 (USD, ZAR, JPY)",
    "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
   }
  ]

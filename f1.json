@@ -1,5 +1,5 @@
 {
- "maj": "14 décembre 2026, 5h30 – classements finaux de la saison 2026 après le Grand Prix d'Abu Dhabi (manche 23/23, 6 décembre), calculés par Mosaiq à partir du classement après le Qatar et du résultat de la course (RaceFans) corrigé de la pénalité de 5 secondes infligée à Lando Norris (rétrogradé de la 4e à la 5e place, selon Formula1.com). Classements désormais définitifs : les commissaires ont rejeté samedi 12 décembre la demande de droit de révision de McLaren, la pénalité est maintenue et Red Bull (485) conserve la 3e place des constructeurs devant McLaren (484), selon Autosport ; la décision n'est pas susceptible d'appel. Totaux cohérents avec ceux publiés par GPFans. Calendrier 2027 (24 GP, publié le 16 septembre) ajouté d'après PlanetF1 et ESPN ; essais d'avant-saison à Bahreïn du 24 au 27 février.",
+ "maj": "18 décembre 2026, 5h30 – classements finaux de la saison 2026 après le Grand Prix d'Abu Dhabi (manche 23/23, 6 décembre), calculés par Mosaiq à partir du classement après le Qatar et du résultat de la course (RaceFans) corrigé de la pénalité de 5 secondes infligée à Lando Norris (rétrogradé de la 4e à la 5e place, selon Formula1.com). Classements désormais définitifs : les commissaires ont rejeté samedi 12 décembre la demande de droit de révision de McLaren, la pénalité est maintenue et Red Bull (485) conserve la 3e place des constructeurs devant McLaren (484), selon Autosport ; la décision n'est pas susceptible d'appel. Totaux cohérents avec ceux publiés par GPFans. Calendrier 2027 (24 GP, publié le 16 septembre) ajouté d'après PlanetF1 et ESPN ; essais d'avant-saison à Bahreïn du 24 au 27 février. Mise à jour du 18 décembre : remise du trophée à Antonelli au gala FIA de Shanghai (12 décembre, GPFans, PlanetF1) ; démission de Fred Vasseur (Ferrari) rapportée par GPFans le 14 décembre, non recoupée.",
  "pilotes": [
   {
    "pos": 1,
@@ -383,7 +383,7 @@
    "fait": false
   }
  ],
- "titre": "Pénalité de Norris maintenue, Red Bull garde la 3e place : les commissaires du Grand Prix d'Abu Dhabi ont rejeté samedi 12 décembre la demande de droit de révision déposée par McLaren contre la pénalité de cinq secondes infligée à Lando Norris, rapporte Autosport. Selon le média, les commissaires ont jugé que les images embarquées à 360 degrés présentées par McLaren, bien que nouvelles, étaient disponibles avant la décision initiale et n'apportaient pas d'éclairage supplémentaire sur la position relative des voitures. L'objection de Red Bull sur le délai de dépôt a en revanche été écartée. La décision ne peut faire l'objet d'un appel : Red Bull termine 3e du championnat des constructeurs avec 485 points, un de plus que McLaren. L'écart de prix entre ces deux places est estimé à environ 10 millions de dollars. Kimi Antonelli (Mercedes) est champion du monde avec 442 points, 101 de plus que Max Verstappen. La saison 2027 débutera le 14 mars à Bahreïn.",
+ "titre": "Antonelli a reçu son trophée de champion du monde : Kimi Antonelli (Mercedes) s'est vu remettre samedi 12 décembre à Shanghai, lors du gala de remise des prix de la FIA, le trophée du titre 2026, rapportent GPFans et PlanetF1. Selon GPFans, le pilote italien de 20 ans, plus jeune champion de l'histoire de la F1, avait assuré le titre le 1er novembre à Mexico et termine avec 442 points et dix victoires, 101 points devant Max Verstappen ; il est le premier champion italien depuis Alberto Ascari en 1953. Le même jour, les commissaires du Grand Prix d'Abu Dhabi ont rejeté la demande de droit de révision de McLaren contre la pénalité de cinq secondes de Lando Norris, rapporte Autosport : Red Bull termine 3e des constructeurs avec 485 points, un de plus que McLaren, décision non susceptible d'appel. Ferrari a par ailleurs annoncé la démission avec effet immédiat de son directeur d'équipe Fred Vasseur, selon un récapitulatif d'actualité publié lundi 14 décembre par GPFans (information non recoupée par une seconde source à l'heure de la mise à jour). GPFans rapporte aussi que la chaîne allemande RTL ne se portera pas candidate aux droits de la F1, qui quittera la télévision gratuite en Allemagne à partir de 2028. La saison 2027 débutera le 14 mars à Bahreïn.",
  "francais": "Parti en pole position, la première de sa carrière, Isack Hadjar (Red Bull) a terminé 8e du Grand Prix d'Abu Dhabi dimanche, selon Formula1.com et RaceFans ; il finit la saison 8e du championnat avec 130 points. Mardi, il a signé le meilleur temps des essais post-saison à Yas Marina en 1'24\"870, avec 0\"582 d'avance sur Lando Norris, selon F1i. Pierre Gasly (Alpine), 9e dimanche malgré une pénalité de 5 secondes, achève la saison 10e avec 54 points. Esteban Ocon (Haas), qui ne courait plus, termine 17e avec 7 points.",
  "evolution": {
   "gps": [
@@ -516,6 +516,18 @@
   "note": "Cumul calculé à partir des résultats course et sprint du tableau Wikipedia (barème 25-18-15-12-10-8-6-4-2-1, sprint 8 à 1) jusqu'à Las Vegas, puis des résultats du GP du Qatar (Formula1.com) et du GP d'Abu Dhabi (RaceFans, corrigé de la pénalité de Norris annoncée par Formula1.com) ; les totaux concordent avec le classement officiel avant le Qatar."
  },
  "sources": [
+  {
+   "nom": "GPFans – Kimi Antonelli reçoit le trophée de champion du monde F1 à Shanghai (12 déc. 2026)",
+   "url": "https://www.gpfans.com/en/f1-news/1094180/kimi-antonelli-crowned-f1-world-champion-trophy-2026-shanghai-fia/"
+  },
+  {
+   "nom": "GPFans – F1 News Today : Antonelli, démission de Vasseur, RTL, Aston Martin (14 déc. 2026)",
+   "url": "https://www.gpfans.com/en/f1-news/1094193/f1-news-today-kimi-antonelli-fan-backlash-aston-martin-staff-quit-over-israeli-deal/"
+  },
+  {
+   "nom": "PlanetF1 – Kimi Antonelli et Mercedes officiellement sacrés (12 déc. 2026)",
+   "url": "https://www.planetf1.com/news/kimi-antonelli-and-mercedes-officially-crowned-f1-champions"
+  },
   {
    "nom": "Autosport – Red Bull conserve la 3e place, le droit de révision de McLaren rejeté (12 déc. 2026)",
    "url": "https://www.autosport.com/f1/news/red-bull-retains-third-in-f1-standings-as-mclaren-right-of-review-is-rejected/10882392/"

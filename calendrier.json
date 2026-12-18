@@ -1,5 +1,5 @@
 {
- "maj": "17 décembre 2026",
+ "maj": "18 décembre 2026",
  "competitions": [
   {
    "id": "ligue-1",
@@ -338,7 +338,7 @@
      "ext": "Aston Villa"
     }
    ],
-   "note": "Lundi 14 décembre (fin de la 15e journée) : Hull City 2-0 Tottenham, selon Foot Mercato. Programme de la 16e journée (heure de Paris) selon les pages de programme de Foot Mercato des 19, 20 et 21 décembre. En Coupe de la Ligue anglaise (Carabao Cup), mercredi 16 décembre : Crystal Palace 1-0 Sunderland et Liverpool 4-2 Bournemouth ; Fleetwood-Everton est programmé jeudi 17 décembre à 21h, selon Foot Mercato."
+   "note": "Aucun match de Premier League depuis le lundi 14 décembre (fin de la 15e journée : Hull City 2-0 Tottenham), selon Foot Mercato. Programme de la 16e journée (heure de Paris) selon les pages de programme de Foot Mercato des 19, 20 et 21 décembre. En Coupe de la Ligue anglaise (Carabao Cup) : Man City 5-0 Bradford City mardi 15 décembre ; Crystal Palace 1-0 Sunderland et Liverpool 4-2 Bournemouth mercredi 16 ; Fleetwood 0-4 Everton jeudi 17 (Tarkowski, doublé de T. Barry, T. George), selon Foot Mercato."
   },
   {
    "id": "liga",
@@ -406,7 +406,7 @@
      "ext": "Betis"
     }
    ],
-   "note": "Lundi 14 décembre (fin de la 16e journée) : Espanyol 1-1 Celta Vigo, selon Foot Mercato. Programme de la 17e journée (heure de Paris) selon les pages de programme de Foot Mercato des 19, 20 et 21 décembre. En Coupe du Roi, mercredi 16 décembre : Arosa 0-5 Atlético, Girona 0-3 Alavés, Reddis 1-2 Real Sociedad, Sant Andreu 1-2 Valence, Rayo Majadahonda 2-1 Osasuna, Mirandés 1-2 La Corogne ; jeudi 17 décembre à 21h : Real Ávila-Real Madrid et Grenade-Athletic Bilbao, selon Foot Mercato."
+   "note": "Aucun match de Liga depuis le lundi 14 décembre (fin de la 16e journée : Espanyol 1-1 Celta Vigo), selon Foot Mercato. Programme de la 17e journée (heure de Paris) selon les pages de programme de Foot Mercato des 19, 20 et 21 décembre. En Coupe du Roi, mercredi 16 décembre : Arosa 0-5 Atlético, Girona 0-3 Alavés, Reddis 1-2 Real Sociedad, Sant Andreu 1-2 Valence, Rayo Majadahonda 2-1 Osasuna, Mirandés 1-2 La Corogne ; jeudi 17 décembre : Real Ávila 1-3 Real Madrid (Dumfries, Carlos Espí, Vinícius Júnior) et Grenade 0-6 Athletic Bilbao (doublé de Robert Navarro), selon Foot Mercato."
   },
   {
    "id": "serie-a",
@@ -474,7 +474,7 @@
      "ext": "Naples"
     }
    ],
-   "note": "Lundi 14 décembre (fin de la 15e journée) : Atalanta 3-0 Genoa, Juventus 1-2 Monza, selon Foot Mercato. Programme et horaires de la 16e journée selon Calcio d'Angolo, recoupés avec Foot Mercato. En Coupe d'Italie, mercredi 16 décembre : Naples 1-1 Fiorentina, selon Foot Mercato (équipe qualifiée non précisée par la source consultée)."
+   "note": "Aucun match de Serie A depuis le lundi 14 décembre (fin de la 15e journée : Atalanta 3-0 Genoa, Juventus 1-2 Monza), selon Foot Mercato. Programme et horaires de la 16e journée selon Calcio d'Angolo, recoupés avec Foot Mercato ; ouverture ce vendredi 18 décembre avec Frosinone-Lazio et Lecce-Inter. En Coupe d'Italie : Bologne 1-1 Palerme mardi 15 décembre, Naples 1-1 Fiorentina mercredi 16, selon Foot Mercato (équipes qualifiées non précisées par la source consultée)."
   },
   {
    "id": "bundesliga",
@@ -536,7 +536,7 @@
      "ext": "Mönchengladbach"
     }
    ],
-   "note": "Dimanche 13 décembre (fin de la 13e journée) : Mayence 1-4 Fribourg, Hoffenheim 3-1 Bayern, Brême 0-3 Leverkusen, selon Foot Mercato ; Dortmund reste en tête avec 30 points devant Leverkusen (28). Programme de la 14e journée (heure de Paris) selon Foot Mercato et Maxifoot."
+   "note": "Aucun match de Bundesliga depuis le dimanche 13 décembre (fin de la 13e journée : Mayence 1-4 Fribourg, Hoffenheim 3-1 Bayern, Brême 0-3 Leverkusen), selon Foot Mercato ; Dortmund reste en tête avec 30 points devant Leverkusen (28). Programme de la 14e journée (heure de Paris) selon Foot Mercato et Maxifoot ; ouverture ce vendredi 18 décembre avec Bayern-Werder Brême."
   },
   {
    "id": "ligue-des-champions",
@@ -664,118 +664,9 @@
   {
    "id": "ligue-conference",
    "nom": "Ligue Conférence",
-   "journee": "6e journée (phase de ligue, jeudi 17 décembre)",
-   "matchs": [
-    {
-     "date": "2026-12-17",
-     "heure": "21:00",
-     "dom": "Ajax",
-     "ext": "Getafe"
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "21:00",
-     "dom": "Atalanta",
-     "ext": "Mjällby"
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "21:00",
-     "dom": "Borac Banja Luka",
-     "ext": "Riga"
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "21:00",
-     "dom": "Braga",
-     "ext": "Egnatia"
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "21:00",
-     "dom": "Étoile rouge de Belgrade",
-     "ext": "Trabzonspor"
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "21:00",
-     "dom": "CSKA Sofia",
-     "ext": "Thoune"
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "21:00",
-     "dom": "La Gantoise",
-     "ext": "Brann Bergen"
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "21:00",
-     "dom": "Inter Club d'Escaldes",
-     "ext": "AGF Aarhus"
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "21:00",
-     "dom": "Jablonec",
-     "ext": "Iberia 1999"
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "21:00",
-     "dom": "Kauno Žalgiris",
-     "ext": "Fribourg"
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "21:00",
-     "dom": "Lugano",
-     "ext": "Saint-Trond"
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "21:00",
-     "dom": "Midtjylland",
-     "ext": "Hajduk Split"
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "21:00",
-     "dom": "Monaco",
-     "ext": "Lincoln Red Imps"
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "21:00",
-     "dom": "Nordsjælland",
-     "ext": "Kuopio PS"
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "21:00",
-     "dom": "Paphos",
-     "ext": "Hearts"
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "21:00",
-     "dom": "Panathinaïkos",
-     "ext": "Brighton"
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "21:00",
-     "dom": "Twente",
-     "ext": "Kairat Almaty"
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "21:00",
-     "dom": "Universitatea Craiova",
-     "ext": "Copenhague"
-    }
-   ],
-   "note": "Jeudi 10 décembre (5e journée) : Brighton 2-2 Monaco (doublé de Diop pour Monaco), Fribourg 2-1 Panathinaïkos, Getafe 4-1 Escaldes, Riga 1-6 Atalanta, Saint-Trond 2-0 Ajax, selon Foot Mercato. Programme de la 6e journée selon L'Alerte Foot, recoupé avec Foot Mercato (tous les matchs à 21 h)."
+   "journee": "Phase de ligue terminée ; suite en 2027 (dates non vérifiées)",
+   "matchs": [],
+   "note": "Jeudi 17 décembre (6e et dernière journée de la phase de ligue), selon Foot Mercato : Monaco 6-0 Lincoln Red Imps (Diop, Balogun, Abline, Detourbet, Teze, Idumbo), Panathinaïkos 1-1 Brighton, Atalanta 4-0 Mjällby (doublé de Scamacca), Kauno Žalgiris 0-3 Fribourg, Ajax 1-2 Getafe, Lugano 2-0 Saint-Trond, Braga 4-2 Egnatia, Étoile rouge 2-1 Trabzonspor, Nordsjælland 5-1 KuPS (triplé d'Ibrahim Adel), Twente 1-0 Kaïrat, La Gantoise 2-0 Brann, Escaldes 0-0 AGF, Craiova 0-3 Copenhague, Midtjylland 0-0 Hajduk Split, Jablonec 1-0 Iberia 1999, CSKA Sofia 4-1 Thoune, Borac Banja Luka 0-6 Riga, Paphos 0-2 Hearts. Classement final de la phase de ligue et tirage des barrages non encore vérifiés."
   },
   {
    "id": "selections",
@@ -787,12 +678,16 @@
  ],
  "sources": [
   {
-   "nom": "Foot Mercato – résultats du mercredi 16 décembre 2026",
-   "url": "https://www.footmercato.net/live/2026-12-16"
+   "nom": "Foot Mercato – résultats du jeudi 17 décembre 2026 (Ligue Conférence, Coupe de la Ligue anglaise, Coupe du Roi)",
+   "url": "https://www.footmercato.net/live/2026-12-17"
   },
   {
-   "nom": "Foot Mercato – programme du jeudi 17 décembre 2026",
-   "url": "https://www.footmercato.net/live/2026-12-17"
+   "nom": "Foot Mercato – résultats du mardi 15 décembre 2026 (aucun match de championnat dans les cinq grands championnats)",
+   "url": "https://www.footmercato.net/live/2026-12-15"
+  },
+  {
+   "nom": "Foot Mercato – résultats du mercredi 16 décembre 2026",
+   "url": "https://www.footmercato.net/live/2026-12-16"
   },
   {
    "nom": "Sport Flash – Carabao Cup 2026-2027, calendrier du 15 décembre 2026",

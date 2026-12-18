@@ -1,5 +1,5 @@
 {
- "maj": "Mise à jour du jeudi 17 décembre 2026 au matin (Paris). Actualisés au mercredi 16/12 : franc CFA et rand (cours de référence publiés par Euro-rates.info), Brent (cours à la clôture européenne, Reuters via Boursorama). Faute de source plus récente consultée, les autres valeurs sont conservées avec leur date : or au 14/12 (Babypips) ; cuivre, cacao, café arabica, shilling kényan, livre égyptienne et cedi au 11/12 (Trading Economics) ; naira (NFEM) au 10/12 (WithinNigeria) ; dirham au 9/12 ; birr au 8/12 ; shilling tanzanien au 4/12 ; cobalt au 3/12. Taux directeurs : dernières décisions relevées, sans nouvelle vérification ce matin : Bank Al-Maghrib 2,25 % le 15/12 ; CBK (Kenya) 8,75 % le 9/12 ; BCEAO 3 % (2/12) ; CBN 23 % (24/11) ; SARB 7,25 % (19/11) ; Banque du Ghana 11 % (18/11). La Banque centrale d'Égypte se réunit ce jeudi 17/12 ; sa décision n'est pas encore connue.",
+ "maj": "Mise à jour du vendredi 18 décembre 2026 au matin (Paris). Actualisés au jeudi 17/12 : franc CFA et rand (cours de référence BCE), Brent (fin de séance européenne, BFM Bourse), or (contrat à terme, The Company Chronicle). Faute de source plus récente consultée, les autres valeurs sont conservées avec leur date : cuivre, cacao, café arabica, shilling kényan, livre égyptienne et cedi au 11/12 (Trading Economics) ; naira (NFEM) au 10/12 (WithinNigeria) ; dirham au 9/12 ; birr au 8/12 ; shilling tanzanien au 4/12 ; cobalt au 3/12. Taux directeurs : Banque centrale d'Égypte, maintien le 17/12 selon un titre d'Ahram Online (niveaux à confirmer) ; autres décisions sans nouvelle vérification : Bank Al-Maghrib 2,25 % le 15/12 ; CBK (Kenya) 8,75 % le 9/12 ; BCEAO 3 % (2/12) ; CBN 23 % (24/11) ; SARB 7,25 % (19/11) ; Banque du Ghana 11 % (18/11).",
  "convention": "Cours en unités de monnaie locale pour 1 dollar. La variation sur un mois est négative quand la monnaie locale s'est affaiblie face au dollar.",
  "devises": [
   {
@@ -15,10 +15,10 @@
    "code": "ZAR",
    "nom": "rand sud-africain",
    "pays": "Afrique du Sud",
-   "usd": 17.67,
-   "date": "2026-12-16",
+   "usd": 17.68,
+   "date": "2026-12-17",
    "var_1m": null,
-   "note": "Cours de référence du mercredi 16/12 publié par Euro-rates.info (17,6734 rands pour 1 dollar, contre 17,58 le 15/12). Ce cours est relevé dans l'après-midi et n'est pas une clôture de marché. La SARB a maintenu son taux à 7,25 % en novembre ; l'inflation est montée à 5,2 % en octobre."
+   "note": "Calculé à partir des cours de référence BCE du jeudi 17/12 (18,9361 rands et 1,0711 dollar pour 1 euro), soit environ 17,68 rands pour 1 dollar, contre 17,67 le 16/12 (Euro-rates.info). Ce cours croisé est relevé dans l'après-midi et n'est pas une clôture de marché. La SARB a maintenu son taux à 7,25 % en novembre ; l'inflation est montée à 5,2 % en octobre."
   },
   {
    "code": "GHS",
@@ -45,7 +45,7 @@
    "usd": 54.24,
    "date": "2026-12-11",
    "var_1m": "-1,5 %",
-   "note": "Cours indiqué par Trading Economics le vendredi 11/12 (54,24 livres pour 1 dollar, inchangé sur la séance) ; la livre s'affaiblit de 1,50 % sur un mois et de 14,09 % sur un an selon le même site, qui situe son plus bas historique à 56,39 en octobre 2026. L'inflation de novembre est ressortie à 14,3 %, contre 12,7 % en octobre, selon Trading Economics. Réunion de la Banque centrale d'Égypte le 17/12."
+   "note": "Cours indiqué par Trading Economics le vendredi 11/12 (54,24 livres pour 1 dollar, inchangé sur la séance) ; la livre s'affaiblit de 1,50 % sur un mois et de 14,09 % sur un an selon le même site, qui situe son plus bas historique à 56,39 en octobre 2026. L'inflation de novembre est ressortie à 14,3 %, contre 12,7 % en octobre, selon Trading Economics. La Banque centrale d'Égypte a maintenu ses taux le 17/12, selon un titre d'Ahram Online."
   },
   {
    "code": "MAD",
@@ -60,10 +60,10 @@
    "code": "XOF",
    "nom": "franc CFA (UEMOA)",
    "pays": "Bénin, Burkina Faso, Côte d'Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo",
-   "usd": 612.79,
-   "date": "2026-12-16",
-   "var_1m": "-2,8 %",
-   "note": "Calculé à partir de la parité fixe de 655,957 FCFA pour 1 euro et du cours de référence du 16/12 (0,9342 euro pour 1 dollar, soit environ 1,0704 dollar pour 1 euro, contre 1,0733 le 15/12), publié par Euro-rates.info. Variation calculée par rapport au cours BCE du 16/11 (1,1014, soit 595,57 FCFA). Le franc CFA suit mécaniquement l'euro face au dollar. La BCEAO a maintenu ses taux le 2/12."
+   "usd": 612.41,
+   "date": "2026-12-17",
+   "var_1m": "-2,5 %",
+   "note": "Calculé à partir de la parité fixe de 655,957 FCFA pour 1 euro et du cours de référence BCE du 17/12 (1,0711 dollar pour 1 euro, contre environ 1,0704 le 16/12). Variation calculée par rapport au cours BCE du 17/11 (1,0989, soit 596,93 FCFA). Le franc CFA suit mécaniquement l'euro face au dollar. La BCEAO a maintenu ses taux le 2/12."
   },
   {
    "code": "ETB",
@@ -96,18 +96,18 @@
   {
    "nom": "Or",
    "unite": "USD/once",
-   "valeur": 3661,
-   "date": "2026-12-14",
+   "valeur": 3719.5,
+   "date": "2026-12-17",
    "var_1m": null,
-   "enjeu": "Ressource clé du Ghana, du Mali, du Burkina Faso, de l'Afrique du Sud et du Soudan. L'once cotait environ 3 661 dollars le lundi 14/12 à 22 h (heure de Paris), en baisse de 1,83 %, selon Babypips. Mardi 15/12, Eurasia Business News la donnait à 3 695 dollars (titre seul consulté, heure du cours non connue). Mercredi 16/12, Kitco signalait un recul de l'or, sans niveau consulté (titre seul)."
+   "enjeu": "Ressource clé du Ghana, du Mali, du Burkina Faso, de l'Afrique du Sud et du Soudan. Le contrat à terme sur l'or cotait 3 719,50 dollars l'once le jeudi 17/12, en hausse de 2,22 %, selon The Company Chronicle (cours relevé en séance). Le même jour vers 7 h (heure de Paris), Zonebourse donnait l'once à 3 679 dollars. Le 14/12 au soir, elle cotait environ 3 661 dollars selon Babypips."
   },
   {
    "nom": "Pétrole Brent",
    "unite": "USD/baril",
-   "valeur": 85.32,
-   "date": "2026-12-16",
+   "valeur": 89.45,
+   "date": "2026-12-17",
    "var_1m": null,
-   "enjeu": "Concerne directement le Nigeria, l'Angola, l'Algérie et la Libye. Le Brent gagnait 2,59 %, à 85,32 dollars le baril, le mercredi 16/12 à la clôture des Bourses européennes, selon Reuters (via Boursorama), après un plus bas de quatre mois la veille. Ce cours n'est pas un règlement de fin de séance. Il s'établissait à 82,86 dollars le 15/12 à la même heure, selon la même source. L'OPEP+ a reporté le 29/11 sa décision sur la production de 2027 à sa réunion du 6 juin 2027."
+   "enjeu": "Concerne directement le Nigeria, l'Angola, l'Algérie et la Libye. Le Brent (contrat de février) gagnait 3,8 %, à 89,45 dollars le baril, le jeudi 17/12 en fin de séance européenne, selon BFM Bourse. Ce cours n'est pas un règlement de fin de séance. The Company Chronicle le donnait à 87,51 dollars (+1,54 %) à la clôture de Wall Street, sans préciser l'échéance. La veille, il s'établissait à 85,32 dollars à la clôture européenne, selon Reuters (via Boursorama). L'OPEP+ a reporté le 29/11 sa décision sur la production de 2027 à sa réunion du 6 juin 2027."
   },
   {
    "nom": "Cuivre (COMEX)",
@@ -167,8 +167,8 @@
    "pays": "Égypte",
    "banque": "Banque centrale d'Égypte",
    "taux": "20 % (dépôt au jour le jour)",
-   "derniere": "2026-10-29 (hausse de 100 pb, la première depuis mars 2024)",
-   "prochaine": "2026-12-17"
+   "derniere": "2026-12-17 (maintien lors de la dernière réunion de 2026, selon un titre d'Ahram Online ; taux de dépôt de 20 % et de prêt de 21 % avant la réunion ; inflation urbaine de 14,3 % en novembre)",
+   "prochaine": null
   },
   {
    "pays": "Éthiopie",
@@ -1307,6 +1307,26 @@
   {
    "nom": "Kitco – Gold and silver prices decline as U.S. dollar tests yearly highs (16/12/2026 ; titre seul consulté)",
    "url": "http://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street"
+  },
+  {
+   "nom": "BCE – cours de référence du 17/12/2026 (USD, ZAR, JPY)",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "BFM Bourse – Relancé par l'euphorie à Wall Street, le CAC 40 brise sa spirale baissière (17/12/2026)",
+   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-relance-par-l-euphorie-a-wall-street-le-cac-40-brise-sa-spirale-baissiere-1175894.html"
+  },
+  {
+   "nom": "The Company Chronicle – Stocks close sharply higher: S&P 500 jumps 3.2%, Nasdaq 4.1% as chip stocks surge (17/12/2026)",
+   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
+  },
+  {
+   "nom": "Zonebourse – Wall Street se réchauffe, l'Europe grelotte (17/12/2026, 7 h 38)",
+   "url": "https://www.zonebourse.com/actualite-bourse/wall-street-se-rechauffe-l-europe-grelotte-ce7850dcde8cf321"
+  },
+  {
+   "nom": "Ahram Online – Trade-offs on inflation (17/12/2026)",
+   "url": "https://english.ahram.org.eg/News/585986.aspx"
   }
  ]
 }

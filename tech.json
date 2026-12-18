@@ -1,55 +1,55 @@
 {
- "maj": "17 décembre 2026",
+ "maj": "18 décembre 2026",
  "bourse": {
-  "date": "2026-12-16",
-  "note": "Cours de clôture du mercredi 16 décembre, selon MarketAlleys (Alphabet : action GOOGL) ; celui de TSMC (ADR coté à New York) n'a pas pu être vérifié pour cette séance et n'est donc pas affiché, le Nasdaq gagnant 1,48 % à 23 448 et le S&P 500 1,17 % à 6 974, selon The Motley Fool.",
+  "date": "2026-12-17",
+  "note": "Cours de clôture du jeudi 17 décembre, selon MarketAlleys (Alphabet : action GOOGL) : les valeurs liées à l'IA ont mené la hausse, Nvidia en tête, le S&P 500 gagnant 3,2 % et le Nasdaq 4,1 %, selon l'Associated Press reprise par Yahoo Finance, tandis que The Company Chronicle relie le rebond des semi-conducteurs (+8,65 % pour l'indice de Philadelphie) à l'audition du secrétaire au Commerce Howard Lutnick sur les contrôles d'exportation de puces vers la Chine ; le cours de TSMC (ADR coté à New York) n'a pas pu être vérifié pour cette séance.",
   "titres": [
    {
     "nom": "Nvidia",
     "ticker": "NVDA",
-    "cours": 123.28,
+    "cours": 137.77,
     "devise": "USD",
-    "var": 3.41,
+    "var": 11.75,
     "capi": null
    },
    {
     "nom": "Apple",
     "ticker": "AAPL",
-    "cours": 326.57,
+    "cours": 328.73,
     "devise": "USD",
-    "var": -0.34,
+    "var": 0.66,
     "capi": null
    },
    {
     "nom": "Microsoft",
     "ticker": "MSFT",
-    "cours": 422.29,
+    "cours": 439.2,
     "devise": "USD",
-    "var": 0.0,
+    "var": 4.0,
     "capi": null
    },
    {
     "nom": "Alphabet",
     "ticker": "GOOGL",
-    "cours": 266.0,
+    "cours": 279.92,
     "devise": "USD",
-    "var": 1.31,
+    "var": 5.23,
     "capi": null
    },
    {
     "nom": "Amazon",
     "ticker": "AMZN",
-    "cours": 250.29,
+    "cours": 259.43,
     "devise": "USD",
-    "var": -0.23,
+    "var": 3.65,
     "capi": null
    },
    {
     "nom": "Meta",
     "ticker": "META",
-    "cours": 677.91,
+    "cours": 703.8,
     "devise": "USD",
-    "var": 3.07,
+    "var": 3.82,
     "capi": null
    },
    {
@@ -63,38 +63,20 @@
   ],
   "sources": [
    {
-    "nom": "MarketAlleys – Stocks, clôtures du 16/12/2026",
+    "nom": "MarketAlleys – Stocks, clôtures du 17/12/2026",
     "url": "https://www.marketalleys.com/markets/stocks"
    },
    {
-    "nom": "The Motley Fool – Stock Market Today, Dec. 16 (16/12/2026)",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/"
+    "nom": "Yahoo Finance (AP) – How major US stock indexes fared Thursday 12/17/2026",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
+   },
+   {
+    "nom": "The Company Chronicle – Stocks close sharply higher (17/12/2026)",
+    "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
    }
   ]
  },
  "agenda": [
-  {
-   "date": "2026-12-17",
-   "titre": "Début des soldes d'hiver de Steam",
-   "lieu": "En ligne",
-   "theme": "grandpublic",
-   "texte": "Les soldes d'hiver de la boutique de jeux vidéo de Valve débutent le 17 décembre à 19 h (heure de Paris) et durent jusqu'au 4 janvier 2027 ; les votes des Steam Awards 2026 sont ouverts sur la même période, jusqu'au 2 janvier, selon Outsider Gaming.",
-   "source": {
-    "nom": "Outsider Gaming",
-    "url": "https://outsidergaming.com/steam-winter-sale/"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "titre": "Ariane 6 : lancement du satellite météorologique Metop-SG B1",
-   "lieu": "Kourou, Guyane (France)",
-   "theme": "espace",
-   "texte": "Une Ariane 62 doit emporter le satellite européen Metop-SG B1 depuis le Centre spatial guyanais, avec un décollage prévu le 18 décembre à 0 h 36, selon le calendrier de Next Spaceflight ; date susceptible d'évoluer ; date non reconfirmée au 17 décembre.",
-   "source": {
-    "nom": "Next Spaceflight",
-    "url": "https://nextspaceflight.com/launches/"
-   }
-  },
   {
    "date": "2026-12-18",
    "titre": "Africa Tech Summit Nairobi : clôture des candidatures",
@@ -133,7 +115,7 @@
    "titre": "Longue Marche 8A : lancement pour la constellation SatNet",
    "lieu": "Wenchang, Chine",
    "theme": "espace",
-   "texte": "Une fusée Longue Marche 8A doit décoller le 20 décembre de la base de Wenchang avec des satellites de la constellation chinoise d'internet en orbite basse SatNet, selon Next Spaceflight ; date non reconfirmée au 17 décembre.",
+   "texte": "Une fusée Longue Marche 8A doit décoller le 20 décembre de la base de Wenchang avec des satellites de la constellation chinoise d'internet en orbite basse SatNet, selon Next Spaceflight ; date non reconfirmée au 18 décembre.",
    "source": {
     "nom": "Next Spaceflight",
     "url": "https://nextspaceflight.com/launches/"
@@ -144,7 +126,7 @@
    "titre": "Falcon 9 : lancement de satellites Starlink depuis la Californie",
    "lieu": "Vandenberg, Californie, États-Unis",
    "theme": "espace",
-   "texte": "Une Falcon 9 de SpaceX doit emporter le lot Starlink Group 15-19 depuis la base de Vandenberg, avec un décollage annoncé le 21 décembre à 20 h 30, selon le calendrier de Next Spaceflight ; horaire susceptible d'évoluer ; date non reconfirmée au 17 décembre.",
+   "texte": "Une Falcon 9 de SpaceX doit emporter le lot Starlink Group 15-19 depuis la base de Vandenberg, avec un décollage annoncé le 21 décembre à 20 h 30, selon le calendrier de Next Spaceflight ; horaire susceptible d'évoluer ; date non reconfirmée au 18 décembre.",
    "source": {
     "nom": "Next Spaceflight",
     "url": "https://nextspaceflight.com/launches/"
@@ -197,6 +179,32 @@
  ],
  "modeles": [
   {
+   "date": "2026-12-17",
+   "nom": "Mistral 5 Flash et Mistral 5 Nano",
+   "editeur": "Mistral AI",
+   "pays": "France",
+   "type": "ouvert",
+   "usage": "modèles de langage multimodaux (texte et image en entrée)",
+   "note": "Versions préliminaires à poids ouverts pré-entraînées avec Nvidia : Flash compte 422 milliards de paramètres (24 milliards actifs), Nano 95 milliards (7 milliards actifs, une seule puce H100), contexte d'un million de jetons ; licence « Mistral Ecosystem Open-Weight 5 », MIT modifiée, payante au-delà d'un milliard de dollars de chiffre d'affaires ; Flash obtient 40,4 à l'indice d'Artificial Analysis contre 40,6 pour DeepSeek V4.1 Flash, selon AI Daily Digest et Startup Fortune.",
+   "source": {
+    "nom": "Startup Fortune – Mistral releases Nano and Flash 5 open models (18/12/2026)",
+    "url": "https://startupfortune.com/mistral-releases-nano-and-flash-5-open-models-to-take-on-deepseek-and-kimi/"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "nom": "Muse Video 2 et Muse Image 2",
+   "editeur": "Meta",
+   "pays": "États-Unis",
+   "type": "fermé",
+   "usage": "génération de vidéo et d'images",
+   "note": "Muse Video 2 produit des clips jusqu'à 30 secondes avec un son synchronisé et des vidéos multi-scènes à partir d'une seule requête ; Muse Image 2 améliore portraits, produits et affiches ; accessibles dans Meta AI, Instagram, WhatsApp, Messenger, via la Meta Model API et les outils publicitaires de Meta ; Meta ne mentionne pas de publication des poids, selon son annonce.",
+   "source": {
+    "nom": "Meta – Introducing Muse Image 2 and Muse Video 2 (16/12/2026)",
+    "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+   }
+  },
+  {
    "date": "2026-12-15",
    "nom": "Nemotron 3.5 Decision",
    "editeur": "Nvidia",
@@ -217,19 +225,6 @@
    "type": "fermé",
    "usage": "modèle de décision multimodal (probabilités)",
    "note": "Modèle qui renvoie des probabilités à des questions structurées à partir de texte, d'images, de son, de vidéo ou de PDF, jusqu'à 1 000 questions par passage ; 0,10 dollar par million de jetons en entrée, sans facturation en sortie ; accessible dans Google AI Studio et en préversion publique par API, licence non précisée, selon SixSix AI.",
-   "source": {
-    "nom": "SixSix AI – AI briefing, 16 December 2026",
-    "url": "https://sixsixai.com/news/2026-12-16-ai-news/"
-   }
-  },
-  {
-   "date": "2026-12-15",
-   "nom": "Lyria 4",
-   "editeur": "Google DeepMind",
-   "pays": "États-Unis",
-   "type": "fermé",
-   "usage": "génération et retouche de musique",
-   "note": "Modèle de création musicale produisant jusqu'à cinq minutes de son à 48 kHz, avec retouche par section ou par piste et traduction des paroles ; morceaux marqués par le filigrane SynthID ; déploiement dans Flow Music, Google AI Studio, l'API Gemini et l'application Gemini pour des abonnés AI Ultra, licence non précisée, selon SixSix AI.",
    "source": {
     "nom": "SixSix AI – AI briefing, 16 December 2026",
     "url": "https://sixsixai.com/news/2026-12-16-ai-news/"
@@ -286,22 +281,22 @@
     "nom": "Kakao – communiqué (11/12/2026)",
     "url": "https://www.kakaocorp.com/page/detail/12224?lang=ENG"
    }
-  },
-  {
-   "date": "2026-12-10",
-   "nom": "QVAC TranscribePsy2",
-   "editeur": "Tether",
-   "pays": "Salvador",
-   "type": "ouvert",
-   "usage": "reconnaissance vocale hors ligne",
-   "note": "Deux modèles à poids ouverts de reconnaissance vocale fonctionnant sans connexion : TranscribePsy2-0.6B (627 millions de paramètres, 25 langues européennes, téléchargement dès 411 Mio), avec un taux d'erreur de 5,28 % en anglais sur le classement Open ASR contre 6,54 % pour Parakeet-TDT-0.6B-v3 de Nvidia, et une version de 254 millions de paramètres (8 langues, 180 Mio) pour téléphones peu puissants ; licence non précisée, selon Tether.",
-   "source": {
-    "nom": "Tether – Tether introduces TranscribePsy2 (10/12/2026)",
-    "url": "https://tether.io/news/tether-introduces-transcribepsy2-for-offline-speech-recognition-across-25-european-languages/"
-   }
   }
  ],
  "afrique": [
+  {
+   "date": "2026-12-17",
+   "nom": "Axis",
+   "pays": "Égypte",
+   "secteur": "fintech / portefeuilles mobiles",
+   "montant": "34,5 M$",
+   "type": "levée",
+   "texte": "La fintech fondée en 2021 par Jacques Marco et Ahmed Ragab, agréée par la Banque centrale d'Égypte (portefeuilles, transferts, acquisition), lève 34,5 millions de dollars en série A menée par la BERD, avec Al Mada Ventures, le fonds SANAD, Endeavor Catalyst et Raba, portant son total à 42,5 millions ; elle revendique près d'un million de clients inscrits et prévoit un produit d'encaissement pour commerçants au premier trimestre 2027, selon Disrupt Africa.",
+   "source": {
+    "nom": "Disrupt Africa",
+    "url": "https://disruptafrica.com/2026/12/17/egyptian-fintech-axis-raises-34-5m-series-a-funding-to-drive-growth/"
+   }
+  },
   {
    "date": "2026-12-16",
    "nom": "Bokra",
@@ -352,19 +347,6 @@
    "source": {
     "nom": "Disrupt Africa",
     "url": "https://disruptafrica.com/2026/12/11/kenyas-zuri-health-completes-3rd-founder-led-buyback-acquiring-80-of-launch-africas-stake/"
-   }
-  },
-  {
-   "date": "2026-12-11",
-   "nom": "Eldera",
-   "pays": "Égypte",
-   "secteur": "jeux vidéo",
-   "montant": null,
-   "type": "levée",
-   "texte": "Le studio égyptien de jeux vidéo fondé en 2026 par Naguib Suliman, qui développe des titres inspirés de l'histoire et de la mythologie arabes, lève un tour de pré-amorçage d'un montant non divulgué mené par KenKo Ventures, pour commercialiser son premier jeu, Last Emir, attendu sur PC, Xbox et PlayStation d'ici fin 2027, et s'implanter en Arabie saoudite, selon Disrupt Africa.",
-   "source": {
-    "nom": "Disrupt Africa",
-    "url": "https://disruptafrica.com/2026/12/11/egyptian-gaming-startup-eldera-raises-pre-seed-funding-round/"
    }
   },
   {
@@ -474,6 +456,19 @@
    }
   },
   {
+   "quand": "premier trimestre 2027",
+   "date_tri": "2027-03-31",
+   "titre": "Égypte : lancement d'Axis Acceptance, offre d'encaissement pour commerçants",
+   "acteur": "Axis",
+   "theme": "startups",
+   "statut": "officiel",
+   "texte": "La fintech égyptienne, qui vient de lever 34,5 millions de dollars, prévoit de lancer son produit d'acceptation des paiements pour commerçants au premier trimestre 2027 et de passer de 26 à 50 agences d'ici fin 2027, selon Disrupt Africa.",
+   "source": {
+    "nom": "Disrupt Africa",
+    "url": "https://disruptafrica.com/2026/12/17/egyptian-fintech-axis-raises-34-5m-series-a-funding-to-drive-growth/"
+   }
+  },
+  {
    "quand": "26 mai 2027",
    "date_tri": "2027-05-26",
    "titre": "Royaume-Uni : interdiction des réseaux sociaux aux moins de 16 ans",
@@ -484,19 +479,6 @@
    "source": {
     "nom": "MyJoyOnline (reprise de la BBC)",
     "url": "https://www.myjoyonline.com/more-kids-on-instagram-and-tiktok-than-before-australias-social-media-ban-survey-shows/"
-   }
-  },
-  {
-   "quand": "premier semestre 2027",
-   "date_tri": "2027-06-30",
-   "titre": "Lancement de l'application d'épargne islamique Bokra au Nigeria",
-   "acteur": "Bokra",
-   "theme": "startups",
-   "statut": "officiel",
-   "texte": "La start-up égyptienne vise un lancement au Nigeria, son premier marché étranger, au premier semestre 2027, sous réserve des autorisations des régulateurs, selon Disrupt Africa.",
-   "source": {
-    "nom": "Disrupt Africa",
-    "url": "https://disruptafrica.com/2026/12/16/egyptian-islamic-fintech-bokra-raises-7-4m-pre-series-a-round-ahead-of-nigeria-launch/"
    }
   }
  ],

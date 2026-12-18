@@ -1,5 +1,5 @@
 {
- "maj": "17 décembre 2026, 5h20 (heure de Paris) – aucun match depuis la fin de la semaine 14 (lundi 14 décembre, heure de l'Est) ; la semaine 15 débute ce jeudi 17 décembre avec Chargers-49ers (2h15 vendredi, heure de Paris). Bilans et ordre des équipes selon le classement Sportradar (Browns devant Steelers à 8-5 dans l'AFC Nord). 49ers champions de la NFC Ouest ; Chargers, Dolphins, Titans, Falcons, Saints et Cardinals éliminés de la course aux play-offs, selon Sportradar. Leaders statistiques selon ESPN (relevés le 30 novembre, non revérifiés). Programme de la semaine 15 selon Sportradar ; diffuseurs américains à confirmer sauf TNF et SNF. Heure de Paris = heure de l'Est + 6 h.",
+ "maj": "18 décembre 2026, 5h25 (heure de Paris) – semaine 15 ouverte jeudi 17 décembre (heure de l'Est) par Chargers-49ers : Chargers-49ers en cours de clôture dans le fil Sportradar à 5h25 (San Francisco menait 31-21 à 1 min 14 de la fin), score final non intégré. Autres bilans et ordre des équipes selon le classement Sportradar (Browns devant Steelers à 8-5 dans l'AFC Nord). 49ers champions de la NFC Ouest ; Chargers, Dolphins, Titans, Falcons, Saints et Cardinals éliminés de la course aux play-offs, selon Sportradar. Leaders statistiques selon ESPN (relevés le 30 novembre, non revérifiés). Programme de la semaine 15 selon Sportradar ; diffuseurs américains à confirmer sauf TNF, SNF et MNF. Heure de Paris = heure de l'Est + 6 h.",
  "divisions": [
   {
    "nom": "AFC Est",
@@ -608,10 +608,10 @@
  },
  "infos": [
   {
-   "titre": "Semaine 15 : San Francisco ouvre chez les Chargers, choc Bills-Bears samedi",
-   "texte": "Les 49ers (12-1), déjà champions de la NFC Ouest, jouent chez les Chargers (2-11), éliminés, dans la nuit de jeudi à vendredi (2h15, heure de Paris), selon Sportradar. Samedi, les Eagles (4-9) reçoivent les Seahawks (8-5) à 23h, puis Buffalo accueille Chicago à 2h20 dimanche, entre deux équipes à 11-2. Vikings et Lions, tous deux à 10-3, s'affrontent dans la nuit de dimanche à lundi (2h20).",
+   "titre": "TNF : San Francisco en passe de battre les Chargers",
+   "texte": "Les 49ers menaient les Chargers 31-21 à 1 min 14 de la fin, à Inglewood, selon le fil de données Sportradar consulté à 5h25 (heure de Paris), le match n'étant pas encore déclaré terminé en ouverture de la semaine 15. Brock Purdy a complété 24 passes sur 33 pour 327 yards et trois touchdowns, dont un de 50 yards pour Christian McCaffrey (7 réceptions, 113 yards), selon la feuille de match Sportradar relevée à 1 min 29 de la fin ; George Kittle et Kyle Juszczyk ont aussi marqué, Kaelon Black a inscrit un touchdown à la course. Justin Herbert avait alors complété 29 passes sur 45 pour 291 yards et deux touchdowns, et subi quatre sacks. San Francisco (12-1 avant ce match), déjà champion de la NFC Ouest, joue à Kansas City le 27 décembre.",
    "source": {
-    "nom": "Sportradar – fil de données NFL (classements, scores et programme, consultés le 17 déc. 2026 à 5h20)",
+    "nom": "Sportradar – fil de données NFL (classements, scores, feuille de match et programme, consultés le 18 déc. 2026 à 5h25)",
     "url": "https://www.nfl.com/standings/league/2026/reg"
    }
   },
@@ -674,6 +674,14 @@
  ],
  "sources": [
   {
+   "nom": "Sportradar – fil de données NFL (classements, scores, feuille de match et programme, consultés le 18 déc. 2026 à 5h25)",
+   "url": "https://www.nfl.com/standings/league/2026/reg"
+  },
+  {
+   "nom": "Fox Sports – 49ers-Chargers, semaine 15 (17 déc. 2026), fiche de match",
+   "url": "https://www.foxsports.com/nfl/week-15-san-francisco-49ers-vs-los-angeles-chargers-dec-17-2026-game-boxscore-11098"
+  },
+  {
    "nom": "Sportradar – fil de données NFL (classements, scores et programme, consultés le 17 déc. 2026 à 5h20)",
    "url": "https://www.nfl.com/standings/league/2026/reg"
   },
@@ -696,19 +704,11 @@
   {
    "nom": "NFL.com – Classement 2026 de la saison régulière (avant la journée du 13 décembre)",
    "url": "https://www.nfl.com/standings/league/2026/reg"
-  },
-  {
-   "nom": "ESPN – Programme NFL 2026, semaine 14",
-   "url": "https://www.espn.com/nfl/schedule?week=14"
-  },
-  {
-   "nom": "ESPN – Leaders statistiques 2026 (consultés le 30 novembre)",
-   "url": "https://www.espn.com/nfl/stats"
   }
  ],
  "a_verifier": [
-  "Statistiques individuelles de Jaguars-Steelers et de Bills-Packers (feuilles de match finales non consultées).",
-  "Diffuseurs américains de la semaine 15 hors TNF et SNF.",
+  "Score final de Chargers-49ers : vérifier dans le fil Sportradar ou sur NFL.com.",
+  "Diffuseurs américains de la semaine 15 hors TNF, SNF et MNF.",
   "Leaders statistiques : relevés le 30 novembre."
  ]
 }

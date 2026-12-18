@@ -1,53 +1,17 @@
 {
- "semaine": "17 – 30 décembre 2026",
+ "semaine": "18 – 31 décembre 2026",
  "fuseau": "Heures de Paris (UTC+1). null = heure non confirmée par les sources consultées.",
  "evenements": [
   {
-   "date": "2026-12-17",
-   "heure": "13:00",
-   "pays": "Royaume-Uni",
-   "type": "banque centrale",
-   "titre": "Décision de politique monétaire de la Banque d'Angleterre",
-   "enjeu": "Dernière décision de l'année, au lendemain de la publication d'une inflation stable à 3,6 % en novembre et d'un PMI composite tombé à 50,5 en décembre, selon Reuters.",
-   "source": {
-    "nom": "Admiral Markets – décisions des banques centrales en décembre 2026",
-    "url": "https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "heure": "14:15",
-   "pays": "Zone euro",
-   "type": "banque centrale",
-   "titre": "Décision de politique monétaire de la BCE (réunion des 16 et 17 décembre)",
-   "enjeu": "Une hausse d'un quart de point est attendue, selon Reuters. Première réunion depuis octobre, aucune n'ayant eu lieu en novembre ; nouvelles projections économiques de l'Eurosystème. Le même jour, Eurostat publie l'inflation de novembre de la zone euro (11 h, selon FinanceCalendar) et l'institut Ifo son indice du climat des affaires allemand de décembre (10 h 30, selon l'Ifo).",
-   "source": {
-    "nom": "Admiral Markets – décisions des banques centrales en décembre 2026",
-    "url": "https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "heure": null,
-   "pays": "Égypte",
-   "type": "banque centrale",
-   "titre": "Réunion du comité de politique monétaire de la Banque centrale d'Égypte",
-   "enjeu": "Première réunion depuis la hausse de 100 points de base du 29 octobre, la première depuis mars 2024.",
-   "source": {
-    "nom": "Enterprise",
-    "url": "https://enterpriseam.com/egypt/2026/11/01/cbe-hikes-for-the-first-time-since-march-2024-raising-rates-100-bps-and-moving-its-inflation-target-to-4q-2027/"
-   }
-  },
-  {
    "date": "2026-12-18",
-   "heure": null,
+   "heure": "03:30",
    "pays": "Japon",
    "type": "banque centrale",
    "titre": "Décision de politique monétaire de la Banque du Japon (réunion des 17 et 18 décembre)",
-   "enjeu": "Dernière décision de l'année de la BoJ, annoncée vers 11 h 30 heure de Tokyo (vers 3 h 30 à Paris) selon Markets Unpacked, au lendemain de celles de la BCE et de la Banque d'Angleterre.",
+   "enjeu": "La BoJ a relevé son taux directeur de 1,25 % à 1,5 %, plus haut depuis 31 ans, par sept voix contre deux, selon Reuters. Heure d'annonce indicative (vers 11 h 30 à Tokyo selon Markets Unpacked).",
    "source": {
-    "nom": "Markets Unpacked – calendrier économique de décembre 2026 ; Admiral Markets",
-    "url": "https://www.marketsunpacked.com/2026/11/december-2026-economic-calendar-dates.html"
+    "nom": "Reuters via Yahoo Finance – BOJ raises interest rates to 31-year high ; Markets Unpacked – calendrier de décembre 2026",
+    "url": "https://finance.yahoo.com/economy/policy/articles/boj-raises-interest-rates-31-025850643.html"
    }
   },
   {
@@ -189,5 +153,5 @@
    }
   }
  ],
- "non_trouve": "Aucun rendez-vous économique notable sourcé pour le dimanche 20 ni du 26 au 29 décembre ; l'Insee n'annonce aucune publication du 21 au 24 décembre. Calendrier établi à partir des sources déjà consultées, non rouvertes le 17 décembre. Écartés, notamment pour respecter la limite de trois rendez-vous par jour : climat des affaires Insee (17/12, 8 h 45), adoption définitive espérée des budgets français (18/12), indice des prix à la consommation japonais de novembre, dette de Maastricht du 3e trimestre et indices de prix de production (Insee, 18/12, 8 h 45), indice d'activité de la Fed de Chicago (21/12, 14 h 30), masse monétaire américaine (22/12, 19 h), résultats d'entreprises américaines. Non vérifiés : fermeture des places européennes le 28/12 (Boxing Day reporté), éventuelle réunion de l'OPEP+ (aucune annoncée dans la fenêtre). Afrique : un seul rendez-vous sourcé dans la fenêtre (Banque centrale d'Égypte, 17/12)."
+ "non_trouve": "Aucun rendez-vous économique notable sourcé pour le dimanche 20, du 26 au 29 décembre et le 31 décembre ; l'Insee n'annonce aucune publication du 21 au 24 décembre. Calendrier non élargi le 18 décembre au matin (recherches non renouvelées) : seuls les rendez-vous passés ont été retirés et la décision de la Banque du Japon complétée. Non vérifiés : fermeture des places européennes le 28/12 (Boxing Day reporté), séance écourtée du 31/12, éventuelle réunion de l'OPEP+ (aucune annoncée dans la fenêtre). Afrique : aucun rendez-vous sourcé dans la fenêtre (la Banque centrale d'Égypte s'est réunie le 17/12)."
 }
