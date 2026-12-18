@@ -1,0 +1,157 @@
+{
+ "semaine": "18 – 31 décembre 2026",
+ "fuseau": "Heures de Paris (UTC+1). null = heure non confirmée par les sources consultées.",
+ "evenements": [
+  {
+   "date": "2026-12-18",
+   "heure": "03:30",
+   "pays": "Japon",
+   "type": "banque centrale",
+   "titre": "Décision de politique monétaire de la Banque du Japon (réunion des 17 et 18 décembre)",
+   "enjeu": "La BoJ a relevé son taux directeur de 1,25 % à 1,5 %, plus haut depuis 31 ans, par sept voix contre deux, selon Reuters. Heure d'annonce indicative (vers 11 h 30 à Tokyo selon Markets Unpacked).",
+   "source": {
+    "nom": "Reuters via Yahoo Finance – BOJ raises interest rates to 31-year high ; Markets Unpacked – calendrier de décembre 2026",
+    "url": "https://finance.yahoo.com/economy/policy/articles/boj-raises-interest-rates-31-025850643.html"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "heure": null,
+   "pays": "Union européenne",
+   "type": "politique",
+   "titre": "Conseil européen à Bruxelles (17 et 18 décembre)",
+   "enjeu": "Sommet des chefs d'État et de gouvernement consacré notamment au cadre financier pluriannuel (budget de l'UE) et à l'élargissement, selon l'agenda des dirigeants publié par Eunews.",
+   "source": {
+    "nom": "Eunews – agenda des dirigeants 2026 ; Conseil de l'UE – calendrier des réunions",
+    "url": "https://www.eunews.it/wp-content/uploads/2026/10/leaders-agenda_2026.pdf"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "heure": null,
+   "pays": "Russie",
+   "type": "banque centrale",
+   "titre": "Réunion de la Banque de Russie sur le taux directeur, suivie d'une conférence de presse de la gouverneure",
+   "enjeu": "Dernière réunion de l'année de la banque centrale russe ; le résumé des débats sera publié le 30 décembre, selon son calendrier officiel.",
+   "source": {
+    "nom": "Banque de Russie – calendrier des décisions de taux directeur 2026",
+    "url": "https://cbr.ru/eng/dkp/cal_mp/"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "heure": null,
+   "pays": "France",
+   "type": "politique",
+   "titre": "Échéance pour le dépôt d'un éventuel projet de loi spéciale, qui permettrait de continuer à percevoir les impôts au 1er janvier faute de budget 2027 adopté",
+   "enjeu": "Solution de repli si le projet de loi de finances n'est ni adopté ni mis en œuvre par ordonnance après la fin du délai de 70 jours, le 17 décembre ; le dépôt doit intervenir avant le 19 décembre, selon Public Sénat. Les deux derniers 49.3 ont été engagés le 16 décembre et l'adoption définitive des budgets est espérée vendredi 18, selon Ouest-France.",
+   "source": {
+    "nom": "Public Sénat – Budget 2027 : calendrier, 49.3, ordonnances… (03/11/2026)",
+    "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-calendrier-49-3-ordonnancesquelles-sont-les-echeances-a-venir-et-les-scenarios-possibles"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "heure": null,
+   "pays": "Chine",
+   "type": "banque centrale",
+   "titre": "Fixation mensuelle des taux de référence des prêts (Loan Prime Rate) en Chine",
+   "enjeu": "Taux de référence des crédits bancaires chinois, fixés chaque mois ; date indicative selon le calendrier de Matasec.",
+   "source": {
+    "nom": "Matasec – Upcoming Events, December 2026",
+    "url": "https://matasec.substack.com/p/upcoming-events-december-2026"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "16:00",
+   "pays": "États-Unis",
+   "type": "indicateur",
+   "titre": "Confiance des consommateurs du Conference Board (décembre)",
+   "enjeu": "Moral des ménages américains après la hausse des taux de la Fed du 9 décembre et la baisse de Wall Street.",
+   "source": {
+    "nom": "Finviz – calendrier économique (semaine du 21 décembre 2026)",
+    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-21"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "heure": "14:30",
+   "pays": "États-Unis",
+   "type": "indicateur",
+   "titre": "Indice des prix PCE de novembre et PIB du 3e trimestre (troisième estimation)",
+   "enjeu": "Mesure d'inflation privilégiée par la Fed, deux semaines après la hausse de taux du 9 décembre (PCE à 3,8 % sur douze mois au dernier relevé, selon Latin Times). Commandes de biens durables, revenus et dépenses des ménages paraissent à la même heure, puis les ventes de logements neufs à 16 h.",
+   "source": {
+    "nom": "Finviz – calendrier économique ; Matasec – Upcoming Events, December 2026",
+    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-21"
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "heure": "19:00",
+   "pays": "États-Unis",
+   "type": "marchés",
+   "titre": "Veille de Noël : clôture anticipée de Wall Street (13 h, heure de New York)",
+   "enjeu": "Séance écourtée avant la fermeture du 25 décembre ; les inscriptions hebdomadaires au chômage sont publiées à 14 h 30, selon Finviz.",
+   "source": {
+    "nom": "Markets Unpacked – calendrier économique de décembre 2026",
+    "url": "https://www.marketsunpacked.com/2026/11/december-2026-economic-calendar-dates.html"
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "heure": null,
+   "pays": "États-Unis",
+   "type": "marchés",
+   "titre": "Noël : marchés américains fermés",
+   "enjeu": "Pas de cotation à Wall Street ; la plupart des places européennes sont également fermées pour Noël.",
+   "source": {
+    "nom": "Markets Unpacked – calendrier économique de décembre 2026",
+    "url": "https://www.marketsunpacked.com/2026/11/december-2026-economic-calendar-dates.html"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "heure": "20:00",
+   "pays": "États-Unis",
+   "type": "banque centrale",
+   "titre": "Compte rendu (minutes) de la réunion de la Fed des 8 et 9 décembre",
+   "enjeu": "Détail des débats qui ont conduit à la hausse de taux du 9 décembre ; publication à 14 h, heure de New York.",
+   "source": {
+    "nom": "Réserve fédérale – calendrier de décembre 2026",
+    "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "heure": null,
+   "pays": "Russie",
+   "type": "banque centrale",
+   "titre": "Résumé des débats de la Banque de Russie sur le taux directeur",
+   "enjeu": "Éclairage sur la décision attendue le 18 décembre, dernière réunion de l'année de la banque centrale russe.",
+   "source": {
+    "nom": "Banque de Russie – calendrier des décisions de taux directeur 2026",
+    "url": "https://cbr.ru/eng/dkp/cal_mp/"
+   }
+  }
+ ],
+ "hors_fenetre": [
+  {
+   "date": "2027-01-28",
+   "titre": "Prochaine décision de la Banque de réserve sud-africaine (SARB), après le maintien du taux à 7,25 % le 19 novembre",
+   "source": {
+    "nom": "SARB – déclaration de politique monétaire de novembre 2026",
+    "url": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/november"
+   }
+  },
+  {
+   "date": "2027-06-06",
+   "titre": "Prochaine réunion ministérielle confirmée de l'OPEP+ (43e), qui doit fixer les niveaux de production de 2027 ; aucune réunion de l'OPEP+ annoncée dans la fenêtre, le comité de suivi (JMMC) pouvant en convoquer une à tout moment",
+   "source": {
+    "nom": "World Oil Monitor – calendrier des réunions de l'OPEP+",
+    "url": "https://worldoilmonitor.com/opec-meeting-schedule"
+   }
+  }
+ ],
+ "non_trouve": "Aucun rendez-vous économique notable sourcé pour le dimanche 20, du 26 au 29 décembre et le 31 décembre ; l'Insee n'annonce aucune publication du 21 au 24 décembre. Calendrier non élargi le 18 décembre au matin (recherches non renouvelées) : seuls les rendez-vous passés ont été retirés et la décision de la Banque du Japon complétée. Non vérifiés : fermeture des places européennes le 28/12 (Boxing Day reporté), séance écourtée du 31/12, éventuelle réunion de l'OPEP+ (aucune annoncée dans la fenêtre). Afrique : aucun rendez-vous sourcé dans la fenêtre (la Banque centrale d'Égypte s'est réunie le 17/12)."
+}

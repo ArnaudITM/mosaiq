@@ -1,0 +1,631 @@
+{
+ "id": "premier-league",
+ "nom": "Premier League",
+ "pays": "Angleterre",
+ "saison": "2026-27",
+ "maj": "15e journée terminée (samedi 12 au lundi 14 décembre 2026) ; les 20 clubs comptent 15 matchs. Dernier match intégré : Hull 2-0 Tottenham (lundi 14 décembre, A. Kinský contre son camp 10e, O. McBurnie sur penalty 21e), selon Foot Mercato. À points égaux, classement à la différence de buts puis aux buts marqués (Hull 6e devant Leeds à ce titre). Évolution à jour jusqu'à la 15e journée ; Brentford et Hull, dans le top 6, n'ont pas de série (historique non sourcé). Buteurs : relevé Foot Mercato du 13 décembre au soir complété avec le but de McBurnie (7) ; le doublé de J.-P. Mateta et le but de B. Mbeumo du dimanche peuvent ne pas y figurer. Passeurs : relevé antérieur, passes décisives des 12, 13 et 14 décembre non intégrées",
+ "classement": [
+  {
+   "pos": 1,
+   "club": "Arsenal",
+   "j": 15,
+   "g": 10,
+   "n": 4,
+   "p": 1,
+   "bp": 25,
+   "bc": 12,
+   "pts": 34,
+   "forme": "NNNNV"
+  },
+  {
+   "pos": 2,
+   "club": "Man City",
+   "j": 15,
+   "g": 8,
+   "n": 4,
+   "p": 3,
+   "bp": 30,
+   "bc": 20,
+   "pts": 28,
+   "forme": "NNVNN"
+  },
+  {
+   "pos": 3,
+   "club": "Brighton",
+   "j": 15,
+   "g": 8,
+   "n": 3,
+   "p": 4,
+   "bp": 28,
+   "bc": 11,
+   "pts": 27,
+   "forme": "DDNNV"
+  },
+  {
+   "pos": 4,
+   "club": "Liverpool",
+   "j": 15,
+   "g": 7,
+   "n": 5,
+   "p": 3,
+   "bp": 21,
+   "bc": 15,
+   "pts": 26,
+   "forme": "VNVDN"
+  },
+  {
+   "pos": 5,
+   "club": "Brentford",
+   "j": 15,
+   "g": 6,
+   "n": 7,
+   "p": 2,
+   "bp": 28,
+   "bc": 13,
+   "pts": 25,
+   "forme": "VVNNV"
+  },
+  {
+   "pos": 6,
+   "club": "Hull",
+   "j": 15,
+   "g": 6,
+   "n": 6,
+   "p": 3,
+   "bp": 21,
+   "bc": 14,
+   "pts": 24,
+   "forme": "VVNVV"
+  },
+  {
+   "pos": 7,
+   "club": "Leeds",
+   "j": 15,
+   "g": 6,
+   "n": 6,
+   "p": 3,
+   "bp": 19,
+   "bc": 12,
+   "pts": 24,
+   "forme": "VVDVN"
+  },
+  {
+   "pos": 8,
+   "club": "Chelsea",
+   "j": 15,
+   "g": 7,
+   "n": 2,
+   "p": 6,
+   "bp": 30,
+   "bc": 27,
+   "pts": 23,
+   "forme": "DDVVN"
+  },
+  {
+   "pos": 9,
+   "club": "Aston Villa",
+   "j": 15,
+   "g": 5,
+   "n": 7,
+   "p": 3,
+   "bp": 27,
+   "bc": 23,
+   "pts": 22,
+   "forme": "NNVNV"
+  },
+  {
+   "pos": 10,
+   "club": "Newcastle",
+   "j": 15,
+   "g": 6,
+   "n": 4,
+   "p": 5,
+   "bp": 21,
+   "bc": 20,
+   "pts": 22,
+   "forme": "NVVDV"
+  },
+  {
+   "pos": 11,
+   "club": "Bournemouth",
+   "j": 15,
+   "g": 6,
+   "n": 4,
+   "p": 5,
+   "bp": 21,
+   "bc": 21,
+   "pts": 22,
+   "forme": "VVNDD"
+  },
+  {
+   "pos": 12,
+   "club": "Tottenham",
+   "j": 15,
+   "g": 5,
+   "n": 5,
+   "p": 5,
+   "bp": 16,
+   "bc": 15,
+   "pts": 20,
+   "forme": "VVNND"
+  },
+  {
+   "pos": 13,
+   "club": "Everton",
+   "j": 15,
+   "g": 4,
+   "n": 6,
+   "p": 5,
+   "bp": 17,
+   "bc": 21,
+   "pts": 18,
+   "forme": "DNDND"
+  },
+  {
+   "pos": 14,
+   "club": "Nottingham Forest",
+   "j": 15,
+   "g": 3,
+   "n": 6,
+   "p": 6,
+   "bp": 15,
+   "bc": 20,
+   "pts": 15,
+   "forme": "DVNNN"
+  },
+  {
+   "pos": 15,
+   "club": "Coventry",
+   "j": 15,
+   "g": 5,
+   "n": 0,
+   "p": 10,
+   "bp": 16,
+   "bc": 33,
+   "pts": 15,
+   "forme": "VDVDD"
+  },
+  {
+   "pos": 16,
+   "club": "Fulham",
+   "j": 15,
+   "g": 2,
+   "n": 7,
+   "p": 6,
+   "bp": 15,
+   "bc": 20,
+   "pts": 13,
+   "forme": "NDNND"
+  },
+  {
+   "pos": 17,
+   "club": "Sunderland",
+   "j": 15,
+   "g": 3,
+   "n": 4,
+   "p": 8,
+   "bp": 12,
+   "bc": 23,
+   "pts": 13,
+   "forme": "NDDVN"
+  },
+  {
+   "pos": 18,
+   "club": "Ipswich",
+   "j": 15,
+   "g": 3,
+   "n": 3,
+   "p": 9,
+   "bp": 18,
+   "bc": 31,
+   "pts": 12,
+   "forme": "DNDDD"
+  },
+  {
+   "pos": 19,
+   "club": "Man United",
+   "j": 15,
+   "g": 2,
+   "n": 5,
+   "p": 8,
+   "bp": 19,
+   "bc": 32,
+   "pts": 11,
+   "forme": "DDDVD"
+  },
+  {
+   "pos": 20,
+   "club": "Crystal Palace",
+   "j": 15,
+   "g": 3,
+   "n": 2,
+   "p": 10,
+   "bp": 20,
+   "bc": 36,
+   "pts": 11,
+   "forme": "DDDNV"
+  }
+ ],
+ "buteurs": [
+  {
+   "joueur": "Erling Haaland",
+   "club": "Man City",
+   "buts": 13
+  },
+  {
+   "joueur": "Nicolas Jackson",
+   "club": "Aston Villa",
+   "buts": 9
+  },
+  {
+   "joueur": "Dominic Calvert-Lewin",
+   "club": "Leeds",
+   "buts": 8
+  },
+  {
+   "joueur": "Alexander Isak",
+   "club": "Liverpool",
+   "buts": 7
+  },
+  {
+   "joueur": "Thierno Barry",
+   "club": "Everton",
+   "buts": 7
+  },
+  {
+   "joueur": "Oli McBurnie",
+   "club": "Hull",
+   "buts": 7
+  },
+  {
+   "joueur": "Alysson",
+   "club": "Aston Villa",
+   "buts": 6
+  },
+  {
+   "joueur": "Marcus Tavernier",
+   "club": "Bournemouth",
+   "buts": 6
+  },
+  {
+   "joueur": "Evanilson",
+   "club": "Bournemouth",
+   "buts": 6
+  },
+  {
+   "joueur": "Morgan Rogers",
+   "club": "Chelsea",
+   "buts": 6
+  },
+  {
+   "joueur": "Harvey Barnes",
+   "club": "Newcastle",
+   "buts": 6
+  },
+  {
+   "joueur": "João Pedro",
+   "club": "Chelsea",
+   "buts": 5
+  },
+  {
+   "joueur": "Rayan Cherki",
+   "club": "Man City",
+   "buts": 5
+  },
+  {
+   "joueur": "K. Lewis-Potter",
+   "club": "Brentford",
+   "buts": 5
+  },
+  {
+   "joueur": "Kai Havertz",
+   "club": "Arsenal",
+   "buts": 5
+  },
+  {
+   "joueur": "Martin Ødegaard",
+   "club": "Arsenal",
+   "buts": 5
+  }
+ ],
+ "passeurs": [
+  {
+   "joueur": "Declan Rice",
+   "club": "Arsenal",
+   "passes": 6
+  },
+  {
+   "joueur": "Joško Gvardiol",
+   "club": "Man City",
+   "passes": 5
+  },
+  {
+   "joueur": "Florian Wirtz",
+   "club": "Liverpool",
+   "passes": 5
+  },
+  {
+   "joueur": "Evanilson",
+   "club": "Bournemouth",
+   "passes": 5
+  },
+  {
+   "joueur": "J. Manzambi",
+   "club": "Aston Villa",
+   "passes": 4
+  },
+  {
+   "joueur": "J. Anthony",
+   "club": "Brentford",
+   "passes": 4
+  },
+  {
+   "joueur": "Bradley Barcola",
+   "club": "Liverpool",
+   "passes": 4
+  },
+  {
+   "joueur": "Iliman Ndiaye",
+   "club": "Man City",
+   "passes": 4
+  },
+  {
+   "joueur": "John McGinn",
+   "club": "Aston Villa",
+   "passes": 4
+  },
+  {
+   "joueur": "Bruno Fernandes",
+   "club": "Man United",
+   "passes": 4
+  },
+  {
+   "joueur": "Morgan Gibbs-White",
+   "club": "Nottingham Forest",
+   "passes": 4
+  },
+  {
+   "joueur": "Pascal Groß",
+   "club": "Brighton",
+   "passes": 4
+  },
+  {
+   "joueur": "João Pedro",
+   "club": "Chelsea",
+   "passes": 3
+  },
+  {
+   "joueur": "Ben White",
+   "club": "Arsenal",
+   "passes": 3
+  },
+  {
+   "joueur": "Cody Gakpo",
+   "club": "Liverpool",
+   "passes": 3
+  },
+  {
+   "joueur": "Antoine Semenyo",
+   "club": "Man City",
+   "passes": 3
+  }
+ ],
+ "derniere_journee": {
+  "label": "15e journée (samedi 12 au lundi 14 décembre 2026)",
+  "matchs": [
+   {
+    "dom": "Ipswich",
+    "ext": "Newcastle",
+    "score": "0-3"
+   },
+   {
+    "dom": "Liverpool",
+    "ext": "Leeds",
+    "score": "0-0"
+   },
+   {
+    "dom": "Fulham",
+    "ext": "Brentford",
+    "score": "0-2"
+   },
+   {
+    "dom": "Man City",
+    "ext": "Chelsea",
+    "score": "3-3"
+   },
+   {
+    "dom": "Sunderland",
+    "ext": "Nottingham Forest",
+    "score": "2-2"
+   },
+   {
+    "dom": "Brighton",
+    "ext": "Everton",
+    "score": "2-1"
+   },
+   {
+    "dom": "Arsenal",
+    "ext": "Bournemouth",
+    "score": "4-1"
+   },
+   {
+    "dom": "Coventry",
+    "ext": "Aston Villa",
+    "score": "0-6"
+   },
+   {
+    "dom": "Crystal Palace",
+    "ext": "Man United",
+    "score": "2-1"
+   },
+   {
+    "dom": "Hull",
+    "ext": "Tottenham",
+    "score": "2-0"
+   }
+  ]
+ },
+ "evolution": {
+  "type": "points",
+  "journees": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "clubs": {
+   "Arsenal": [
+    6,
+    9,
+    12,
+    12,
+    15,
+    18,
+    21,
+    24,
+    27,
+    28,
+    29,
+    30,
+    31,
+    34
+   ],
+   "Brighton": [
+    3,
+    4,
+    7,
+    10,
+    13,
+    16,
+    16,
+    19,
+    22,
+    22,
+    22,
+    23,
+    24,
+    27
+   ],
+   "Man City": [
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    21,
+    21,
+    21,
+    22,
+    23,
+    26,
+    27,
+    28
+   ],
+   "Liverpool": [
+    2,
+    5,
+    6,
+    9,
+    9,
+    12,
+    15,
+    15,
+    18,
+    21,
+    22,
+    25,
+    25,
+    26
+   ],
+   "Chelsea": [
+    6,
+    6,
+    7,
+    7,
+    10,
+    13,
+    13,
+    16,
+    16,
+    16,
+    16,
+    19,
+    22,
+    23
+   ],
+   "Everton": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    10,
+    10,
+    13,
+    16,
+    16,
+    17,
+    17,
+    18,
+    18
+   ]
+  }
+ },
+ "sources": [
+  {
+   "nom": "Foot Mercato – résultats du lundi 14 décembre 2026 avec buteurs (Hull 2-0 Tottenham, Espanyol 1-1 Celta Vigo, Atalanta 3-0 Genoa, Juventus 1-2 Monza)",
+   "url": "https://www.footmercato.net/live/2026-12-14"
+  },
+  {
+   "nom": "Foot Mercato – résultats du dimanche 13 décembre 2026 (Ligue 1, Premier League, Liga) avec buteurs",
+   "url": "https://www.footmercato.net/live/2026-12-13"
+  },
+  {
+   "nom": "Maxifoot – Premier League 2026-2027, 15e journée : calendrier (dont Hull-Tottenham lundi 14 déc., 21 h) et classement avant les matchs du dimanche",
+   "url": "https://www.maxifoot.fr/resultat-premier-league-angleterre.htm"
+  },
+  {
+   "nom": "Foot Mercato – buteurs Premier League 2026/2027 (relevé du 13 déc. 2026 au soir)",
+   "url": "https://www.footmercato.net/angleterre/premier-league/buteur"
+  },
+  {
+   "nom": "Foot Mercato – résultats du samedi 12 décembre 2026 (Ligue 1, Premier League, Liga, Serie A, Bundesliga) avec buteurs",
+   "url": "https://www.footmercato.net/live/2026-12-12"
+  },
+  {
+   "nom": "Foot Mercato – résultats du samedi 5 décembre 2026 (Ligue 1, Premier League, Liga)",
+   "url": "https://www.footmercato.net/live/2026-12-05"
+  },
+  {
+   "nom": "The Sports Encounter – résultats de Premier League du 5 déc. 2026 (Chelsea 3-0 Liverpool, Villa 3-3 Palace, Brentford 1-1 Man City…)",
+   "url": "https://thesportsencounter.com/2026/12/06/premier-league-results-chelsea-villa-comeback-man-city/"
+  },
+  {
+   "nom": "Dimsum Daily – Chelsea bat Liverpool réduit à dix 3-0, Brentford tient Manchester City (5 déc. 2026)",
+   "url": "https://www.dimsumdaily.hk/chelsea-beats-10-man-liverpool-3-0-as-brentford-holds-manchester-city-in-premier-league-action/"
+  },
+  {
+   "nom": "La Nación (AP) – Tottenham 1-1 Arsenal (Kudus, Gabriel), Newcastle 0-1 Sunderland (Hume sur penalty), Everton 2-2 Fulham (6 déc. 2026)",
+   "url": "https://www.lanacion.com.ar/usa/real-madrid-drops-more-points-in-spain-mussolini-scores-for-unbeaten-lazio-and-arsenal-scrapes-draw-nid06122026/"
+  },
+  {
+   "nom": "New Straits Times – Arsenal arrache le nul à Tottenham, Sunderland bat Newcastle (6 déc. 2026)",
+   "url": "https://www.nst.com.my/sports/football/2026/12/1593854/arsenal-fight-back-tottenham-draw-sunderland-beat-newcastle"
+  },
+  {
+   "nom": "Foot Mercato – passeurs Premier League 2026/2027 (relevé du 6 déc. matin, complété avec la passe de Rice à Gabriel)",
+   "url": "https://www.footmercato.net/angleterre/premier-league/passeur"
+  }
+ ]
+}

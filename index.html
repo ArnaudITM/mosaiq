@@ -1,4 +1,5 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#2D4BD8"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="Mosaiq"><style>:root{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style></head><body><title>Mosaiq</title>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Mosaiq</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Mosaiq — l'essentiel de l'actualité chaque matin, avec des regards croisés sur la géopolitique et un espace football détaillé.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -10,7 +11,7 @@
   --land:#DCDFE6; --sea:#EEF1F6;
   --c-fr:#2D4BD8; --c-geo:#0E7C86; --c-af:#D9822B; --c-tech:#7A4CE0; --c-eco:#1E8A5A; --c-sport:#D23F5C;
   --pos:#1E8A5A; --neg:#C2412D; --warm:#E8A23A;
-  --c-cul:#B4467E; --z-eu:#3557D6; --z-ea:#A8433F; --z-mo:#B7791F; --z-af:#D9822B; --z-as:#7A4CE0; --z-am:#1E8A5A;
+  --c-cul:#B4467E; --c-om:#1F6FA8; --z-eu:#3557D6; --z-ea:#A8433F; --z-mo:#B7791F; --z-af:#D9822B; --z-as:#7A4CE0; --z-am:#1E8A5A;
   --s-football:#1E9150; --s-nba:#E46B1F; --s-nfl:#7A4B23; --s-tennis:#8FA300; --s-f1:#D7141A; --s-rugby:#1F4FA3;
   --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
   --read:"Source Serif 4",Georgia,"Times New Roman",serif;
@@ -520,6 +521,32 @@ html.mm-open{overflow:hidden}
 .verif-line b{color:var(--ink)}
 .verif-line span{color:var(--ink);font-weight:600;white-space:nowrap}
 .vlist{display:grid;gap:10px}
+.jrnl{margin-top:16px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;max-width:560px}.jrnl-h{display:flex;align-items:center;gap:10px;margin-bottom:8px}.jrnl-h b{display:block;font-size:15px}.jrnl-h span:not(.eq){font-size:12.5px;color:var(--soft)}.jrnl audio{width:100%;height:40px}.jrnl-t{margin-top:8px;font-size:13.5px}.jrnl-t summary{cursor:pointer;color:var(--soft);font-weight:600}.jrnl-t p{font-family:var(--read);font-size:15px;line-height:1.55;margin:8px 0}.jrnl .eq i{animation:none}
+.jw{margin:4px 0 6px;max-width:380px}
+.jw svg{display:block;width:100%;height:auto;overflow:visible}
+.jw .sg{cursor:pointer;outline:none}
+.jw .sg path.f{transition:opacity .2s ease}
+.jw.on .sg:not(.act) path.f{opacity:.28}
+.jw .sg:hover path.f{opacity:1}
+.jw .sg:focus-visible path.f{stroke:var(--ink);stroke-width:3}
+.jw .sg text{font:700 12.5px var(--body);pointer-events:none}
+.jw .sg .pg{fill:#fff;opacity:.38;pointer-events:none}
+.jw .core{cursor:pointer;outline:none}
+.jw .core:focus-visible path{stroke:var(--c-fr);stroke-width:3}
+.jw.on .sg:not(.act) text{fill:var(--ink)}
+.jw .core text{pointer-events:none}
+.jw-hint{font-size:12.5px;color:var(--soft);margin:2px 0 10px}
+@media (prefers-reduced-motion:reduce){.jw .sg path.f{transition:none}}
+.rjrnl{display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px;margin:14px 0 2px}
+.rj-btn{display:inline-flex;align-items:center;gap:12px;font:inherit;color:var(--ink);text-align:left;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--rc);border-radius:12px;padding:8px 16px 8px 10px;min-height:48px;cursor:pointer}
+.rj-btn:hover{border-color:var(--rc)}
+.rj-btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.rj-ic{flex:none;width:34px;height:34px;border-radius:50%;background:var(--rcd);color:#fff;display:grid;place-items:center}
+.rj-tx b{display:block;font-size:14.5px}
+.rj-tx small{display:block;font-size:12.5px;color:var(--soft)}
+.rj-bar{display:block;width:170px;max-width:100%;height:4px;margin-top:5px;background:var(--line);border-radius:2px;overflow:hidden}
+.rj-bar i{display:block;height:100%;width:0;background:var(--rc)}
+.rj-full{font-size:13px;font-weight:600;color:var(--soft)}
 .selgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
 .selcard{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--sc);border-radius:12px;padding:16px}.selcard>b{font-family:var(--display);font-size:22px}.selcard p{margin:0;font-size:13.5px;color:var(--soft)}.selcard .selt{color:var(--ink)}.seln{margin-top:4px!important;color:var(--ink)!important}.seln time{display:block;font:12px var(--mono);color:var(--soft)}.selcard .go{margin-top:auto;padding-top:6px;font-weight:600;font-size:13.5px}
 .selst{display:inline-block;width:max-content;font:700 11.5px var(--body);color:var(--tc);border:1px solid color-mix(in srgb,var(--tc) 45%,transparent);border-radius:999px;padding:2px 9px}
@@ -783,7 +810,7 @@ var baseMap=null;
 function focusMap(names,color,max,zn,lieu,pts){names=(names||[]).map(function(n){return ALIAS[n]||n;});if(max)names=names.slice(0,max);if(lieu&&lieu.x!=null)pts=[lieu];var ptsAttr=pts&&pts.length?' data-xy="'+esc(pts.map(function(p){return p.x+','+p.y;}).join(';'))+'"':'';if(!names.length&&!ptsAttr)return '';var lbls=names.length?names:(pts||[]).map(function(p){return p.nom;});return '<div class="focus"'+ptsAttr+' data-n="'+esc(names.join('|'))+'" data-z="'+(zn||1)+'" style="--hc:'+color+'" role="img" aria-label="Carte : '+esc(names.map(function(n){return FR[n]||n;}).join(', '))+'"><div class="tip"></div><div class="lbl">'+lbls.map(function(n){return '<span>'+esc(FR[n]||n)+'</span>';}).join('')+'</div></div>';}
 function mountFocus(){
   var boxes=document.querySelectorAll('.focus[data-n]');if(!boxes.length)return;
-  (baseMap?Promise.resolve(baseMap):fetch('monde.svg').then(function(r){return r.text();}).then(function(t){baseMap=t;return t;})).then(function(svgText){
+  (baseMap?Promise.resolve(baseMap):fetch('data/monde.svg').then(function(r){return r.text();}).then(function(t){baseMap=t;return t;})).then(function(svgText){
     [].forEach.call(boxes,function(box){
       var names=box.getAttribute('data-n').split('|');box.insertAdjacentHTML('afterbegin',svgText);var svg=box.querySelector('svg');svg.setAttribute('preserveAspectRatio','xMidYMid slice');
       var fv=box.getAttribute('data-view');if(fv){[].forEach.call(svg.querySelectorAll('path'),function(p){if(names.indexOf(p.getAttribute('data-n'))>=0)p.classList.add('hit');});svg.setAttribute('viewBox',fv.split(',').join(' '));svg.setAttribute('preserveAspectRatio','xMidYMid meet');box.classList.add('done');wireLinks(box,svg,names);tipper(box,svg);return;}
@@ -880,7 +907,7 @@ function tendBadge(t,small){if(!t||!TEND[t.etat])return '';var x=TEND[t.etat];re
 var GM={},gmN=0;
 function gmap(cfg){var id='gm'+(++gmN);GM[id]=cfg;return '<div class="gmap focus" id="'+id+'" style="--hc:'+cfg.color+'" role="img" aria-label="'+esc(cfg.aria||'Carte')+'"><div class="tip"></div></div>';}
 function mountGmaps(){var boxes=document.querySelectorAll('.gmap[id]');if(!boxes.length)return;
-  (baseMap?Promise.resolve(baseMap):fetch('monde.svg').then(function(r){return r.text();}).then(function(t){baseMap=t;return t;})).then(function(svgText){
+  (baseMap?Promise.resolve(baseMap):fetch('data/monde.svg').then(function(r){return r.text();}).then(function(t){baseMap=t;return t;})).then(function(svgText){
     [].forEach.call(boxes,function(box){var cfg=GM[box.id];if(!cfg||box._done)return;box._done=1;box.insertAdjacentHTML('afterbegin',svgText);
       var svg=box.querySelector('svg'),NS='http://www.w3.org/2000/svg',names=(cfg.names||[]).map(function(n){return ALIAS[n]||n;}),hatch=cfg.hatch||[];
       var P=(cfg.points||[]).filter(function(p){return p.x!=null;}),R=(cfg.reperes||[]).filter(function(p){return p.x!=null;});
@@ -1026,7 +1053,7 @@ function pageRegions(sel){
 }
 function mountRegions(){
   var box=document.querySelector('.rmap');if(!box)return;var sel=box.getAttribute('data-sel'),m=regByName();
-  (regMap?Promise.resolve(regMap):fetch('regions.svg').then(function(r){return r.text();}).then(function(t){regMap=t;return t;})).then(function(t){
+  (regMap?Promise.resolve(regMap):fetch('data/regions.svg').then(function(r){return r.text();}).then(function(t){regMap=t;return t;})).then(function(t){
     box.insertAdjacentHTML('afterbegin',t);var svg=box.querySelector('svg'),NS='http://www.w3.org/2000/svg';
     [].forEach.call(svg.querySelectorAll('path'),function(p){var n=p.getAttribute('data-n');if(m[n])p.classList.add('has');if(n===sel)p.classList.add('sel');p.setAttribute('tabindex','0');p.setAttribute('role','link');p.setAttribute('aria-label',n+(m[n]?' : '+m[n].length+' brève'+(m[n].length>1?'s':''):''));});
     (state.current.regions||[]).forEach(function(b){if(!b.lieu||b.lieu.x==null)return;var c=document.createElementNS(NS,'circle');c.setAttribute('cx',b.lieu.x);c.setAttribute('cy',b.lieu.y);c.setAttribute('r',5);c.setAttribute('class','rg-pt');svg.appendChild(c);});
@@ -1286,7 +1313,68 @@ function briefScript(){
   p.push('C\'était Mosaiq. Bonne journée.');
   return p.map(function(t){return t.replace(/–/g,', ').replace(/\s+/g,' ');});
 }
-function audioBtn(){var ok='speechSynthesis' in window;return '<div class="listen"><button type="button" id="listen" '+(ok?'':'disabled')+' aria-pressed="false"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span id="listen-t">Écouter le briefing</span></button><span class="sub" id="listen-s" style="margin:0">'+(ok?'Environ 6 minutes, lu par la voix de votre appareil':'La lecture audio n\'est pas disponible sur ce navigateur')+'</span></div>';}
+function journalPlayer(J){return '<div class="jrnl"><div class="jrnl-h"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><div><b>Le journal de Mosaiq</b><span>'+esc(J.duree||'')+(J.voix?' · voix de synthèse '+esc(J.voix):'')+'</span></div></div>'+jWheel(J)+'<audio controls preload="metadata" src="'+'data/audio/'+esc(J.fichier)+'"></audio>'+(J.script?'<details class="jrnl-t"><summary>Lire la transcription</summary><div>'+String(J.script).split(/\n\s*\n/).map(function(p){return '<p>'+esc(p)+'</p>';}).join('')+'</div></details>':'')+'</div>';}
+/* ---------- journal par rubrique : roue de la mosaïque et extraits ---------- */
+var JR={monde:{n:'Monde',l:'Le monde',c:'var(--c-geo)'},france:{n:'France',l:'France',c:'var(--c-fr)'},afrique:{n:'Afrique',l:'Afrique',c:'var(--c-af)',ink:1},outremer:{n:'Outre-mer',l:'Outre-mer',c:'var(--c-om)'},eco:{n:'Éco & tech',l:'Économie, tech et sciences',c:'var(--c-eco)'},culture:{n:'Culture',l:'Culture',c:'var(--c-cul)'},sport:{n:'Sport',l:'Sport',c:'var(--c-sport)'}};
+var RCH={geopolitique:'monde',france:'france',outremer:'outremer',afrique:'afrique',eco:'eco',tech:'eco',culture:'culture',sport:'sport'};
+var ICP='<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>',ICS='<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>';
+function jToday(){var a=state.sp.audio;return a&&a.editions&&a.editions[state.current.date];}
+function jChap(J,id){return J&&J.chapitres?J.chapitres.filter(function(x){return x.id===id;})[0]:null;}
+function mmss(s){s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0');}
+function dureeTxt(s){s=Math.round(s);return s<60?s+' s':Math.floor(s/60)+' min '+String(s%60).padStart(2,'0');}
+function dark(c){return 'color-mix(in srgb,'+c+' 88%,#000)';}
+/* géométrie de la roue : demi-cercle comme le logo, une tesselle par rubrique, de gauche à droite dans l'ordre du journal */
+var JW={cx:170,cy:172,R:164,r:82,gap:1.6};
+function jwPt(rad,deg){var a=deg*Math.PI/180;return [JW.cx+rad*Math.cos(a),JW.cy-rad*Math.sin(a)];}
+function jwArc(a0,a1,R,r){var p1=jwPt(R,a0),p2=jwPt(R,a1),p3=jwPt(r,a1),p4=jwPt(r,a0),lg=(a0-a1)>180?1:0;
+  return 'M'+p1[0].toFixed(1)+','+p1[1].toFixed(1)+'A'+R+','+R+' 0 '+lg+' 1 '+p2[0].toFixed(1)+','+p2[1].toFixed(1)+'L'+p3[0].toFixed(1)+','+p3[1].toFixed(1)+'A'+r+','+r+' 0 '+lg+' 0 '+p4[0].toFixed(1)+','+p4[1].toFixed(1)+'Z';}
+function jwSpan(J,i){var n=J.chapitres.length,st=180/n;return [180-i*st-JW.gap/2,180-(i+1)*st+JW.gap/2];}
+function jWheel(J){if(!J.chapitres||!J.chapitres.length)return '';
+  var h='<div class="jw" data-jw="'+state.current.date+'"><svg viewBox="0 0 340 180" role="group" aria-label="Choisir une rubrique du journal à écouter">';
+  J.chapitres.forEach(function(c,i){var m=JR[c.id]||{n:c.id,l:c.id,c:'var(--faint)'},sp=jwSpan(J,i),mid=(sp[0]+sp[1])/2,p=jwPt((JW.R+JW.r)/2,mid),rot=mid>90?180-mid:-mid;
+    h+='<g class="sg" data-jseg="'+c.id+'" role="button" tabindex="0" aria-pressed="false" aria-label="Écouter '+esc(m.l)+', '+dureeTxt(c.fin-c.debut)+'"><path class="f" d="'+jwArc(sp[0],sp[1],JW.R,JW.r)+'" fill="'+dark(m.c)+'"/><path class="pg" d=""/><text x="'+p[0].toFixed(1)+'" y="'+p[1].toFixed(1)+'" text-anchor="middle" dominant-baseline="central" transform="rotate('+rot.toFixed(1)+' '+p[0].toFixed(1)+' '+p[1].toFixed(1)+')" fill="'+(m.ink?'var(--ink)':'#fff')+'">'+esc(m.n)+'</text></g>';});
+  h+='<g class="core" data-jcore role="button" tabindex="0" aria-label="Écouter le journal complet"><path d="M'+(JW.cx-JW.r+8)+','+JW.cy+'A'+(JW.r-8)+','+(JW.r-8)+' 0 0 1 '+(JW.cx+JW.r-8)+','+JW.cy+'Z" fill="var(--ink)"/>'+
+     '<g class="ci" transform="translate('+(JW.cx-9)+','+(JW.cy-64)+')" fill="#fff"><path d="M3 1.5v15l13-7.5z"/></g><text class="t1" x="'+JW.cx+'" y="'+(JW.cy-26)+'" text-anchor="middle" fill="#fff" font-weight="700" font-size="13.5">Tout écouter</text><text class="t2" x="'+JW.cx+'" y="'+(JW.cy-9)+'" text-anchor="middle" fill="rgba(255,255,255,.75)" font-size="12">'+esc(J.duree||'')+'</text></g>';
+  return h+'</svg></div><p class="jw-hint">Touchez une tesselle pour n\'écouter qu\'une rubrique.</p>';}
+/* lecteur d'extraits : un seul élément audio, qui continue pendant la navigation et s'arrête net à la fin de la rubrique */
+var seg={a:null,k:null,id:null,start:0,end:0,t:null};
+function segOn(k){return seg.k===k&&seg.a&&!seg.a.paused;}
+function segStop(){if(seg.a&&!seg.a.paused)seg.a.pause();}
+function segWatch(){clearInterval(seg.t);seg.t=setInterval(function(){if(!seg.a||seg.a.paused){clearInterval(seg.t);return;}
+  if(seg.a.currentTime>=seg.end){seg.a.pause();seg.a.currentTime=seg.start;seg.done=true;}jUpd();},40);}
+function segPlay(J,c){var k=state.current.date+'|'+c.id;document.querySelectorAll('audio').forEach(function(a){a.pause();});
+  if(segOn(k)){seg.a.pause();return;}
+  if(seg.k!==k){if(seg.a)seg.a.pause();var a=new Audio('data/audio/'+J.fichier+'#t='+c.debut);a.preload='auto';seg={a:a,k:k,id:c.id,start:c.debut,end:c.fin,t:null};
+    a.addEventListener('play',function(){segWatch();jUpd();});a.addEventListener('pause',jUpd);}
+  var s=seg;s.done=false;var go=function(){if(s.a.currentTime<s.start-0.3||s.a.currentTime>=s.end-0.2)s.a.currentTime=s.start;};
+  if(s.a.readyState>=1)go();else s.a.addEventListener('loadedmetadata',go,{once:true});s.a.play().catch(function(){});jUpd();}
+function rubAudio(page,color){var J=jToday(),id=RCH[page],c=jChap(J,id),m=JR[id];if(!c||!m)return '';
+  return '<div class="rjrnl" style="--rc:'+m.c+';--rcd:'+dark(m.c)+'"><button type="button" class="rj-btn" data-rj="'+c.id+'" aria-pressed="false">'+rjInner(c)+'</button><a class="rj-full" href="#accueil">Le journal complet · '+esc(J.duree||'')+'</a></div>';}
+function segPct(id){return seg.id===id&&seg.k&&seg.k.indexOf(state.current.date+'|')===0&&seg.a?Math.min(1,Math.max(0,(seg.a.currentTime-seg.start)/(seg.end-seg.start))):0;}
+function rjInner(c){var m=JR[c.id],on=segOn(state.current.date+'|'+c.id);
+  return '<span class="rj-ic">'+(on?ICS:ICP)+'</span><span class="rj-tx"><b>'+(on?'Mettre en pause':'Écouter les titres')+' · '+esc(m.l)+'</b><small>Extrait du journal de Mosaiq · '+dureeTxt(c.fin-c.debut)+'</small><span class="rj-bar"><i style="width:'+(segPct(c.id)*100).toFixed(1)+'%"></i></span></span>';}
+/* met à jour boutons de rubrique et roue (extrait en cours, ou position dans le journal complet) */
+function jUpd(){var J=jToday();if(!J||!J.chapitres)return;
+  document.querySelectorAll('[data-rj]').forEach(function(b){var c=jChap(J,b.getAttribute('data-rj'));if(!c)return;var on=segOn(state.current.date+'|'+c.id),ic=b.querySelector('.rj-ic'),t=b.querySelector('b'),bar=b.querySelector('.rj-bar i');
+    if(b.getAttribute('aria-pressed')!==String(on)){b.innerHTML=rjInner(c);b.setAttribute('aria-pressed',String(on));}else if(bar)bar.style.width=(segPct(c.id)*100).toFixed(1)+'%';});
+  document.querySelectorAll('[data-jw]').forEach(function(w){var au=w.closest('.jrnl').querySelector('audio'),full=au&&!au.paused,act=null,pct=0,lab1='Tout écouter',lab2=J.duree||'',playing=false;
+    if(full){var t=au.currentTime;J.chapitres.forEach(function(c){if(t>=c.debut&&t<c.fin+0.6)act=c;});playing=true;lab1='Journal complet';lab2=mmss(t)+' / '+mmss(au.duration||J.secondes||0);if(act)pct=Math.min(1,(t-act.debut)/(act.fin-act.debut));}
+    else if(seg.a&&seg.k&&seg.k.indexOf(state.current.date+'|')===0&&!seg.a.paused){act=jChap(J,seg.id);pct=segPct(seg.id);playing=true;lab1=JR[seg.id].n;lab2=mmss(seg.a.currentTime-seg.start)+' / '+mmss(seg.end-seg.start);}
+    w.classList.toggle('on',!!act);
+    w.querySelectorAll('[data-jseg]').forEach(function(g,i){var is=act&&g.getAttribute('data-jseg')===act.id;g.classList.toggle('act',!!is);g.setAttribute('aria-pressed',is&&!full?'true':'false');
+      var sp=jwSpan(J,i),pg=g.querySelector('.pg');pg.setAttribute('d',is&&pct>0.005?jwArc(sp[0],sp[0]-(sp[0]-sp[1])*pct,JW.R,JW.R-10):'');});
+    var core=w.querySelector('.core');core.querySelector('.t1').textContent=lab1;core.querySelector('.t2').textContent=lab2;
+    core.querySelector('.ci').innerHTML=playing?'<path d="M2 1h4.5v16H2zM10.5 1H15v16h-4.5z"/>':'<path d="M3 1.5v15l13-7.5z"/>';
+    core.setAttribute('aria-label',playing?'Mettre en pause':'Écouter le journal complet');});}
+function jAct(t){var J=jToday();if(!J)return false;
+  var b=t.closest('[data-rj]');if(b){var c=jChap(J,b.getAttribute('data-rj'));if(c)segPlay(J,c);return true;}
+  var g=t.closest('[data-jseg]');if(g){var c2=jChap(J,g.getAttribute('data-jseg'));if(c2)segPlay(J,c2);return true;}
+  var k=t.closest('[data-jcore]');if(k){var au=k.closest('.jrnl').querySelector('audio');if(seg.a&&!seg.a.paused){seg.a.pause();return true;}if(au.paused){au.preload='auto';au.play().catch(function(){});}else au.pause();return true;}
+  return false;}
+document.addEventListener('click',function(ev){if(ev.target.closest)jAct(ev.target);});
+document.addEventListener('keydown',function(ev){if((ev.key==='Enter'||ev.key===' ')&&ev.target.closest&&ev.target.closest('[data-jseg],[data-jcore]')){ev.preventDefault();jAct(ev.target);}});
+['play','pause','timeupdate','seeked'].forEach(function(n){document.addEventListener(n,function(ev){if(ev.target.tagName!=='AUDIO')return;if(n==='play'&&seg.a)seg.a.pause();jUpd();},true);});
+function audioBtn(){var J=state.sp.audio&&state.sp.audio.editions&&state.sp.audio.editions[state.current.date];if(J)return journalPlayer(J);var ok='speechSynthesis' in window;return '<div class="listen"><button type="button" id="listen" '+(ok?'':'disabled')+' aria-pressed="false"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span id="listen-t">Écouter le briefing</span></button><span class="sub" id="listen-s" style="margin:0">'+(ok?'Environ 6 minutes, lu par la voix de votre appareil':'La lecture audio n\'est pas disponible sur ce navigateur')+'</span></div>';}
 function mountAudio(){
   var b=document.getElementById('listen');if(!b||!('speechSynthesis' in window))return;
   b.addEventListener('click',function(){
@@ -1331,6 +1419,7 @@ function afriqueHero(){var e=state.current,A=arts('afrique');if(!A.length)return
 function pageRubrique(id){
   var r=rub(id),h=titleRow(r.i,r.c,state.current.date_longue,id==='outremer'?'France · Outre-mer':r.nom);
   if(id==='france'||id==='outremer')h+=franceTabs(id);
+  h+=rubAudio(id,r.c);
   if(id==='culture')h+='<div style="margin-top:14px">'+tessCard()+'</div>';
   if(id==='afrique')h+=afriqueHero();
   h+='<div class="artgrid">'+arts(id).map(function(a){return '<article class="panel"><span class="tag" style="color:'+r.c+'">'+esc(a.territoire||(a.discipline?discLabel(a.discipline):r.nom))+'</span><h2 style="font-family:var(--display);font-size:22px;line-height:1.2;margin:6px 0 8px"><a href="#a-'+a.id+'" style="text-decoration:none">'+esc(a.titre)+'</a></h2><p style="font-family:var(--read);font-size:16.5px;margin:0 0 8px">'+esc(a.resume)+'</p><a href="#a-'+a.id+'" style="font-size:13px;font-weight:600;color:'+r.c+'">Lire l\'article complet →</a></article>';}).join('')+'</div>'+modules(id);
@@ -1376,7 +1465,7 @@ function zoneTile(z,sv){var cnt={};sv.forEach(function(s){var k=s.tendance&&s.te
   var ev=[];sv.forEach(function(s){(s.chronologie||[]).slice(0,3).forEach(function(c){if(c.date&&c.date.length===10)ev.push({d:c.date,t:c.titre,id:s.id});});});ev.sort(function(a,b){return a.d<b.d?1:-1;});
   return '<a class="ztile" href="#geo-'+z.id+'" style="--zc:'+z.c+'"><span class="tag" style="color:'+z.c+'">Tableau de bord</span><b>'+esc(z.nom)+'</b><div class="zt-t">'+['escalade','statu_quo','detente'].filter(function(k){return cnt[k];}).map(function(k){return '<span>'+cnt[k]+'</span>'+tendBadge({etat:k},1);}).join('')+'</div><ul>'+ev.slice(0,3).map(function(e){return '<li><time>'+esc(fmtDay(e.d))+'</time>'+esc(e.t)+'</li>';}).join('')+'</ul><span class="go" style="color:'+z.c+'">Carte, tendances et frise →</span></a>';}
 function pageGeo(){
-  var e=state.current,h=zoneTabs('geopolitique')+titleRow('geopolitique','var(--c-geo)',e.date_longue,'Géopolitique · regards croisés')+'<p class="lede">Pour chaque sujet, les faits établis, puis la manière dont les médias de différentes régions du monde le racontent : grands titres et médias de niche, médias d\'État signalés comme tels. Les lectures sont présentées et attribuées, pas validées.</p>';
+  var e=state.current,h=zoneTabs('geopolitique')+titleRow('geopolitique','var(--c-geo)',e.date_longue,'Géopolitique · regards croisés')+'<p class="lede">Pour chaque sujet, les faits établis, puis la manière dont les médias de différentes régions du monde le racontent : grands titres et médias de niche, médias d\'État signalés comme tels. Les lectures sont présentées et attribuées, pas validées.</p>'+rubAudio('geopolitique');
   var dz=state.sp.dossier;if(dz)h+='<a class="dz-card" href="#dossier" style="margin-top:20px"><span class="tag" style="color:var(--c-geo)">Le dossier de la semaine</span><b>'+esc(dz.titre)+'</b><p>'+esc(dz.sous_titre)+'</p><span class="go" style="color:var(--c-geo)">Ouvrir le dossier →</span></a>';
   h+='<div class="sec-h">'+hico('geopolitique','var(--c-geo)')+'<h2>Les sujets du jour</h2></div><div class="cards mfold">'+e.geopolitique.map(function(g){return sujetCard(g);}).join('')+'</div>';
   if(state.sp.suivis){h+='<p class="geo-intro">Les dossiers suivis, région par région</p><div class="zgrid">';
@@ -1406,7 +1495,7 @@ function sportNav(active){return '<nav class="subnav" aria-label="Sports">'+spor
 /* ---------- football : compétitions de sélections ---------- */
 var SELS=[{id:'cdm',nom:'Coupe du monde',c:'#B8860B'},{id:'euro',nom:'Euro',c:'var(--z-eu)'},{id:'can',nom:'CAN',c:'var(--c-af)'},{id:'asie',nom:'Coupe d\'Asie',c:'var(--z-as)'},{id:'copa-america',nom:'Copa América',c:'var(--z-am)'},{id:'gold-cup',nom:'Gold Cup',c:'var(--z-mo)'}];
 var SELST={a_venir:['À venir','var(--soft)'],qualifications:['Qualifications en cours','var(--c-fr)'],phase_finale:['Phase finale en cours','var(--pos)'],terminee:['Terminée','var(--faint)']};
-function loadSels(){return Promise.all(SELS.map(function(s){return state.sp['sel_'+s.id]?null:getJSON('sel-'+s.id+'.json').then(function(d){state.sp['sel_'+s.id]=d;}).catch(function(){});}));}
+function loadSels(){return Promise.all(SELS.map(function(s){return state.sp['sel_'+s.id]?null:getJSON('data/sel-'+s.id+'.json').then(function(d){state.sp['sel_'+s.id]=d;}).catch(function(){});}));}
 function selOf(id){return state.sp['sel_'+id];}
 function selMeta(id){for(var i=0;i<SELS.length;i++)if(SELS[i].id===id)return SELS[i];return SELS[0];}
 function selBadge(st){var x=SELST[st]||SELST.a_venir;return '<span class="selst" style="--tc:'+x[1]+'">'+x[0]+'</span>';}
@@ -1454,7 +1543,7 @@ function upcomingAll(){var rows=footRows();
   return rows;}
 
 function pageSport(){
-  var e=state.current,h=sportHead('sport','Sport',e.date_longue);
+  var e=state.current,h=sportHead('sport','Sport',e.date_longue)+rubAudio('sport');
   var heads={football:'Ligue 1, Premier League, Liga, Serie A, Bundesliga, C1',nba:state.sp.nba?'En tête : '+state.sp.nba.ouest[0].equipe+' ('+state.sp.nba.ouest[0].v+'-'+state.sp.nba.ouest[0].d+') et '+state.sp.nba.est[0].equipe:'',nfl:state.sp.nfl?state.sp.nfl.a_venir.semaine+' cette semaine':'',tennis:'Masters de Turin, classements ATP et WTA',f1:state.sp.f1?'Champion : '+state.sp.f1.pilotes[0].pilote:'',rugby:'Top 14 et tests du XV de France'};
   h+='<div class="hub" style="margin-top:8px">'+SPORTS.slice(1).map(function(s){return '<a href="#'+s.id+'">'+hico(s.i,s.c)+'<b>'+esc(s.nom)+'</b><span class="s">'+esc(heads[s.id]||'')+'</span></a>';}).join('')+'</div>';
   h+=secH('sport','Les brèves du jour');
@@ -1621,7 +1710,7 @@ function pageRugby(){
 /* ---------- routeur ---------- */
 function nav(active){document.getElementById('nav').innerHTML=RUB.filter(function(r){return !r.hidden;}).map(function(r){return '<a href="#'+r.id+'" style="--rc:'+r.c+'"'+(r.id===active?' aria-current="page"':'')+'><span class="ic">'+ico(r.i)+'</span>'+esc(r.nom)+'</a>';}).join('');
   var cur=document.querySelector('nav.rub a[aria-current]');if(cur&&cur.scrollIntoView)cur.scrollIntoView({block:'nearest',inline:'nearest'});}
-function loadEdition(date){if(state.editions[date])return Promise.resolve(state.editions[date]);return getJSON(''+date+'.json').then(function(e){state.editions[date]=e;return e;});}
+function loadEdition(date){if(state.editions[date])return Promise.resolve(state.editions[date]);return getJSON('data/editions/'+date+'.json').then(function(e){state.editions[date]=e;return e;});}
 function colH(c){var k=c.lastElementChild;return k?k.getBoundingClientRect().bottom-c.getBoundingClientRect().top:0;}
 function balanceCols(){if(window.innerWidth<=820)return;[].forEach.call(document.querySelectorAll('#app .grid2'),function(g){var cols=[].filter.call(g.children,function(x){return x.nodeType===1;});if(cols.length!==2)return;
   for(var n=0;n<6;n++){var hl=colH(cols[0]),hr=colH(cols[1]),diff=hr-hl,from=diff>0?cols[1]:cols[0],to=diff>0?cols[0]:cols[1];diff=Math.abs(diff);if(diff<140)break;
@@ -1679,16 +1768,17 @@ function route(){if(audio.on&&window.speechSynthesis){speechSynthesis.cancel();a
   p.then(go).catch(function(err){if(window.console)console.error(err);app.innerHTML='<p class="loading">Cette page n\'a pas pu être chargée. <a href="#accueil">Revenir à la une</a></p>';});
 }
 function opt(path,key,obj){return getJSON(path).then(function(d){obj[key]=d;}).catch(function(){});}
-getJSON('index.json').then(function(ix){
+getJSON('data/editions/index.json').then(function(ix){
   state.index=ix;var latest=ix.editions[0].date;
   var jobs=[loadEdition(latest)];
-  LEAGUES.forEach(function(l){jobs.push(opt(''+l.id+'.json',l.id,state.foot));});
-  jobs.push(opt('calendrier.json','cal',state.sp),opt('transferts.json','tr',state.sp));
-  ['nba','nfl','tennis','f1','rugby'].forEach(function(k){jobs.push(opt(''+k+'.json',k,state.sp));});
-  [['dossier','dossier'],['glossaire','glo'],['marches','marches'],['agenda_eco','agenda'],['afrique_marches','afm'],['suivis','suivis'],['tesselles','tess'],['tech','tech'],['legal','legal']].forEach(function(k){jobs.push(opt(''+k[0]+'.json',k[1],state.sp));});
+  LEAGUES.forEach(function(l){jobs.push(opt('data/football/'+l.id+'.json',l.id,state.foot));});
+  jobs.push(opt('data/football/calendrier.json','cal',state.sp),opt('data/football/transferts.json','tr',state.sp));
+  ['nba','nfl','tennis','f1','rugby'].forEach(function(k){jobs.push(opt('data/sport/'+k+'.json',k,state.sp));});
+  [['dossier','dossier'],['glossaire','glo'],['marches','marches'],['agenda_eco','agenda'],['afrique_marches','afm'],['suivis','suivis'],['tesselles','tess'],['tech','tech'],['legal','legal'],['audio','audio']].forEach(function(k){jobs.push(opt('data/'+k[0]+'.json',k[1],state.sp));});
   return Promise.all(jobs);
 }).then(function(r){state.current=r[0];route();window.addEventListener('hashchange',route);})
 .catch(function(){document.getElementById('app').innerHTML='<p class="loading">L\'édition du jour n\'a pas pu être chargée. Réessayez dans un instant.</p>';});
 })();
 </script>
+
 </body></html>

@@ -1,0 +1,88 @@
+{
+ "titre": "Les Tesselles du week-end",
+ "periode": "18-20 décembre 2026",
+ "publie": "2026-12-18",
+ "intro": "La fin de la saga Dune en salles, le pop surréalisme sur une barge parisienne, Blick Bassy en banlieue, une odyssée fluviale chez Delcourt et les dernières heures de la Biennale de Dakar : cinq sorties pour le week-end du 18 au 20 décembre.",
+ "items": [
+  {
+   "n": 1,
+   "discipline": "cinéma",
+   "titre": "Dune : Troisième Partie",
+   "qui": "Denis Villeneuve, avec Timothée Chalamet, Zendaya, Rebecca Ferguson, Florence Pugh et Robert Pattinson",
+   "quoi": "Dernier volet de la trilogie, adapté du « Messie de Dune » de Frank Herbert, dont l'action se situe une vingtaine d'années après la prise de pouvoir de Paul Atréides. Le film a réuni 225 874 spectateurs le jour de sa sortie en France, avant-premières comprises, selon AlloCiné.",
+   "ou": "en salles",
+   "quand": "Sorti le mercredi 16 décembre 2026",
+   "prix": null,
+   "pourquoi": "Selon la revue de presse de Superpouvoir, Peter Bradshaw, du Guardian, salue la photographie et les décors du film, quand d'autres critiques jugent l'intrigue confuse.",
+   "pays": "United States of America",
+   "source": {
+    "nom": "Livres Hebdo",
+    "url": "https://www.livreshebdo.fr/article/sur-les-ecrans-cette-semaine-la-bola-negra-dune-avengers-doomsday"
+   }
+  },
+  {
+   "n": 2,
+   "discipline": "arts",
+   "titre": "[IN]IMAGINABLE, introduction au lowbrow et au pop surréalisme",
+   "qui": "Ron English, Todd Schorr, Jeff Soto, Travis Louie, Tara McPherson, avec des installations d'Amandine Urruty et Marco Mazzoni",
+   "quoi": "L'exposition présente le lowbrow, mouvement né aux États-Unis à la fin des années 1970, nourri de bande dessinée, de skateboard et de Kustom Kulture, selon L'Agenda culturel. Elle se tient à bord de Fluctuart, barge amarrée près du pont des Invalides.",
+   "ou": "Fluctuart, barge près du pont des Invalides, Paris (RER C Pont de l'Alma)",
+   "quand": "Jusqu'au dimanche 20 décembre 2026 (horaires à vérifier)",
+   "prix": "Gratuit",
+   "pourquoi": "Sortir à Paris la retient parmi ses sorties du week-end, pour son dernier week-end d'ouverture.",
+   "pays": "France",
+   "source": {
+    "nom": "L'Agenda culturel",
+    "url": "https://75.agendaculturel.fr/exposition/in-imaginable.html"
+   }
+  },
+  {
+   "n": 3,
+   "discipline": "musique",
+   "titre": "Blick Bassy et Onkila",
+   "qui": "Blick Bassy, Onkila",
+   "quoi": "Le chanteur et guitariste camerounais partage l'affiche avec Onkila dans le cadre du festival Africolor. Le festival s'achèvera le 24 décembre à Bobigny avec un Noël mandingue.",
+   "ou": "Centre culturel Houdremont, La Courneuve",
+   "quand": "Vendredi 18 décembre 2026 à 19 h (à vérifier auprès de la salle)",
+   "prix": null,
+   "pourquoi": "Selon Oniva, le concert figure au programme de la 38e édition d'Africolor.",
+   "pays": "France",
+   "source": {
+    "nom": "Oniva",
+    "url": "https://onivapp.com/blog/africolor-2026"
+   }
+  },
+  {
+   "n": 4,
+   "discipline": "BD",
+   "titre": "Les 5 Terres : Shin Taku",
+   "qui": "Lewelyn (scénario), Sylvain Guinebaud et Dimitris Martinos",
+   "quoi": "Album dérivé de la série Les 5 Terres, publié par Delcourt (72 pages). Un examinateur tombé en disgrâce doit escorter un prisonnier dangereux le long d'un fleuve.",
+   "ou": "en librairie",
+   "quand": "Paru le jeudi 10 décembre 2026 (Delcourt)",
+   "prix": "À partir de 16,50 €",
+   "pourquoi": "L'Éclaireur Fnac le retient dans son top des nouveautés BD de décembre.",
+   "pays": "France",
+   "source": {
+    "nom": "L'Éclaireur Fnac",
+    "url": "https://leclaireur.fnac.com/selection/cp57668-le-top-des-nouveautes-de-decembre-bd-bd-jeunesse/"
+   }
+  },
+  {
+   "n": 5,
+   "discipline": "arts",
+   "titre": "Dak'Art 2026, 16e Biennale de l'art africain contemporain",
+   "qui": "Morad Montazami (directeur artistique) ; 54 artistes dans l'exposition internationale",
+   "quoi": "La biennale, placée sous le thème « (Anti)fragilité : arts de la réparation et stratégies du contrecoup », réunit peinture, photographie, sculpture, installation et vidéo, avec la RD Congo en invitée d'honneur. Le grand prix Léopold-Sédar-Senghor a été attribué au Congolais Beau Disundi Nzazi.",
+   "ou": "Dakar, ancien palais de justice du Cap Manuel (exposition internationale et section Design)",
+   "quand": "Jusqu'au samedi 19 décembre 2026, de 10 h à 19 h",
+   "prix": "Gratuit",
+   "pourquoi": "Pour Fraternité Matin, les œuvres exposées « ne se contentent pas de représenter le monde » mais en interrogent les contradictions et les fragilités.",
+   "pays": "Senegal",
+   "source": {
+    "nom": "The Rio Times",
+    "url": "https://www.riotimesonline.com/dakart-2026-final-week-prizewinners-2026/"
+   }
+  }
+ ]
+}

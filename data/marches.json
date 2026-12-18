@@ -1,0 +1,802 @@
+{
+ "maj": "clôture du jeudi 17 décembre 2026 : CAC 40 à 8 074,45 (+0,77 %, AFP via Boursorama), S&P 500 à 7 196,60 (+3,19 %) et Nasdaq Composite à 24 420,18 (+4,14 %), selon Reuters via Boursorama ; EUR/USD : cours de référence BCE du 17 décembre (1,0711). Mis à jour le vendredi 18 décembre au matin (Paris) ; fenêtre depuis le 17 novembre.",
+ "frequence": "quotidienne",
+ "series": [
+  {
+   "id": "cac40",
+   "nom": "CAC 40",
+   "unite": "pts",
+   "points": [
+    [
+     "2026-11-17",
+     8216.78
+    ],
+    [
+     "2026-11-18",
+     8146.83
+    ],
+    [
+     "2026-11-19",
+     8080.74
+    ],
+    [
+     "2026-11-20",
+     7927.75
+    ],
+    [
+     "2026-11-23",
+     8044.84
+    ],
+    [
+     "2026-11-24",
+     8040.49
+    ],
+    [
+     "2026-11-25",
+     7980.57
+    ],
+    [
+     "2026-11-26",
+     8108.74
+    ],
+    [
+     "2026-11-27",
+     8156.09
+    ],
+    [
+     "2026-11-30",
+     8150.11
+    ],
+    [
+     "2026-12-01",
+     8217.69
+    ],
+    [
+     "2026-12-02",
+     8359.09
+    ],
+    [
+     "2026-12-03",
+     8365.59
+    ],
+    [
+     "2026-12-04",
+     8347.4
+    ],
+    [
+     "2026-12-07",
+     8346.75
+    ],
+    [
+     "2026-12-08",
+     8310.46
+    ],
+    [
+     "2026-12-09",
+     8375.78
+    ],
+    [
+     "2026-12-10",
+     8260.81
+    ],
+    [
+     "2026-12-11",
+     8230.29
+    ],
+    [
+     "2026-12-14",
+     8216.08
+    ],
+    [
+     "2026-12-15",
+     8124.02
+    ],
+    [
+     "2026-12-16",
+     8012.95
+    ],
+    [
+     "2026-12-17",
+     8074.45
+    ]
+   ]
+  },
+  {
+   "id": "sp500",
+   "nom": "S&P 500",
+   "unite": "pts",
+   "points": [
+    [
+     "2026-11-17",
+     7340.53
+    ],
+    [
+     "2026-11-18",
+     7323.63
+    ],
+    [
+     "2026-11-19",
+     7175.83
+    ],
+    [
+     "2026-11-20",
+     6910.39
+    ],
+    [
+     "2026-11-23",
+     7237.17
+    ],
+    [
+     "2026-11-24",
+     7201.09
+    ],
+    [
+     "2026-11-25",
+     7182.78
+    ],
+    [
+     "2026-11-27",
+     7297.49
+    ],
+    [
+     "2026-11-30",
+     7344.73
+    ],
+    [
+     "2026-12-01",
+     7404.2
+    ],
+    [
+     "2026-12-02",
+     7401.26
+    ],
+    [
+     "2026-12-03",
+     7405.98
+    ],
+    [
+     "2026-12-04",
+     7297.07
+    ],
+    [
+     "2026-12-07",
+     7222.54
+    ],
+    [
+     "2026-12-08",
+     7257.08
+    ],
+    [
+     "2026-12-09",
+     7258.07
+    ],
+    [
+     "2026-12-10",
+     7046.57
+    ],
+    [
+     "2026-12-11",
+     7066.17
+    ],
+    [
+     "2026-12-14",
+     6984.58
+    ],
+    [
+     "2026-12-15",
+     6893.46
+    ],
+    [
+     "2026-12-16",
+     6974.08
+    ],
+    [
+     "2026-12-17",
+     7196.6
+    ]
+   ]
+  },
+  {
+   "id": "nasdaq",
+   "nom": "Nasdaq Composite",
+   "unite": "pts",
+   "points": [
+    [
+     "2026-11-17",
+     24328.38
+    ],
+    [
+     "2026-11-18",
+     24429.88
+    ],
+    [
+     "2026-11-19",
+     23879.2
+    ],
+    [
+     "2026-11-20",
+     22617.73
+    ],
+    [
+     "2026-11-23",
+     24089.56
+    ],
+    [
+     "2026-11-24",
+     23733.54
+    ],
+    [
+     "2026-11-25",
+     23585.8
+    ],
+    [
+     "2026-11-27",
+     24129.5
+    ],
+    [
+     "2026-11-30",
+     24479.21
+    ],
+    [
+     "2026-12-01",
+     24800.05
+    ],
+    [
+     "2026-12-02",
+     24689.01
+    ],
+    [
+     "2026-12-03",
+     24773.02
+    ],
+    [
+     "2026-12-04",
+     24186.78
+    ],
+    [
+     "2026-12-07",
+     23826.04
+    ],
+    [
+     "2026-12-08",
+     24026.11
+    ],
+    [
+     "2026-12-09",
+     24063.38
+    ],
+    [
+     "2026-12-10",
+     23334.34
+    ],
+    [
+     "2026-12-11",
+     23587.96
+    ],
+    [
+     "2026-12-14",
+     23308.75
+    ],
+    [
+     "2026-12-15",
+     23106.43
+    ],
+    [
+     "2026-12-16",
+     23448.5
+    ],
+    [
+     "2026-12-17",
+     24420.18
+    ]
+   ]
+  },
+  {
+   "id": "eurusd",
+   "nom": "EUR/USD (cours de référence BCE)",
+   "unite": "USD pour 1 EUR",
+   "note": "Cours de référence quotidien de la BCE (fixing vers 14h15 CET), et non cours de clôture de marché.",
+   "points": [
+    [
+     "2026-11-17",
+     1.0989
+    ],
+    [
+     "2026-11-18",
+     1.0969
+    ],
+    [
+     "2026-11-19",
+     1.0992
+    ],
+    [
+     "2026-11-20",
+     1.099
+    ],
+    [
+     "2026-11-23",
+     1.0939
+    ],
+    [
+     "2026-11-24",
+     1.0963
+    ],
+    [
+     "2026-11-25",
+     1.0935
+    ],
+    [
+     "2026-11-26",
+     1.0975
+    ],
+    [
+     "2026-11-27",
+     1.0957
+    ],
+    [
+     "2026-11-30",
+     1.0894
+    ],
+    [
+     "2026-12-01",
+     1.0907
+    ],
+    [
+     "2026-12-02",
+     1.0856
+    ],
+    [
+     "2026-12-03",
+     1.0827
+    ],
+    [
+     "2026-12-04",
+     1.0801
+    ],
+    [
+     "2026-12-07",
+     1.0865
+    ],
+    [
+     "2026-12-08",
+     1.0846
+    ],
+    [
+     "2026-12-09",
+     1.088
+    ],
+    [
+     "2026-12-10",
+     1.0855
+    ],
+    [
+     "2026-12-11",
+     1.082
+    ],
+    [
+     "2026-12-14",
+     1.0754
+    ],
+    [
+     "2026-12-15",
+     1.0733
+    ],
+    [
+     "2026-12-16",
+     1.0704
+    ],
+    [
+     "2026-12-17",
+     1.0711
+    ]
+   ]
+  }
+ ],
+ "absent": "La valeur EUR/USD du 3/12 (1,0827) et celle du 16/12 (1,0704) sont déduites du cours inverse publié par Euro-rates.info (précision d'environ 0,0001). Brent non fourni en série quotidienne (voir la page Afrique · marchés).",
+ "sources": [
+  {
+   "nom": "Portfolio Terminal – Stock Market Close December 16, 2026",
+   "url": "https://portfolio-terminal.com/markets/stock-market-close/december-16-2026"
+  },
+  {
+   "nom": "Reuters via Boursorama – L'Europe finit dans le rouge, plombée par les craintes sur la croissance (16/12/2026)",
+   "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-plombee-par-les-craintes-sur-la-croissance-e49933dd41b5659c174efa063257dd63"
+  },
+  {
+   "nom": "Euro-rates.info – cours de référence du 16/12/2026 (USD, ZAR)",
+   "url": "https://euro-rates.info/en/home/USD/2026-12-16"
+  },
+  {
+   "nom": "Portfolio Terminal – Stock Market Close December 15, 2026",
+   "url": "https://portfolio-terminal.com/markets/stock-market-close/december-15-2026"
+  },
+  {
+   "nom": "Reuters via Boursorama – L'Europe finit en ordre dispersé (14/12/2026)",
+   "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-ordre-disperse-attentisme-face-au-g20-et-a-la-politique-monetaire-a7c8beb797e7ea03bec1ae39cd377364"
+  },
+  {
+   "nom": "Boursorama – historique CAC 40",
+   "url": "https://www.boursorama.com/bourse/indices/cours/historique/1rPCAC"
+  },
+  {
+   "nom": "Yahoo Finance – historique CAC 40",
+   "url": "https://finance.yahoo.com/quote/%5EFCHI/history/"
+  },
+  {
+   "nom": "BCE – cours de référence EUR/USD",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+  },
+  {
+   "nom": "AP via La Nación – clôtures du 16/11/2026",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-11162026-nid16112026/"
+  },
+  {
+   "nom": "MarketSpeaker – clôtures américaines du 16/11/2026",
+   "url": "https://marketspeaker.com/nasdaq-sp500-dow-close-nvidia-chip-selloff-november-16-2026/"
+  },
+  {
+   "nom": "AP via Honolulu Star-Advertiser – clôtures du 17/11/2026",
+   "url": "https://www.staradvertiser.com/2026/11/17/breaking-news/dow-drops-849-points-as-wall-street-slides-ahead-of-nvidia-results/"
+  },
+  {
+   "nom": "CappNotes – clôtures du 17/11/2026",
+   "url": "https://cappnotes.substack.com/p/closing-look-tuesday-november-17"
+  },
+  {
+   "nom": "Zonebourse – clôture CAC 40 du 17/11/2026",
+   "url": "https://www.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-chute-l-ecosysteme-ia-inquiete-ce785edcdd88f724"
+  },
+  {
+   "nom": "CappNotes – clôtures du 18/11/2026",
+   "url": "https://cappnotes.substack.com/p/closing-look-wednesday-november-18"
+  },
+  {
+   "nom": "StockTitan (d'après CNBC) – clôtures américaines du 18/11/2026",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-18-2026"
+  },
+  {
+   "nom": "Zonebourse – clôture CAC 40 du 18/11/2026",
+   "url": "https://www.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-prolonge-son-repli-nvidia-pese-sur-la-tendance-ce785edddd8af625"
+  },
+  {
+   "nom": "Euro-rates.info – cours de référence BCE du 18/11/2026",
+   "url": "https://euro-rates.info/en/home/USD/2026-11-18"
+  },
+  {
+   "nom": "Kitco – rapport de clôture du 18/11/2026 (Brent, or)",
+   "url": "https://www.kitco.com/news/article/2026-11-18/gold-plunges-below-3750-silver-tumbles-hawkish-fed-minutes-pressure-metals"
+  },
+  {
+   "nom": "Boursorama – historique CAC 40 (clôture du 19/11/2026)",
+   "url": "https://www.boursorama.com/bourse/indices/cours/historique/1rPCAC"
+  },
+  {
+   "nom": "Yahoo Finance – historique S&P 500 (clôture du 19/11/2026)",
+   "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+  },
+  {
+   "nom": "Trading Economics – CAC 40 (clôture du 19/11/2026)",
+   "url": "https://tradingeconomics.com/france/stock-market"
+  },
+  {
+   "nom": "BCE – cours de référence EUR/USD du 19/11/2026",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+  },
+  {
+   "nom": "Boursorama – historique CAC 40 (clôture du 20/11/2026)",
+   "url": "https://www.boursorama.com/bourse/indices/cours/historique/1rPCAC"
+  },
+  {
+   "nom": "Trading Economics – CAC 40 (clôture du 20/11/2026)",
+   "url": "https://tradingeconomics.com/france/stock-market"
+  },
+  {
+   "nom": "AP via La Nación – clôtures du 19/11/2026 (dont Nasdaq Composite)",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-11192026-nid19112026/"
+  },
+  {
+   "nom": "AP via La Nación – clôtures du 20/11/2026",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-11202026-nid20112026/"
+  },
+  {
+   "nom": "Trading Economics – marché américain (20/11/2026)",
+   "url": "https://tradingeconomics.com/united-states/stock-market"
+  },
+  {
+   "nom": "BCE – cours de référence du 20/11/2026",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "Trading Economics – Brent (20/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "nom": "Boursorama – historique CAC 40 (clôture du 25/11/2026)",
+   "url": "https://www.boursorama.com/bourse/indices/cours/historique/1rPCAC"
+  },
+  {
+   "nom": "Trading Economics – CAC 40 (clôture du 25/11/2026)",
+   "url": "https://tradingeconomics.com/france/stock-market"
+  },
+  {
+   "nom": "AP via La Nación – clôtures du 25/11/2026",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-11252026-nid25112026/"
+  },
+  {
+   "nom": "Euro-rates.info – cours de référence BCE du 24/11/2026",
+   "url": "https://euro-rates.info/en/home/USD/2026-11-24"
+  },
+  {
+   "nom": "BCE – cours de référence du 25/11/2026",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "Boursorama – historique CAC 40 (clôture du 26/11/2026)",
+   "url": "https://www.boursorama.com/bourse/indices/cours/historique/1rPCAC"
+  },
+  {
+   "nom": "Zonebourse – Paris en forte hausse jeudi (26/11/2026)",
+   "url": "https://www.zonebourse.com/actualite-bourse/paris-en-forte-hausse-jeudi-ce7851d9d889f622"
+  },
+  {
+   "nom": "BCE – cours de référence du 26/11/2026",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "Trading Economics – Brent (26/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "nom": "The Edge – point matières premières du 26/11/2026",
+   "url": "https://edgeconsultancykw.com/commodities-wrap-26-november-2026/"
+  },
+  {
+   "nom": "BFM Bourse – le CAC 40 termine en hausse ce vendredi (27/11/2026)",
+   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-en-attendant-la-decision-de-sp-sur-la-note-de-credit-de-la-france-le-cac-40-termine-en-hausse-ce-vendredi-et-reprend-pres-de-3-sur-la-semaine-1174568.html"
+  },
+  {
+   "nom": "Boursorama – l'Europe finit dans le vert (27/11/2026)",
+   "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-se-redresse-apres-des-jours-agites-7a90b76fa80051ac5f520514c134a130"
+  },
+  {
+   "nom": "Yahoo Finance – Stock market today, Friday November 27",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"
+  },
+  {
+   "nom": "Unbiased News – Oil Monitor, semaine du 22 au 28 novembre 2026 (règlement du Brent)",
+   "url": "https://unbiasednews.substack.com/p/oil-monitor-weekly-summary-week-of"
+  },
+  {
+   "nom": "Boursorama – historique CAC 40 (clôture du 30/11/2026)",
+   "url": "https://www.boursorama.com/bourse/indices/cours/historique/1rPCAC"
+  },
+  {
+   "nom": "Yahoo Finance – Stock Market Today, Nov. 30 (clôtures américaines du 30/11/2026)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-30-215805349.html"
+  },
+  {
+   "nom": "Motley Fool – Stock Market Today, Nov. 30, 2026",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+  },
+  {
+   "nom": "Yahoo Finance – direct du 30/11/2026 (Dow Jones)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html"
+  },
+  {
+   "nom": "BCE – cours de référence EUR/USD du 30/11/2026",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+  },
+  {
+   "nom": "Trading Economics – Brent (30/11/2026)",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "nom": "Boursorama – historique CAC 40 (clôture du 1er/12/2026)",
+   "url": "https://www.boursorama.com/bourse/indices/cours/historique/1rPCAC"
+  },
+  {
+   "nom": "AP via La Nación – clôtures du 1er/12/2026",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-1212026-nid01122026/"
+  },
+  {
+   "nom": "Motley Fool – Stock Market Today, Dec. 1, 2026",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+  },
+  {
+   "nom": "BCE – cours de référence du 1er/12/2026",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "Zonebourse – CAC 40 : la Bourse de Paris finit en nette hausse, Airbus s'est distingué (2/12/2026)",
+   "url": "https://www.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-finit-en-nette-hausse-l-avionneur-airbus-s-est-distingue-ce7851dcde8bfe26"
+  },
+  {
+   "nom": "BFM Bourse – Catapulté par Airbus, le CAC 40 se réconcilie avec les 8 300 points (2/12/2026)",
+   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-catapulte-par-airbus-le-cac-40-se-reconcilie-avec-les-8300-points-1174856.html"
+  },
+  {
+   "nom": "TradingKey – Today's Market Recap, clôtures américaines du 2/12/2026",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262332334-market-recap-dow-jensen-huang-gtc-salesforce-plunges-earnings-tradingkey"
+  },
+  {
+   "nom": "Investrade – Market Review, December 02, 2026",
+   "url": "https://investrade.com/market-review-december-02-2026/"
+  },
+  {
+   "nom": "BCE – historique des cours de référence sur 90 jours (2/12/2026)",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml"
+  },
+  {
+   "nom": "Reuters via Boursorama – L'Europe finit en légère hausse, le patron de Nvidia répond au Sénat (3/12/2026)",
+   "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-legere-hausse-le-patron-de-nvidia-repond-au-senat-0b4496762217e9ece84cc34bcc76caa0"
+  },
+  {
+   "nom": "Trading Economics – CAC 40 (clôture du 3/12/2026)",
+   "url": "https://tradingeconomics.com/france/stock-market"
+  },
+  {
+   "nom": "Motley Fool – Stock Market Today, Dec. 3, 2026",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+  },
+  {
+   "nom": "N環球 – US stocks end mixed on Dec 3",
+   "url": "https://nglobenews.com/en/article/us-stocks-close-dec3-mixed-dow-streak-ends-2026-12-03"
+  },
+  {
+   "nom": "Euro-rates.info – cours de référence BCE du 3/12/2026",
+   "url": "https://euro-rates.info/en/home/USD/2026-12-03"
+  },
+  {
+   "nom": "Reuters via Boursorama – L'Europe finit sans direction, nouvelle vague de ventes à New York (4/12/2026)",
+   "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-bfa910455f4965f0dcd1664f5a10e4e1"
+  },
+  {
+   "nom": "BFM Bourse – Vendredi sans relief pour le CAC 40, qui s'adjuge néanmoins 2,35 % sur la semaine (4/12/2026)",
+   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-vendredi-sans-relief-pour-le-cac-40-qui-s-adjuge-neanmoins-235-sur-l-ensemble-de-la-semaine-1175021.html"
+  },
+  {
+   "nom": "Portfolio Terminal – Stock Market Close December 4, 2026",
+   "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+  },
+  {
+   "nom": "Swingfolio – US Close Dec 4, 2026",
+   "url": "https://swingfolio.com/daily/us/2026-12-04/afternoon"
+  },
+  {
+   "nom": "BCE – cours de référence du 4/12/2026",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "KRMG (AP) – How major US stock indexes fared Monday 12/7/2026",
+   "url": "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/"
+  },
+  {
+   "nom": "Reuters via Boursorama – L'Europe s'essouffle en fin de séance, Wall Street à nouveau sous pression (7/12/2026)",
+   "url": "https://www.boursorama.com/bourse/actualites/l-europe-s-essouffle-en-fin-de-seance-wall-street-a-nouveau-sous-pression-4c95019fc12145763f789282be0936a4"
+  },
+  {
+   "nom": "BFM Bourse – le CAC 40 cale (7/12/2026)",
+   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-wall-street-digere-l-echec-de-la-fusion-entre-spacex-et-tesla-le-cac-40-cale-1175102.html"
+  },
+  {
+   "nom": "BCE – cours de référence du 7/12/2026",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "AFP via Boursorama – La Bourse de Paris termine en légère baisse avant la Fed (8/12/2026)",
+   "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-legere-baisse-avant-la-fed-09a45cc144b8402988d190cada844969"
+  },
+  {
+   "nom": "Trading Economics – CAC 40 (clôture du 8/12/2026)",
+   "url": "https://tradingeconomics.com/france/stock-market"
+  },
+  {
+   "nom": "Vista Partners – Daily Market Summary, December 8, 2026",
+   "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+  },
+  {
+   "nom": "Motley Fool – Stock Market Today, Dec. 8, 2026",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/"
+  },
+  {
+   "nom": "BCE – cours de référence USD (8/12/2026)",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+  },
+  {
+   "nom": "AFP via Boursorama – La Bourse de Paris termine en hausse avant la Fed (09/12/2026)",
+   "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-la-fed-2a219add4a0e8f31fe49d098bf723355"
+  },
+  {
+   "nom": "Zonebourse – CAC 40 : la Bourse de Paris clôture dans le vert, Nexans plonge (09/12/2026)",
+   "url": "https://www.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-cloture-dans-le-vert-nexans-plonge-ce7850dbdb8cff2c"
+  },
+  {
+   "nom": "AP via Yahoo Finance – How major US stock indexes fared Wednesday 12/9/2026",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html"
+  },
+  {
+   "nom": "BCE – cours de référence du 9/12/2026",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "Zonebourse – CAC 40 : la Bourse de Paris clôture en net repli après les annonces de la Fed (10/12/2026)",
+   "url": "https://www.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-cloture-en-net-repli-apres-les-annonces-de-la-fed-ce7850d8db88f621"
+  },
+  {
+   "nom": "BFM Bourse – Plombé par Wall Street et les craintes sur l'IA, le CAC 40 recule de 1,4 % (10/12/2026)",
+   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-plombe-par-wall-street-et-les-craintes-sur-l-ia-le-cac-40-recule-de-14-1175408.html"
+  },
+  {
+   "nom": "AP via Yahoo Finance – How major US stock indexes fared Thursday 12/10/2026",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"
+  },
+  {
+   "nom": "AP via Spectrum News – The S&P 500 sinks 2.9% as inflation stays high (10/12/2026)",
+   "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high"
+  },
+  {
+   "nom": "BCE – cours de référence du 10/12/2026",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "Boursorama – historique CAC 40 (clôture du 11/12/2026)",
+   "url": "https://www.boursorama.com/bourse/indices/cours/historique/1rPCAC"
+  },
+  {
+   "nom": "BCE – cours de référence du 11/12/2026 (PDF)",
+   "url": "https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf"
+  },
+  {
+   "nom": "Trading Economics – marché américain (11/12/2026, niveaux non confirmés)",
+   "url": "https://tradingeconomics.com/united-states/stock-market"
+  },
+  {
+   "nom": "Yahoo Finance – Stock market today, 11 décembre 2026 (S&P 500 à 7 066,17)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-222517190.html"
+  },
+  {
+   "nom": "Yahoo Finance – Stock market today, 11 décembre 2026 (Nasdaq Composite à 23 587,96)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-222517190.html"
+  },
+  {
+   "nom": "Zone Bourse via Bourse Direct – L'Europe dans le rouge, Paris limite la casse (11/12/2026)",
+   "url": "https://www.boursedirect.fr/fr/actualites/categorie/analyse-de-la-tendance-des-marches/l-europe-dans-le-rouge-paris-limite-la-casse-zone-bourse-ea028372324c9ee2b1764e23bc1e767987290e85"
+  },
+  {
+   "nom": "AP via La Nación – How major US stock indexes fared Friday 12/11/2026",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+  },
+  {
+   "nom": "AP via KRMG – How major US stock indexes fared Monday 12/14/2026",
+   "url": "https://krmg.com/2026/12/14/how-major-us-stock-indexes-fared-monday-12-14-2026/"
+  },
+  {
+   "nom": "CEO Economy – clôture du S&P 500 du 14/12/2026 (6 984,58, −1,15 %)",
+   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-14"
+  },
+  {
+   "nom": "BCE – cours de référence du 14/12/2026 (USD, ZAR)",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "Reuters via Boursorama – L'Europe finit dans le rouge dans un contexte d'aversion au risque (15/12/2026)",
+   "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-dans-un-contexte-d-aversion-au-risque-fbe2742c070c2344fe965b3b922cae0b"
+  },
+  {
+   "nom": "BCE – cours de référence du 15/12/2026 (USD, ZAR)",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "nom": "AFP via Boursorama – La Bourse de Paris finit en hausse, entre IA et BCE (17/12/2026)",
+   "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-finit-en-hausse-entre-ia-et-bce-7b59269c9ee0fe7a47c1c1afa2fb6e22"
+  },
+  {
+   "nom": "Reuters via Boursorama – Wall Street termine en nette hausse, portée par la « tech » (17/12/2026)",
+   "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-nette-hausse-portee-par-la-tech-f9397dcb22d2fb92891275c785ea2686"
+  },
+  {
+   "nom": "BCE – cours de référence du 17/12/2026 (USD, ZAR, JPY)",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  }
+ ]
+}

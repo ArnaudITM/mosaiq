@@ -1,0 +1,837 @@
+{
+ "id": "ligue-des-champions",
+ "nom": "Ligue des champions",
+ "pays": "Europe",
+ "saison": "2026-27",
+ "maj": "après la 6e journée complète (mardi 8 et mercredi 9 décembre 2026) ; les 36 clubs comptent six matchs. Aucun match depuis ; la 7e journée est programmée les 19 et 20 janvier 2027 et la 8e et dernière journée de la phase de ligue le 27 janvier 2027, selon l'UEFA. Résultats du mercredi selon Foot Mercato (live du 9 décembre), recoupés avec ESPN (Arsenal-Real Madrid), t-online (Lens-Bodø/Glimt et quatre autres scores) et Yahoo Sports (Betis-Côme, Slovan-Shakhtar). Classement calculé à partir des résultats, égalités départagées à la différence de buts puis aux buts marqués. Buteurs : relevé Foot Mercato du mercredi 20 h 34 (après Betis-Côme et Slovan-Shakhtar) complété avec les buts du mercredi soir (Mbappé +2, Guirassy +1) ; le total de Florian Thauvin (doublé contre Bodø/Glimt) n'a pu être vérifié. Passeurs : relevé Foot Mercato mis à jour dans la nuit du 9 au 10 décembre. Évolution : séries de Betis et Dortmund (entrés dans le top 6) reconstituées à partir de leur forme sur les six journées",
+ "classement": [
+  {
+   "pos": 1,
+   "club": "Real Madrid",
+   "j": 6,
+   "g": 6,
+   "n": 0,
+   "p": 0,
+   "bp": 22,
+   "bc": 10,
+   "pts": 18,
+   "forme": "VVVVV"
+  },
+  {
+   "pos": 2,
+   "club": "Barcelone",
+   "j": 6,
+   "g": 5,
+   "n": 0,
+   "p": 1,
+   "bp": 20,
+   "bc": 8,
+   "pts": 15,
+   "forme": "VDVVV"
+  },
+  {
+   "pos": 3,
+   "club": "PSG",
+   "j": 6,
+   "g": 4,
+   "n": 2,
+   "p": 0,
+   "bp": 23,
+   "bc": 8,
+   "pts": 14,
+   "forme": "VVVNN"
+  },
+  {
+   "pos": 4,
+   "club": "Côme",
+   "j": 6,
+   "g": 4,
+   "n": 1,
+   "p": 1,
+   "bp": 20,
+   "bc": 6,
+   "pts": 13,
+   "forme": "DVVVN"
+  },
+  {
+   "pos": 5,
+   "club": "Betis",
+   "j": 6,
+   "g": 4,
+   "n": 1,
+   "p": 1,
+   "bp": 10,
+   "bc": 6,
+   "pts": 13,
+   "forme": "VVDVN"
+  },
+  {
+   "pos": 6,
+   "club": "Dortmund",
+   "j": 6,
+   "g": 4,
+   "n": 1,
+   "p": 1,
+   "bp": 10,
+   "bc": 7,
+   "pts": 13,
+   "forme": "DVVNV"
+  },
+  {
+   "pos": 7,
+   "club": "Liverpool",
+   "j": 6,
+   "g": 4,
+   "n": 0,
+   "p": 2,
+   "bp": 18,
+   "bc": 12,
+   "pts": 12,
+   "forme": "VVDVD"
+  },
+  {
+   "pos": 8,
+   "club": "Sporting",
+   "j": 6,
+   "g": 3,
+   "n": 2,
+   "p": 1,
+   "bp": 10,
+   "bc": 6,
+   "pts": 11,
+   "forme": "VDVNN"
+  },
+  {
+   "pos": 9,
+   "club": "Arsenal",
+   "j": 6,
+   "g": 3,
+   "n": 2,
+   "p": 1,
+   "bp": 11,
+   "bc": 8,
+   "pts": 11,
+   "forme": "VNVND"
+  },
+  {
+   "pos": 10,
+   "club": "Aston Villa",
+   "j": 6,
+   "g": 3,
+   "n": 1,
+   "p": 2,
+   "bp": 13,
+   "bc": 8,
+   "pts": 10,
+   "forme": "VVDDN"
+  },
+  {
+   "pos": 11,
+   "club": "Man City",
+   "j": 6,
+   "g": 3,
+   "n": 1,
+   "p": 2,
+   "bp": 15,
+   "bc": 11,
+   "pts": 10,
+   "forme": "DVVND"
+  },
+  {
+   "pos": 12,
+   "club": "Galatasaray",
+   "j": 6,
+   "g": 3,
+   "n": 1,
+   "p": 2,
+   "bp": 12,
+   "bc": 12,
+   "pts": 10,
+   "forme": "DVVVN"
+  },
+  {
+   "pos": 13,
+   "club": "Inter",
+   "j": 6,
+   "g": 3,
+   "n": 0,
+   "p": 3,
+   "bp": 11,
+   "bc": 8,
+   "pts": 9,
+   "forme": "DVVVD"
+  },
+  {
+   "pos": 14,
+   "club": "Porto",
+   "j": 6,
+   "g": 3,
+   "n": 0,
+   "p": 3,
+   "bp": 9,
+   "bc": 8,
+   "pts": 9,
+   "forme": "DDVVV"
+  },
+  {
+   "pos": 15,
+   "club": "Club Bruges",
+   "j": 6,
+   "g": 3,
+   "n": 0,
+   "p": 3,
+   "bp": 12,
+   "bc": 12,
+   "pts": 9,
+   "forme": "VVVDD"
+  },
+  {
+   "pos": 16,
+   "club": "Villarreal",
+   "j": 6,
+   "g": 3,
+   "n": 0,
+   "p": 3,
+   "bp": 13,
+   "bc": 16,
+   "pts": 9,
+   "forme": "VDDVV"
+  },
+  {
+   "pos": 17,
+   "club": "Fenerbahçe",
+   "j": 6,
+   "g": 2,
+   "n": 3,
+   "p": 1,
+   "bp": 9,
+   "bc": 13,
+   "pts": 9,
+   "forme": "DNVVN"
+  },
+  {
+   "pos": 18,
+   "club": "Bayern Munich",
+   "j": 6,
+   "g": 2,
+   "n": 2,
+   "p": 2,
+   "bp": 16,
+   "bc": 12,
+   "pts": 8,
+   "forme": "NNVDD"
+  },
+  {
+   "pos": 19,
+   "club": "Atlético",
+   "j": 6,
+   "g": 2,
+   "n": 2,
+   "p": 2,
+   "bp": 7,
+   "bc": 6,
+   "pts": 8,
+   "forme": "VNDVN"
+  },
+  {
+   "pos": 20,
+   "club": "Man United",
+   "j": 6,
+   "g": 2,
+   "n": 2,
+   "p": 2,
+   "bp": 11,
+   "bc": 11,
+   "pts": 8,
+   "forme": "DDVNN"
+  },
+  {
+   "pos": 21,
+   "club": "Shakhtar",
+   "j": 6,
+   "g": 2,
+   "n": 1,
+   "p": 3,
+   "bp": 7,
+   "bc": 5,
+   "pts": 7,
+   "forme": "VDDDV"
+  },
+  {
+   "pos": 22,
+   "club": "LASK",
+   "j": 6,
+   "g": 2,
+   "n": 1,
+   "p": 3,
+   "bp": 12,
+   "bc": 12,
+   "pts": 7,
+   "forme": "DVVDN"
+  },
+  {
+   "pos": 23,
+   "club": "Stuttgart",
+   "j": 6,
+   "g": 2,
+   "n": 1,
+   "p": 3,
+   "bp": 7,
+   "bc": 7,
+   "pts": 7,
+   "forme": "VNDDD"
+  },
+  {
+   "pos": 24,
+   "club": "Viking",
+   "j": 6,
+   "g": 2,
+   "n": 1,
+   "p": 3,
+   "bp": 12,
+   "bc": 14,
+   "pts": 7,
+   "forme": "NDVDV"
+  },
+  {
+   "pos": 25,
+   "club": "Naples",
+   "j": 6,
+   "g": 2,
+   "n": 1,
+   "p": 3,
+   "bp": 10,
+   "bc": 14,
+   "pts": 7,
+   "forme": "DVDNV"
+  },
+  {
+   "pos": 26,
+   "club": "Leipzig",
+   "j": 6,
+   "g": 2,
+   "n": 1,
+   "p": 3,
+   "bp": 9,
+   "bc": 13,
+   "pts": 7,
+   "forme": "VDDVN"
+  },
+  {
+   "pos": 27,
+   "club": "Lille",
+   "j": 6,
+   "g": 2,
+   "n": 1,
+   "p": 3,
+   "bp": 7,
+   "bc": 11,
+   "pts": 7,
+   "forme": "DDNVV"
+  },
+  {
+   "pos": 28,
+   "club": "Bodø/Glimt",
+   "j": 6,
+   "g": 2,
+   "n": 1,
+   "p": 3,
+   "bp": 5,
+   "bc": 13,
+   "pts": 7,
+   "forme": "VDNVD"
+  },
+  {
+   "pos": 29,
+   "club": "Rome",
+   "j": 6,
+   "g": 1,
+   "n": 3,
+   "p": 2,
+   "bp": 12,
+   "bc": 10,
+   "pts": 6,
+   "forme": "DVDNN"
+  },
+  {
+   "pos": 30,
+   "club": "Lens",
+   "j": 6,
+   "g": 2,
+   "n": 0,
+   "p": 4,
+   "bp": 9,
+   "bc": 19,
+   "pts": 6,
+   "forme": "DDDDV"
+  },
+  {
+   "pos": 31,
+   "club": "PSV",
+   "j": 6,
+   "g": 1,
+   "n": 2,
+   "p": 3,
+   "bp": 5,
+   "bc": 10,
+   "pts": 5,
+   "forme": "DVDDN"
+  },
+  {
+   "pos": 32,
+   "club": "Slavia",
+   "j": 6,
+   "g": 1,
+   "n": 1,
+   "p": 4,
+   "bp": 10,
+   "bc": 13,
+   "pts": 4,
+   "forme": "DNDDV"
+  },
+  {
+   "pos": 33,
+   "club": "AEK",
+   "j": 6,
+   "g": 1,
+   "n": 1,
+   "p": 4,
+   "bp": 8,
+   "bc": 15,
+   "pts": 4,
+   "forme": "DDDDN"
+  },
+  {
+   "pos": 34,
+   "club": "Feyenoord",
+   "j": 6,
+   "g": 1,
+   "n": 0,
+   "p": 5,
+   "bp": 6,
+   "bc": 15,
+   "pts": 3,
+   "forme": "VDDDD"
+  },
+  {
+   "pos": 35,
+   "club": "Sabah",
+   "j": 6,
+   "g": 1,
+   "n": 0,
+   "p": 5,
+   "bp": 7,
+   "bc": 18,
+   "pts": 3,
+   "forme": "VDDDD"
+  },
+  {
+   "pos": 36,
+   "club": "Slovan",
+   "j": 6,
+   "g": 0,
+   "n": 0,
+   "p": 6,
+   "bp": 1,
+   "bc": 22,
+   "pts": 0,
+   "forme": "DDDDD"
+  }
+ ],
+ "buteurs": [
+  {
+   "joueur": "Kylian Mbappé",
+   "club": "Real Madrid",
+   "buts": 8
+  },
+  {
+   "joueur": "Tasos Douvikas",
+   "club": "Côme",
+   "buts": 6
+  },
+  {
+   "joueur": "Luis Suárez",
+   "club": "Sporting",
+   "buts": 6
+  },
+  {
+   "joueur": "Erling Haaland",
+   "club": "Man City",
+   "buts": 6
+  },
+  {
+   "joueur": "Nicolò Tresoldi",
+   "club": "Club Bruges",
+   "buts": 6
+  },
+  {
+   "joueur": "Donyell Malen",
+   "club": "Rome",
+   "buts": 5
+  },
+  {
+   "joueur": "Raphinha",
+   "club": "Barcelone",
+   "buts": 5
+  },
+  {
+   "joueur": "Serhou Guirassy",
+   "club": "Dortmund",
+   "buts": 5
+  },
+  {
+   "joueur": "Ermedin Demirović",
+   "club": "Stuttgart",
+   "buts": 4
+  },
+  {
+   "joueur": "A. Batrakov",
+   "club": "Galatasaray",
+   "buts": 4
+  },
+  {
+   "joueur": "Fabián Ruiz",
+   "club": "PSG",
+   "buts": 4
+  },
+  {
+   "joueur": "Ousmane Dembélé",
+   "club": "PSG",
+   "buts": 4
+  },
+  {
+   "joueur": "Harry Kane",
+   "club": "Bayern Munich",
+   "buts": 4
+  },
+  {
+   "joueur": "Bruno Fernandes",
+   "club": "Man United",
+   "buts": 4
+  }
+ ],
+ "passeurs": [
+  {
+   "joueur": "Nico Paz",
+   "club": "Côme",
+   "passes": 5
+  },
+  {
+   "joueur": "Brahim Díaz",
+   "club": "Real Madrid",
+   "passes": 4
+  },
+  {
+   "joueur": "Arda Güler",
+   "club": "Real Madrid",
+   "passes": 4
+  },
+  {
+   "joueur": "Lamine Yamal",
+   "club": "Barcelone",
+   "passes": 4
+  },
+  {
+   "joueur": "Zlatko Tripić",
+   "club": "Viking",
+   "passes": 4
+  },
+  {
+   "joueur": "David Jurásek",
+   "club": "Slavia",
+   "passes": 3
+  },
+  {
+   "joueur": "Ayoze Pérez",
+   "club": "Villarreal",
+   "passes": 3
+  },
+  {
+   "joueur": "Ousmane Dembélé",
+   "club": "PSG",
+   "passes": 3
+  },
+  {
+   "joueur": "Ibrahim Ndiaye",
+   "club": "Man City",
+   "passes": 3
+  },
+  {
+   "joueur": "Christopher Nkunku",
+   "club": "Leipzig",
+   "passes": 3
+  },
+  {
+   "joueur": "Kostas Tsimikas",
+   "club": "Liverpool",
+   "passes": 3
+  },
+  {
+   "joueur": "Yan Diomande",
+   "club": "Real Madrid",
+   "passes": 3
+  },
+  {
+   "joueur": "Fábio Silva",
+   "club": "Dortmund",
+   "passes": 3
+  },
+  {
+   "joueur": "Harry Kane",
+   "club": "Bayern Munich",
+   "passes": 3
+  },
+  {
+   "joueur": "Maghnes Akliouche",
+   "club": "PSG",
+   "passes": 3
+  },
+  {
+   "joueur": "Rio Ngumoha",
+   "club": "Liverpool",
+   "passes": 3
+  },
+  {
+   "joueur": "Y. Dibango",
+   "club": "LASK",
+   "passes": 3
+  },
+  {
+   "joueur": "Matías Soulé",
+   "club": "Rome",
+   "passes": 3
+  },
+  {
+   "joueur": "Florian Thauvin",
+   "club": "Lens",
+   "passes": 3
+  },
+  {
+   "joueur": "Carlos Forbs",
+   "club": "Club Bruges",
+   "passes": 3
+  }
+ ],
+ "derniere_journee": {
+  "label": "6e journée (mardi 8 et mercredi 9 décembre 2026)",
+  "matchs": [
+   {
+    "dom": "Viking",
+    "ext": "Feyenoord",
+    "score": "3-2"
+   },
+   {
+    "dom": "Villarreal",
+    "ext": "Sabah",
+    "score": "4-2"
+   },
+   {
+    "dom": "AEK",
+    "ext": "Galatasaray",
+    "score": "3-3"
+   },
+   {
+    "dom": "Rome",
+    "ext": "Sporting",
+    "score": "0-0"
+   },
+   {
+    "dom": "Aston Villa",
+    "ext": "PSG",
+    "score": "1-1"
+   },
+   {
+    "dom": "Barcelone",
+    "ext": "Man City",
+    "score": "2-1"
+   },
+   {
+    "dom": "Bayern Munich",
+    "ext": "Slavia",
+    "score": "3-5"
+   },
+   {
+    "dom": "Man United",
+    "ext": "Leipzig",
+    "score": "1-1"
+   },
+   {
+    "dom": "Naples",
+    "ext": "Club Bruges",
+    "score": "2-1"
+   },
+   {
+    "dom": "Betis",
+    "ext": "Côme",
+    "score": "0-0"
+   },
+   {
+    "dom": "Slovan",
+    "ext": "Shakhtar",
+    "score": "0-3"
+   },
+   {
+    "dom": "Arsenal",
+    "ext": "Real Madrid",
+    "score": "2-4"
+   },
+   {
+    "dom": "Dortmund",
+    "ext": "Inter",
+    "score": "2-1"
+   },
+   {
+    "dom": "LASK",
+    "ext": "Fenerbahçe",
+    "score": "2-2"
+   },
+   {
+    "dom": "Liverpool",
+    "ext": "Porto",
+    "score": "1-2"
+   },
+   {
+    "dom": "PSV",
+    "ext": "Atlético",
+    "score": "1-1"
+   },
+   {
+    "dom": "Lens",
+    "ext": "Bodø/Glimt",
+    "score": "4-0"
+   },
+   {
+    "dom": "Stuttgart",
+    "ext": "Lille",
+    "score": "0-1"
+   }
+  ]
+ },
+ "evolution": {
+  "type": "points",
+  "journees": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "clubs": {
+   "PSG": [
+    3,
+    6,
+    9,
+    12,
+    13,
+    14
+   ],
+   "Real Madrid": [
+    3,
+    6,
+    9,
+    12,
+    15,
+    18
+   ],
+   "Arsenal": [
+    3,
+    6,
+    7,
+    10,
+    11,
+    11
+   ],
+   "Côme": [
+    3,
+    3,
+    6,
+    9,
+    12,
+    13
+   ],
+   "Barcelone": [
+    3,
+    6,
+    6,
+    9,
+    12,
+    15
+   ],
+   "Aston Villa": [
+    3,
+    6,
+    9,
+    9,
+    9,
+    10
+   ],
+   "Betis": [
+    3,
+    6,
+    9,
+    9,
+    12,
+    13
+   ],
+   "Dortmund": [
+    3,
+    3,
+    6,
+    9,
+    10,
+    13
+   ]
+  }
+ },
+ "sources": [
+  {
+   "nom": "Foot Mercato – résultats et buteurs du mercredi 9 décembre 2026",
+   "url": "https://www.footmercato.net/live/2026-12-09"
+  },
+  {
+   "nom": "ESPN – Arsenal 2-4 Real Madrid (9 déc. 2026), compte rendu",
+   "url": "https://www.espn.com.sg/football/report/_/gameId/401915367"
+  },
+  {
+   "nom": "t-online – Lens 4-0 Bodø/Glimt et résultats du mercredi 9 décembre 2026",
+   "url": "https://www.t-online.de/sport/live-ticker/fussball/champions-league-m/sdc_fm-62377/lens-bodo-glimt-champions-league-m-im-liveticker.html"
+  },
+  {
+   "nom": "Yahoo Sports – Champions League, scores du 9 décembre 2026 (Betis-Côme, Slovan-Shakhtar)",
+   "url": "https://sports.yahoo.com/soccer/live/champions-league-live-scores-updates-highlights-arsenal-vs-real-madrid-liverpool-vs-porto-190000904.html"
+  },
+  {
+   "nom": "Flashscore – Stuttgart 0-1 Lille (09/12/2026)",
+   "url": "https://www.flashscore.de/spiel/fussball/osc-lille-pfDZL71o/vfb-stuttgart-nJQmYp1B/?mid=GIbYfjPs"
+  },
+  {
+   "nom": "UEFA – Champions League : résumé de la soirée du 8 décembre 2026 (Slavia s'impose au Bayern, Barcelone prend la tête)",
+   "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2242b030ab60-4f125932b336-1000--champions-league-highlights-and-round-up-slavia-praha-stun-/"
+  },
+  {
+   "nom": "CBS Sports – Champions League, 6e journée : scores du mardi 8 décembre 2026",
+   "url": "https://www.cbssports.com/soccer/news/champions-league-matchday-6-tuesday-scores-barca-down-man-city-bayern-munich-upset-man-united-draw-more/live/"
+  },
+  {
+   "nom": "Fox Sports – Aston Villa 1-1 PSG (8 déc. 2026)",
+   "url": "https://www.foxsports.com/soccer/champions-league-aston-villa-vs-paris-sg-dec-08-2026-game-boxscore-1003415"
+  },
+  {
+   "nom": "Flashscore – Aston Villa-PSG (08/12/2026)",
+   "url": "https://www.flashscore.fr/match/football/aston-villa-W00wmLO0/psg-CjhkPw0k/"
+  },
+  {
+   "nom": "Foot Mercato – buteurs Ligue des champions 2026/2027",
+   "url": "https://www.footmercato.net/europe/ligue-des-champions-uefa/buteur"
+  },
+  {
+   "nom": "Foot Mercato – passeurs Ligue des champions 2026/2027",
+   "url": "https://www.footmercato.net/europe/ligue-des-champions-uefa/passeur"
+  },
+  {
+   "nom": "Wikipedia – 2026–27 UEFA Champions League league phase (programme de la 6e journée)",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League_league_phase"
+  }
+ ]
+}

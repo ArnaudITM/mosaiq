@@ -1,0 +1,849 @@
+{
+ "maj": "18 décembre 2026",
+ "competitions": [
+  {
+   "id": "ligue-1",
+   "nom": "Ligue 1",
+   "journee": "15e journée (2-3 janvier 2027)",
+   "matchs": [
+    {
+     "date": "2027-01-02",
+     "heure": "17:00",
+     "dom": "Brest",
+     "ext": "OM",
+     "tv": "Ligue 1+"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "21:00",
+     "dom": "Monaco",
+     "ext": "Nice",
+     "tv": "Ligue 1+"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "21:00",
+     "dom": "Troyes",
+     "ext": "Rennes",
+     "tv": "Ligue 1+"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "21:00",
+     "dom": "Toulouse",
+     "ext": "Angers",
+     "tv": "Ligue 1+"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "21:00",
+     "dom": "Lorient",
+     "ext": "Auxerre",
+     "tv": "Ligue 1+"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "21:00",
+     "dom": "Paris FC",
+     "ext": "Le Havre",
+     "tv": "Ligue 1+"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "15:00",
+     "dom": "Le Mans",
+     "ext": "OL",
+     "tv": "Ligue 1+"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "17:15",
+     "dom": "Lille",
+     "ext": "Strasbourg",
+     "tv": "Ligue 1+"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "20:45",
+     "dom": "Lens",
+     "ext": "PSG",
+     "tv": "Ligue 1+"
+    }
+   ],
+   "note": "Dimanche 13 décembre (fin de la 14e journée) : Lorient 2-0 Lille, Rennes 4-2 Monaco, OL 1-2 OM, selon Foot Mercato. Place à la Coupe de France (32es de finale) du 18 au 20 décembre. Programme de la 15e journée les 2 et 3 janvier 2027 selon la programmation TV publiée par la LFP ; tous les matchs diffusés sur Ligue 1+. Mercredi 16 décembre, le PSG a remporté la Coupe intercontinentale de la FIFA en battant Mamelodi Sundowns 2-0, selon Foot Mercato."
+  },
+  {
+   "id": "coupe-de-france",
+   "nom": "Coupe de France",
+   "journee": "32es de finale (18-20 décembre)",
+   "matchs": [
+    {
+     "date": "2026-12-18",
+     "heure": "18:00",
+     "dom": "Nice",
+     "ext": "Toulouse"
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "18:00",
+     "dom": "Nîmes",
+     "ext": "Cannes"
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "20:45",
+     "dom": "Bayonne",
+     "ext": "Angers"
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "20:45",
+     "dom": "Versailles",
+     "ext": "Nantes"
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "20:45",
+     "dom": "Stade Bordelais",
+     "ext": "Lorient"
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "20:45",
+     "dom": "Oberlauterbach",
+     "ext": "Strasbourg"
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "20:45",
+     "dom": "Clermont",
+     "ext": "Red Star"
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "21:00",
+     "dom": "Pontarlier",
+     "ext": "Saint-Étienne"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "13:00",
+     "dom": "Thaon",
+     "ext": "Quevilly-Rouen"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "13:00",
+     "dom": "Les Ulis",
+     "ext": "Saint-Ouen-l'Aumône"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "15:30",
+     "dom": "Montpellier",
+     "ext": "La Tamponnaise"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "15:30",
+     "dom": "Saint-Pryvé Saint-Hilaire",
+     "ext": "Orléans"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "15:30",
+     "dom": "Limonest",
+     "ext": "Annecy"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "15:30",
+     "dom": "Chambly",
+     "ext": "Épinal"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "15:30",
+     "dom": "Reims",
+     "ext": "Rouen"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "18:00",
+     "dom": "Racing Colombes 92",
+     "ext": "Le Havre"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "18:00",
+     "dom": "Lannion",
+     "ext": "Le Mans"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "18:00",
+     "dom": "Voltigeurs de Châteaubriant",
+     "ext": "Brest"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "18:00",
+     "dom": "Saint-Paul-en-Jarez",
+     "ext": "Troyes"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "18:00",
+     "dom": "Union Cosnoise",
+     "ext": "Auxerre"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "21:00",
+     "dom": "Saint-Pierre Milizac",
+     "ext": "PSG"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "14:45",
+     "dom": "Paris FC",
+     "ext": "Sochaux"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "14:45",
+     "dom": "Sablé",
+     "ext": "Rennes"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "14:45",
+     "dom": "Castanet",
+     "ext": "OM"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "14:45",
+     "dom": "Valenciennes",
+     "ext": "Lille"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "14:45",
+     "dom": "OL",
+     "ext": "Nancy"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "17:30",
+     "dom": "Marseille Endoume Catalans",
+     "ext": "Bourg-Péronnas"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "17:30",
+     "dom": "Saint-Omer",
+     "ext": "Racing Besançon"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "17:30",
+     "dom": "Bressuire",
+     "ext": "Les Genêts d'Anglet"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "17:30",
+     "dom": "Riviera",
+     "ext": "Monaco"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "17:30",
+     "dom": "Fleury 91",
+     "ext": "Concarneau"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "21:00",
+     "dom": "Lens",
+     "ext": "Reipertswiller"
+    }
+   ],
+   "note": "32 rencontres, du vendredi 18 au dimanche 20 décembre, selon les pages de programme de Foot Mercato ; équipe citée en premier à domicile selon la même source."
+  },
+  {
+   "id": "premier-league",
+   "nom": "Premier League",
+   "journee": "16e journée (19-21 décembre)",
+   "matchs": [
+    {
+     "date": "2026-12-19",
+     "heure": "13:30",
+     "dom": "Brentford",
+     "ext": "Newcastle"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "16:00",
+     "dom": "Leeds",
+     "ext": "Fulham"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "16:00",
+     "dom": "Bournemouth",
+     "ext": "Coventry"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "16:00",
+     "dom": "Man City",
+     "ext": "Hull City"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "18:30",
+     "dom": "Liverpool",
+     "ext": "Tottenham"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "15:00",
+     "dom": "Sunderland",
+     "ext": "Crystal Palace"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "15:00",
+     "dom": "Brighton",
+     "ext": "Ipswich"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "15:00",
+     "dom": "Nottingham Forest",
+     "ext": "Everton"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "17:30",
+     "dom": "Arsenal",
+     "ext": "Man United"
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "21:00",
+     "dom": "Chelsea",
+     "ext": "Aston Villa"
+    }
+   ],
+   "note": "Aucun match de Premier League depuis le lundi 14 décembre (fin de la 15e journée : Hull City 2-0 Tottenham), selon Foot Mercato. Programme de la 16e journée (heure de Paris) selon les pages de programme de Foot Mercato des 19, 20 et 21 décembre. En Coupe de la Ligue anglaise (Carabao Cup) : Man City 5-0 Bradford City mardi 15 décembre ; Crystal Palace 1-0 Sunderland et Liverpool 4-2 Bournemouth mercredi 16 ; Fleetwood 0-4 Everton jeudi 17 (Tarkowski, doublé de T. Barry, T. George), selon Foot Mercato."
+  },
+  {
+   "id": "liga",
+   "nom": "Liga",
+   "journee": "17e journée (19-21 décembre)",
+   "matchs": [
+    {
+     "date": "2026-12-19",
+     "heure": "14:00",
+     "dom": "Séville",
+     "ext": "Racing Santander"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "16:15",
+     "dom": "Valence",
+     "ext": "Espanyol"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "18:30",
+     "dom": "Osasuna",
+     "ext": "Villarreal"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "21:00",
+     "dom": "Barça",
+     "ext": "Real Sociedad"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "14:00",
+     "dom": "Rayo Vallecano",
+     "ext": "Malaga"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "16:15",
+     "dom": "Celta Vigo",
+     "ext": "Atlético"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "18:30",
+     "dom": "Alavés",
+     "ext": "Elche"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "18:30",
+     "dom": "Getafe",
+     "ext": "Levante"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "21:00",
+     "dom": "La Corogne",
+     "ext": "Real Madrid"
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "21:00",
+     "dom": "Athletic Bilbao",
+     "ext": "Betis"
+    }
+   ],
+   "note": "Aucun match de Liga depuis le lundi 14 décembre (fin de la 16e journée : Espanyol 1-1 Celta Vigo), selon Foot Mercato. Programme de la 17e journée (heure de Paris) selon les pages de programme de Foot Mercato des 19, 20 et 21 décembre. En Coupe du Roi, mercredi 16 décembre : Arosa 0-5 Atlético, Girona 0-3 Alavés, Reddis 1-2 Real Sociedad, Sant Andreu 1-2 Valence, Rayo Majadahonda 2-1 Osasuna, Mirandés 1-2 La Corogne ; jeudi 17 décembre : Real Ávila 1-3 Real Madrid (Dumfries, Carlos Espí, Vinícius Júnior) et Grenade 0-6 Athletic Bilbao (doublé de Robert Navarro), selon Foot Mercato."
+  },
+  {
+   "id": "serie-a",
+   "nom": "Serie A",
+   "journee": "16e journée (18-20 décembre)",
+   "matchs": [
+    {
+     "date": "2026-12-18",
+     "heure": "18:30",
+     "dom": "Frosinone",
+     "ext": "Lazio"
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "20:45",
+     "dom": "Lecce",
+     "ext": "Inter"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "15:00",
+     "dom": "Sassuolo",
+     "ext": "Parme"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "18:00",
+     "dom": "Milan",
+     "ext": "Côme"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "20:45",
+     "dom": "Roma",
+     "ext": "Juventus"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "12:30",
+     "dom": "Fiorentina",
+     "ext": "Bologne"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "15:00",
+     "dom": "Torino",
+     "ext": "Cagliari"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "15:00",
+     "dom": "Venise",
+     "ext": "Monza"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "18:00",
+     "dom": "Genoa",
+     "ext": "Udinese"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "20:45",
+     "dom": "Atalanta",
+     "ext": "Naples"
+    }
+   ],
+   "note": "Aucun match de Serie A depuis le lundi 14 décembre (fin de la 15e journée : Atalanta 3-0 Genoa, Juventus 1-2 Monza), selon Foot Mercato. Programme et horaires de la 16e journée selon Calcio d'Angolo, recoupés avec Foot Mercato ; ouverture ce vendredi 18 décembre avec Frosinone-Lazio et Lecce-Inter. En Coupe d'Italie : Bologne 1-1 Palerme mardi 15 décembre, Naples 1-1 Fiorentina mercredi 16, selon Foot Mercato (équipes qualifiées non précisées par la source consultée)."
+  },
+  {
+   "id": "bundesliga",
+   "nom": "Bundesliga",
+   "journee": "14e journée (18-20 décembre)",
+   "matchs": [
+    {
+     "date": "2026-12-18",
+     "heure": "20:30",
+     "dom": "Bayern",
+     "ext": "Werder Brême"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "15:30",
+     "dom": "Mayence",
+     "ext": "Cologne"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "15:30",
+     "dom": "Augsbourg",
+     "ext": "Paderborn"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "15:30",
+     "dom": "Leverkusen",
+     "ext": "Francfort"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "15:30",
+     "dom": "Elversberg",
+     "ext": "Hambourg"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "18:30",
+     "dom": "Leipzig",
+     "ext": "Dortmund"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "15:30",
+     "dom": "Fribourg",
+     "ext": "Stuttgart"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "17:30",
+     "dom": "Union Berlin",
+     "ext": "Hoffenheim"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "19:30",
+     "dom": "Schalke",
+     "ext": "Mönchengladbach"
+    }
+   ],
+   "note": "Aucun match de Bundesliga depuis le dimanche 13 décembre (fin de la 13e journée : Mayence 1-4 Fribourg, Hoffenheim 3-1 Bayern, Brême 0-3 Leverkusen), selon Foot Mercato ; Dortmund reste en tête avec 30 points devant Leverkusen (28). Programme de la 14e journée (heure de Paris) selon Foot Mercato et Maxifoot ; ouverture ce vendredi 18 décembre avec Bayern-Werder Brême."
+  },
+  {
+   "id": "ligue-des-champions",
+   "nom": "Ligue des champions",
+   "journee": "7e journée (phase de ligue, 19-20 janvier 2027)",
+   "matchs": [
+    {
+     "date": "2027-01-19",
+     "heure": "18:45",
+     "dom": "Bodø/Glimt",
+     "ext": "Atlético"
+    },
+    {
+     "date": "2027-01-19",
+     "heure": "18:45",
+     "dom": "Galatasaray",
+     "ext": "Feyenoord"
+    },
+    {
+     "date": "2027-01-19",
+     "heure": "21:00",
+     "dom": "AEK Athènes",
+     "ext": "Roma"
+    },
+    {
+     "date": "2027-01-19",
+     "heure": "21:00",
+     "dom": "Aston Villa",
+     "ext": "Dortmund"
+    },
+    {
+     "date": "2027-01-19",
+     "heure": "21:00",
+     "dom": "Inter",
+     "ext": "Liverpool"
+    },
+    {
+     "date": "2027-01-19",
+     "heure": "21:00",
+     "dom": "Porto",
+     "ext": "Slavia Prague"
+    },
+    {
+     "date": "2027-01-19",
+     "heure": "21:00",
+     "dom": "Lille",
+     "ext": "Slovan Bratislava"
+    },
+    {
+     "date": "2027-01-19",
+     "heure": "21:00",
+     "dom": "Real Madrid",
+     "ext": "LASK"
+    },
+    {
+     "date": "2027-01-19",
+     "heure": "21:00",
+     "dom": "Stuttgart",
+     "ext": "Club Bruges"
+    },
+    {
+     "date": "2027-01-20",
+     "heure": "18:45",
+     "dom": "Fenerbahçe",
+     "ext": "Villarreal"
+    },
+    {
+     "date": "2027-01-20",
+     "heure": "18:45",
+     "dom": "Sabah",
+     "ext": "Naples"
+    },
+    {
+     "date": "2027-01-20",
+     "heure": "21:00",
+     "dom": "Côme",
+     "ext": "PSG"
+    },
+    {
+     "date": "2027-01-20",
+     "heure": "21:00",
+     "dom": "Man United",
+     "ext": "Bayern Munich"
+    },
+    {
+     "date": "2027-01-20",
+     "heure": "21:00",
+     "dom": "Leipzig",
+     "ext": "Shakhtar Donetsk"
+    },
+    {
+     "date": "2027-01-20",
+     "heure": "21:00",
+     "dom": "Lens",
+     "ext": "Man City"
+    },
+    {
+     "date": "2027-01-20",
+     "heure": "21:00",
+     "dom": "Betis",
+     "ext": "Arsenal"
+    },
+    {
+     "date": "2027-01-20",
+     "heure": "21:00",
+     "dom": "Sporting",
+     "ext": "Barcelone"
+    },
+    {
+     "date": "2027-01-20",
+     "heure": "21:00",
+     "dom": "Viking",
+     "ext": "PSV"
+    }
+   ],
+   "note": "Mercredi 9 décembre (fin de la 6e journée) : Arsenal 2-4 Real Madrid, Liverpool 1-2 Porto, Dortmund 2-1 Inter, Lens 4-0 Bodø/Glimt, Stuttgart 0-1 Lille, PSV 1-1 Atlético, LASK 2-2 Fenerbahçe, Betis 0-0 Côme, Slovan Bratislava 0-3 Shakhtar, selon Foot Mercato. Programme et horaires (heure de Paris) de la 7e journée selon l'UEFA ; 8e et dernière journée le mercredi 27 janvier 2027 (18 matchs à 21 h, dont Liverpool-Lens, Roma-Lille, Barcelone-Côme et PSG-Galatasaray)."
+  },
+  {
+   "id": "ligue-europa",
+   "nom": "Ligue Europa",
+   "journee": "7e journée (phase de ligue, janvier 2027)",
+   "matchs": [],
+   "note": "Jeudi 10 décembre (6e journée) : OM 1-1 Celta Vigo, Rennes 2-1 Dinamo Zagreb, OL 2-2 Union Saint-Gilloise, Milan 3-0 Sunderland, Benfica 6-1 OFI Crète, Leverkusen 4-0 Beşiktaş, Bournemouth 2-3 Viktoria Plzeň, Hapoel Beer Sheva 1-5 Juventus, selon Foot Mercato. La Juventus prend la tête (16 points) ; Rennes est 17e et l'OL 18e (9 points), l'OM 24e (7 points), dernière place qualificative pour les barrages, selon Foot Mercato. Deux journées restent à jouer en janvier ; l'OL se déplacera à Jagiellonia. Programme et horaires de la 7e journée non encore vérifiés."
+  },
+  {
+   "id": "ligue-conference",
+   "nom": "Ligue Conférence",
+   "journee": "Phase de ligue terminée ; suite en 2027 (dates non vérifiées)",
+   "matchs": [],
+   "note": "Jeudi 17 décembre (6e et dernière journée de la phase de ligue), selon Foot Mercato : Monaco 6-0 Lincoln Red Imps (Diop, Balogun, Abline, Detourbet, Teze, Idumbo), Panathinaïkos 1-1 Brighton, Atalanta 4-0 Mjällby (doublé de Scamacca), Kauno Žalgiris 0-3 Fribourg, Ajax 1-2 Getafe, Lugano 2-0 Saint-Trond, Braga 4-2 Egnatia, Étoile rouge 2-1 Trabzonspor, Nordsjælland 5-1 KuPS (triplé d'Ibrahim Adel), Twente 1-0 Kaïrat, La Gantoise 2-0 Brann, Escaldes 0-0 AGF, Craiova 0-3 Copenhague, Midtjylland 0-0 Hajduk Split, Jablonec 1-0 Iberia 1999, CSKA Sofia 4-1 Thoune, Borac Banja Luka 0-6 Riga, Paphos 0-2 Hearts. Classement final de la phase de ligue et tirage des barrages non encore vérifiés."
+  },
+  {
+   "id": "selections",
+   "nom": "Sélections nationales",
+   "journee": "Aucun match des Bleus avant mars 2027",
+   "matchs": [],
+   "note": "Tirage des qualifications de l'Euro 2028 effectué le dimanche 6 décembre à Belfast : la France sera versée dans le groupe A (Tchéquie, Pologne, îles Féroé) ou dans le groupe B (Irlande, Macédoine du Nord, Arménie) selon l'issue de son quart de finale de Ligue des nations contre l'Espagne (25 mars à Madrid, 28 mars au Stade de France), selon Flashscore et l'AFP. Matchs de qualification entre mars et novembre 2027 selon la FFF."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Foot Mercato – résultats du jeudi 17 décembre 2026 (Ligue Conférence, Coupe de la Ligue anglaise, Coupe du Roi)",
+   "url": "https://www.footmercato.net/live/2026-12-17"
+  },
+  {
+   "nom": "Foot Mercato – résultats du mardi 15 décembre 2026 (aucun match de championnat dans les cinq grands championnats)",
+   "url": "https://www.footmercato.net/live/2026-12-15"
+  },
+  {
+   "nom": "Foot Mercato – résultats du mercredi 16 décembre 2026",
+   "url": "https://www.footmercato.net/live/2026-12-16"
+  },
+  {
+   "nom": "Sport Flash – Carabao Cup 2026-2027, calendrier du 15 décembre 2026",
+   "url": "https://www.sport-flash.com/sports/football/fr/calendar/2026-12-15/carabao-cup-2026-2027"
+  },
+  {
+   "nom": "Foot Mercato – résultats du lundi 14 décembre 2026 avec buteurs (Hull 2-0 Tottenham, Espanyol 1-1 Celta Vigo, Atalanta 3-0 Genoa, Juventus 1-2 Monza)",
+   "url": "https://www.footmercato.net/live/2026-12-14"
+  },
+  {
+   "nom": "Foot Mercato – résultats du dimanche 13 décembre 2026",
+   "url": "https://www.footmercato.net/live/2026-12-13"
+  },
+  {
+   "nom": "Foot Mercato – résultats du samedi 12 décembre 2026",
+   "url": "https://www.footmercato.net/live/2026-12-12"
+  },
+  {
+   "nom": "Foot Mercato – programme du vendredi 18 décembre 2026 (Coupe de France, Bundesliga, Serie A)",
+   "url": "https://www.footmercato.net/live/2026-12-18"
+  },
+  {
+   "nom": "Foot Mercato – programme du samedi 19 décembre 2026 (Coupe de France et championnats)",
+   "url": "https://www.footmercato.net/live/2026-12-19"
+  },
+  {
+   "nom": "Foot Mercato – programme du dimanche 20 décembre 2026 (Coupe de France et championnats)",
+   "url": "https://www.footmercato.net/live/2026-12-20"
+  },
+  {
+   "nom": "Foot Mercato – programme du lundi 21 décembre 2026",
+   "url": "https://www.footmercato.net/live/2026-12-21"
+  },
+  {
+   "nom": "Foot Mercato – Auxerre 1-1 Toulouse (11 déc. 2026)",
+   "url": "https://www.footmercato.net/live/7357923738057808542-auxerre-vs-toulouse"
+  },
+  {
+   "nom": "Medicine Hat News (The Canadian Press/AP) – résultats du vendredi 11 décembre 2026 en Europe",
+   "url": "https://medicinehatnews.com/sports/national-sports/2026/12/11/schalke-and-frosinone-grab-three-goal-wins-as-struggling-elche-celebrates-point-against-sevilla/"
+  },
+  {
+   "nom": "Foot Mercato – résultats du jeudi 10 décembre 2026",
+   "url": "https://www.footmercato.net/live/2026-12-10"
+  },
+  {
+   "nom": "Foot Mercato – Ligue Europa : le classement complet après la 6e journée (10 déc. 2026)",
+   "url": "https://www.footmercato.net/a4026534348955515595-ligue-europa-le-classement-complet-apres-la-6e-journee"
+  },
+  {
+   "nom": "L'Alerte Foot – calendrier de la Ligue Conférence 2026-2027",
+   "url": "https://www.lalertefoot.com/ligue-conference/calendrier"
+  },
+  {
+   "nom": "Foot Mercato – résultats du mercredi 9 décembre 2026",
+   "url": "https://www.footmercato.net/live/2026-12-09"
+  },
+  {
+   "nom": "LaLiga – Rayo Vallecano 0-5 Athletic Club (9 déc. 2026)",
+   "url": "https://www.laliga.com/en-FR/match/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-athletic-club-8"
+  },
+  {
+   "nom": "Foot Mercato – résultats du lundi 7 décembre 2026",
+   "url": "https://www.footmercato.net/live/2026-12-07"
+  },
+  {
+   "nom": "Mediagol – Serie A, 14e journée : résultats et classement (7 déc. 2026)",
+   "url": "https://www.mediagol.it/serie-a/serie-a-fiorentina-e-venezia-rimontano-come-cambia-la-corsa-salvezza/"
+  },
+  {
+   "nom": "Flashscore – Tirage des qualifications de l'Euro 2028 : la France dans le groupe de la Tchéquie ou de l'Irlande",
+   "url": "https://www.flashscore.fr/actualites/tirage-au-sort-des-qualifications-de-l-euro-2028-la-france-dans-le-groupe-de-la-tchequie-ou-de-l-irlande/bqGmVVIb/"
+  },
+  {
+   "nom": "Bourse Direct (AFP) – Qualifications de l'Euro-2028 : la France dans le groupe de la Tchéquie ou de l'Irlande",
+   "url": "https://www.boursedirect.fr/fr/actualites/categorie/a-la-une/qualifications-de-l-euro-2028-la-france-dans-le-groupe-de-la-tchequie-ou-de-l-irlande-afp-01c238c9e8e6d98672efbb9ba06f3a7f83c5fb74"
+  },
+  {
+   "nom": "TuttoAtalanta – Serie A, programme de la 15e journée (6 déc. 2026)",
+   "url": "https://www.tuttoatalanta.com/serie-a/serie-a-14a-giornata-risultati-classifica-aggiornata-atalanta-ferma-lazio-olimpico-143327"
+  },
+  {
+   "nom": "Flashscore – Schalke 0-1 Dortmund, Dortmund de retour en tête (6 déc. 2026)",
+   "url": "https://www.flashscore.com/news/schalke-dortmund-match-report-december-06-2026/0x0iETd4/"
+  },
+  {
+   "nom": "UEFA – Ligue des champions 2026/27 : calendrier de la phase de ligue (4 nov. 2026)",
+   "url": "https://fr.uefa.com/uefachampionsleague/news/02a8-217680c70b8d-878c5efa7b92-1000--ligue-des-champions-2026-27-calendrier-et-resultats-de-la/"
+  },
+  {
+   "nom": "FFF – Les grandes dates de l'année 2026 (18 janv. 2026)",
+   "url": "https://www.fff.fr/article/16016-les-grandes-dates-de-l-annee-2026.html"
+  },
+  {
+   "nom": "90min – Calendrier des Bleus 2026-2027 (13 mai 2026)",
+   "url": "https://www.90min.com/fr/france-le-calendrier-et-le-choix-des-stades-ou-joueront-les-bleus-pour-la-saison-2026-2027-devoiles"
+  },
+  {
+   "nom": "Futbol24 – Calendrier Primera División 2026/27",
+   "url": "https://www.futbol24.com/national/Spain/Primera-Division/2026-2027/fixtures"
+  },
+  {
+   "nom": "Maxifoot – Ligue des champions 2026-27, 6e journée (programme)",
+   "url": "https://m.maxifoot.fr/resultat-ligue-des-champions-phase-groupe-journee-6.htm"
+  },
+  {
+   "nom": "Maxifoot – Ligue Europa 2026-27, 6e journée (programme)",
+   "url": "https://m.maxifoot.fr/resultat-ligue-europa-phase-groupe-journee-6.htm"
+  },
+  {
+   "nom": "Maxifoot – Ligue Conférence 2026-27, 5e journée (programme)",
+   "url": "https://m.maxifoot.fr/resultat-ligue-conference-phase-groupe-journee-5.htm"
+  },
+  {
+   "nom": "LFP – Programmation TV de la J13 à la J18 (20 oct. 2026)",
+   "url": "https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"
+  },
+  {
+   "nom": "LaLiga – Séville-Malaga (15e journée)",
+   "url": "https://www.laliga.com/es-NL/partido/temporada-2026-2027-laliga-ea-sports-sevilla-fc-malaga-cf-15"
+  },
+  {
+   "nom": "Calcio d'Angolo – Serie A, anticipi e posticipi 13ª-19ª giornata (26 sept. 2026)",
+   "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+  },
+  {
+   "nom": "Juventus – Serie A 2026/27, anticipi e posticipi 13ª-19ª giornata (25 sept. 2026)",
+   "url": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove"
+  },
+  {
+   "nom": "UEFA – Tirage des qualifications de l'Euro 2028 (18 nov. 2026)",
+   "url": "https://www.uefa.com/euro2028/news/02ab-220f53285777-d06eb4905ec1-1000--uefa-euro-2028-qualifying-draw/"
+  },
+  {
+   "nom": "Maxifoot – Ligue 1 2026-2027, 14e journée",
+   "url": "https://www.maxifoot.fr/resultat-ligue-1-france.htm"
+  },
+  {
+   "nom": "Maxifoot – Premier League 2026-2027, 15e journée",
+   "url": "https://www.maxifoot.fr/resultat-premier-league-angleterre.htm"
+  },
+  {
+   "nom": "Maxifoot – Liga 2026-2027, 15e et 16e journées",
+   "url": "https://www.maxifoot.fr/resultat-liga-espagne.htm"
+  },
+  {
+   "nom": "Maxifoot – Serie A 2026-2027, 14e journée",
+   "url": "https://www.maxifoot.fr/resultat-serie-a-italie.htm"
+  },
+  {
+   "nom": "Maxifoot – Bundesliga 2026-2027, 13e journée",
+   "url": "https://www.maxifoot.fr/resultat-bundesliga-allemagne.htm"
+  },
+  {
+   "nom": "UEFA – résumé de la soirée de Ligue des champions du 8 décembre 2026",
+   "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2242b030ab60-4f125932b336-1000--champions-league-highlights-and-round-up-slavia-praha-stun-/"
+  }
+ ]
+}
