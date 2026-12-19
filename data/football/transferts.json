@@ -1,5 +1,5 @@
 {
- "maj": "18 décembre 2026",
+ "maj": "19 décembre 2026",
  "fenetre": "Mercato d'hiver : ouverture le 1er janvier 2027 (dates selon les pays)",
  "dates_fenetre": [
   {
@@ -33,32 +33,88 @@
  ],
  "items": [
   {
-   "joueur": "Walid Regragui",
-   "de": "",
-   "vers": "Rennes",
-   "championnat": "ligue-1",
-   "type": "entraîneur",
-   "statut": "officiel",
-   "texte": "Walid Regragui devient le nouvel entraîneur du Stade Rennais, annonce Foot Mercato, qui présente l'information comme officielle (lundi 14 décembre). La durée du contrat n'a pas été vérifiée.",
+   "joueur": "Antonio Nusa",
+   "de": "Leipzig",
+   "vers": "Arsenal",
+   "championnat": "bundesliga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Un accord de principe aurait été trouvé entre l'entourage de l'ailier norvégien et Arsenal pour un départ en janvier, selon Sky Allemagne cité par Foot Mercato (17 décembre, mis à jour le 18) ; la presse anglaise évoque un prix de 100 millions d'euros attendu par Leipzig. Le directeur sportif du club allemand, Marcel Schäfer, a toutefois déclaré à Sky Allemagne : « Nous allons garder Antonio à Leipzig au-delà du mercato hivernal. » Un départ à l'été 2027 reste évoqué.",
    "source": {
-    "nom": "Foot Mercato",
-    "url": "https://www.footmercato.net/a3649800651020703997-walid-regragui-devient-le-nouvel-entraineur-du-stade-rennais"
+    "nom": "Foot Mercato (d'après Sky Allemagne)",
+    "url": "https://www.footmercato.net/a411277906697015546-arsenal-grille-le-psg-et-trouve-un-accord-avec-antonio-nusa"
    },
-   "date": "2026-12-14"
+   "date": "2026-12-18"
   },
   {
-   "joueur": "Erling Haaland",
-   "de": "Man City",
-   "vers": "Real Madrid",
+   "joueur": "Mohamed Simakan",
+   "de": "Al-Nassr",
+   "vers": "Man United",
    "championnat": "premier-league",
    "type": "transfert",
    "statut": "rumeur",
-   "texte": "L'attaquant norvégien de 26 ans, sous contrat avec Manchester City jusqu'en 2032, aurait conclu un accord avec le Real Madrid : en cas de départ de City, le club madrilène pourrait s'aligner sur toute offre, selon le média espagnol The Objective, cité par Foot Mercato (15 décembre) ; sa clause libératoire serait de 150 millions d'euros. Le même jour, Foot Mercato rapportait que le Barça avait signifié à son agent son intention de le recruter l'été prochain si City était lourdement sanctionné. Pas de mouvement attendu en janvier ; rien d'officiel.",
+   "texte": "Manchester United a engagé des discussions avec l'entourage du défenseur central français d'Al-Nassr pour un prêt avec option d'achat dès janvier, selon The Guardian, information que Foot Mercato dit pouvoir confirmer (17 décembre, mis à jour le 18). L'Inter et l'AC Milan suivraient aussi le dossier ; la position d'Al-Nassr n'est pas connue. Rien d'officiel.",
    "source": {
-    "nom": "Foot Mercato (d'après The Objective)",
-    "url": "https://www.footmercato.net/a5938893895451327604-mercato-erling-haaland-a-conclu-un-accord-avec-le-real-madrid"
+    "nom": "Foot Mercato (d'après The Guardian)",
+    "url": "https://www.footmercato.net/a1049758896080851374-manchester-united-passe-a-laction-pour-mohamed-simakan"
    },
-   "date": "2026-12-15"
+   "date": "2026-12-18"
+  },
+  {
+   "joueur": "Ousmane Dembélé et Khvicha Kvaratskhelia",
+   "de": "PSG",
+   "vers": "PSG",
+   "championnat": "ligue-1",
+   "type": "prolongation",
+   "statut": "avancé",
+   "texte": "Le PSG aurait trouvé un accord de principe pour prolonger Ousmane Dembélé jusqu'en 2029 (plus une année en option) et Khvicha Kvaratskhelia jusqu'en 2032, selon RMC Sport cité par Foot Mercato (17 décembre, mis à jour le 18). Les annonces sont attendues avant les fêtes, selon la même source ; aucune officialisation constatée.",
+   "source": {
+    "nom": "Foot Mercato (d'après RMC Sport)",
+    "url": "https://www.footmercato.net/a6557652186015922071-le-psg-prepare-un-enorme-cadeau-de-noel-avec-les-prolongations-de-dembele-et-kvaratskhelia"
+   },
+   "date": "2026-12-18"
+  },
+  {
+   "joueur": "Endrick",
+   "de": "Real Madrid",
+   "vers": "Milan",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "L'AC Milan aurait proposé 80 millions d'euros, assortis d'une option de rachat à 100 millions, pour l'attaquant brésilien de 20 ans, selon le quotidien espagnol AS cité par Foot Mercato (17 décembre, mis à jour le 18). L'offre n'aurait pas été formellement transmise et José Mourinho a affirmé qu'Endrick ne partirait pas en janvier.",
+   "source": {
+    "nom": "Foot Mercato (d'après AS)",
+    "url": "https://www.footmercato.net/a1604630523297726541-le-real-madrid-a-snobe-une-offre-de-80-meur"
+   },
+   "date": "2026-12-18"
+  },
+  {
+   "joueur": "Piero Ausilio",
+   "de": "",
+   "vers": "Man United",
+   "championnat": "premier-league",
+   "type": "dirigeant",
+   "statut": "rumeur",
+   "texte": "L'ancien directeur sportif de l'Inter figure parmi les noms étudiés par Manchester United pour son poste de directeur sportif, selon le Daily Mail, cité par la revue de presse de Sky Sports (journaux du vendredi 18 décembre). Aucune négociation rapportée.",
+   "source": {
+    "nom": "Sky Sports (d'après le Daily Mail)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk"
+   },
+   "date": "2026-12-18"
+  },
+  {
+   "joueur": "Chido Obi",
+   "de": "Man United",
+   "vers": "Hammarby",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le club suédois de Hammarby souhaite acheter l'attaquant de Manchester United, prêté à Willem II, qui voudrait écourter ce prêt, selon le Daily Mail, cité par la revue de presse de Sky Sports (journaux du vendredi 18 décembre). Aucun montant rapporté.",
+   "source": {
+    "nom": "Sky Sports (d'après le Daily Mail)",
+    "url": "https://www.skysports.com/football/transfer-paper-talk/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk"
+   },
+   "date": "2026-12-18"
   },
   {
    "joueur": "Nico Schlotterbeck",
@@ -118,103 +174,32 @@
    "date": "2026-12-16"
   },
   {
-   "joueur": "Antonio Nusa",
-   "de": "Leipzig",
-   "vers": "",
-   "championnat": "bundesliga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Arsenal devrait battre son record de transfert, avec une offre de 108 millions de livres, pour que Leipzig envisage de vendre l'ailier norvégien de 21 ans en janvier, selon The Times, cité par la revue de presse de Sky Sports (journaux du mercredi 16 décembre). Foot Mercato (16 décembre) évoque aussi la concurrence du PSG. Aucune offre rapportée.",
-   "source": {
-    "nom": "Sky Sports (d'après The Times)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk"
-   },
-   "date": "2026-12-16"
-  },
-  {
-   "joueur": "Ibrahim Rabbaj",
-   "de": "Chelsea",
-   "vers": "",
+   "joueur": "Erling Haaland",
+   "de": "Man City",
+   "vers": "Real Madrid",
    "championnat": "premier-league",
    "type": "transfert",
    "statut": "rumeur",
-   "texte": "Quatre clubs européens, non nommés, se seraient renseignés sur le jeune Marocain de Chelsea, selon talkSPORT, cité par la revue de presse de Sky Sports (journaux du jeudi 17 décembre).",
+   "texte": "L'attaquant norvégien de 26 ans, sous contrat avec Manchester City jusqu'en 2032, aurait conclu un accord avec le Real Madrid : en cas de départ de City, le club madrilène pourrait s'aligner sur toute offre, selon le média espagnol The Objective, cité par Foot Mercato (15 décembre) ; sa clause libératoire serait de 150 millions d'euros. Le même jour, Foot Mercato rapportait que le Barça avait signifié à son agent son intention de le recruter l'été prochain si City était lourdement sanctionné. Pas de mouvement attendu en janvier ; rien d'officiel.",
    "source": {
-    "nom": "Sky Sports (d'après talkSPORT)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk"
+    "nom": "Foot Mercato (d'après The Objective)",
+    "url": "https://www.footmercato.net/a5938893895451327604-mercato-erling-haaland-a-conclu-un-accord-avec-le-real-madrid"
    },
-   "date": "2026-12-17"
+   "date": "2026-12-15"
   },
   {
-   "joueur": "Will Lankshear",
-   "de": "Middlesbrough",
-   "vers": "Man United",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Manchester United envisagerait un transfert de 70 millions de livres pour l'attaquant en janvier, selon The Sun, cité par la revue de presse de Sky Sports (journaux du mercredi 16 décembre). Aucune offre rapportée.",
-   "source": {
-    "nom": "Sky Sports (d'après The Sun)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk"
-   },
-   "date": "2026-12-16"
-  },
-  {
-   "joueur": "Joshua Zirkzee",
-   "de": "Man United",
-   "vers": "",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Manchester United voudrait vendre l'attaquant néerlandais de 25 ans, ainsi que le défenseur Ayden Heaven (20 ans), pour financer des recrues en janvier, selon The Mirror, cité par la revue de presse de Sky Sports (journaux du mercredi 16 décembre). Aucun acheteur rapporté.",
-   "source": {
-    "nom": "Sky Sports (d'après The Mirror)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk"
-   },
-   "date": "2026-12-16"
-  },
-  {
-   "joueur": "Hamza Abdelkarim",
-   "de": "Barça",
-   "vers": "OL",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "L'OL serait passé à l'offensive pour l'attaquant de 18 ans, selon Foot Mercato (14 décembre). Le quotidien Sport, repris par Foot Mercato le 12 décembre, évoquait déjà un prêt de six mois, l'intérêt de plusieurs clubs de Ligue 1 et de Bundesliga, et une légère avance de l'Ajax ; le joueur, sous contrat jusqu'en 2030, est blessé jusqu'à la fin de l'année. Rien d'officiel.",
+   "joueur": "Walid Regragui",
+   "de": "",
+   "vers": "Rennes",
+   "championnat": "ligue-1",
+   "type": "entraîneur",
+   "statut": "officiel",
+   "texte": "Walid Regragui devient le nouvel entraîneur du Stade Rennais, annonce Foot Mercato, qui présente l'information comme officielle (lundi 14 décembre). La durée du contrat n'a pas été vérifiée.",
    "source": {
     "nom": "Foot Mercato",
-    "url": "https://www.footmercato.net/a8659411613008401947-lolympique-lyonnais-fonce-sur-la-pepite-du-barca-hamza-abdelkarim"
+    "url": "https://www.footmercato.net/a3649800651020703997-walid-regragui-devient-le-nouvel-entraineur-du-stade-rennais"
    },
    "date": "2026-12-14"
-  },
-  {
-   "joueur": "Kevin De Bruyne",
-   "de": "Naples",
-   "vers": "PSV",
-   "championnat": "serie-a",
-   "type": "transfert",
-   "statut": "avancé",
-   "texte": "Le milieu belge de 35 ans pourrait rejoindre le PSV Eindhoven, dont l'entraîneur Peter Bosz a dit à ESPN lui avoir « déjà parlé » ; le club néerlandais aurait formulé une offre de 5 millions d'euros, bonus compris, selon La Dernière Heure citée par Foot Mercato (13 décembre). Rien d'officiel.",
-   "source": {
-    "nom": "Foot Mercato (d'après La Dernière Heure)",
-    "url": "https://www.footmercato.net/a221425192265543799-naples-transfert-imminent-pour-kevin-de-bruyne"
-   },
-   "date": "2026-12-13"
-  },
-  {
-   "joueur": "Ludovic Blas",
-   "de": "Rennes",
-   "vers": "OM",
-   "championnat": "ligue-1",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le milieu offensif de 28 ans, sous contrat jusqu'en juin 2027, aurait donné son accord à l'OM pour un transfert d'environ 5 millions d'euros, selon QuatreTroisTrois repris par La Gazzetta Express (11 décembre). L'opération dépendrait de l'autorisation de la DNCG, devant laquelle l'OM passe le 17 décembre. Rien d'officiel.",
-   "source": {
-    "nom": "La Gazzetta Express (d'après QuatreTroisTrois)",
-    "url": "https://www.lagazzettaexpress.com/fr/om-stade-rennais-mercato-ludovic-blas-dit-oui-a-marseille-pour-environ-5-me-261072/"
-   },
-   "date": "2026-12-11",
-   "a_verifier": "Décision de la DNCG concernant l'OM (audition prévue le 17 décembre) non vérifiée"
   }
  ]
 }

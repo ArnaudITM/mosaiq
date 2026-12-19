@@ -1,5 +1,5 @@
 {
- "maj": "18 décembre 2026, 5h25 (heure de Paris) – semaine 15 ouverte jeudi 17 décembre (heure de l'Est) par Chargers-49ers : Chargers-49ers en cours de clôture dans le fil Sportradar à 5h25 (San Francisco menait 31-21 à 1 min 14 de la fin), score final non intégré. Autres bilans et ordre des équipes selon le classement Sportradar (Browns devant Steelers à 8-5 dans l'AFC Nord). 49ers champions de la NFC Ouest ; Chargers, Dolphins, Titans, Falcons, Saints et Cardinals éliminés de la course aux play-offs, selon Sportradar. Leaders statistiques selon ESPN (relevés le 30 novembre, non revérifiés). Programme de la semaine 15 selon Sportradar ; diffuseurs américains à confirmer sauf TNF, SNF et MNF. Heure de Paris = heure de l'Est + 6 h.",
+ "maj": "19 décembre 2026, 5h20 (heure de Paris) – semaine 15 : Chargers-49ers (21-31, jeudi 17 décembre, heure de l'Est) intégré ; aucun match du samedi encore joué. Bilans et ordre des équipes selon le classement Sportradar (Browns devant Steelers à 8-5 dans l'AFC Nord). 49ers champions de la NFC Ouest ; Chargers, Dolphins, Titans, Falcons, Saints et Cardinals éliminés de la course aux play-offs, selon Sportradar. Leaders statistiques selon Pro-Football-Reference (pages révisées le 18 décembre). Programme de la semaine 15 selon Sportradar ; diffuseurs américains à confirmer sauf SNF et MNF. Heure de Paris = heure de l'Est + 6 h.",
  "divisions": [
   {
    "nom": "AFC Est",
@@ -112,7 +112,7 @@
     {
      "equipe": "Chargers",
      "v": 2,
-     "d": 11,
+     "d": 12,
      "n": 0
     }
    ]
@@ -209,7 +209,7 @@
    "equipes": [
     {
      "equipe": "49ers",
-     "v": 12,
+     "v": 13,
      "d": 1,
      "n": 0
     },
@@ -237,114 +237,121 @@
  "leaders": {
   "passes_yards": [
    {
-    "joueur": "Dak Prescott",
-    "equipe": "Cowboys",
-    "valeur": 3340
-   },
-   {
     "joueur": "Joe Burrow",
     "equipe": "Bengals",
-    "valeur": 3095
+    "valeur": 3759
    },
    {
     "joueur": "Jordan Love",
     "equipe": "Packers",
-    "valeur": 3036
+    "valeur": 3662
+   },
+   {
+    "joueur": "Kirk Cousins",
+    "equipe": "Raiders / Vikings",
+    "valeur": 3616
    },
    {
     "joueur": "Jared Goff",
     "equipe": "Lions",
-    "valeur": 3029
+    "valeur": 3573
    },
    {
-    "joueur": "Patrick Mahomes",
-    "equipe": "Chiefs",
-    "valeur": 2883
+    "joueur": "Dak Prescott",
+    "equipe": "Cowboys",
+    "valeur": 3533
    }
   ],
   "course_yards": [
    {
     "joueur": "Jahmyr Gibbs",
     "equipe": "Lions",
-    "valeur": 1303
+    "valeur": 1337
    },
    {
-    "joueur": "James Cook III",
+    "joueur": "James Cook",
     "equipe": "Bills",
-    "valeur": 1177
+    "valeur": 1326
    },
    {
-    "joueur": "Bijan Robinson",
-    "equipe": "Falcons",
-    "valeur": 951
+    "joueur": "Chuba Hubbard",
+    "equipe": "Panthers",
+    "valeur": 1254
    },
    {
     "joueur": "Bucky Irving",
     "equipe": "Buccaneers",
-    "valeur": 893
+    "valeur": 1170
    },
    {
-    "joueur": "Kenneth Walker III",
-    "equipe": "Chiefs",
-    "valeur": 872
+    "joueur": "Bijan Robinson",
+    "equipe": "Falcons",
+    "valeur": 1151
    }
   ],
   "reception_yards": [
    {
-    "joueur": "CeeDee Lamb",
-    "equipe": "Cowboys",
-    "valeur": 1242
-   },
-   {
     "joueur": "Jaxon Smith-Njigba",
     "equipe": "Seahawks",
-    "valeur": 1207
+    "valeur": 1548
    },
    {
-    "joueur": "Christian Watson",
-    "equipe": "Packers",
-    "valeur": 981
-   },
-   {
-    "joueur": "Amon-Ra St. Brown",
-    "equipe": "Lions",
-    "valeur": 938
+    "joueur": "CeeDee Lamb",
+    "equipe": "Cowboys",
+    "valeur": 1341
    },
    {
     "joueur": "Ja'Marr Chase",
     "equipe": "Bengals",
-    "valeur": 909
+    "valeur": 1176
+   },
+   {
+    "joueur": "Chris Olave",
+    "equipe": "Saints",
+    "valeur": 1150
+   },
+   {
+    "joueur": "Christian Watson",
+    "equipe": "Packers",
+    "valeur": 1132
    }
   ],
   "sacks": [
+   {
+    "joueur": "Boye Mafe",
+    "equipe": "Bengals",
+    "valeur": 13.5
+   },
+   {
+    "joueur": "David Bailey",
+    "equipe": "Jets",
+    "valeur": 12.5
+   },
+   {
+    "joueur": "Greg Rousseau",
+    "equipe": "Bills",
+    "valeur": 12.0
+   },
    {
     "joueur": "Will Anderson Jr.",
     "equipe": "Texans",
     "valeur": 11.5
    },
    {
-    "joueur": "Greg Rousseau",
-    "equipe": "Bills",
-    "valeur": 11.0
-   },
-   {
-    "joueur": "Boye Mafe",
-    "equipe": "Bengals",
-    "valeur": 9.5
-   },
-   {
-    "joueur": "David Bailey",
-    "equipe": "Jets",
-    "valeur": 9.5
-   },
-   {
-    "joueur": "Jeffery Simmons",
-    "equipe": "Titans / Bears",
-    "valeur": 9.0
+    "joueur": "Carl Granderson",
+    "equipe": "Saints",
+    "valeur": 10.5
    }
   ]
  },
  "derniers": [
+  {
+   "date": "2026-12-17",
+   "dom": "Chargers",
+   "ext": "49ers",
+   "score_dom": 21,
+   "score_ext": 31
+  },
   {
    "date": "2026-12-14",
    "dom": "Jaguars",
@@ -477,25 +484,11 @@
    "ext": "Eagles",
    "score_dom": 39,
    "score_ext": 38
-  },
-  {
-   "date": "2026-12-06",
-   "dom": "Broncos",
-   "ext": "Dolphins",
-   "score_dom": 41,
-   "score_ext": 10
   }
  ],
  "a_venir": {
-  "semaine": "Semaine 15 (17 au 21 décembre, heure de l'Est) – dates et heures de Paris",
+  "semaine": "Semaine 15 (17 au 21 décembre, heure de l'Est) – matchs restants, dates et heures de Paris",
   "matchs": [
-   {
-    "date": "2026-12-18",
-    "heure_paris": "02:15",
-    "dom": "Chargers",
-    "ext": "49ers",
-    "tv_us": "Prime Video (TNF)"
-   },
    {
     "date": "2026-12-19",
     "heure_paris": "23:00",
@@ -608,10 +601,18 @@
  },
  "infos": [
   {
-   "titre": "TNF : San Francisco en passe de battre les Chargers",
-   "texte": "Les 49ers menaient les Chargers 31-21 à 1 min 14 de la fin, à Inglewood, selon le fil de données Sportradar consulté à 5h25 (heure de Paris), le match n'étant pas encore déclaré terminé en ouverture de la semaine 15. Brock Purdy a complété 24 passes sur 33 pour 327 yards et trois touchdowns, dont un de 50 yards pour Christian McCaffrey (7 réceptions, 113 yards), selon la feuille de match Sportradar relevée à 1 min 29 de la fin ; George Kittle et Kyle Juszczyk ont aussi marqué, Kaelon Black a inscrit un touchdown à la course. Justin Herbert avait alors complété 29 passes sur 45 pour 291 yards et deux touchdowns, et subi quatre sacks. San Francisco (12-1 avant ce match), déjà champion de la NFC Ouest, joue à Kansas City le 27 décembre.",
+   "titre": "TNF : San Francisco bat les Chargers 31-21 et passe à 13-1",
+   "texte": "Les 49ers se sont imposés 31-21 à Inglewood jeudi soir (heure de l'Est), en ouverture de la semaine 15, selon la feuille de match Sportradar. Brock Purdy a complété 24 passes sur 33 pour 327 yards, trois touchdowns (Christian McCaffrey sur 50 yards, George Kittle, Kyle Juszczyk) et une interception ; McCaffrey a terminé avec 7 réceptions pour 113 yards, Mike Evans avec 5 pour 106 yards, et Kaelon Black a marqué à la course. Menés 31-7, les Chargers ont réduit l'écart en fin de match, notamment sur un field goal de San Francisco contré et ramené en touchdown à 1 min 29 de la fin ; Justin Herbert a complété 29 passes sur 45 pour 291 yards et deux touchdowns, et subi quatre sacks. Avant le match, l'AP rappelait que San Francisco, premier qualifié pour les play-offs et déjà champion de la NFC Ouest, occupait la première place de la NFC avec un match d'avance sur Chicago. Les Chargers tombent à 2-12.",
    "source": {
-    "nom": "Sportradar – fil de données NFL (classements, scores, feuille de match et programme, consultés le 18 déc. 2026 à 5h25)",
+    "nom": "Sportradar – fil de données NFL (classements, scores, feuille de match et programme, consultés le 19 déc. 2026 à 5h20)",
+    "url": "https://www.nfl.com/standings/league/2026/reg"
+   }
+  },
+  {
+   "titre": "Samedi : Seattle à Philadelphie, choc Bears-Bills à Buffalo",
+   "texte": "La semaine 15 se poursuit samedi avec deux matchs, selon le programme Sportradar : Eagles-Seahawks à Philadelphie (23h, heure de Paris), puis Bills-Bears à Buffalo (dimanche 2h20). Buffalo et Chicago comptent chacun 11 victoires pour 2 défaites et sont en tête de leur conférence, l'AFC pour les Bills et derrière San Francisco dans la NFC pour les Bears, selon le classement Sportradar. Les probabilités de victoire calculées par Sportradar donnent Seattle (8-5) favori à Philadelphie (4-9) et Buffalo légèrement favori face à Chicago.",
+   "source": {
+    "nom": "Sportradar – fil de données NFL (classements, scores, feuille de match et programme, consultés le 19 déc. 2026 à 5h20)",
     "url": "https://www.nfl.com/standings/league/2026/reg"
    }
   },
@@ -662,20 +663,20 @@
     "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 14 déc. 2026 à 5h20)",
     "url": "https://www.nfl.com/standings/league/2026/reg"
    }
-  },
-  {
-   "titre": "TNF : Minnesota s'impose 10-9 à New England",
-   "texte": "Les Vikings ont battu les Patriots 10-9 à Foxborough en ouverture de la semaine 14, selon Fox Sports. Jordan Mason a inscrit le seul touchdown du match, Justin Jefferson a capté 7 ballons pour 83 yards, tandis qu'Andy Borregales a réussi les trois field goals de New England. Minnesota a perdu trois ballons, New England deux. Kirk Cousins a dépassé Joe Flacco au 14e rang de l'histoire pour les yards à la passe (48 200), selon la même source. Les Vikings passent à 10-3, les Patriots à 7-6.",
-   "source": {
-    "nom": "Fox Sports – Vikings 10-9 Patriots, feuille de match (semaine 14, 10 déc. 2026)",
-    "url": "https://www.foxsports.com/nfl/week-14-minnesota-vikings-vs-new-england-patriots-dec-10-2026-game-boxscore-11311"
-   }
   }
  ],
  "sources": [
   {
-   "nom": "Sportradar – fil de données NFL (classements, scores, feuille de match et programme, consultés le 18 déc. 2026 à 5h25)",
+   "nom": "Sportradar – fil de données NFL (classements, scores, feuille de match et programme, consultés le 19 déc. 2026 à 5h20)",
    "url": "https://www.nfl.com/standings/league/2026/reg"
+  },
+  {
+   "nom": "ABC7 News (avec AP) – « 49ers chase a first-round bye as the Chargers try to spring a Thursday night spoiler » (16 déc. 2026)",
+   "url": "https://abc7news.com/post/49ers-chase-first-round-bye-chargers-try-spring-thursday-night-spoiler/20169036/"
+  },
+  {
+   "nom": "Pro-Football-Reference – statistiques 2026 (passes, courses, réceptions, défense ; pages révisées le 18 déc. 2026)",
+   "url": "https://www.pro-football-reference.com/years/2026/passing.htm"
   },
   {
    "nom": "Fox Sports – 49ers-Chargers, semaine 15 (17 déc. 2026), fiche de match",
@@ -707,8 +708,8 @@
   }
  ],
  "a_verifier": [
-  "Score final de Chargers-49ers : vérifier dans le fil Sportradar ou sur NFL.com.",
-  "Diffuseurs américains de la semaine 15 hors TNF, SNF et MNF.",
-  "Leaders statistiques : relevés le 30 novembre."
+  "Diffuseurs américains de la semaine 15 hors SNF et MNF.",
+  "Leaders statistiques : pages Pro-Football-Reference révisées le 18 décembre, intégration du match Chargers-49ers non confirmée.",
+  "Nom du joueur des Chargers ayant ramené le field goal contré (« D. Jackson » dans le fil Sportradar) non vérifié."
  ]
 }

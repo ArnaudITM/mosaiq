@@ -1,5 +1,5 @@
 {
- "maj": "18 décembre 2026",
+ "maj": "19 décembre 2026",
  "competitions": [
   {
    "id": "ligue-1",
@@ -78,56 +78,8 @@
    "journee": "32es de finale (18-20 décembre)",
    "matchs": [
     {
-     "date": "2026-12-18",
-     "heure": "18:00",
-     "dom": "Nice",
-     "ext": "Toulouse"
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "18:00",
-     "dom": "Nîmes",
-     "ext": "Cannes"
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "20:45",
-     "dom": "Bayonne",
-     "ext": "Angers"
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "20:45",
-     "dom": "Versailles",
-     "ext": "Nantes"
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "20:45",
-     "dom": "Stade Bordelais",
-     "ext": "Lorient"
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "20:45",
-     "dom": "Oberlauterbach",
-     "ext": "Strasbourg"
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "20:45",
-     "dom": "Clermont",
-     "ext": "Red Star"
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "21:00",
-     "dom": "Pontarlier",
-     "ext": "Saint-Étienne"
-    },
-    {
      "date": "2026-12-19",
-     "heure": "13:00",
+     "heure": "15:30",
      "dom": "Thaon",
      "ext": "Quevilly-Rouen"
     },
@@ -270,7 +222,7 @@
      "ext": "Reipertswiller"
     }
    ],
-   "note": "32 rencontres, du vendredi 18 au dimanche 20 décembre, selon les pages de programme de Foot Mercato ; équipe citée en premier à domicile selon la même source."
+   "note": "Rencontres restantes des samedi 19 et dimanche 20 décembre, selon les pages de programme de Foot Mercato ; équipe citée en premier à domicile. Les huit matchs du vendredi 18 décembre (dont Nice-Toulouse, Versailles-Nantes et Oberlauterbach-Strasbourg) ont été joués ; leurs résultats n'ont pas pu être vérifiés (page Foot Mercato du 18 décembre inaccessible). Thaon-Quevilly-Rouen est annoncé à 15 h 30 sur la page du jour de Foot Mercato ; Reims-Rouen n'y figure pas (horaire à vérifier)."
   },
   {
    "id": "premier-league",
@@ -338,7 +290,7 @@
      "ext": "Aston Villa"
     }
    ],
-   "note": "Aucun match de Premier League depuis le lundi 14 décembre (fin de la 15e journée : Hull City 2-0 Tottenham), selon Foot Mercato. Programme de la 16e journée (heure de Paris) selon les pages de programme de Foot Mercato des 19, 20 et 21 décembre. En Coupe de la Ligue anglaise (Carabao Cup) : Man City 5-0 Bradford City mardi 15 décembre ; Crystal Palace 1-0 Sunderland et Liverpool 4-2 Bournemouth mercredi 16 ; Fleetwood 0-4 Everton jeudi 17 (Tarkowski, doublé de T. Barry, T. George), selon Foot Mercato."
+   "note": "Aucun match de Premier League depuis le lundi 14 décembre (fin de la 15e journée : Hull City 2-0 Tottenham), selon Foot Mercato. Programme de la 16e journée (heure de Paris) selon les pages de programme de Foot Mercato des 19, 20 et 21 décembre. En Coupe de la Ligue anglaise (Carabao Cup) : Man City 5-0 Bradford City mardi 15 décembre ; Crystal Palace 1-0 Sunderland et Liverpool 4-2 Bournemouth mercredi 16 ; Fleetwood 0-4 Everton jeudi 17, selon Foot Mercato."
   },
   {
    "id": "liga",
@@ -414,18 +366,6 @@
    "journee": "16e journée (18-20 décembre)",
    "matchs": [
     {
-     "date": "2026-12-18",
-     "heure": "18:30",
-     "dom": "Frosinone",
-     "ext": "Lazio"
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "20:45",
-     "dom": "Lecce",
-     "ext": "Inter"
-    },
-    {
      "date": "2026-12-19",
      "heure": "15:00",
      "dom": "Sassuolo",
@@ -474,19 +414,13 @@
      "ext": "Naples"
     }
    ],
-   "note": "Aucun match de Serie A depuis le lundi 14 décembre (fin de la 15e journée : Atalanta 3-0 Genoa, Juventus 1-2 Monza), selon Foot Mercato. Programme et horaires de la 16e journée selon Calcio d'Angolo, recoupés avec Foot Mercato ; ouverture ce vendredi 18 décembre avec Frosinone-Lazio et Lecce-Inter. En Coupe d'Italie : Bologne 1-1 Palerme mardi 15 décembre, Naples 1-1 Fiorentina mercredi 16, selon Foot Mercato (équipes qualifiées non précisées par la source consultée)."
+   "note": "Vendredi 18 décembre, ouverture de la 16e journée : Frosinone 2-6 Lazio (doublé de Rovella) et Lecce 1-5 Inter (doublé de Barella), selon l'ANSA ; la Lazio compte 42 points, l'Inter 37 (un match de plus que leurs poursuivants). Suite de la journée les 19 et 20 décembre, horaires selon Calcio d'Angolo recoupés avec Foot Mercato. En Coupe d'Italie : Bologne 1-1 Palerme mardi 15 décembre, Naples 1-1 Fiorentina mercredi 16, selon Foot Mercato."
   },
   {
    "id": "bundesliga",
    "nom": "Bundesliga",
    "journee": "14e journée (18-20 décembre)",
    "matchs": [
-    {
-     "date": "2026-12-18",
-     "heure": "20:30",
-     "dom": "Bayern",
-     "ext": "Werder Brême"
-    },
     {
      "date": "2026-12-19",
      "heure": "15:30",
@@ -536,7 +470,7 @@
      "ext": "Mönchengladbach"
     }
    ],
-   "note": "Aucun match de Bundesliga depuis le dimanche 13 décembre (fin de la 13e journée : Mayence 1-4 Fribourg, Hoffenheim 3-1 Bayern, Brême 0-3 Leverkusen), selon Foot Mercato ; Dortmund reste en tête avec 30 points devant Leverkusen (28). Programme de la 14e journée (heure de Paris) selon Foot Mercato et Maxifoot ; ouverture ce vendredi 18 décembre avec Bayern-Werder Brême."
+   "note": "Vendredi 18 décembre, ouverture de la 14e journée : Bayern 2-0 Werder Brême (Luis Díaz, Upamecano), selon bundesliga.com ; le Bayern (29 points, un match de plus) remonte provisoirement à la 2e place derrière Dortmund (30). Suite de la journée les 19 et 20 décembre (heure de Paris) selon Foot Mercato et Maxifoot ; choc Leipzig-Dortmund samedi à 18 h 30."
   },
   {
    "id": "ligue-des-champions",
@@ -652,7 +586,7 @@
      "ext": "PSV"
     }
    ],
-   "note": "Mercredi 9 décembre (fin de la 6e journée) : Arsenal 2-4 Real Madrid, Liverpool 1-2 Porto, Dortmund 2-1 Inter, Lens 4-0 Bodø/Glimt, Stuttgart 0-1 Lille, PSV 1-1 Atlético, LASK 2-2 Fenerbahçe, Betis 0-0 Côme, Slovan Bratislava 0-3 Shakhtar, selon Foot Mercato. Programme et horaires (heure de Paris) de la 7e journée selon l'UEFA ; 8e et dernière journée le mercredi 27 janvier 2027 (18 matchs à 21 h, dont Liverpool-Lens, Roma-Lille, Barcelone-Côme et PSG-Galatasaray)."
+   "note": "Aucun match depuis le mercredi 9 décembre (fin de la 6e journée), selon Foot Mercato ; le Real Madrid mène avec 18 points devant Barcelone (15) et le PSG (14). Programme et horaires (heure de Paris) de la 7e journée selon l'UEFA ; 8e et dernière journée le mercredi 27 janvier 2027 (18 matchs à 21 h, dont Liverpool-Lens, Roma-Lille, Barcelone-Côme et PSG-Galatasaray)."
   },
   {
    "id": "ligue-europa",
@@ -677,6 +611,18 @@
   }
  ],
  "sources": [
+  {
+   "nom": "ANSA – Frosinone-Lazio 2-6 (18 déc. 2026)",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/frosinone-lazio-2-6-cronaca-e-foto_f8d1d2b7-6d61-447a-963e-7430dfc07e62.html"
+  },
+  {
+   "nom": "ANSA – Lecce-Inter 1-5 (18 déc. 2026)",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/linter-risponde-alla-lazio-con-unaltra-goleada-i-nerazzurri-si-impongono-a-lecce_a8a6d264-51f3-4d9c-970f-aa702f477687.html"
+  },
+  {
+   "nom": "Bundesliga – Bayern 2-0 Werder Brême (18 déc. 2026)",
+   "url": "https://www.bundesliga.com/de/bundesliga/news/fc-bayern-muenchen-sv-werder-bremen-spieltag-14-spielbericht-highlights-40477"
+  },
   {
    "nom": "Foot Mercato – résultats du jeudi 17 décembre 2026 (Ligue Conférence, Coupe de la Ligue anglaise, Coupe du Roi)",
    "url": "https://www.footmercato.net/live/2026-12-17"
@@ -730,10 +676,6 @@
    "url": "https://medicinehatnews.com/sports/national-sports/2026/12/11/schalke-and-frosinone-grab-three-goal-wins-as-struggling-elche-celebrates-point-against-sevilla/"
   },
   {
-   "nom": "Foot Mercato – résultats du jeudi 10 décembre 2026",
-   "url": "https://www.footmercato.net/live/2026-12-10"
-  },
-  {
    "nom": "Foot Mercato – Ligue Europa : le classement complet après la 6e journée (10 déc. 2026)",
    "url": "https://www.footmercato.net/a4026534348955515595-ligue-europa-le-classement-complet-apres-la-6e-journee"
   },
@@ -742,36 +684,12 @@
    "url": "https://www.lalertefoot.com/ligue-conference/calendrier"
   },
   {
-   "nom": "Foot Mercato – résultats du mercredi 9 décembre 2026",
-   "url": "https://www.footmercato.net/live/2026-12-09"
-  },
-  {
-   "nom": "LaLiga – Rayo Vallecano 0-5 Athletic Club (9 déc. 2026)",
-   "url": "https://www.laliga.com/en-FR/match/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-athletic-club-8"
-  },
-  {
-   "nom": "Foot Mercato – résultats du lundi 7 décembre 2026",
-   "url": "https://www.footmercato.net/live/2026-12-07"
-  },
-  {
-   "nom": "Mediagol – Serie A, 14e journée : résultats et classement (7 déc. 2026)",
-   "url": "https://www.mediagol.it/serie-a/serie-a-fiorentina-e-venezia-rimontano-come-cambia-la-corsa-salvezza/"
-  },
-  {
    "nom": "Flashscore – Tirage des qualifications de l'Euro 2028 : la France dans le groupe de la Tchéquie ou de l'Irlande",
    "url": "https://www.flashscore.fr/actualites/tirage-au-sort-des-qualifications-de-l-euro-2028-la-france-dans-le-groupe-de-la-tchequie-ou-de-l-irlande/bqGmVVIb/"
   },
   {
    "nom": "Bourse Direct (AFP) – Qualifications de l'Euro-2028 : la France dans le groupe de la Tchéquie ou de l'Irlande",
    "url": "https://www.boursedirect.fr/fr/actualites/categorie/a-la-une/qualifications-de-l-euro-2028-la-france-dans-le-groupe-de-la-tchequie-ou-de-l-irlande-afp-01c238c9e8e6d98672efbb9ba06f3a7f83c5fb74"
-  },
-  {
-   "nom": "TuttoAtalanta – Serie A, programme de la 15e journée (6 déc. 2026)",
-   "url": "https://www.tuttoatalanta.com/serie-a/serie-a-14a-giornata-risultati-classifica-aggiornata-atalanta-ferma-lazio-olimpico-143327"
-  },
-  {
-   "nom": "Flashscore – Schalke 0-1 Dortmund, Dortmund de retour en tête (6 déc. 2026)",
-   "url": "https://www.flashscore.com/news/schalke-dortmund-match-report-december-06-2026/0x0iETd4/"
   },
   {
    "nom": "UEFA – Ligue des champions 2026/27 : calendrier de la phase de ligue (4 nov. 2026)",

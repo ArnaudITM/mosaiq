@@ -1,53 +1,17 @@
 {
- "semaine": "18 – 31 décembre 2026",
+ "semaine": "19 décembre 2026 – 1er janvier 2027",
  "fuseau": "Heures de Paris (UTC+1). null = heure non confirmée par les sources consultées.",
  "evenements": [
   {
-   "date": "2026-12-18",
-   "heure": "03:30",
-   "pays": "Japon",
-   "type": "banque centrale",
-   "titre": "Décision de politique monétaire de la Banque du Japon (réunion des 17 et 18 décembre)",
-   "enjeu": "La BoJ a relevé son taux directeur de 1,25 % à 1,5 %, plus haut depuis 31 ans, par sept voix contre deux, selon Reuters. Heure d'annonce indicative (vers 11 h 30 à Tokyo selon Markets Unpacked).",
+   "date": "2026-12-21",
+   "heure": "14:30",
+   "pays": "États-Unis",
+   "type": "indicateur",
+   "titre": "Indice d'activité nationale de la Fed de Chicago (novembre)",
+   "enjeu": "Indicateur composite de l'activité américaine, premier chiffre d'une semaine écourtée par Noël. Heure convertie depuis l'heure de New York (8 h 30), le calendrier Finviz ne précisant pas le fuseau.",
    "source": {
-    "nom": "Reuters via Yahoo Finance – BOJ raises interest rates to 31-year high ; Markets Unpacked – calendrier de décembre 2026",
-    "url": "https://finance.yahoo.com/economy/policy/articles/boj-raises-interest-rates-31-025850643.html"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "heure": null,
-   "pays": "Union européenne",
-   "type": "politique",
-   "titre": "Conseil européen à Bruxelles (17 et 18 décembre)",
-   "enjeu": "Sommet des chefs d'État et de gouvernement consacré notamment au cadre financier pluriannuel (budget de l'UE) et à l'élargissement, selon l'agenda des dirigeants publié par Eunews.",
-   "source": {
-    "nom": "Eunews – agenda des dirigeants 2026 ; Conseil de l'UE – calendrier des réunions",
-    "url": "https://www.eunews.it/wp-content/uploads/2026/10/leaders-agenda_2026.pdf"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "heure": null,
-   "pays": "Russie",
-   "type": "banque centrale",
-   "titre": "Réunion de la Banque de Russie sur le taux directeur, suivie d'une conférence de presse de la gouverneure",
-   "enjeu": "Dernière réunion de l'année de la banque centrale russe ; le résumé des débats sera publié le 30 décembre, selon son calendrier officiel.",
-   "source": {
-    "nom": "Banque de Russie – calendrier des décisions de taux directeur 2026",
-    "url": "https://cbr.ru/eng/dkp/cal_mp/"
-   }
-  },
-  {
-   "date": "2026-12-19",
-   "heure": null,
-   "pays": "France",
-   "type": "politique",
-   "titre": "Échéance pour le dépôt d'un éventuel projet de loi spéciale, qui permettrait de continuer à percevoir les impôts au 1er janvier faute de budget 2027 adopté",
-   "enjeu": "Solution de repli si le projet de loi de finances n'est ni adopté ni mis en œuvre par ordonnance après la fin du délai de 70 jours, le 17 décembre ; le dépôt doit intervenir avant le 19 décembre, selon Public Sénat. Les deux derniers 49.3 ont été engagés le 16 décembre et l'adoption définitive des budgets est espérée vendredi 18, selon Ouest-France.",
-   "source": {
-    "nom": "Public Sénat – Budget 2027 : calendrier, 49.3, ordonnances… (03/11/2026)",
-    "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-calendrier-49-3-ordonnancesquelles-sont-les-echeances-a-venir-et-les-scenarios-possibles"
+    "nom": "Finviz – calendrier économique (semaine du 21 décembre 2026)",
+    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-21"
    }
   },
   {
@@ -68,7 +32,7 @@
    "pays": "États-Unis",
    "type": "indicateur",
    "titre": "Confiance des consommateurs du Conference Board (décembre)",
-   "enjeu": "Moral des ménages américains après la hausse des taux de la Fed du 9 décembre et la baisse de Wall Street.",
+   "enjeu": "Moral des ménages américains après la hausse des taux de la Fed du 9 décembre ; Wall Street a enchaîné trois séances de hausse du 16 au 18 décembre, selon Reuters via Boursorama.",
    "source": {
     "nom": "Finviz – calendrier économique (semaine du 21 décembre 2026)",
     "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-21"
@@ -111,6 +75,54 @@
    }
   },
   {
+   "date": "2026-12-28",
+   "heure": "14:30",
+   "pays": "États-Unis",
+   "type": "indicateur",
+   "titre": "Balance commerciale des biens (estimation avancée de novembre) et stocks",
+   "enjeu": "Premiers chiffres du commerce extérieur et des stocks de détail et de gros pour novembre ; la Fed décale aussi à ce jour ses publications des 24 et 25 décembre, selon son calendrier. Heure convertie depuis 8 h 30 (heure de New York).",
+   "source": {
+    "nom": "Finviz – calendrier économique (semaine du 28 décembre 2026)",
+    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-28"
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "heure": null,
+   "pays": "Inde",
+   "type": "indicateur",
+   "titre": "Production industrielle indienne de novembre",
+   "enjeu": "Indice de la production industrielle (IIP), selon le calendrier de Matasec.",
+   "source": {
+    "nom": "Matasec – Upcoming Events, December 2026",
+    "url": "https://matasec.substack.com/p/upcoming-events-december-2026"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "heure": "15:00",
+   "pays": "États-Unis",
+   "type": "indicateur",
+   "titre": "Prix immobiliers S&P/Case-Shiller et FHFA (octobre)",
+   "enjeu": "Évolution des prix des logements américains dans un contexte de taux longs proches de 5 % (4,98 % pour le 10 ans le 18 décembre, selon Reuters). Heure convertie depuis 9 h (heure de New York).",
+   "source": {
+    "nom": "Finviz – calendrier économique (semaine du 28 décembre 2026)",
+    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-28"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "heure": "15:45",
+   "pays": "États-Unis",
+   "type": "indicateur",
+   "titre": "Indice PMI de Chicago (décembre)",
+   "enjeu": "Climat des affaires dans la région de Chicago, publié le même jour que le compte rendu de la Fed. Heure convertie depuis 9 h 45 (heure de New York).",
+   "source": {
+    "nom": "Finviz – calendrier économique (semaine du 28 décembre 2026)",
+    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-28"
+   }
+  },
+  {
    "date": "2026-12-30",
    "heure": "20:00",
    "pays": "États-Unis",
@@ -128,10 +140,46 @@
    "pays": "Russie",
    "type": "banque centrale",
    "titre": "Résumé des débats de la Banque de Russie sur le taux directeur",
-   "enjeu": "Éclairage sur la décision attendue le 18 décembre, dernière réunion de l'année de la banque centrale russe.",
+   "enjeu": "Éclairage sur la décision du 18 décembre, dernière réunion de l'année de la banque centrale russe.",
    "source": {
     "nom": "Banque de Russie – calendrier des décisions de taux directeur 2026",
     "url": "https://cbr.ru/eng/dkp/cal_mp/"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "heure": "14:30",
+   "pays": "États-Unis",
+   "type": "indicateur",
+   "titre": "Inscriptions hebdomadaires au chômage (semaine au 26 décembre)",
+   "enjeu": "Dernier indicateur américain de l'année ; marché du travail suivi par la Fed après sa hausse de taux du 9 décembre. Heure convertie depuis 8 h 30 (heure de New York).",
+   "source": {
+    "nom": "Finviz – calendrier économique (semaine du 28 décembre 2026)",
+    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-28"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "heure": null,
+   "pays": "Inde",
+   "type": "indicateur",
+   "titre": "Déficit budgétaire indien d'avril à novembre (exercice 2026-2027)",
+   "enjeu": "Exécution budgétaire du gouvernement indien sur les huit premiers mois de l'exercice, selon le calendrier de Matasec.",
+   "source": {
+    "nom": "Matasec – Upcoming Events, December 2026",
+    "url": "https://matasec.substack.com/p/upcoming-events-december-2026"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "heure": null,
+   "pays": "États-Unis",
+   "type": "marchés",
+   "titre": "Jour de l'An : marchés américains fermés",
+   "enjeu": "Pas de publication ni de cotation à Wall Street (calendrier Finviz) ; la plupart des grandes places sont également fermées.",
+   "source": {
+    "nom": "Finviz – calendrier économique (semaine du 28 décembre 2026)",
+    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-28"
    }
   }
  ],
@@ -153,5 +201,5 @@
    }
   }
  ],
- "non_trouve": "Aucun rendez-vous économique notable sourcé pour le dimanche 20, du 26 au 29 décembre et le 31 décembre ; l'Insee n'annonce aucune publication du 21 au 24 décembre. Calendrier non élargi le 18 décembre au matin (recherches non renouvelées) : seuls les rendez-vous passés ont été retirés et la décision de la Banque du Japon complétée. Non vérifiés : fermeture des places européennes le 28/12 (Boxing Day reporté), séance écourtée du 31/12, éventuelle réunion de l'OPEP+ (aucune annoncée dans la fenêtre). Afrique : aucun rendez-vous sourcé dans la fenêtre (la Banque centrale d'Égypte s'est réunie le 17/12)."
+ "non_trouve": "Aucun rendez-vous économique notable sourcé pour le samedi 19, le dimanche 20, ni les 26 et 27 décembre (week-end et lendemain de Noël). Le recensement repose surtout sur les calendriers américains (Finviz, Réserve fédérale) et de Matasec : pas de calendrier européen ou de l'Insee consulté pour la période (recherche limitée le 19 décembre). Le dépôt d'un éventuel projet de loi spéciale en France (échéance au 19 décembre) a été retiré : le budget 2027 devait être adopté définitivement le 18 décembre, le gouvernement Lecornu faisant face à quatre motions de censure, selon Reuters via Boursorama. Non vérifiés : fermeture des places européennes le 28/12 (Boxing Day reporté), séance écourtée du 31/12, éventuelle réunion de l'OPEP+. Afrique : aucun rendez-vous sourcé dans la fenêtre. Les heures Finviz, données sans fuseau, sont supposées à l'heure de New York (+6 h à Paris)."
 }

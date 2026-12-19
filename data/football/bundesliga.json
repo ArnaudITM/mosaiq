@@ -3,7 +3,7 @@
  "nom": "Bundesliga",
  "pays": "Allemagne",
  "saison": "2026-27",
- "maj": "13e journée complète (vendredi 11 au dimanche 13 décembre 2026) ; les 18 clubs comptent 13 matchs. Matchs du dimanche selon Foot Mercato : Mayence 1-4 Fribourg, Hoffenheim 3-1 Bayern, Brême 0-3 Leverkusen. Évolution prolongée à la 13e journée. Buteurs et passeurs : relevés Foot Mercato consultés le lundi 14 décembre au matin (intègrent le doublé de Matanović et le but de Suzuki du dimanche)",
+ "maj": "14e journée en cours : un match joué le vendredi 18 décembre 2026, Bayern 2-0 Brême (Luis Díaz 13e sur passe d'Alphonso Davies, Upamecano 66e sur corner de Tom Bischof), selon bundesliga.com ; les huit autres matchs se jouent les 19 et 20 décembre. Bayern et Brême comptent 14 matchs, les autres clubs 13 ; le Bayern remonte provisoirement à la 2e place. Évolution laissée à la 13e journée tant que la 14e n'est pas complète. Buteurs et passeurs : relevés Foot Mercato du lundi 14 décembre au matin ; les buts de Díaz et Upamecano et les passes de Davies et Bischof du 18 décembre ne sont pas intégrés (totaux non vérifiés)",
  "classement": [
   {
    "pos": 1,
@@ -19,6 +19,18 @@
   },
   {
    "pos": 2,
+   "club": "Bayern",
+   "j": 14,
+   "g": 8,
+   "n": 5,
+   "p": 1,
+   "bp": 34,
+   "bc": 13,
+   "pts": 29,
+   "forme": "NNVDV"
+  },
+  {
+   "pos": 3,
    "club": "Leverkusen",
    "j": 13,
    "g": 9,
@@ -30,7 +42,7 @@
    "forme": "VVVVV"
   },
   {
-   "pos": 3,
+   "pos": 4,
    "club": "Fribourg",
    "j": 13,
    "g": 8,
@@ -40,18 +52,6 @@
    "bc": 14,
    "pts": 27,
    "forme": "VVNNV"
-  },
-  {
-   "pos": 4,
-   "club": "Bayern",
-   "j": 13,
-   "g": 7,
-   "n": 5,
-   "p": 1,
-   "bp": 32,
-   "bc": 13,
-   "pts": 26,
-   "forme": "VNNVD"
   },
   {
    "pos": 5,
@@ -80,14 +80,14 @@
   {
    "pos": 7,
    "club": "Brême",
-   "j": 13,
+   "j": 14,
    "g": 5,
    "n": 4,
-   "p": 4,
+   "p": 5,
    "bp": 25,
-   "bc": 23,
+   "bc": 25,
    "pts": 19,
-   "forme": "DVNDD"
+   "forme": "VNDDD"
   },
   {
    "pos": 8,
@@ -387,52 +387,12 @@
   }
  ],
  "derniere_journee": {
-  "label": "13e journée (vendredi 11 au dimanche 13 décembre 2026)",
+  "label": "14e journée (en cours : match du vendredi 18 décembre 2026 ; suite les 19 et 20 décembre)",
   "matchs": [
    {
-    "dom": "Hambourg",
-    "ext": "Schalke",
-    "score": "1-3"
-   },
-   {
-    "dom": "Stuttgart",
-    "ext": "Union Berlin",
-    "score": "2-1"
-   },
-   {
-    "dom": "Dortmund",
-    "ext": "Augsbourg",
-    "score": "4-2"
-   },
-   {
-    "dom": "Paderborn",
-    "ext": "Elversberg",
-    "score": "1-4"
-   },
-   {
-    "dom": "Cologne",
-    "ext": "Leipzig",
-    "score": "4-1"
-   },
-   {
-    "dom": "Gladbach",
-    "ext": "Francfort",
-    "score": "2-2"
-   },
-   {
-    "dom": "Mayence",
-    "ext": "Fribourg",
-    "score": "1-4"
-   },
-   {
-    "dom": "Hoffenheim",
-    "ext": "Bayern",
-    "score": "3-1"
-   },
-   {
-    "dom": "Brême",
-    "ext": "Leverkusen",
-    "score": "0-3"
+    "dom": "Bayern",
+    "ext": "Brême",
+    "score": "2-0"
    }
   ]
  },
@@ -519,6 +479,18 @@
   }
  },
  "sources": [
+  {
+   "nom": "Bundesliga – Bayern 2-0 Werder Brême, compte rendu de la 14e journée (18 déc. 2026)",
+   "url": "https://www.bundesliga.com/de/bundesliga/news/fc-bayern-muenchen-sv-werder-bremen-spieltag-14-spielbericht-highlights-40477"
+  },
+  {
+   "nom": "ZDFheute – Le Bayern bat le Werder (18 déc. 2026)",
+   "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-fc-bayern-muenchen-sv-werder-bremen-spieltag-14-100.html"
+  },
+  {
+   "nom": "Foot Mercato – résultats du mardi 15 au jeudi 17 décembre 2026 (aucun match de Bundesliga)",
+   "url": "https://www.footmercato.net/live/2026-12-16"
+  },
   {
    "nom": "Foot Mercato – résultats du dimanche 13 décembre 2026 avec buteurs (Mayence 1-4 Fribourg, Hoffenheim 3-1 Bayern, Brême 0-3 Leverkusen)",
    "url": "https://www.footmercato.net/live/2026-12-13"

@@ -1,5 +1,5 @@
 {
- "maj": "14 décembre 2026, 5h30 – Classement ATP : la page officielle (atptour.com) affichait encore, lors de la dernière consultation, le classement du 7 décembre ; aucune nouvelle publication vérifiée à l'heure de la mise à jour : top 20 ATP et Français du top 100 inchangés (Fils 6e, Van Assche 33e, Humbert 38e, Halys 45e, Géa 48e, Rinderknech 57e, Mannarino 59e, Atmane 75e, Droguet 80e, Jacquet 86e, Bonzi 93e). Top 20 WTA tel que consulté sur wtatennis.com le 7 décembre ; Françaises du top 100 : Parry (34e) confirmée, Jeanjean et Ferro non revérifiées. Next Gen ATP Finals (9-13 décembre, Reggio de Calabre) : Martin Landaluce titré dimanche en battant Darwin Blanch 4-0, 4-2, 3-4 (4), 4-2, invaincu de la semaine, selon l'ATP ; demi-finales samedi : Landaluce bat Sakamoto, Blanch bat Kumstat (ATP). Six Kings Slam : 27, 28 et 30 décembre à Riyad, Medvedev remplaçant Sinner (Tennis Uptodate, A Digital Boom). Exhibition Alcaraz-Fonseca du 12 décembre à São Paulo : résultat non vérifié. Prochaines échéances : ATP Awards à partir du 14 décembre, Six Kings Slam, United Cup (1er-10 janvier) et Open d'Australie (17-31 janvier).",
+ "maj": "19 décembre 2026, 5h30 – Classements ATP et WTA non revérifiés à l'heure de la mise à jour (intersaison) : top 20 et Français du top 100 conservés tels que publiés le 7 décembre (Fils 6e, Van Assche 33e, Humbert 38e, Halys 45e, Géa 48e, Rinderknech 57e, Mannarino 59e, Atmane 75e, Droguet 80e, Jacquet 86e, Bonzi 93e ; Parry 34e). Nouveau : bilan 2026 et perspectives 2027 publiés vendredi 18 décembre par la WTA (AP via NBC Sports). Événement phare à venir : Six Kings Slam (27, 28 et 30 décembre à Riyad, Medvedev remplaçant Sinner, selon Tennis Uptodate), puis United Cup (1er-10 janvier) et Open d'Australie (17-31 janvier). Next Gen ATP Finals (13 décembre) : Martin Landaluce titré face à Darwin Blanch, selon l'ATP.",
  "atp": {
   "date": "7 décembre 2026 (classement officiel ATP)",
   "top": [
@@ -327,89 +327,51 @@
   ]
  },
  "evenement": {
-  "nom": "Next Gen ATP Finals 2026",
-  "lieu": "PalaCalafiore, Reggio de Calabre (Italie)",
-  "dates": "9-13 décembre 2026",
+  "nom": "Six Kings Slam 2026 (exhibition)",
+  "lieu": "Riyad (Arabie saoudite)",
+  "dates": "27, 28 et 30 décembre 2026",
   "groupes": [
    {
-    "nom": "Groupe Rouge",
+    "nom": "Plateau",
     "joueurs": [
-     "Martin Landaluce (ESP)",
-     "Federico Cina (ITA)",
-     "Darwin Blanch (USA)",
-     "Joel Schwaerzler (AUT)"
-    ]
-   },
-   {
-    "nom": "Groupe Bleu",
-    "joueurs": [
-     "Moïse Kouamé (FRA)",
-     "Rei Sakamoto (JPN)",
-     "Jan Kumstat (CZE)",
-     "Pierluigi Basile (ITA)"
+     "Carlos Alcaraz (ESP)",
+     "Novak Djokovic (SRB)",
+     "Alexander Zverev (GER)",
+     "Taylor Fritz (USA)",
+     "Alex de Minaur (AUS)",
+     "Daniil Medvedev (RUS)"
     ]
    }
   ],
-  "groupes_note": "Composition des groupes selon Last Word on Tennis ; huit joueurs de 20 ans et moins, matchs en sets de 4 jeux. Qualifiés pour les demi-finales : Landaluce et Blanch (Rouge), Kumstat et Sakamoto (Bleu), selon l'ATP et Tennis Majors. Seul Français, Moïse Kouamé a été éliminé en phase de groupes (une victoire, deux défaites).",
-  "qualifies": [
-   "Martin Landaluce",
-   "Darwin Blanch",
-   "Jan Kumstat",
-   "Rei Sakamoto"
+  "groupes_note": "Plateau selon Tennis Uptodate (29 nov. 2026) ; tableau et horaires non publiés ou non vérifiés à l'heure de la mise à jour. Exhibition reportée d'octobre en raison du conflit au Moyen-Orient, selon la même source.",
+  "qualifies": [],
+  "remplacants": [
+   "Daniil Medvedev (remplace Jannik Sinner, forfait après une opération du genou)"
   ],
-  "remplacants": [],
   "programme": [
    {
-    "date": "9 décembre",
+    "date": "27 décembre",
     "matchs": [
-     "Groupe Bleu : Kouamé bat Basile (huit balles de match sauvées, selon l'ATP)"
+     "Programme à confirmer"
     ]
    },
    {
-    "date": "10 décembre",
+    "date": "28 décembre",
     "matchs": [
-     "Groupe Bleu : Kumstat bat Kouamé 4-0, 4-1, 4-2"
+     "Programme à confirmer"
     ]
    },
    {
-    "date": "11 décembre",
+    "date": "30 décembre",
     "matchs": [
-     "Groupe Bleu : Sakamoto bat Kouamé 4-3 (4), 4-2, 4-1",
-     "Groupe Rouge : Blanch bat Schwaerzler 4-1, 2-4, 4-3, 4-3"
-    ]
-   },
-   {
-    "date": "12 décembre",
-    "matchs": [
-     "Demi-finale : Landaluce bat Sakamoto 4-0, 3-4 (4), 4-2, 4-3 (4)",
-     "Demi-finale : Blanch bat Kumstat 1-4, 4-1, 4-3 (7), 4-2"
-    ]
-   },
-   {
-    "date": "13 décembre",
-    "matchs": [
-     "Finale : Landaluce bat Blanch 4-0, 4-2, 3-4 (4), 4-2"
+     "Finale (programme à confirmer)"
     ]
    }
   ],
-  "resultats": [
-   "13 décembre – Finale : Martin Landaluce bat Darwin Blanch 4-0, 4-2, 3-4 (4), 4-2 en 89 minutes (ATP)",
-   "12 décembre – Demi-finale : Darwin Blanch bat Jan Kumstat 1-4, 4-1, 4-3 (7), 4-2 (ATP)",
-   "12 décembre – Demi-finale : Martin Landaluce bat Rei Sakamoto 4-0, 3-4 (4), 4-2, 4-3 (4) (ATP)",
-   "11 décembre – Groupe Bleu : Rei Sakamoto bat Moïse Kouamé 4-3 (4), 4-2, 4-1 (Tennis Majors)",
-   "11 décembre – Groupe Rouge : Darwin Blanch bat Joel Schwaerzler 4-1, 2-4, 4-3, 4-3 (ATP)",
-   "10 décembre – Groupe Bleu : Jan Kumstat bat Moïse Kouamé 4-0, 4-1, 4-2 (ATP)",
-   "9 décembre – Groupe Bleu : Moïse Kouamé bat Pierluigi Basile (ATP)"
-  ],
-  "texte": "L'Espagnol Martin Landaluce, tête de série n°1, a remporté dimanche les Next Gen ATP Finals à Reggio de Calabre en battant l'Américain Darwin Blanch 4-0, 4-2, 3-4 (4), 4-2 en 89 minutes, selon l'ATP, qui souligne qu'il a traversé la semaine sans perdre un match. Il avait déjà battu Blanch en phase de groupes (4-1, 4-2, 4-3), selon Tennis Temple. En demi-finales samedi, Landaluce avait éliminé le Japonais Rei Sakamoto et Blanch le Tchèque Jan Kumstat, selon l'ATP. Il succède à l'Américain Learner Tien, vainqueur en 2025."
+  "resultats": [],
+  "texte": "Le Six Kings Slam, exhibition reportée d'octobre en raison du conflit au Moyen-Orient, se disputera les 27, 28 et 30 décembre à Riyad, selon Tennis Uptodate. Jannik Sinner, forfait après une opération du genou, y est remplacé par Daniil Medvedev ; Carlos Alcaraz, Novak Djokovic, Alexander Zverev, Taylor Fritz et Alex de Minaur complètent le plateau, selon la même source. La saison officielle reprendra avec la United Cup (1er-10 janvier, Perth et Sydney)."
  },
  "calendrier": [
-  {
-   "dates": "à partir du 14 décembre 2026",
-   "nom": "Semaine des ATP Awards (dont le prix Stefan Edberg du fair-play)",
-   "lieu": "en ligne (ATP)",
-   "type": "ATP Awards"
-  },
   {
    "dates": "27, 28 et 30 décembre 2026",
    "nom": "Six Kings Slam (Alcaraz, Djokovic, Zverev, Fritz, De Minaur, Medvedev ; Sinner forfait)",
@@ -430,6 +392,14 @@
   }
  ],
  "infos": [
+  {
+   "titre": "La WTA annonce une saison 2026 record et reprend la main sur ses droits médias",
+   "texte": "La WTA a présenté vendredi le bilan d'une saison 2026 record et prévoit une croissance record de ses revenus en 2027, en misant sur le contrôle direct de ses droits médias, de la production des retransmissions et des WTA Finals, rapporte l'agence AP. Les gains des joueuses ont atteint 283 millions de dollars (contre 249 millions) et l'affluence un record de 4,6 millions de spectateurs (+12 %), selon la même source. Elena Rybakina a dominé le classement des gains de la saison avec plus de 11 millions de dollars. À partir de 2027, tous les WTA 1000 combinés et disputés sur deux semaines offriront des gains égaux aux hommes et aux femmes, selon AP.",
+   "source": {
+    "nom": "NBC Sports (AP) – La WTA mise sur ses droits médias et prévoit des revenus record en 2027 (18 déc. 2026)",
+    "url": "https://nbcsports.com/tennis/news/wta-bets-on-taking-media-rights-in-house-as-it-forecasts-record-2027-revenue"
+   }
+  },
   {
    "titre": "Next Gen ATP Finals : Landaluce sacré, invaincu",
    "texte": "Martin Landaluce a remporté dimanche les Next Gen ATP Finals à Reggio de Calabre en battant Darwin Blanch 4-0, 4-2, 3-4 (4), 4-2, selon l'ATP, qui précise que l'Espagnol de 20 ans a terminé la semaine invaincu. La veille, il avait battu Rei Sakamoto 4-0, 3-4 (4), 4-2, 4-3 (4) en demi-finale, tandis que Blanch avait renversé Jan Kumstat 1-4, 4-1, 4-3 (7), 4-2, selon l'ATP et Tennis Majors. Le Français Moïse Kouamé avait été éliminé en phase de groupes.",
@@ -640,6 +610,10 @@
   }
  ],
  "sources": [
+  {
+   "nom": "NBC Sports (AP) – La WTA mise sur ses droits médias et prévoit des revenus record en 2027 (18 déc. 2026)",
+   "url": "https://nbcsports.com/tennis/news/wta-bets-on-taking-media-rights-in-house-as-it-forecasts-record-2027-revenue"
+  },
   {
    "nom": "ATP Tour – Landaluce remporte les Next Gen ATP Finals (13 déc. 2026)",
    "url": "https://www.atptour.com/en/news/landaluce-blanch-next-gen-atp-finals-2026-final-sunday"

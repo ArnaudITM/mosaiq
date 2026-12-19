@@ -1,6 +1,6 @@
 {
  "top14": {
-  "maj": "après la 11e journée complète (saison 2026-2027), Toulon ayant battu Bordeaux-Bègles 20-6 avec le bonus offensif dimanche 6 décembre – classement repris de Sports Infos (ski-nordique.net), concordant avec le calcul de Mosaiq à partir du classement de la 10e journée et des scores publiés par RugbyPass, Sud Radio, Rugbyscope et Orange Sports. Classement officiel LNR non consulté ; égalités (Bordeaux-Bègles, Montpellier, Lyon à 32 points ; Perpignan et Vannes à 16) départagées selon cette source. Pas de Top 14 le week-end des 11-13 décembre (2e journée des Coupes d'Europe). Champions Cup, selon RugbyPass : vendredi, Glasgow 43-12 Pau et Stade Français 31-38 Northampton ; samedi, Lions 7-28 Toulouse, Leicester 28-14 Clermont, Montpellier 26-29 Bulls et Saracens 26-29 La Rochelle ; dimanche, Bordeaux-Bègles 31-17 Stormers et Racing 92 52-24 Gloucester. Challenge Cup, selon RugbyPass : samedi, Ulster 29-14 Bayonne, Benetton 43-19 Lyon, Toulon 33-15 Black Lion, Newcastle 52-38 Castres ; dimanche, Vannes 22-20 Edinburgh et Perpignan 54-19 Zebre. 12e journée de Top 14 les 19 et 20 décembre (LNR).",
+  "maj": "après la 11e journée complète (saison 2026-2027), Toulon ayant battu Bordeaux-Bègles 20-6 avec le bonus offensif dimanche 6 décembre – classement repris de Sports Infos (ski-nordique.net), concordant avec le calcul de Mosaiq à partir du classement de la 10e journée et des scores publiés par RugbyPass, Sud Radio, Rugbyscope et Orange Sports. Classement officiel LNR non consulté ; égalités (Bordeaux-Bègles, Montpellier, Lyon à 32 points ; Perpignan et Vannes à 16) départagées selon cette source. Pas de Top 14 le week-end des 11-13 décembre (2e journée des Coupes d'Europe). Champions Cup, selon RugbyPass : vendredi, Glasgow 43-12 Pau et Stade Français 31-38 Northampton ; samedi, Lions 7-28 Toulouse, Leicester 28-14 Clermont, Montpellier 26-29 Bulls et Saracens 26-29 La Rochelle ; dimanche, Bordeaux-Bègles 31-17 Stormers et Racing 92 52-24 Gloucester. Challenge Cup, selon RugbyPass : samedi, Ulster 29-14 Bayonne, Benetton 43-19 Lyon, Toulon 33-15 Black Lion, Newcastle 52-38 Castres ; dimanche, Vannes 22-20 Edinburgh et Perpignan 54-19 Zebre. 12e journée de Top 14 les 19 et 20 décembre (LNR). Mise à jour du 19 décembre : 12e journée non encore disputée à l'heure de la mise à jour ; Stade Français-Toulouse se joue au Stade de France samedi à 21h (Le Rugbynistère).",
   "classement": [
    {
     "pos": 1,
@@ -130,7 +130,7 @@
      "ext": "Vannes"
     },
     {
-     "date": "samedi 19 décembre, 21h",
+     "date": "samedi 19 décembre, 21h (Stade de France)",
      "dom": "Stade Français",
      "ext": "Toulouse"
     },
@@ -192,6 +192,14 @@
   "texte": "Le XV de France a remporté le premier Championnat des nations en battant l'Afrique du Sud 40-34 dimanche 29 novembre à Twickenham, selon Sky Sports et ABC News : menés après un retour sud-africain en seconde période, les Bleus l'ont emporté sur un essai de Théo Attissogbe dans le temps additionnel. Thomas Ramos a réussi quatre transformations et quatre pénalités, selon Sky Sports. Bilan des Bleus dans la compétition : six victoires et une défaite (34-32 en Nouvelle-Zélande en juillet)."
  },
  "infos": [
+  {
+   "titre": "Top 14 : le Clasico Stade Français-Toulouse au Stade de France",
+   "texte": "Le Stade Français reçoit Toulouse samedi à 21h au Stade de France pour la 12e journée du Top 14, rapporte Le Rugbynistère. Toulouse (37 points) partage la tête avec Pau, qui se déplace dimanche à Bordeaux-Bègles ; le Stade Français, 10e avec 21 points, n'a plus gagné en championnat depuis le 31 octobre, selon la même source, qui précise que Toulouse a remporté les cinq derniers Clasicos.",
+   "source": {
+    "nom": "Le Rugbynistère – Stade Français-Stade Toulousain : horaire du Clasico de la 12e journée (15 déc. 2026)",
+    "url": "https://www.lerugbynistere.fr/news/stade-francais-stade-toulousain-a-quelle-heure-et-sur-quelle-chaine-voir-le-clasico-de-la-12e-journee-de-top-14/"
+   }
+  },
   {
    "titre": "Champions Cup : Bordeaux-Bègles et le Racing 92 s'imposent dimanche",
    "texte": "Bordeaux-Bègles a battu les Stormers 31-17 dimanche au stade Chaban-Delmas lors de la 2e journée de Champions Cup, avec notamment un doublé de Pablo Uberti, selon RugbyPass. En soirée, le Racing 92 a largement battu Gloucester 52-24, selon la même source. Sur le week-end, les clubs français ont remporté quatre de leurs huit matchs de Champions Cup (Toulouse, La Rochelle, Bordeaux-Bègles, Racing 92), d'après les scores publiés par RugbyPass.",
@@ -330,6 +338,10 @@
   }
  ],
  "sources": [
+  {
+   "nom": "Le Rugbynistère – Stade Français-Stade Toulousain : horaire du Clasico de la 12e journée (15 déc. 2026)",
+   "url": "https://www.lerugbynistere.fr/news/stade-francais-stade-toulousain-a-quelle-heure-et-sur-quelle-chaine-voir-le-clasico-de-la-12e-journee-de-top-14/"
+  },
   {
    "nom": "RugbyPass – Bordeaux-Bègles 31-17 Stormers, Champions Cup, 2e journée (13 déc. 2026)",
    "url": "https://www.rugbypass.com/fr/live/bordeaux-vs-stormers/"

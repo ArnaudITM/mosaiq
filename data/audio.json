@@ -1,5 +1,49 @@
 {
  "editions": {
+  "2026-12-19": {
+   "fichier": "2026-12-19.mp3",
+   "duree": "4 min 31",
+   "secondes": 271,
+   "voix": "Romain (ElevenLabs)",
+   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le samedi 19 décembre 2026. Au sommaire ce matin… Ormuz : huit pétroliers frappés. Le budget 2027 adopté. Et l'ONU acte le départ de la Finul, la force des Nations unies au Liban.\n\nDans le Golfe, au moins 8 pétroliers ont été frappés en 24 heures, mercredi et jeudi. Un record depuis le début de la guerre en février, selon des sources de sécurité maritime citées par Reuters. Les Gardiens de la révolution affirment que 4 navires ont explosé sur des mines, et annoncent « une nouvelle phase » de contrôle du trafic. Le commandement militaire américain conteste la présence de mines dans les couloirs principaux. Et les lectures divergent. Côté américain, on juge « creuses » les menaces de Téhéran. Pour les Gardiens de la révolution, les navires touchés empruntaient des routes non autorisées. Chez les analystes du transport maritime, l'Iran frapperait pour pousser les monarchies du Golfe à convaincre Washington de lever le blocus. Ailleurs dans le monde… Le Conseil de sécurité de l'ONU a adopté la résolution qui encadre le retrait de la Finul du Liban d'ici à la fin de 2027. 13 voix pour… la Russie et la Chine se sont abstenues. Et en Ukraine, Volodymyr Zelensky indique que la trêve des fêtes s'appliquera à la mer Noire.\n\nEn France, les budgets 2027 de l'État et de la Sécurité sociale sont définitivement adoptés. Vendredi soir, l'Assemblée a rejeté les 4 dernières motions de censure. Le Premier ministre, Sébastien Lecornu, annonce qu'il saisira lui-même le Conseil constitutionnel. … À Paris, la justice confirme l'interdiction du cortège prévu ce samedi entre République et Nation. Gilets jaunes, lycéens, étudiants et CGT-Paris appellent à manifester contre la vie chère.\n\nEn Côte d'Ivoire, la justice a annulé la réélection de Tidjane Thiam à la tête du PDCI, le principal parti d'opposition. Le parti fait appel. En République démocratique du Congo, Ebola progresse au Nord-Kivu : 33 nouveaux cas confirmés en 24 heures. En Somalie, Mogadiscio dénonce une « violation flagrante » de sa souveraineté, après la nomination par les Émirats arabes unis d'un représentant au Somaliland. En Zambie, le choléra a fait 111 morts.\n\nDans les Outre-mer… À Mayotte, le Smic horaire passera à 10,03 euros au 1er janvier, une hausse de 3,3 %. Et en Martinique, la population a perdu 5 100 habitants en 6 ans, selon l'Institut national de la statistique.\n\nCôté économie, le CAC 40 a gagné 0,99 % vendredi… mais il recule de 0,92 % sur la semaine. À Wall Street, le Nasdaq a pris 1,92 %. La Banque du Japon relève son taux directeur à 1,5 %, son plus haut niveau depuis environ 31 ans. En tech et sciences, un pirate se faisant passer pour un recruteur a piégé un développeur de 1Password… et poussé du code malveillant jusqu'en production. Selon l'entreprise, le contenu des coffres-forts n'a pas été exposé. Et à Kourou, Ariane 6 reporte le lancement du satellite météo Metop-SG-B1.\n\nEn culture, le chanteur et compositeur William Sheller est mort jeudi, à 80 ans. L'auteur d'« Un homme heureux » est mort « subitement dans son sommeil », a indiqué sa fille. Et le prix de la littérature arabe 2026 récompense l'Algérienne Inam Bioud, pour « Houaria ».\n\nPour finir, le sport. En handball, les Bleues sont en finale de l'Euro. Elles ont battu la Norvège, tenante du titre, 33 à 32 après prolongation. Elles affronteront l'Allemagne dimanche. En Coupe de France de football, Nantes a été éliminé par Versailles, 3 à 0. Et en basket, les Spurs de Victor Wembanyama ont perdu 107 à 111 contre Chicago, malgré ses 28 points et 13 rebonds.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
+   "chapitres": [
+    {
+     "id": "monde",
+     "debut": 23.53,
+     "fin": 85.89
+    },
+    {
+     "id": "france",
+     "debut": 85.99,
+     "fin": 116.83
+    },
+    {
+     "id": "afrique",
+     "debut": 116.93,
+     "fin": 148.17
+    },
+    {
+     "id": "outremer",
+     "debut": 148.27,
+     "fin": 166.39
+    },
+    {
+     "id": "eco",
+     "debut": 166.49,
+     "fin": 207.25
+    },
+    {
+     "id": "culture",
+     "debut": 207.35,
+     "fin": 226.83
+    },
+    {
+     "id": "sport",
+     "debut": 226.93,
+     "fin": 254.97
+    }
+   ]
+  },
   "2026-12-18": {
    "fichier": "2026-12-18.mp3",
    "duree": "4 min 09",
@@ -263,51 +307,7 @@
      "fin": 255.45
     }
    ]
-  },
-  "2026-12-12": {
-   "fichier": "2026-12-12.mp3",
-   "duree": "4 min 37",
-   "secondes": 277,
-   "voix": "Romain (ElevenLabs)",
-   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le samedi 12 décembre. Au sommaire ce matin… En Ukraine, Donald Trump annonce deux trêves des fêtes et un échange de 3 404 prisonniers, alors que 26 personnes ont été tuées à Zaporijjia. Au Yémen, la guerre entre les Houthis et la coalition saoudienne s'étend jusqu'à Riyad. Et à deux jours du G20 de Miami, Donald Trump impose un agenda resserré et un format inédit.\n\nLe G20 se réunit les 14 et 15 décembre au Trump National Doral, le complexe de golf du président américain, près de Miami. L'Afrique du Sud n'est pas invitée. La Russie sera représentée par Sergueï Lavrov. Et les lectures divergent. À Washington, Marco Rubio parle d'un « nouveau G20 », délesté du climat, de la dette et du développement. Pour l'économiste Gary Clyde Hufbauer, le risque est celui d'un « accident ferroviaire à Miami ». Et pour des analystes du Sud global, l'exclusion de l'Afrique du Sud crée un précédent. Ailleurs dans le monde… Donald Trump affirme que Vladimir Poutine a accepté deux trêves des fêtes, pour le Nouvel An et le Noël orthodoxe. Aucune confirmation du Kremlin n'a été trouvée. Le même jour, des frappes russes sur deux bus à Zaporijjia ont fait 26 morts. Au Yémen, une attaque houthie contre la Kingdom Tower de Riyad a fait 13 blessés mercredi.\n\nEn France, les deux motions de censure de la gauche contre le budget de la Sécurité sociale ont été rejetées vendredi, faute de soutien du Rassemblement national. Sébastien Lecornu a aussitôt engagé deux nouveaux 49-3. Les nouvelles motions de censure seront examinées lundi matin. Présidentielle : David Lisnard tient dimanche à Lyon son premier grand meeting. Le maire de Cannes, candidat de Nouvelle Énergie, est crédité de 16 % par un sondage Toluna Harris Interactive.\n\nEn Angola, le Mouvement populaire de libération de l'Angola, au pouvoir depuis 1975, désigne Manuel Homem, 47 ans, pour la présidentielle d'août 2027. Au Nigeria, Aliko Dangote annonce 67,9 milliards de dollars d'investissements sur 4 ans, notamment dans le raffinage. En Égypte, six journalistes du site de vérification Matsadaash sont renvoyés devant une cour antiterroriste. Première audience le 13 décembre. Au Cameroun, le gouvernement demande au Conseil constitutionnel d'annuler, à Yaoundé, la liste sur laquelle figure l'opposant Maurice Kamto.\n\nDans les Outre-mer… En Martinique, Emmanuel Macron a annoncé vendredi de nouveaux moyens contre le narcotrafic, dont un deuxième avion des douanes, et 16 millions d'euros supplémentaires pour l'agriculture des Antilles. À Mayotte, l'eau du robinet est déconseillée dans 9 communes, après la détection de manganèse. Même bouillie, elle ne doit pas être bue.\n\nCôté économie, le CAC 40 a cédé 0,37 % vendredi. À New York, le Nasdaq a rebondi de 1,09 %. Le Brent a chuté d'environ 5,5 %, autour de 85 dollars le baril, sur des espoirs d'apaisement avec l'Iran. Et Ubisoft a encore gagné 9,9 %, après l'apport de 448 millions d'euros de Tencent. En tech et sciences, l'allemand Black Forest Labs rachète la start-up zurichoise mimic robotics, qui conçoit des mains robotisées. Et au Kenya, des chercheurs publient un jeu de données pour suivre la reforestation de la forêt de Kieni.\n\nEn culture, le semba angolais, genre musical né dans les quartiers populaires de Luanda, entre au patrimoine culturel immatériel de l'Unesco. Et le 90e prix Louis-Delluc distingue « Notre Salut », d'Emmanuel Marre… et, pour un premier film, « La Gradiva », de Marine Atlan.\n\nPour finir, le sport. En finale de la NBA Cup, Boston bat San Antonio 94 à 84, malgré 30 points de Victor Wembanyama. En Ligue 1, Auxerre et Toulouse font match nul, 1 à 1. Et en rugby, en Champions Cup, Pau a été battu 43 à 12 par Glasgow.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
-   "chapitres": [
-    {
-     "id": "monde",
-     "debut": 32.25,
-     "fin": 87.41
-    },
-    {
-     "id": "france",
-     "debut": 87.51,
-     "fin": 118.75
-    },
-    {
-     "id": "afrique",
-     "debut": 118.85,
-     "fin": 157.45
-    },
-    {
-     "id": "outremer",
-     "debut": 157.55,
-     "fin": 181.43
-    },
-    {
-     "id": "eco",
-     "debut": 181.53,
-     "fin": 219.97
-    },
-    {
-     "id": "culture",
-     "debut": 220.07,
-     "fin": 239.71
-    },
-    {
-     "id": "sport",
-     "debut": 239.81,
-     "fin": 261.05
-    }
-   ]
   }
  },
- "maj": "2026-12-18"
+ "maj": "2026-12-19"
 }

@@ -3,31 +3,31 @@
  "nom": "Serie A",
  "pays": "Italie",
  "saison": "2026-27",
- "maj": "15e journée terminée (vendredi 11 au lundi 14 décembre 2026) ; les 20 clubs comptent 15 matchs. Derniers matchs intégrés, lundi 14 décembre, selon Foot Mercato : Atalanta 3-0 Genoa (Elmas 28e, Krstović 56e, Scamacca 90e+1) et Juventus 1-2 Monza (Woltemade 35e ; I. Touré 77e, Gatti contre son camp 87e). Évolution prolongée à la 15e journée. À points égaux, ordre à la différence de buts puis aux buts marqués. Buteurs : relevé Foot Mercato du lundi 14 décembre au matin complété avec le but de Krstović (10) ; les totaux d'Elmas, Scamacca, Woltemade et I. Touré n'ont pas été vérifiés. Passeurs : relevé Foot Mercato du 14 décembre au matin, passes décisives du lundi non intégrées",
+ "maj": "16e journée en cours : deux matchs joués le vendredi 18 décembre 2026, Frosinone 2-6 Lazio (Dele-Bashiru 29e, Isaksen 44e, Rovella 46e et 55e, Zaccagni 63e, Frattesi 64e ; Raimondo s.p. 82e, Schmid 86e, selon l'ANSA) et Lecce 1-5 Inter (F. Esposito 15e, Barella 17e et 43e, Geubbels 56e, Thuram 64e, Bonny 83e, selon l'ANSA) ; les huit autres matchs se jouent les 19 et 20 décembre. Lazio et Inter (ainsi que Frosinone et Lecce) comptent 16 matchs, les autres clubs 15. Évolution laissée à la 15e journée tant que la 16e n'est pas complète. À points égaux, ordre à la différence de buts puis aux buts marqués. Buteurs : relevé Foot Mercato mis à jour après les matchs du vendredi 18 décembre (Thuram 10, F. Esposito 9, Raimondo 9, Isaksen 6, Frattesi 6, Zaccagni 5). Passeurs : relevé Foot Mercato du 14 décembre, passes décisives des 14 et 18 décembre non intégrées",
  "classement": [
   {
    "pos": 1,
    "club": "Lazio",
-   "j": 15,
-   "g": 12,
+   "j": 16,
+   "g": 13,
    "n": 3,
    "p": 0,
-   "bp": 34,
-   "bc": 13,
-   "pts": 39,
-   "forme": "NVVNV"
+   "bp": 40,
+   "bc": 15,
+   "pts": 42,
+   "forme": "VVNVV"
   },
   {
    "pos": 2,
    "club": "Inter",
-   "j": 15,
-   "g": 10,
+   "j": 16,
+   "g": 11,
    "n": 4,
    "p": 1,
-   "bp": 43,
-   "bc": 24,
-   "pts": 34,
-   "forme": "VNVNN"
+   "bp": 48,
+   "bc": 25,
+   "pts": 37,
+   "forme": "NVNNV"
   },
   {
    "pos": 3,
@@ -68,14 +68,14 @@
   {
    "pos": 6,
    "club": "Frosinone",
-   "j": 15,
+   "j": 16,
    "g": 8,
    "n": 3,
-   "p": 4,
-   "bp": 35,
-   "bc": 26,
+   "p": 5,
+   "bp": 37,
+   "bc": 32,
    "pts": 27,
-   "forme": "DDVNV"
+   "forme": "DVNVD"
   },
   {
    "pos": 7,
@@ -176,14 +176,14 @@
   {
    "pos": 15,
    "club": "Lecce",
-   "j": 15,
+   "j": 16,
    "g": 4,
    "n": 1,
-   "p": 10,
-   "bp": 14,
-   "bc": 28,
+   "p": 11,
+   "bp": 15,
+   "bc": 33,
    "pts": 13,
-   "forme": "NDDVD"
+   "forme": "DDVDD"
   },
   {
    "pos": 16,
@@ -258,24 +258,24 @@
    "buts": 12
   },
   {
+   "joueur": "Marcus Thuram",
+   "club": "Inter",
+   "buts": 10
+  },
+  {
    "joueur": "Nikola Krstović",
    "club": "Atalanta",
    "buts": 10
   },
   {
-   "joueur": "Marcus Thuram",
-   "club": "Inter",
-   "buts": 9
-  },
-  {
    "joueur": "Antonio Raimondo",
    "club": "Frosinone",
-   "buts": 8
+   "buts": 9
   },
   {
    "joueur": "Francesco Pio Esposito",
    "club": "Inter",
-   "buts": 8
+   "buts": 9
   },
   {
    "joueur": "Lautaro Martínez",
@@ -313,8 +313,8 @@
    "buts": 6
   },
   {
-   "joueur": "Mirko Osmajić",
-   "club": "Genoa",
+   "joueur": "Gustav Isaksen",
+   "club": "Lazio",
    "buts": 6
   },
   {
@@ -323,13 +323,18 @@
    "buts": 6
   },
   {
-   "joueur": "Rodrigo Mora",
-   "club": "Roma",
-   "buts": 5
+   "joueur": "Mirko Osmajić",
+   "club": "Genoa",
+   "buts": 6
   },
   {
-   "joueur": "Gustav Isaksen",
+   "joueur": "Davide Frattesi",
    "club": "Lazio",
+   "buts": 6
+  },
+  {
+   "joueur": "Rodrigo Mora",
+   "club": "Roma",
    "buts": 5
   },
   {
@@ -343,7 +348,7 @@
    "buts": 5
   },
   {
-   "joueur": "Davide Frattesi",
+   "joueur": "Mattia Zaccagni",
    "club": "Lazio",
    "buts": 5
   },
@@ -436,57 +441,17 @@
   }
  ],
  "derniere_journee": {
-  "label": "15e journée (vendredi 11 au lundi 14 décembre 2026)",
+  "label": "16e journée (en cours : matchs du vendredi 18 décembre 2026 ; suite les 19 et 20 décembre)",
   "matchs": [
    {
-    "dom": "Udinese",
-    "ext": "Frosinone",
-    "score": "2-3"
-   },
-   {
-    "dom": "Cagliari",
-    "ext": "Venise",
-    "score": "0-0"
+    "dom": "Frosinone",
+    "ext": "Lazio",
+    "score": "2-6"
    },
    {
     "dom": "Lecce",
-    "ext": "Sassuolo",
-    "score": "0-1"
-   },
-   {
-    "dom": "Côme",
-    "ext": "Bologne",
-    "score": "2-1"
-   },
-   {
-    "dom": "Lazio",
-    "ext": "Roma",
-    "score": "2-1"
-   },
-   {
-    "dom": "Inter",
-    "ext": "Torino",
-    "score": "3-3"
-   },
-   {
-    "dom": "Parme",
-    "ext": "Fiorentina",
-    "score": "1-0"
-   },
-   {
-    "dom": "Naples",
-    "ext": "Milan",
-    "score": "1-1"
-   },
-   {
-    "dom": "Atalanta",
-    "ext": "Genoa",
-    "score": "3-0"
-   },
-   {
-    "dom": "Juventus",
-    "ext": "Monza",
-    "score": "1-2"
+    "ext": "Inter",
+    "score": "1-5"
    }
   ]
  },
@@ -581,16 +546,32 @@
  },
  "sources": [
   {
+   "nom": "ANSA – Frosinone-Lazio 2-6, chronique (18 déc. 2026)",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/frosinone-lazio-2-6-cronaca-e-foto_f8d1d2b7-6d61-447a-963e-7430dfc07e62.html"
+  },
+  {
+   "nom": "ESPN – Frosinone 2-6 Lazio, score final (18 déc. 2026)",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401875016/lazio-frosinone"
+  },
+  {
+   "nom": "ANSA – L'Inter répond à la Lazio : 5-1 à Lecce (18 déc. 2026)",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/linter-risponde-alla-lazio-con-unaltra-goleada-i-nerazzurri-si-impongono-a-lecce_a8a6d264-51f3-4d9c-970f-aa702f477687.html"
+  },
+  {
+   "nom": "Foot Mercato – buteurs Serie A 2026/2027 (relevé du 19 déc. 2026)",
+   "url": "https://www.footmercato.net/italie/serie-a/buteur"
+  },
+  {
+   "nom": "Foot Mercato – résultats du mardi 15 décembre 2026 (aucun match de Serie A)",
+   "url": "https://www.footmercato.net/live/2026-12-15"
+  },
+  {
    "nom": "Foot Mercato – résultats du lundi 14 décembre 2026 avec buteurs (Hull 2-0 Tottenham, Espanyol 1-1 Celta Vigo, Atalanta 3-0 Genoa, Juventus 1-2 Monza)",
    "url": "https://www.footmercato.net/live/2026-12-14"
   },
   {
    "nom": "Foot Mercato – résultats du dimanche 13 décembre 2026 avec buteurs (Lazio 2-1 Roma, Inter 3-3 Torino, Parme 1-0 Fiorentina, Naples 1-1 Milan)",
    "url": "https://www.footmercato.net/live/2026-12-13"
-  },
-  {
-   "nom": "Foot Mercato – buteurs Serie A 2026/2027 (relevé du 14 déc. 2026)",
-   "url": "https://www.footmercato.net/italie/serie-a/buteur"
   },
   {
    "nom": "Foot Mercato – passeurs Serie A 2026/2027 (relevé du 14 déc. 2026)",
