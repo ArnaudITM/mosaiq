@@ -1,5 +1,5 @@
 {
- "maj": "18 décembre 2026, 5h30 – classements finaux de la saison 2026 après le Grand Prix d'Abu Dhabi (manche 23/23, 6 décembre), calculés par Mosaiq à partir du classement après le Qatar et du résultat de la course (RaceFans) corrigé de la pénalité de 5 secondes infligée à Lando Norris (rétrogradé de la 4e à la 5e place, selon Formula1.com). Classements désormais définitifs : les commissaires ont rejeté samedi 12 décembre la demande de droit de révision de McLaren, la pénalité est maintenue et Red Bull (485) conserve la 3e place des constructeurs devant McLaren (484), selon Autosport ; la décision n'est pas susceptible d'appel. Totaux cohérents avec ceux publiés par GPFans. Calendrier 2027 (24 GP, publié le 16 septembre) ajouté d'après PlanetF1 et ESPN ; essais d'avant-saison à Bahreïn du 24 au 27 février. Mise à jour du 18 décembre : remise du trophée à Antonelli au gala FIA de Shanghai (12 décembre, GPFans, PlanetF1) ; démission de Fred Vasseur (Ferrari) rapportée par GPFans le 14 décembre, non recoupée.",
+ "maj": "20 décembre 2026, 5h30 – Hors saison. Classements finaux de la saison 2026 conservés (définitifs depuis le rejet, le 12 décembre, du droit de révision de McLaren, selon Autosport). Calendrier 2027 (24 GP) revérifié sur Formula1.com : ouverture à Bahreïn du 12 au 14 mars, essais d'avant-saison à Bahreïn du 24 au 27 février. Mise à jour du 20 décembre : la démission de Fred Vasseur (Ferrari), signalée le 14 décembre par GPFans, est confirmée par Formula1.com ; Benedetto Vigna assure l'intérim, Matteo Togninalli quitte aussi la Scuderia (18 décembre) et la Ferrari SF-27 sera présentée le 17 février.",
  "pilotes": [
   {
    "pos": 1,
@@ -383,7 +383,7 @@
    "fait": false
   }
  ],
- "titre": "Antonelli a reçu son trophée de champion du monde : Kimi Antonelli (Mercedes) s'est vu remettre samedi 12 décembre à Shanghai, lors du gala de remise des prix de la FIA, le trophée du titre 2026, rapportent GPFans et PlanetF1. Selon GPFans, le pilote italien de 20 ans, plus jeune champion de l'histoire de la F1, avait assuré le titre le 1er novembre à Mexico et termine avec 442 points et dix victoires, 101 points devant Max Verstappen ; il est le premier champion italien depuis Alberto Ascari en 1953. Le même jour, les commissaires du Grand Prix d'Abu Dhabi ont rejeté la demande de droit de révision de McLaren contre la pénalité de cinq secondes de Lando Norris, rapporte Autosport : Red Bull termine 3e des constructeurs avec 485 points, un de plus que McLaren, décision non susceptible d'appel. Ferrari a par ailleurs annoncé la démission avec effet immédiat de son directeur d'équipe Fred Vasseur, selon un récapitulatif d'actualité publié lundi 14 décembre par GPFans (information non recoupée par une seconde source à l'heure de la mise à jour). GPFans rapporte aussi que la chaîne allemande RTL ne se portera pas candidate aux droits de la F1, qui quittera la télévision gratuite en Allemagne à partir de 2028. La saison 2027 débutera le 14 mars à Bahreïn.",
+ "titre": "Ferrari sans directeur d'équipe, la SF-27 présentée le 17 février : Fred Vasseur, directeur de l'équipe depuis 2023, a quitté Ferrari avec effet immédiat pour des « raisons personnelles », confirme Formula1.com, qui indique que le PDG Benedetto Vigna assure l'intérim et que la Scuderia veut nommer un successeur avant la saison 2027. Selon Formula1.com, Vigna a annoncé le 16 décembre que la monoplace 2027 s'appellera SF-27 et sera dévoilée le 17 février à Maranello. Ferrari a annoncé le 18 décembre le départ de Matteo Togninalli, responsable de l'ingénierie de piste depuis 2015, selon la même source. Kimi Antonelli (Mercedes), sacré avec 442 points, a reçu son trophée de champion du monde le 12 décembre au gala de la FIA à Shanghai, rapportent GPFans et PlanetF1. Les essais d'avant-saison auront lieu à Bahreïn du 24 au 27 février, avant le premier Grand Prix, à Bahreïn, le 14 mars.",
  "francais": "Parti en pole position, la première de sa carrière, Isack Hadjar (Red Bull) a terminé 8e du Grand Prix d'Abu Dhabi dimanche, selon Formula1.com et RaceFans ; il finit la saison 8e du championnat avec 130 points. Mardi, il a signé le meilleur temps des essais post-saison à Yas Marina en 1'24\"870, avec 0\"582 d'avance sur Lando Norris, selon F1i. Pierre Gasly (Alpine), 9e dimanche malgré une pénalité de 5 secondes, achève la saison 10e avec 54 points. Esteban Ocon (Haas), qui ne courait plus, termine 17e avec 7 points.",
  "evolution": {
   "gps": [
@@ -516,6 +516,22 @@
   "note": "Cumul calculé à partir des résultats course et sprint du tableau Wikipedia (barème 25-18-15-12-10-8-6-4-2-1, sprint 8 à 1) jusqu'à Las Vegas, puis des résultats du GP du Qatar (Formula1.com) et du GP d'Abu Dhabi (RaceFans, corrigé de la pénalité de Norris annoncée par Formula1.com) ; les totaux concordent avec le classement officiel avant le Qatar."
  },
  "sources": [
+  {
+   "nom": "Formula1.com – Ferrari annonce un autre départ après celui de Vasseur (18 déc. 2026)",
+   "url": "https://www.formula1.com/en/latest/article/ferrari-announce-another-senior-departure-in-the-wake-of-vasseurs-resignation.4X6FSLAq0doHVRa0GbZKqf"
+  },
+  {
+   "nom": "Formula1.com – Vigna dévoile la date de présentation et le nom de la Ferrari 2027 (16 déc. 2026)",
+   "url": "https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk"
+  },
+  {
+   "nom": "Formula1.com – Vasseur réagit après sa démission de Ferrari (déc. 2026)",
+   "url": "https://www.formula1.com/en/latest/article/it-has-been-a-privilege-vasseur-issues-first-reaction-after-ferrari-resignation.6QFT3hixK8yIhX2qL3fIR6"
+  },
+  {
+   "nom": "Formula1.com – calendrier 2027 (consulté le 20 déc. 2026)",
+   "url": "https://www.formula1.com/en/racing/2027"
+  },
   {
    "nom": "GPFans – Kimi Antonelli reçoit le trophée de champion du monde F1 à Shanghai (12 déc. 2026)",
    "url": "https://www.gpfans.com/en/f1-news/1094180/kimi-antonelli-crowned-f1-world-champion-trophy-2026-shanghai-fia/"

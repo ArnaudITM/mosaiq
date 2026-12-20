@@ -3,7 +3,7 @@
  "nom": "Serie A",
  "pays": "Italie",
  "saison": "2026-27",
- "maj": "16e journée en cours : deux matchs joués le vendredi 18 décembre 2026, Frosinone 2-6 Lazio (Dele-Bashiru 29e, Isaksen 44e, Rovella 46e et 55e, Zaccagni 63e, Frattesi 64e ; Raimondo s.p. 82e, Schmid 86e, selon l'ANSA) et Lecce 1-5 Inter (F. Esposito 15e, Barella 17e et 43e, Geubbels 56e, Thuram 64e, Bonny 83e, selon l'ANSA) ; les huit autres matchs se jouent les 19 et 20 décembre. Lazio et Inter (ainsi que Frosinone et Lecce) comptent 16 matchs, les autres clubs 15. Évolution laissée à la 15e journée tant que la 16e n'est pas complète. À points égaux, ordre à la différence de buts puis aux buts marqués. Buteurs : relevé Foot Mercato mis à jour après les matchs du vendredi 18 décembre (Thuram 10, F. Esposito 9, Raimondo 9, Isaksen 6, Frattesi 6, Zaccagni 5). Passeurs : relevé Foot Mercato du 14 décembre, passes décisives des 14 et 18 décembre non intégrées",
+ "maj": "Classement au 20 décembre 2026, 16e journée en cours : cinq matchs joués, Frosinone 2-6 Lazio et Lecce 1-5 Inter le vendredi 18 décembre, puis Sassuolo 4-1 Parme, Milan 1-1 Côme et Roma 0-3 Juventus le samedi 19 décembre (Kolo Muani 18e, Woltemade s.p. 42e, F. Conceição 79e, selon t-online), d'après Maxifoot (mise à jour du 19 décembre à 22 h 38). Ces dix clubs comptent 16 matchs, les autres 15 ; cinq matchs se jouent dimanche 20 décembre (dont Atalanta-Naples à 20 h 45). Évolution laissée à la 15e journée tant que la 16e n'est pas complète. Ordre du classement repris de Maxifoot (la Serie A départage d'abord les égalités par les confrontations directes : Côme devant la Roma, Monza devant le Torino). Buteurs et passeurs : relevés Foot Mercato du 20 décembre au matin (5 h 05 et 5 h 23)",
  "classement": [
   {
    "pos": 1,
@@ -32,41 +32,53 @@
   {
    "pos": 3,
    "club": "Milan",
-   "j": 15,
+   "j": 16,
    "g": 10,
-   "n": 4,
+   "n": 5,
    "p": 1,
-   "bp": 31,
-   "bc": 15,
-   "pts": 34,
-   "forme": "VVVVN"
+   "bp": 32,
+   "bc": 16,
+   "pts": 35,
+   "forme": "VVVNN"
   },
   {
    "pos": 4,
-   "club": "Roma",
-   "j": 15,
+   "club": "Côme",
+   "j": 16,
    "g": 10,
    "n": 3,
-   "p": 2,
-   "bp": 41,
+   "p": 3,
+   "bp": 26,
    "bc": 14,
    "pts": 33,
-   "forme": "VVVDD"
+   "forme": "VVDVN"
   },
   {
    "pos": 5,
-   "club": "Côme",
-   "j": 15,
+   "club": "Roma",
+   "j": 16,
    "g": 10,
-   "n": 2,
+   "n": 3,
    "p": 3,
-   "bp": 25,
-   "bc": 13,
-   "pts": 32,
-   "forme": "DVVDV"
+   "bp": 41,
+   "bc": 17,
+   "pts": 33,
+   "forme": "VVDDD"
   },
   {
    "pos": 6,
+   "club": "Juventus",
+   "j": 16,
+   "g": 8,
+   "n": 3,
+   "p": 5,
+   "bp": 27,
+   "bc": 17,
+   "pts": 27,
+   "forme": "VDVDV"
+  },
+  {
+   "pos": 7,
    "club": "Frosinone",
    "j": 16,
    "g": 8,
@@ -76,18 +88,6 @@
    "bc": 32,
    "pts": 27,
    "forme": "DVNVD"
-  },
-  {
-   "pos": 7,
-   "club": "Juventus",
-   "j": 15,
-   "g": 7,
-   "n": 3,
-   "p": 5,
-   "bp": 24,
-   "bc": 17,
-   "pts": 24,
-   "forme": "NVDVD"
   },
   {
    "pos": 8,
@@ -127,18 +127,6 @@
   },
   {
    "pos": 11,
-   "club": "Genoa",
-   "j": 15,
-   "g": 5,
-   "n": 2,
-   "p": 8,
-   "bp": 15,
-   "bc": 25,
-   "pts": 17,
-   "forme": "DVDND"
-  },
-  {
-   "pos": 12,
    "club": "Cagliari",
    "j": 15,
    "g": 5,
@@ -150,19 +138,19 @@
    "forme": "VDDDN"
   },
   {
-   "pos": 13,
-   "club": "Torino",
+   "pos": 12,
+   "club": "Genoa",
    "j": 15,
-   "g": 4,
-   "n": 4,
-   "p": 7,
-   "bp": 21,
+   "g": 5,
+   "n": 2,
+   "p": 8,
+   "bp": 15,
    "bc": 25,
-   "pts": 16,
-   "forme": "NDDNN"
+   "pts": 17,
+   "forme": "DVDND"
   },
   {
-   "pos": 14,
+   "pos": 13,
    "club": "Monza",
    "j": 15,
    "g": 5,
@@ -174,7 +162,31 @@
    "forme": "DVDVV"
   },
   {
+   "pos": 14,
+   "club": "Torino",
+   "j": 15,
+   "g": 4,
+   "n": 4,
+   "p": 7,
+   "bp": 21,
+   "bc": 25,
+   "pts": 16,
+   "forme": "NDDNN"
+  },
+  {
    "pos": 15,
+   "club": "Sassuolo",
+   "j": 16,
+   "g": 4,
+   "n": 3,
+   "p": 9,
+   "bp": 22,
+   "bc": 34,
+   "pts": 15,
+   "forme": "DNDVV"
+  },
+  {
+   "pos": 16,
    "club": "Lecce",
    "j": 16,
    "g": 4,
@@ -186,7 +198,7 @@
    "forme": "DDVDD"
   },
   {
-   "pos": 16,
+   "pos": 17,
    "club": "Fiorentina",
    "j": 15,
    "g": 3,
@@ -198,28 +210,16 @@
    "forme": "NDDVD"
   },
   {
-   "pos": 17,
-   "club": "Sassuolo",
-   "j": 15,
-   "g": 3,
-   "n": 3,
-   "p": 9,
-   "bp": 18,
-   "bc": 33,
-   "pts": 12,
-   "forme": "DDNDV"
-  },
-  {
    "pos": 18,
    "club": "Parme",
-   "j": 15,
+   "j": 16,
    "g": 3,
    "n": 2,
-   "p": 10,
-   "bp": 11,
-   "bc": 26,
+   "p": 11,
+   "bp": 12,
+   "bc": 30,
    "pts": 11,
-   "forme": "DDDDV"
+   "forme": "DDDVD"
   },
   {
    "pos": 19,
@@ -283,6 +283,11 @@
    "buts": 7
   },
   {
+   "joueur": "Christian Pulisic",
+   "club": "Milan",
+   "buts": 7
+  },
+  {
    "joueur": "Tijjani Noslin",
    "club": "Lazio",
    "buts": 7
@@ -294,11 +299,6 @@
   },
   {
    "joueur": "Alphadjo Cissé",
-   "club": "Milan",
-   "buts": 6
-  },
-  {
-   "joueur": "Christian Pulisic",
    "club": "Milan",
    "buts": 6
   },
@@ -338,8 +338,8 @@
    "buts": 5
   },
   {
-   "joueur": "Matías Soulé",
-   "club": "Roma",
+   "joueur": "Nick Woltemade",
+   "club": "Juventus",
    "buts": 5
   },
   {
@@ -348,13 +348,13 @@
    "buts": 5
   },
   {
-   "joueur": "Mattia Zaccagni",
-   "club": "Lazio",
+   "joueur": "Matías Soulé",
+   "club": "Roma",
    "buts": 5
   },
   {
-   "joueur": "Guglielmo Calò",
-   "club": "Frosinone",
+   "joueur": "Mattia Zaccagni",
+   "club": "Lazio",
    "buts": 5
   }
  ],
@@ -380,6 +380,16 @@
    "passes": 6
   },
   {
+   "joueur": "Alessio Zerbin",
+   "club": "Frosinone",
+   "passes": 5
+  },
+  {
+   "joueur": "Lautaro Martínez",
+   "club": "Inter",
+   "passes": 5
+  },
+  {
    "joueur": "Gvidas Gineitis",
    "club": "Torino",
    "passes": 5
@@ -392,6 +402,11 @@
   {
    "joueur": "Wesley",
    "club": "Roma",
+   "passes": 5
+  },
+  {
+   "joueur": "Federico Dimarco",
+   "club": "Inter",
    "passes": 5
   },
   {
@@ -410,38 +425,23 @@
    "passes": 5
   },
   {
-   "joueur": "Alessio Zerbin",
-   "club": "Frosinone",
+   "joueur": "Paulo Dybala",
+   "club": "Roma",
    "passes": 4
   },
   {
-   "joueur": "Paulo Dybala",
-   "club": "Roma",
+   "joueur": "Nuno Tavares",
+   "club": "Lazio",
    "passes": 4
   },
   {
    "joueur": "D. Moreira",
    "club": "Milan",
    "passes": 4
-  },
-  {
-   "joueur": "Giorgi Kvernadze",
-   "club": "Frosinone",
-   "passes": 4
-  },
-  {
-   "joueur": "Yan Couto",
-   "club": "Côme",
-   "passes": 4
-  },
-  {
-   "joueur": "Romano Schmid",
-   "club": "Frosinone",
-   "passes": 4
   }
  ],
  "derniere_journee": {
-  "label": "16e journée (en cours : matchs du vendredi 18 décembre 2026 ; suite les 19 et 20 décembre)",
+  "label": "16e journée (en cours : matchs des vendredi 18 et samedi 19 décembre 2026 ; suite le 20 décembre)",
   "matchs": [
    {
     "dom": "Frosinone",
@@ -452,6 +452,21 @@
     "dom": "Lecce",
     "ext": "Inter",
     "score": "1-5"
+   },
+   {
+    "dom": "Sassuolo",
+    "ext": "Parme",
+    "score": "4-1"
+   },
+   {
+    "dom": "Milan",
+    "ext": "Côme",
+    "score": "1-1"
+   },
+   {
+    "dom": "Roma",
+    "ext": "Juventus",
+    "score": "0-3"
    }
   ]
  },
@@ -546,100 +561,32 @@
  },
  "sources": [
   {
+   "nom": "Maxifoot – Serie A 2026-2027 : résultats de la 16e journée et classement (mis à jour le 19 déc. 2026 à 22 h 38, après Roma-Juventus)",
+   "url": "https://www.maxifoot.fr/resultat-serie-a-italie.htm"
+  },
+  {
+   "nom": "t-online – AS Rome-Juventus 0-3, Serie A en direct (19 déc. 2026), avec Sassuolo 4-1 Parme et Milan 1-1 Côme",
+   "url": "https://www.t-online.de/sport/live-ticker/fussball/serie-a/sdc_fm-57575/as-rom-juventus-serie-a-im-liveticker.html"
+  },
+  {
+   "nom": "Foot Mercato – résultats du vendredi 18 décembre 2026 avec buteurs",
+   "url": "https://www.footmercato.net/live/2026-12-18"
+  },
+  {
+   "nom": "Foot Mercato – buteurs Serie A 2026/2027 (relevé du 20 déc. 2026, 5 h 05)",
+   "url": "https://www.footmercato.net/italie/serie-a/buteur"
+  },
+  {
+   "nom": "Foot Mercato – passeurs Serie A 2026/2027 (relevé du 20 déc. 2026, 5 h 23)",
+   "url": "https://www.footmercato.net/italie/serie-a/passeur"
+  },
+  {
    "nom": "ANSA – Frosinone-Lazio 2-6, chronique (18 déc. 2026)",
    "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/frosinone-lazio-2-6-cronaca-e-foto_f8d1d2b7-6d61-447a-963e-7430dfc07e62.html"
   },
   {
-   "nom": "ESPN – Frosinone 2-6 Lazio, score final (18 déc. 2026)",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401875016/lazio-frosinone"
-  },
-  {
    "nom": "ANSA – L'Inter répond à la Lazio : 5-1 à Lecce (18 déc. 2026)",
    "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/linter-risponde-alla-lazio-con-unaltra-goleada-i-nerazzurri-si-impongono-a-lecce_a8a6d264-51f3-4d9c-970f-aa702f477687.html"
-  },
-  {
-   "nom": "Foot Mercato – buteurs Serie A 2026/2027 (relevé du 19 déc. 2026)",
-   "url": "https://www.footmercato.net/italie/serie-a/buteur"
-  },
-  {
-   "nom": "Foot Mercato – résultats du mardi 15 décembre 2026 (aucun match de Serie A)",
-   "url": "https://www.footmercato.net/live/2026-12-15"
-  },
-  {
-   "nom": "Foot Mercato – résultats du lundi 14 décembre 2026 avec buteurs (Hull 2-0 Tottenham, Espanyol 1-1 Celta Vigo, Atalanta 3-0 Genoa, Juventus 1-2 Monza)",
-   "url": "https://www.footmercato.net/live/2026-12-14"
-  },
-  {
-   "nom": "Foot Mercato – résultats du dimanche 13 décembre 2026 avec buteurs (Lazio 2-1 Roma, Inter 3-3 Torino, Parme 1-0 Fiorentina, Naples 1-1 Milan)",
-   "url": "https://www.footmercato.net/live/2026-12-13"
-  },
-  {
-   "nom": "Foot Mercato – passeurs Serie A 2026/2027 (relevé du 14 déc. 2026)",
-   "url": "https://www.footmercato.net/italie/serie-a/passeur"
-  },
-  {
-   "nom": "Foot Mercato – résultats du samedi 12 décembre 2026 (Ligue 1, Premier League, Liga, Serie A, Bundesliga) avec buteurs",
-   "url": "https://www.footmercato.net/live/2026-12-12"
-  },
-  {
-   "nom": "Medicine Hat News (The Canadian Press/AP) – Hambourg 1-3 Schalke, Udinese 2-3 Frosinone, Auxerre 1-1 Toulouse, Elche 0-0 Séville (11 déc. 2026)",
-   "url": "https://medicinehatnews.com/sports/national-sports/2026/12/11/schalke-and-frosinone-grab-three-goal-wins-as-struggling-elche-celebrates-point-against-sevilla/"
-  },
-  {
-   "nom": "Foot Mercato – résultats du lundi 7 décembre 2026 (Venise 2-1 Sassuolo, Fiorentina 3-1 Cagliari)",
-   "url": "https://www.footmercato.net/live/2026-12-07"
-  },
-  {
-   "nom": "Mediagol – Serie A, 14e journée : résultats, buteurs (Bowie, Adorante x2 ; Adopo, Pellegrino x2, Oulaï) et classement (7 déc. 2026)",
-   "url": "https://www.mediagol.it/serie-a/serie-a-fiorentina-e-venezia-rimontano-come-cambia-la-corsa-salvezza/"
-  },
-  {
-   "nom": "Gazzetta di Parma – Fiorentina et Venise battent Cagliari et Sassuolo, Parme dernier (7 déc. 2026)",
-   "url": "https://www.gazzettadiparma.it/parma-calcio/2026/12/07/news/doppio-adorante-il-venezia-batte-il-sassuolo-in-10-per-oltre-70-risultati-e-classifica-il-parma-e-ultimo-986273/"
-  },
-  {
-   "nom": "Foot Mercato – résultats du dimanche 6 décembre 2026 (Genoa 2-2 Torino, Lazio 2-2 Atalanta, Juventus 4-0 Udinese, Milan 1-0 Parme)",
-   "url": "https://www.footmercato.net/live/2026-12-06"
-  },
-  {
-   "nom": "TuttoAtalanta – Serie A, 14e journée : résultats, buteurs (Casadei, H. Traoré, Messias, Pellegri ; Kessie s.p., Krstović, Floriani Mussolini, Zaccagni ; c.s.c., Woltemade, Alajbegovic, Boga), classement et programme (6 déc. 2026)",
-   "url": "https://www.tuttoatalanta.com/serie-a/serie-a-14a-giornata-risultati-classifica-aggiornata-atalanta-ferma-lazio-olimpico-143327"
-  },
-  {
-   "nom": "365Scores – Milan-Parme 1-0 : Jashari, entré en jeu, décide à la 83e ; Milan à 33 points (6 déc. 2026)",
-   "url": "https://www.365scores.com/it/news/serie-a/milan-parma-1-0-jashari-entra-e-decide-all-83/"
-  },
-  {
-   "nom": "Pianetafanta – Serie A 2026/27, 14e journée : scores, buteurs et passeurs décisifs (Noslin pour la Lazio, Kabasele c.s.c. pour Juventus-Udinese)",
-   "url": "https://www.pianetafanta.it/utility/resoconto-giornata?giornata=14"
-  },
-  {
-   "nom": "Foot Mercato – résultats du samedi 5 décembre 2026 (Monza 2-0 Côme, Frosinone 4-4 Inter, Naples 0-1 Lecce)",
-   "url": "https://www.footmercato.net/live/2026-12-05"
-  },
-  {
-   "nom": "Pianetafanta – Serie A 2026/27, 14e journée : scores et buteurs (Mangas et Varela pour Monza, Geubbels pour Lecce, Esposito x2, Luis Henrique et Thuram pour l'Inter)",
-   "url": "https://www.pianetafanta.it/utility/resoconto-giornata?giornata=14"
-  },
-  {
-   "nom": "FC Inter 1908 – Frosinone-Inter 4-4 : Ghedjemis 2e, Thuram 9e, Oyono 23e, Bobcek 30e, Zerbin 46e, Esposito 73e, Luis Henrique 90e, Esposito 90+1 (5 déc. 2026)",
-   "url": "https://www.fcinter1908.it/cronaca-live/frosinone-inter-diretta-live-serie-a-2026-questa-conversazione-ti-e-stata-utile-finora/"
-  },
-  {
-   "nom": "Eurosport Italia – Frosinone-Inter 4-4, les notes du match (5 déc. 2026)",
-   "url": "https://www.eurosport.it/calcio/serie-a/2026-2027/frosinone-inter-4-4-le-pagelle-del-match-dello-stirpe-francesco-pio-esposito-che-impatto-alessio-zerbin-incontenibile-manuel-akanji-disastroso_sto23361895/story.shtml"
-  },
-  {
-   "nom": "Foot Mercato – résultats du vendredi 4 décembre 2026 (Toulouse 0-2 PSG, Alavés 2-2 Espanyol, Bayern 1-0 Paderborn, Bologne 1-0 Roma)",
-   "url": "https://www.footmercato.net/live/2026-12-04"
-  },
-  {
-   "nom": "Sport Notizie 24 – Bologne 1-0 Roma : but de Tommaso Pobega (44e), classement mis à jour (4 déc. 2026)",
-   "url": "https://www.sportnotizie24.com/cronaca-risultato-bologna-roma-classifica-serie-a-4-dicembre-2026/"
-  },
-  {
-   "nom": "Sky Sport – Bologne-Roma 1-0, notes du match (4 déc. 2026)",
-   "url": "https://sport.sky.it/calcio/serie-a/2026/12/04/bologna-roma-pagelle"
   }
  ]
 }

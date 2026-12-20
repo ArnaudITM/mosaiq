@@ -1,7 +1,7 @@
 {
- "maj": "19 décembre 2026, 5h30 – Classements ATP et WTA non revérifiés à l'heure de la mise à jour (intersaison) : top 20 et Français du top 100 conservés tels que publiés le 7 décembre (Fils 6e, Van Assche 33e, Humbert 38e, Halys 45e, Géa 48e, Rinderknech 57e, Mannarino 59e, Atmane 75e, Droguet 80e, Jacquet 86e, Bonzi 93e ; Parry 34e). Nouveau : bilan 2026 et perspectives 2027 publiés vendredi 18 décembre par la WTA (AP via NBC Sports). Événement phare à venir : Six Kings Slam (27, 28 et 30 décembre à Riyad, Medvedev remplaçant Sinner, selon Tennis Uptodate), puis United Cup (1er-10 janvier) et Open d'Australie (17-31 janvier). Next Gen ATP Finals (13 décembre) : Martin Landaluce titré face à Darwin Blanch, selon l'ATP.",
+ "maj": "20 décembre 2026, 5h30 – Classement ATP officiel du 14 décembre 2026 vérifié sur atptour.com : top 20 inchangé (intersaison, points identiques au classement du 7 décembre). Français du top 100 ATP conservés tels que publiés le 7 décembre (la page consultée n'affiche pas les nationalités ; Fils 6e confirmé). WTA : top 20 et 34e place de Diane Parry vérifiés sur wtatennis.com (classement de décembre 2026, jour de publication non affiché) ; Jeanjean et Ferro (89e, 98e) non revérifiés. Événement phare à venir : Six Kings Slam (27, 28 et 30 décembre à Riyad, selon Tennis Uptodate), puis United Cup (1er-10 janvier, Perth et Sydney) et Open d'Australie (17-31 janvier). Pas de nouvelle actualité vérifiée le 19 décembre.",
  "atp": {
-  "date": "7 décembre 2026 (classement officiel ATP)",
+  "date": "14 décembre 2026 (classement officiel ATP, vérifié sur atptour.com le 20 décembre)",
   "top": [
    {
     "rang": 1,
@@ -126,7 +126,7 @@
   ]
  },
  "wta": {
-  "date": "classement en vigueur sur wtatennis.com, consulté le 7 décembre 2026",
+  "date": "classement de décembre 2026 en vigueur sur wtatennis.com, consulté le 20 décembre 2026 (inchangé depuis le 7 décembre)",
   "top": [
    {
     "rang": 1,
@@ -611,6 +611,10 @@
  ],
  "sources": [
   {
+   "nom": "WTA – classement en simple (consulté le 20 déc. 2026)",
+   "url": "https://www.wtatennis.com/rankings/singles"
+  },
+  {
    "nom": "NBC Sports (AP) – La WTA mise sur ses droits médias et prévoit des revenus record en 2027 (18 déc. 2026)",
    "url": "https://nbcsports.com/tennis/news/wta-bets-on-taking-media-rights-in-house-as-it-forecasts-record-2027-revenue"
   },
@@ -715,7 +719,7 @@
    "url": "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more"
   },
   {
-   "nom": "ATP Tour – classement officiel en simple (30 nov. 2026)",
+   "nom": "ATP Tour – classement officiel en simple (14 déc. 2026, consulté le 20 déc.)",
    "url": "https://www.atptour.com/en/rankings/singles"
   },
   {

@@ -1,5 +1,6 @@
 {
- "semaine": "19 décembre 2026 – 1er janvier 2027",
+ "maj": "20 décembre 2026",
+ "semaine": "20 décembre 2026 – 2 janvier 2027",
  "fuseau": "Heures de Paris (UTC+1). null = heure non confirmée par les sources consultées.",
  "evenements": [
   {
@@ -16,6 +17,18 @@
   },
   {
    "date": "2026-12-21",
+   "heure": "16:00",
+   "pays": "Zone euro",
+   "type": "indicateur",
+   "titre": "Confiance des consommateurs de la zone euro (estimation flash de décembre)",
+   "enjeu": "Moral des ménages européens en fin d'année ; consensus à −17, après −16,9 le mois précédent, selon ABC Bourse.",
+   "source": {
+    "nom": "ABC Bourse – calendrier économique du 21 au 25 décembre 2026",
+    "url": "https://www.abcbourse.com/marches/stats_eco/-0"
+   }
+  },
+  {
+   "date": "2026-12-21",
    "heure": null,
    "pays": "Chine",
    "type": "banque centrale",
@@ -28,14 +41,14 @@
   },
   {
    "date": "2026-12-22",
-   "heure": "16:00",
-   "pays": "États-Unis",
+   "heure": "08:00",
+   "pays": "Royaume-Uni",
    "type": "indicateur",
-   "titre": "Confiance des consommateurs du Conference Board (décembre)",
-   "enjeu": "Moral des ménages américains après la hausse des taux de la Fed du 9 décembre ; Wall Street a enchaîné trois séances de hausse du 16 au 18 décembre, selon Reuters via Boursorama.",
+   "titre": "PIB britannique du 3e trimestre (estimation finale) et balance courante",
+   "enjeu": "Le consensus relevé par ABC Bourse attend une croissance trimestrielle de 0,7 %, inchangée par rapport à l'estimation précédente.",
    "source": {
-    "nom": "Finviz – calendrier économique (semaine du 21 décembre 2026)",
-    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-21"
+    "nom": "ABC Bourse – calendrier économique du 21 au 25 décembre 2026",
+    "url": "https://www.abcbourse.com/marches/stats_eco/-0"
    }
   },
   {
@@ -56,10 +69,22 @@
    "pays": "États-Unis",
    "type": "marchés",
    "titre": "Veille de Noël : clôture anticipée de Wall Street (13 h, heure de New York)",
-   "enjeu": "Séance écourtée avant la fermeture du 25 décembre ; les inscriptions hebdomadaires au chômage sont publiées à 14 h 30, selon Finviz.",
+   "enjeu": "Séance écourtée avant la fermeture du 25 décembre ; les inscriptions hebdomadaires au chômage sont publiées à 14 h 30 et une intervention de Lisa Cook, gouverneure de la Fed, est prévue à 15 h 30 (heure de Paris, convertie depuis l'heure de New York), selon Finviz.",
    "source": {
     "nom": "Markets Unpacked – calendrier économique de décembre 2026",
     "url": "https://www.marketsunpacked.com/2026/11/december-2026-economic-calendar-dates.html"
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "heure": "00:30",
+   "pays": "Japon",
+   "type": "indicateur",
+   "titre": "Japon : taux de chômage (novembre) et prix à la consommation (décembre)",
+   "enjeu": "Une semaine après la réunion de la Banque du Japon des 17 et 18 décembre ; chômage attendu à 2,4 % et dernière inflation relevée à 2,8 %, selon ABC Bourse, qui ne précise pas si l'indice de décembre est celui de Tokyo (habituellement publié en avance sur l'indice national).",
+   "source": {
+    "nom": "ABC Bourse – calendrier économique du 21 au 25 décembre 2026",
+    "url": "https://www.abcbourse.com/marches/stats_eco/-0"
    }
   },
   {
@@ -72,6 +97,18 @@
    "source": {
     "nom": "Markets Unpacked – calendrier économique de décembre 2026",
     "url": "https://www.marketsunpacked.com/2026/11/december-2026-economic-calendar-dates.html"
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "heure": "00:50",
+   "pays": "Japon",
+   "type": "banque centrale",
+   "titre": "Banque du Japon : résumé des opinions de la réunion des 17 et 18 décembre",
+   "enjeu": "Publication à 8 h 50, heure de Tokyo, selon le calendrier de la Banque du Japon ; la production industrielle et les ventes au détail japonaises de novembre paraissent à la même heure, selon ABC Bourse. Prochaine réunion les 21 et 22 janvier 2027.",
+   "source": {
+    "nom": "Banque du Japon – calendrier des réunions de politique monétaire",
+    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
    }
   },
   {
@@ -108,6 +145,18 @@
    "source": {
     "nom": "Finviz – calendrier économique (semaine du 28 décembre 2026)",
     "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-28"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "heure": "16:00",
+   "pays": "États-Unis",
+   "type": "indicateur",
+   "titre": "Confiance des consommateurs du Conference Board (décembre)",
+   "enjeu": "Moral des ménages américains après la hausse des taux de la Fed du 9 décembre ; Wall Street a enchaîné trois séances de hausse du 16 au 18 décembre, selon Reuters via Boursorama. Date du 29 décembre (10 h à New York) donnée par FinanceCalendar et ABC Bourse ; Finviz l'indiquait au 22 décembre.",
+   "source": {
+    "nom": "FinanceCalendar – US Consumer Confidence December 2026 ; ABC Bourse",
+    "url": "https://www.financecalendar.com/event/us-consumer-confidence-december-2026/"
    }
   },
   {
@@ -201,5 +250,5 @@
    }
   }
  ],
- "non_trouve": "Aucun rendez-vous économique notable sourcé pour le samedi 19, le dimanche 20, ni les 26 et 27 décembre (week-end et lendemain de Noël). Le recensement repose surtout sur les calendriers américains (Finviz, Réserve fédérale) et de Matasec : pas de calendrier européen ou de l'Insee consulté pour la période (recherche limitée le 19 décembre). Le dépôt d'un éventuel projet de loi spéciale en France (échéance au 19 décembre) a été retiré : le budget 2027 devait être adopté définitivement le 18 décembre, le gouvernement Lecornu faisant face à quatre motions de censure, selon Reuters via Boursorama. Non vérifiés : fermeture des places européennes le 28/12 (Boxing Day reporté), séance écourtée du 31/12, éventuelle réunion de l'OPEP+. Afrique : aucun rendez-vous sourcé dans la fenêtre. Les heures Finviz, données sans fuseau, sont supposées à l'heure de New York (+6 h à Paris)."
+ "non_trouve": "Aucun rendez-vous économique notable sourcé pour le dimanche 20, les samedi 26 et dimanche 27 décembre, ni le samedi 2 janvier. L'Insee n'annonce aucune publication du 21 décembre au 1er janvier (prochaines publications du 5 au 8 janvier 2027, selon son calendrier). La date de la confiance des consommateurs du Conference Board diverge selon les calendriers (29/12 pour FinanceCalendar et ABC Bourse, 22/12 pour Finviz) : 29/12 retenu. Non trouvés ou non vérifiés : indices PMI officiels chinois de décembre (date de publication non confirmée), inflation flash espagnole ou allemande de décembre, fermeture des places européennes le 28/12 et séance écourtée du 31/12, éventuelle réunion de l'OPEP+. Afrique : aucun rendez-vous sourcé dans la fenêtre (la BEAC a tenu son dernier comité le 14 décembre). Les heures Finviz, données sans fuseau, sont supposées à l'heure de New York (+6 h à Paris). Rendez-vous écartés pour respecter la limite de trois par jour : prix à l'importation allemands et confiance des consommateurs italiens (30/12), balance commerciale italienne (23/12), indicateurs avancés japonais (24/12)."
 }

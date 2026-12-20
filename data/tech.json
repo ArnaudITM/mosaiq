@@ -1,8 +1,8 @@
 {
- "maj": "19 décembre 2026",
+ "maj": "20 décembre 2026",
  "bourse": {
   "date": "2026-12-18",
-  "note": "Cours du vendredi 18 décembre relevés par MarketAlleys à 21 h UTC, après la clôture : Wall Street a enchaîné une troisième séance de hausse (Nasdaq +1,92 %, S&P 500 +1,46 %), malgré le recul de 6,2 % de Micron après des prévisions jugées décevantes, selon The Company Chronicle, Apple profitant d'un accord d'approvisionnement en puces mémoire avec Micron, selon The Motley Fool ; le cours de TSMC (ADR coté à New York) n'a pas pu être vérifié pour cette séance.",
+  "note": "Clôtures du vendredi 18 décembre, dernière séance de la semaine : Wall Street a enchaîné une troisième séance de hausse (Nasdaq +1,92 %, S&P 500 +1,46 %), malgré le recul de 6,2 % de Micron après des prévisions jugées décevantes, selon The Company Chronicle ; Apple a profité d'un accord d'approvisionnement en puces mémoire avec Micron, selon The Motley Fool. Seul TSMC (ADR coté à New York) a reculé (-0,56 %), selon StockAnalysis. Cours de Nvidia, Apple et Meta confirmés par Yahoo Finance (clôture 16 h, heure de New York).",
   "titres": [
    {
     "nom": "Nvidia",
@@ -55,9 +55,9 @@
    {
     "nom": "TSMC",
     "ticker": "TSM",
-    "cours": null,
+    "cours": 355.06,
     "devise": "USD",
-    "var": null,
+    "var": -0.56,
     "capi": null
    }
   ],
@@ -65,6 +65,14 @@
    {
     "nom": "MarketAlleys – Stocks, cours du 18/12/2026 (21 h UTC)",
     "url": "https://www.marketalleys.com/markets/stocks"
+   },
+   {
+    "nom": "Yahoo Finance – NVDA, AAPL, META, clôture du 18/12/2026",
+    "url": "https://finance.yahoo.com/quote/NVDA/"
+   },
+   {
+    "nom": "StockAnalysis – TSM, clôture du 18/12/2026",
+    "url": "https://stockanalysis.com/stocks/tsm/"
    },
    {
     "nom": "The Motley Fool – Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
@@ -78,17 +86,6 @@
  },
  "agenda": [
   {
-   "date": "2026-12-19",
-   "titre": "Falcon 9 : satellites Amazon Leo (mission LF-04)",
-   "lieu": "Cap Canaveral, Floride, États-Unis",
-   "theme": "espace",
-   "texte": "La fenêtre de tir de la Falcon 9 de SpaceX emportant 24 satellites de la constellation internet d'Amazon s'ouvre à 3 h 53 (heure de la côte Est), selon Starlust et Spaceflight Now ; horaire susceptible d'évoluer.",
-   "source": {
-    "nom": "Spaceflight Now – Live coverage: SpaceX to launch Amazon Leo satellites from Florida (18/12/2026)",
-    "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida"
-   }
-  },
-  {
    "date": "2026-12-20",
    "titre": "Dernier jour de la conférence IEEE ROBIO 2026",
    "lieu": "Tengchong, Chine",
@@ -97,17 +94,6 @@
    "source": {
     "nom": "IEEE Robotics and Automation Society",
     "url": "https://www.ieee-ras.org/event/2026-ieee-international-conference-on-robotics-and-biomimetics-robio-70439/"
-   }
-  },
-  {
-   "date": "2026-12-20",
-   "titre": "Starship : fenêtre du vol d'essai 16",
-   "lieu": "Texas, États-Unis",
-   "theme": "espace",
-   "texte": "SpaceX vise une fenêtre de lancement le 20 décembre pour le seizième vol d'essai de Starship, selon un titre relevé par Starlust, qui précise qu'il pourrait glisser en 2027 ; date non confirmée.",
-   "source": {
-    "nom": "Starlust – Space weekly recap, December 12 - December 18, 2026",
-    "url": "https://starlust.org/space-weekly-recap-december-12-december-18-2026-key-stories-you-may-have-missed/"
    }
   },
   {
@@ -208,9 +194,57 @@
     "nom": "Outremers360 – Guyane : le SMEGUY confie à EDF la distribution de l'électricité (12/12/2026)",
     "url": "https://outremers360.com/bassin-atlantique-appli/guyane-le-smeguy-confie-a-edf-la-distribution-de-lelectricite-dans-les-22-communes-pour-30-ans"
    }
+  },
+  {
+   "date": "2027-01-01",
+   "titre": "Bornes rapides : paiement par carte bancaire obligatoire",
+   "lieu": "Union européenne (dont France)",
+   "theme": "auto",
+   "texte": "En application du règlement européen AFIR, les bornes publiques d'au moins 50 kW situées sur le réseau routier transeuropéen ou sur des aires de stationnement sécurisées doivent accepter le paiement par carte, y compris celles installées avant avril 2024 ; les bornes de 22 kW ou moins ne sont pas concernées, selon Le Tribunal du Net.",
+   "source": {
+    "nom": "Le Tribunal du Net – Bornes de recharge : la carte bancaire obligatoire au 1er janvier 2027 (11/12/2026)",
+    "url": "https://www.letribunaldunet.fr/automobile/bornes-recharge-carte-bancaire-obligatoire-1er-janvier-2027-afir.html"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "titre": "Californie : entrée en vigueur du Digital Age Assurance Act",
+   "lieu": "Californie, États-Unis",
+   "theme": "grandpublic",
+   "texte": "Les fournisseurs de systèmes d'exploitation devront recueillir l'âge des utilisateurs lors de la création de nouveaux comptes et transmettre une tranche d'âge aux boutiques et aux développeurs d'applications ; les comptes existants ont jusqu'au 1er juillet 2027, selon le cabinet Frankfurt Kurnit Klein & Selz.",
+   "source": {
+    "nom": "Frankfurt Kurnit Klein & Selz – California's Digital Age Assurance Act takes effect January 1, 2027",
+    "url": "https://fkks.com/passle-post/update-your-app-again-californias-digital-age-assurance-act-takes-effect-january-1-2027/"
+   }
   }
  ],
  "modeles": [
+  {
+   "date": "2026-12-18",
+   "nom": "Gemini Helium",
+   "editeur": "Google DeepMind",
+   "pays": "États-Unis",
+   "type": "fermé",
+   "usage": "modèle à fort volume, agents et sous-agents",
+   "note": "Successeur de Gemini 4 Hydrogen : 1,50 dollar par million de jetons en entrée et 7,50 dollars en sortie, contexte d'un million de jetons, entrées texte, image, son et vidéo ; il égalerait le meilleur score d'Hydrogen avec plus de 40 % de jetons de sortie en moins et obtient 55 contre 50 à l'indice d'Artificial Analysis, selon Google ; déployé dans l'API, l'application Gemini et le mode IA de la recherche (abonnés Pro et Ultra).",
+   "source": {
+    "nom": "Google – Introducing Gemini Helium (18/12/2026)",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "nom": "Muse Glimmer 1.5",
+   "editeur": "Meta",
+   "pays": "États-Unis",
+   "type": "ouvert",
+   "usage": "modèle de langage multimodal (texte, image, vidéo) pour agents",
+   "note": "Modèle dense de 30 milliards de paramètres sous licence Apache 2.0, contexte d'un million de jetons (32 Go de mémoire suffiraient avec un cache 4 bits, selon Meta) ; il obtient 74,1 sur DeepSWE v1.1 contre 49,1 pour Qwen 3.8-27B, d'après les résultats de Meta non vérifiés de façon indépendante, rapporte AI/TLDR ; disponible sur Hugging Face.",
+   "source": {
+    "nom": "AI/TLDR – Muse Glimmer 1.5 (18/12/2026)",
+    "url": "https://ai-tldr.dev/releases/meta-muse-glimmer-1-5/"
+   }
+  },
   {
    "date": "2026-12-18",
    "nom": "Matilda Quokka 1",
@@ -219,19 +253,6 @@
    "type": "ouvert",
    "usage": "modèle de raisonnement",
    "note": "Modèle ouvert de 40 milliards de paramètres construit à partir de deux modèles Qwen (Alibaba) pré-entraînés ; il obtiendrait le meilleur score moyen parmi 13 modèles ouverts sur 24 tests, et son modèle de base aurait demandé 240 à 580 fois moins de calcul qu'un entraînement à partir de zéro, selon The Neuron ; licence non précisée, chiffres non vérifiés de façon indépendante.",
-   "source": {
-    "nom": "The Neuron – Everything that happened in AI today, December 18, 2026",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "nom": "EmbeddingGemma for Biomedicine",
-   "editeur": "Google",
-   "pays": "États-Unis",
-   "type": "ouvert",
-   "usage": "recherche dans les images médicales, dossiers cliniques et données cellulaires",
-   "note": "Modèle ouvert de plongement (« embedding ») dont des versions de moins de 200 Mo fonctionnent hors ligne, en local ; il dépasserait MedSigLIP sur 26 des 27 tests d'imagerie médicale et de texte clinique, selon The Neuron ; date exacte de publication et licence non précisées.",
    "source": {
     "nom": "The Neuron – Everything that happened in AI today, December 18, 2026",
     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
@@ -251,16 +272,16 @@
    }
   },
   {
-   "date": "2026-12-16",
-   "nom": "Muse Video 2 et Muse Image 2",
-   "editeur": "Meta",
-   "pays": "États-Unis",
-   "type": "fermé",
-   "usage": "génération de vidéo et d'images",
-   "note": "Muse Video 2 produit des clips jusqu'à 30 secondes avec un son synchronisé et des vidéos multi-scènes à partir d'une seule requête ; Muse Image 2 améliore portraits, produits et affiches ; accessibles dans Meta AI, Instagram, WhatsApp, Messenger, via la Meta Model API et les outils publicitaires de Meta ; Meta ne mentionne pas de publication des poids, selon son annonce.",
+   "date": "2026-12-15",
+   "nom": "Phonon 4.5M, 6.8M et 13M",
+   "editeur": "Gradium",
+   "pays": "France",
+   "type": "ouvert",
+   "usage": "synthèse vocale hors ligne",
+   "note": "Trois très petits modèles de synthèse vocale (11,5 à 22,1 Mo) fonctionnant sans serveur ni réseau, en anglais uniquement, dont deux acceptent des voix créées ou clonées ; le 13M dépasserait l'ancien modèle de 31 millions de paramètres en naturel et en taux d'erreur, et tourne environ 9 fois plus vite que le temps réel sur un cœur de Raspberry Pi 5, selon la start-up parisienne ; poids sur Hugging Face sous licence non commerciale CC-BY-NC.",
    "source": {
-    "nom": "Meta – Introducing Muse Image 2 and Muse Video 2 (16/12/2026)",
-    "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+    "nom": "Gradium – Phonon gets smaller (15/12/2026)",
+    "url": "https://gradium.ai/blog/phonon-gets-smaller-dec-2026"
    }
   },
   {
@@ -271,19 +292,6 @@
    "type": "ouvert",
    "usage": "modèle de décision pour agents d'IA",
    "note": "Modèle de 8 milliards de paramètres, à poids ouverts et adaptable, destiné à prendre des décisions au sein de tâches menées par des agents d'IA ; CrowdStrike, SAP ou ServiceNow figurent parmi les premiers utilisateurs cités ; nom de la licence et prix non précisés, selon SixSix AI.",
-   "source": {
-    "nom": "SixSix AI – AI briefing, 16 December 2026",
-    "url": "https://sixsixai.com/news/2026-12-16-ai-news/"
-   }
-  },
-  {
-   "date": "2026-12-15",
-   "nom": "Gemini Decision 2",
-   "editeur": "Google DeepMind",
-   "pays": "États-Unis",
-   "type": "fermé",
-   "usage": "modèle de décision multimodal (probabilités)",
-   "note": "Modèle qui renvoie des probabilités à des questions structurées à partir de texte, d'images, de son, de vidéo ou de PDF, jusqu'à 1 000 questions par passage ; 0,10 dollar par million de jetons en entrée, sans facturation en sortie ; accessible dans Google AI Studio et en préversion publique par API, licence non précisée, selon SixSix AI.",
    "source": {
     "nom": "SixSix AI – AI briefing, 16 December 2026",
     "url": "https://sixsixai.com/news/2026-12-16-ai-news/"
@@ -319,6 +327,19 @@
  "afrique": [
   {
    "date": "2026-12-18",
+   "nom": "Bullion",
+   "pays": "Nigeria",
+   "secteur": "fintech / services bancaires pour entreprises",
+   "montant": null,
+   "type": "lancement",
+   "texte": "La fintech fondée par Joshua Afolabi, immatriculée aux États-Unis et lancée d'abord au Nigeria, propose depuis novembre des comptes professionnels en dollars et en monnaie locale, des cartes d'entreprise, du change et des paiements internationaux ; elle a signé ses 11 premiers clients, lève un tour d'amorçage d'un million de dollars et prévoit des comptes en livres et en euros début 2027, selon Disrupt Africa.",
+   "source": {
+    "nom": "Disrupt Africa",
+    "url": "https://disruptafrica.com/2026/12/18/fintech-startup-bullion-offers-global-banking-treasury-platform-for-african-businesses/"
+   }
+  },
+  {
+   "date": "2026-12-18",
    "nom": "ForbiddenBoX",
    "pays": "Afrique du Sud",
    "secteur": "jeux vidéo / jeu social sur mobile",
@@ -341,6 +362,19 @@
    "source": {
     "nom": "Disrupt Africa",
     "url": "https://disruptafrica.com/2026/12/17/egyptian-fintech-axis-raises-34-5m-series-a-funding-to-drive-growth/"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "nom": "80eight",
+   "pays": "Afrique du Sud",
+   "secteur": "fintech / paiements et courtage",
+   "montant": null,
+   "type": "lancement",
+   "texte": "Issue d'une société de gestion d'actifs créée en 2018, la fintech dirigée par Faadil Moti, autofinancée, réunit portefeuilles, paiements, trading et courtage ; son application de paiement 88Pay revendique plus de 50 000 utilisateurs et plus de 300 entreprises clientes en Afrique du Sud et aux Émirats arabes unis, et un programme de cartes avec Mastercard et Paymentology est en préparation, selon Disrupt Africa.",
+   "source": {
+    "nom": "Disrupt Africa",
+    "url": "https://disruptafrica.com/2026/12/17/sa-fintech-startup-80eight-building-everything-money-platform/"
    }
   },
   {
@@ -394,48 +428,9 @@
     "nom": "Disrupt Africa",
     "url": "https://disruptafrica.com/2026/12/11/kenyas-zuri-health-completes-3rd-founder-led-buyback-acquiring-80-of-launch-africas-stake/"
    }
-  },
-  {
-   "date": "2026-12-10",
-   "nom": "Valternative",
-   "pays": "Afrique du Sud",
-   "secteur": "mobilité électrique",
-   "montant": "44,4 M$",
-   "type": "levée",
-   "texte": "L'entreprise fondée en 2022, qui loue des véhicules électriques et des batteries en abonnement aux chauffeurs de VTC et aux livreurs (environ 1 200 deux-roues et 375 voitures, plus de 200 stations d'échange de batteries), lève 737 millions de rands en fonds propres et en crédit auprès de Standard Bank, Convergence Partners Energy Finance et de family offices ; elle vise 6 000 véhicules d'ici fin 2027, selon Disrupt Africa.",
-   "source": {
-    "nom": "Disrupt Africa",
-    "url": "https://disruptafrica.com/2026/12/10/sa-ev-startup-valternative-raises-44m-growth-round/"
-   }
-  },
-  {
-   "date": "2026-12-07",
-   "nom": "Shekel Mobility",
-   "pays": "Nigeria",
-   "secteur": "fintech / automobile",
-   "montant": "40 M$",
-   "type": "levée",
-   "texte": "La plateforme lagossienne de commerce automobile, fondée en 2022, obtient 40 millions de dollars de financements par dette : 20 millions en rachat de créances auprès de SixPoint Capital et 20 millions de lignes de crédit régionales (Absa Bank Kenya, VFD Microfinance Bank, Dash Microfinance Bank, Zedvance, Lenco, Glep), pour étendre le crédit de stock aux concessionnaires au Nigeria et au Kenya ; elle revendique plus de 300 millions de dollars de transactions sur plus de 14 100 véhicules et plus de 2 000 concessionnaires inscrits, selon Launch Base Africa.",
-   "source": {
-    "nom": "Launch Base Africa",
-    "url": "https://launchbaseafrica.com/2026/12/07/shekel-mobility-secures-40m-to-test-asset-backed-lending-in-high-rate-nigeria-and-kenya/"
-   }
   }
  ],
  "attendus": [
-  {
-   "quand": "d'ici fin décembre",
-   "date_tri": "2026-12-20",
-   "titre": "Service commercial de robotaxis Zoox à Los Angeles",
-   "acteur": "Zoox (Amazon)",
-   "theme": "robotique",
-   "statut": "officiel",
-   "texte": "Zoox, déjà disponible sur l'application Uber à Las Vegas depuis le 16 novembre, dit prévoir le lancement d'un service commercial à Los Angeles cette année.",
-   "source": {
-    "nom": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/16/zoox-robotaxis-are-now-on-the-uber-app-in-las-vegas/"
-   }
-  },
   {
    "quand": "23 décembre",
    "date_tri": "2026-12-23",
@@ -452,6 +447,19 @@
   {
    "quand": "d'ici fin décembre",
    "date_tri": "2026-12-31",
+   "titre": "Service commercial de robotaxis Zoox à Los Angeles",
+   "acteur": "Zoox (Amazon)",
+   "theme": "robotique",
+   "statut": "officiel",
+   "texte": "Zoox, déjà disponible sur l'application Uber à Las Vegas depuis le 16 novembre, dit prévoir le lancement d'un service commercial à Los Angeles cette année.",
+   "source": {
+    "nom": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/16/zoox-robotaxis-are-now-on-the-uber-app-in-las-vegas/"
+   }
+  },
+  {
+   "quand": "d'ici fin décembre",
+   "date_tri": "2026-12-31",
    "titre": "Premières livraisons du Cybercab de Tesla à des particuliers",
    "acteur": "Tesla",
    "theme": "auto",
@@ -463,16 +471,16 @@
    }
   },
   {
-   "quand": "d'ici fin décembre",
-   "date_tri": "2026-12-31",
-   "titre": "Mise en vente de la borne bidirectionnelle Elli BiDi Charger en Allemagne",
-   "acteur": "Volkswagen (Elli)",
-   "theme": "energie",
+   "quand": "janvier 2027",
+   "date_tri": "2027-01-31",
+   "titre": "Début de la production en série du robot humanoïde IRON",
+   "acteur": "Xpeng",
+   "theme": "robotique",
    "statut": "officiel",
-   "texte": "La borne de 11 kW permettant aux voitures électriques du groupe de réinjecter du courant dans le réseau doit être commercialisée en décembre en Allemagne à 1 995 euros hors installation, d'autres pays européens étant prévus en 2027, selon newmobility.news.",
+   "texte": "Le constructeur chinois a annoncé lors de son AI Day du 25 novembre une production en série du matériel en janvier 2027, des premiers essais comme guide dans ses magasins au premier trimestre et un lancement commercial au second semestre ; prix supérieur à 300 000 yuans, selon CarNewsChina.",
    "source": {
-    "nom": "newmobility.news",
-    "url": "https://newmobility.news/en/2026/11/27/vw-brings-v2g-to-the-masses-with-e1995-bidirectional-wallbox/"
+    "nom": "CarNewsChina – Xpeng's IRON robot heads for mass production in January 2027 (03/12/2026)",
+    "url": "https://carnewschina.com/2026/12/03/xpengs-iron-robot-heads-for-mass-production-in-january-2027/"
    }
   },
   {

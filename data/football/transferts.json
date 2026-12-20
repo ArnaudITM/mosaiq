@@ -1,5 +1,5 @@
 {
- "maj": "19 décembre 2026",
+ "maj": "20 décembre 2026",
  "fenetre": "Mercato d'hiver : ouverture le 1er janvier 2027 (dates selon les pays)",
  "dates_fenetre": [
   {
@@ -32,6 +32,64 @@
   }
  ],
  "items": [
+  {
+   "joueur": "Anis Soubeir",
+   "de": "Monaco",
+   "vers": "Monaco",
+   "championnat": "ligue-1",
+   "type": "prolongation",
+   "statut": "officiel",
+   "texte": "L'AS Monaco a annoncé la prolongation du contrat de son milieu de terrain de 19 ans, selon le communiqué du club cité par Foot Mercato (18 décembre, mis à jour le 19). Le communiqué et le message du club sur X évoquent trois saisons supplémentaires, jusqu'en 2031.",
+   "source": {
+    "nom": "Foot Mercato (d'après l'AS Monaco)",
+    "url": "https://www.footmercato.net/a1887285560161180890-monaco-prolonge-sa-pepite-anis-soubeir"
+   },
+   "date": "2026-12-18",
+   "a_verifier": "L'introduction de l'article de Foot Mercato mentionne juin 2028, le communiqué cité 2031."
+  },
+  {
+   "joueur": "Kai Havertz",
+   "de": "Arsenal",
+   "vers": "Bayern",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "L'attaquant allemand, sous contrat avec Arsenal jusqu'en juin 2028, serait ouvert à un transfert au Bayern Munich, dont le projet le séduirait, selon Sky Allemagne cité par Foot Mercato (18 décembre, mis à jour le 19). Aucune discussion n'aurait commencé et aucun mouvement n'est envisagé cet hiver, selon la même source.",
+   "source": {
+    "nom": "Foot Mercato (d'après Sky Allemagne)",
+    "url": "https://www.footmercato.net/a8530192227371387272-kai-havertz-est-chaud-pour-rejoindre-le-bayern"
+   },
+   "date": "2026-12-18"
+  },
+  {
+   "joueur": "Nicolás Tagliafico",
+   "de": "OL",
+   "vers": "River Plate",
+   "championnat": "ligue-1",
+   "type": "transfert",
+   "statut": "avancé",
+   "texte": "River Plate aurait trouvé un accord de principe avec le latéral argentin de l'OL, sous contrat à Lyon jusqu'à l'été 2027, selon TyC Sports cité par Foot Mercato (18 décembre). Il n'est pas établi que le transfert puisse se faire dès janvier ou s'il faudra attendre la fin de son contrat en juin ; l'Atlético Mineiro, Independiente et Boca Juniors seraient aussi intéressés.",
+   "source": {
+    "nom": "Foot Mercato (d'après TyC Sports)",
+    "url": "https://www.footmercato.net/a785508466952337928-ol-nicolas-tagliafico-a-trouve-un-accord-de-principe-pour-rejoindre-un-club"
+   },
+   "date": "2026-12-18"
+  },
+  {
+   "joueur": "Roberto Martínez",
+   "de": "",
+   "vers": "États-Unis (sélection)",
+   "championnat": "",
+   "type": "entraîneur",
+   "statut": "avancé",
+   "texte": "L'entraîneur espagnol de 53 ans doit succéder à Mauricio Pochettino, parti le mois dernier à Manchester United, à la tête de la sélection des États-Unis, selon Fox Sports cité par Foot Mercato, qui évoquait une annonce possible dès le vendredi 18 décembre. Aucune officialisation constatée ; son premier match serait la demi-finale de la Ligue des nations de la Concacaf contre le Mexique, le 25 mars.",
+   "source": {
+    "nom": "Foot Mercato (d'après Fox Sports)",
+    "url": "https://www.footmercato.net/a5071251648293595680-roberto-martinez-va-succeder-a-mauricio-pochettino-aux-etats-unis"
+   },
+   "date": "2026-12-18",
+   "a_verifier": "Date de publication de l'article non affichée ; officialisation éventuelle du 18 décembre non vérifiée."
+  },
   {
    "joueur": "Antonio Nusa",
    "de": "Leipzig",
@@ -146,20 +204,6 @@
    "a_verifier": "Montant : le titre de Foot Mercato évoque plus de 20 millions d'euros, le corps de l'article une offre de 10 millions"
   },
   {
-   "joueur": "Alejandro Balde",
-   "de": "Barça",
-   "vers": "",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le latéral gauche, peu utilisé cette saison, n'exclut pas un départ en janvier : « J'ai un contrat ici, mais ce qui doit arriver arrivera », a-t-il déclaré à Marca, cité par Foot Mercato (16 décembre). Son agent Jorge Mendes a indiqué que plusieurs clubs, non nommés, étaient intéressés.",
-   "source": {
-    "nom": "Foot Mercato (d'après Marca)",
-    "url": "https://www.footmercato.net/a3404350728887340387-barcelone-alejandro-balde-ouvre-la-porte-a-un-depart-cet-hiver"
-   },
-   "date": "2026-12-16"
-  },
-  {
    "joueur": "Gaëtan Laborde",
    "de": "Al Diriyah",
    "vers": "OM",
@@ -172,20 +216,6 @@
     "url": "https://www.footmercato.net/a6645885005172672136-lom-sinteresse-a-gaetan-laborde"
    },
    "date": "2026-12-16"
-  },
-  {
-   "joueur": "Erling Haaland",
-   "de": "Man City",
-   "vers": "Real Madrid",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "L'attaquant norvégien de 26 ans, sous contrat avec Manchester City jusqu'en 2032, aurait conclu un accord avec le Real Madrid : en cas de départ de City, le club madrilène pourrait s'aligner sur toute offre, selon le média espagnol The Objective, cité par Foot Mercato (15 décembre) ; sa clause libératoire serait de 150 millions d'euros. Le même jour, Foot Mercato rapportait que le Barça avait signifié à son agent son intention de le recruter l'été prochain si City était lourdement sanctionné. Pas de mouvement attendu en janvier ; rien d'officiel.",
-   "source": {
-    "nom": "Foot Mercato (d'après The Objective)",
-    "url": "https://www.footmercato.net/a5938893895451327604-mercato-erling-haaland-a-conclu-un-accord-avec-le-real-madrid"
-   },
-   "date": "2026-12-15"
   },
   {
    "joueur": "Walid Regragui",

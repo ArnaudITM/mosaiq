@@ -1,15 +1,15 @@
 {
- "maj": "Mise à jour du samedi 19 décembre 2026 au matin (Paris). Actualisés au vendredi 18/12 : franc CFA et rand (cours de référence BCE), cedi, shilling kényan et livre égyptienne (Trading Economics, cours de matinée), cacao, or, cuivre et café arabica (Trading Economics), Brent (clôture européenne, Reuters via Boursorama). Naira : dernière clôture NFEM lue au 14/12 (Nairametrics via WithinNigeria). Faute de source plus récente consultée, sont conservés avec leur date : dirham au 9/12, birr au 8/12, shilling tanzanien au 4/12, cobalt au 3/12. Taux directeurs : Banque centrale d'Égypte, maintien confirmé le 17/12 (dépôt 20 %, prêt 21 %, Ahram Online et IntelliNews) ; autres décisions sans nouvelle vérification : Bank Al-Maghrib 2,25 % le 15/12 ; CBK (Kenya) 8,75 % le 9/12 ; BCEAO 3 % (2/12) ; CBN 23 % (24/11) ; SARB 7,25 % (19/11) ; Banque du Ghana 11 % (18/11).",
+ "maj": "Mise à jour du dimanche 20 décembre 2026 au matin (Paris) ; week-end, pas de nouvelle séance. Actualisés au vendredi 18/12 : franc CFA et rand (cours de référence BCE, confirmés), dirham (cours de virement de Bank Al-Maghrib), cedi, shilling kényan, livre égyptienne, birr et shilling tanzanien (Trading Economics, cours de matinée ; changement de source pour le birr et le shilling tanzanien), cacao, or, cuivre et café arabica (Trading Economics), Brent (clôture européenne, Reuters via Boursorama). Naira : dernière clôture NFEM lue au 16/12 (Nairametrics). Cobalt : cotation du 17/12 (Trading Economics), inchangée depuis le 3/12. Taux directeurs : BEAC, maintien confirmé le 14/12 (4,50 %, Financial Afrik) ; Banque centrale d'Égypte, maintien le 17/12 (dépôt 20 %, prêt 21 %) ; autres décisions sans nouvelle vérification : Bank Al-Maghrib 2,25 % le 15/12 ; CBK (Kenya) 8,75 % le 9/12 ; BCEAO 3 % (2/12) ; CBN 23 % (24/11) ; SARB 7,25 % (19/11) ; Banque du Ghana 11 % (18/11).",
  "convention": "Cours en unités de monnaie locale pour 1 dollar. La variation sur un mois est négative quand la monnaie locale s'est affaiblie face au dollar.",
  "devises": [
   {
    "code": "NGN",
    "nom": "naira nigérian",
    "pays": "Nigeria",
-   "usd": 1397.25,
-   "date": "2026-12-14",
-   "var_1m": "-4,6 %",
-   "note": "Clôture du marché officiel (NFEM) du lundi 14/12 : 1 397,25 nairas pour 1 dollar, selon Nairametrics cité par WithinNigeria (1 397,50 le 11/12). WithinNigeria donnait le 18/12 un « taux de référence CBN » de 1 396,71 nairas, sans préciser à quelle séance il se rapporte ; aucune clôture NFEM des 15 au 17/12 n'y figure. Sur le marché parallèle, les cambistes vendaient le dollar à 1 530 nairas le 18/12 au matin. Variation calculée par rapport à la clôture NFEM du 9 octobre (1 332,49), soit sur environ deux mois."
+   "usd": 1393.01,
+   "date": "2026-12-16",
+   "var_1m": "-4,3 %",
+   "note": "Clôture du marché officiel (NFEM) du mercredi 16/12 : 1 393,01 nairas pour 1 dollar (+11,99 nairas sur la séance), après 1 405 le 15/12 (plus bas depuis neuf mois) et 1 397,25 le 14/12, selon Nairametrics (17/12). WithinNigeria affichait le 17/12 un « taux NFEM officiel » de 1 399,38, sans préciser la séance ; Trading Economics cotait 1 377,57 le 18/12, sur une autre base de cotation. Aucune clôture NFEM des 17 et 18/12 lue. Sur le marché parallèle, les cambistes vendaient le dollar à 1 530 nairas le 18/12 au matin. Variation calculée par rapport à la clôture NFEM du 9 octobre (1 332,49), soit sur environ deux mois et demi."
   },
   {
    "code": "ZAR",
@@ -51,10 +51,10 @@
    "code": "MAD",
    "nom": "dirham marocain",
    "pays": "Maroc",
-   "usd": 10.143,
-   "date": "2026-12-09",
-   "var_1m": null,
-   "note": "Cours de virement moyen de Bank Al-Maghrib du mercredi 9/12 (10,1430 dirhams pour 1 dollar, contre 10,1600 le 8/12). L'euro s'échangeait à 11,0221 dirhams. Le dirham est rattaché à un panier euro/dollar. Cours postérieurs non lus. Le 15/12, Bank Al-Maghrib a maintenu son taux directeur à 2,25 %."
+   "usd": 10.345,
+   "date": "2026-12-18",
+   "var_1m": "-3,8 %",
+   "note": "Cours de virement moyen de Bank Al-Maghrib du vendredi 18/12 (10,3450 dirhams pour 1 dollar, contre 10,3170 le 17/12 et 10,1430 le 9/12). L'euro s'échangeait à 11,0779 dirhams. Le dirham est rattaché à un panier euro/dollar. Variation sur un mois (−3,78 %) selon Trading Economics, qui cotait 10,3475 le 18/12. Le 15/12, Bank Al-Maghrib a maintenu son taux directeur à 2,25 %."
   },
   {
    "code": "XOF",
@@ -69,19 +69,19 @@
    "code": "ETB",
    "nom": "birr éthiopien",
    "pays": "Éthiopie",
-   "usd": 160.51,
-   "date": "2026-12-08",
-   "var_1m": "-0,5 %",
-   "note": "Taux moyen pondéré de l'enchère de change n° 34 de la NBE du 8/12 (160,5088 birrs pour 1 dollar, contre 160,7316 lors de l'enchère n° 33 du 24/11) ; taux marginal à 159,50 birrs (159,40 le 24/11), selon Capital Ethiopia. La demande totale a reculé à 147,38 millions de dollars (160,76 millions auparavant). Variation calculée par rapport au taux moyen pondéré de l'enchère du 10/11 (159,71)."
+   "usd": 161.88,
+   "date": "2026-12-18",
+   "var_1m": "-0,2 %",
+   "note": "Cours du 18/12 selon Trading Economics (161,8811 birrs pour 1 dollar, +0,02 % sur la séance, −0,22 % sur un mois, −4,11 % sur un an). Changement de source : le relevé précédent était le taux moyen pondéré de l'enchère de change n° 34 de la NBE du 8/12 (160,5088 birrs, selon Capital Ethiopia) ; les deux séries ne sont pas strictement comparables."
   },
   {
    "code": "TZS",
    "nom": "shilling tanzanien",
    "pays": "Tanzanie",
-   "usd": 2681.33,
-   "date": "2026-12-04",
-   "var_1m": "-1,5 %",
-   "note": "Cours de la semaine close le 4/12 selon le rapport hebdomadaire des marchés financiers repris par TanzaniaInvest (2 681,33 shillings pour 1 dollar, −0,10 % sur la semaine, contre 2 678,52 ; un autre article du même site donnait 2 678,17 pour la semaine au 27/11). Variation calculée par rapport au cours de la semaine close le 6/11 (2 640,44), soit sur quatre semaines."
+   "usd": 2774.39,
+   "date": "2026-12-18",
+   "var_1m": "-4,3 %",
+   "note": "Cours du 18/12 selon Trading Economics (2 774,39 shillings pour 1 dollar, quasi stable sur la séance), le shilling ayant perdu 4,30 % face au dollar en un mois selon le même site. Changement de source : le relevé précédent (2 681,33 pour la semaine close le 4/12) provenait du rapport hebdomadaire repris par TanzaniaInvest ; l'écart entre les deux séries n'a pas pu être recoupé."
   }
  ],
  "matieres": [
@@ -106,8 +106,8 @@
    "unite": "USD/baril",
    "valeur": 89.86,
    "date": "2026-12-18",
-   "var_1m": null,
-   "enjeu": "Concerne directement le Nigeria, l'Angola, l'Algérie et la Libye. Le Brent s'établissait à 89,86 dollars le baril (+0,22 %) le vendredi 18/12 à la clôture européenne, en hausse d'environ 6,2 % sur la semaine, selon Reuters (via Boursorama). Ce cours n'est pas un règlement de fin de séance. L'OPEP+ a reporté le 29/11 sa décision sur la production de 2027 à sa réunion du 6 juin 2027."
+   "var_1m": "-2,1 %",
+   "enjeu": "Concerne directement le Nigeria, l'Angola, l'Algérie et la Libye. Le Brent s'établissait à 89,86 dollars le baril (+0,22 %) le vendredi 18/12 à la clôture européenne, en hausse d'environ 6,2 % sur la semaine, selon Reuters (via Boursorama). Ce cours n'est pas un règlement de fin de séance. Trading Economics le cotait à 90,02 dollars le 18/12 (−2,13 % sur un mois), après trois séances de hausse depuis un plus bas de quatre mois proche de 83 dollars, sur fond d'attaques répétées contre des pétroliers dans le golfe Persique. L'OPEP+ a reporté le 29/11 sa décision sur la production de 2027 à sa réunion du 6 juin 2027."
   },
   {
    "nom": "Cuivre (COMEX)",
@@ -121,9 +121,9 @@
    "nom": "Cobalt",
    "unite": "USD/t",
    "valeur": 49585,
-   "date": "2026-12-03",
+   "date": "2026-12-17",
    "var_1m": "+47,9 %",
-   "enjeu": "La RD Congo assure environ trois quarts de l'offre mondiale. Le cours CFD du cobalt a bondi de 6,46 %, à 49 585 dollars la tonne, le 3/12 et n'a plus bougé depuis : Trading Economics affichait toujours 49 585 dollars (variation nulle) pour la cotation du 9/12, soit +47,90 % sur un mois et −5,05 % sur un an. La suspension de toutes les exportations congolaises de cobalt, annoncée le 24/11 par le ministre des Mines Louis Watum, est en vigueur depuis le lundi 30 novembre, sans date de fin ; l'Arecoms la réévaluera après quatre mois. Pas de cotation lue pour le 10/12."
+   "enjeu": "La RD Congo assure environ trois quarts de l'offre mondiale. Le cours CFD du cobalt a bondi de 6,46 %, à 49 585 dollars la tonne, le 3/12 et n'a plus bougé depuis : Trading Economics affichait toujours 49 585 dollars (variation nulle) pour la cotation du 17/12, soit +47,90 % sur un mois et −6,07 % sur un an. La suspension de toutes les exportations congolaises de cobalt, annoncée le 24/11 par le ministre des Mines Louis Watum, est en vigueur depuis le lundi 30 novembre, sans date de fin ; l'Arecoms la réévaluera après quatre mois."
   },
   {
    "nom": "Café arabica",
@@ -188,7 +188,7 @@
    "pays": "CEMAC",
    "banque": "BEAC",
    "taux": "4,50 %",
-   "derniere": "2026-09-28 (maintien ; facilité de prêt marginal à 5,75 %, selon Finances AO du 30/09)",
+   "derniere": "2026-12-14 (maintien à N'Djamena, deuxième statu quo consécutif ; facilité de prêt marginal à 5,75 %, facilité de dépôt à 0 % ; inflation attendue à 2,1 % en 2026 et croissance relevée à 3,2 %, selon Financial Afrik)",
    "prochaine": null
   },
   {
@@ -1379,6 +1379,50 @@
   {
    "nom": "IntelliNews – Central Bank of Egypt holds interest rates steady at 20% (17/12/2026)",
    "url": "https://www.intellinews.com/central-bank-of-egypt-holds-interest-rates-steady-at-20-amid-renewed-inflationary-pressures/"
+  },
+  {
+   "nom": "Nairametrics – Naira rebounds to N1,393 at NFEM after hitting nine-month low (17/12/2026)",
+   "url": "https://nairametrics.com/2026/12/17/naira-rebounds-to-n1393-at-nfem-after-hitting-nine-month-low/"
+  },
+  {
+   "nom": "WithinNigeria – dollar to naira, 17/12/2026 (NFEM 1 399,38, marché parallèle 1 535)",
+   "url": "https://www.withinnigeria.com/2026/12/17/dollar-to-naira-today-december-17-2026-official-nfem-rate-%E2%82%A61399-38-black-market-%E2%82%A61535/?amp=1"
+  },
+  {
+   "nom": "Trading Economics – naira (18/12/2026)",
+   "url": "https://tradingeconomics.com/nigeria/currency"
+  },
+  {
+   "nom": "Bank Al-Maghrib – cours de virement du 18/12/2026",
+   "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate"
+  },
+  {
+   "nom": "Trading Economics – dirham marocain (18/12/2026)",
+   "url": "https://tradingeconomics.com/morocco/currency"
+  },
+  {
+   "nom": "Trading Economics – birr éthiopien (18/12/2026)",
+   "url": "https://tradingeconomics.com/ethiopia/currency"
+  },
+  {
+   "nom": "Trading Economics – shilling tanzanien (18/12/2026)",
+   "url": "https://tradingeconomics.com/tanzania/currency"
+  },
+  {
+   "nom": "Trading Economics – cobalt (17/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/cobalt"
+  },
+  {
+   "nom": "Trading Economics – Brent (18/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "nom": "BCE – cours de référence du 18/12/2026 (USD 1,0704, ZAR 18,9676)",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+  },
+  {
+   "nom": "Financial Afrik – CEMAC : la BEAC maintient son taux directeur à 4,5 % (15/12/2026)",
+   "url": "https://www.financialafrik.com/2026/12/15/cemac-la-beac-maintient-son-taux-directeur-a-45/"
   }
  ]
 }

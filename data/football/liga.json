@@ -3,18 +3,18 @@
  "nom": "Liga",
  "pays": "Espagne",
  "saison": "2026-27",
- "maj": "16e journée terminée (vendredi 11 au lundi 14 décembre 2026). Dernier match intégré : Espanyol 1-1 Celta Vigo (lundi 14 décembre, Javi Hernández 16e, I. Moriba 84e), selon Foot Mercato. Barça, Real Madrid, Atlético et Real Sociedad comptent 17 matchs, les autres clubs 16. Évolution à jour jusqu'à la 16e journée. À points égaux, ordre à la différence de buts (la Liga départage d'abord par les confrontations directes). Buteurs : relevé Foot Mercato du 13 décembre complété avec les buts du dimanche selon Foot Mercato (Mbappé 15, Grimaldo 8) ; les buteurs du lundi ne figuraient pas dans cette liste et leur total n'a pas été vérifié. Passeurs : relevé Foot Mercato du 13 décembre, passes décisives du dimanche et du lundi non intégrées",
+ "maj": "Classement au 20 décembre 2026, 17e journée en cours : quatre matchs joués le samedi 19 décembre (Séville 4-0 Racing Santander, Valence 0-2 Espanyol, Osasuna 1-3 Villarreal, Barça 3-0 Real Sociedad), selon Maxifoot (mise à jour du 19 décembre à 23 h 02). Le Barça et la Real Sociedad comptent 18 matchs ; Real Madrid, Atlético, Séville, Villarreal, Espanyol, Racing Santander, Osasuna et Valence 17 ; les autres clubs 16. Cinq matchs se jouent dimanche 20 décembre (dont La Corogne-Real Madrid à 21 h) et Athletic Bilbao-Betis lundi 21 décembre. Évolution laissée à la 16e journée tant que la 17e n'est pas complète. Ordre du classement repris de Maxifoot (la Liga départage d'abord les égalités par les confrontations directes : Alavés devant l'Espanyol). Buteurs : relevé Foot Mercato du 19 décembre au soir, après Barça-Real Sociedad (Raphinha 24). Passeurs : relevé Foot Mercato du 20 décembre (5 h 23)",
  "classement": [
   {
    "pos": 1,
    "club": "Barça",
-   "j": 17,
-   "g": 16,
+   "j": 18,
+   "g": 17,
    "n": 0,
    "p": 1,
-   "bp": 68,
+   "bp": 71,
    "bc": 18,
-   "pts": 48,
+   "pts": 51,
    "forme": "VVVVV"
   },
   {
@@ -56,29 +56,41 @@
   {
    "pos": 5,
    "club": "Séville",
-   "j": 16,
-   "g": 7,
+   "j": 17,
+   "g": 8,
    "n": 5,
    "p": 4,
-   "bp": 28,
+   "bp": 32,
    "bc": 23,
-   "pts": 26,
-   "forme": "NNVVN"
+   "pts": 29,
+   "forme": "NVVNV"
   },
   {
    "pos": 6,
-   "club": "Real Sociedad",
+   "club": "Villarreal",
    "j": 17,
    "g": 8,
-   "n": 1,
-   "p": 8,
-   "bp": 28,
-   "bc": 34,
-   "pts": 25,
-   "forme": "DDDDV"
+   "n": 3,
+   "p": 6,
+   "bp": 29,
+   "bc": 21,
+   "pts": 27,
+   "forme": "DVVVV"
   },
   {
    "pos": 7,
+   "club": "Real Sociedad",
+   "j": 18,
+   "g": 8,
+   "n": 1,
+   "p": 9,
+   "bp": 28,
+   "bc": 37,
+   "pts": 25,
+   "forme": "DDDVD"
+  },
+  {
+   "pos": 8,
    "club": "Athletic Bilbao",
    "j": 16,
    "g": 6,
@@ -88,18 +100,6 @@
    "bc": 17,
    "pts": 24,
    "forme": "DVNVN"
-  },
-  {
-   "pos": 8,
-   "club": "Villarreal",
-   "j": 16,
-   "g": 7,
-   "n": 3,
-   "p": 6,
-   "bp": 26,
-   "bc": 20,
-   "pts": 24,
-   "forme": "VDVVV"
   },
   {
    "pos": 9,
@@ -115,18 +115,29 @@
   },
   {
    "pos": 10,
-   "club": "Racing Santander",
-   "j": 16,
-   "g": 6,
-   "n": 3,
-   "p": 7,
-   "bp": 25,
-   "bc": 36,
-   "pts": 21,
-   "forme": "VVVDN"
+   "club": "Espanyol",
+   "j": 17,
+   "g": 5,
+   "n": 6,
+   "p": 6,
+   "bp": 19,
+   "bc": 17,
+   "pts": 21
   },
   {
    "pos": 11,
+   "club": "Racing Santander",
+   "j": 17,
+   "g": 6,
+   "n": 3,
+   "p": 8,
+   "bp": 25,
+   "bc": 40,
+   "pts": 21,
+   "forme": "VVDND"
+  },
+  {
+   "pos": 12,
    "club": "La Corogne",
    "j": 16,
    "g": 4,
@@ -138,27 +149,16 @@
    "forme": "NDDVN"
   },
   {
-   "pos": 12,
+   "pos": 13,
    "club": "Osasuna",
-   "j": 16,
+   "j": 17,
    "g": 5,
    "n": 4,
-   "p": 7,
-   "bp": 16,
-   "bc": 29,
-   "pts": 19,
-   "forme": "NVNVD"
-  },
-  {
-   "pos": 13,
-   "club": "Espanyol",
-   "j": 16,
-   "g": 4,
-   "n": 6,
-   "p": 6,
+   "p": 8,
    "bp": 17,
-   "bc": 17,
-   "pts": 18
+   "bc": 32,
+   "pts": 19,
+   "forme": "VNVDD"
   },
   {
    "pos": 14,
@@ -174,14 +174,14 @@
   {
    "pos": 15,
    "club": "Valence",
-   "j": 16,
+   "j": 17,
    "g": 4,
    "n": 5,
-   "p": 7,
+   "p": 8,
    "bp": 15,
-   "bc": 23,
+   "bc": 25,
    "pts": 17,
-   "forme": "DVNVN"
+   "forme": "VNVND"
   },
   {
    "pos": 16,
@@ -197,18 +197,6 @@
   },
   {
    "pos": 17,
-   "club": "Levante",
-   "j": 16,
-   "g": 2,
-   "n": 7,
-   "p": 7,
-   "bp": 22,
-   "bc": 30,
-   "pts": 13,
-   "forme": "NNDDN"
-  },
-  {
-   "pos": 18,
    "club": "Getafe",
    "j": 16,
    "g": 3,
@@ -218,6 +206,18 @@
    "bc": 26,
    "pts": 13,
    "forme": "DDNDD"
+  },
+  {
+   "pos": 18,
+   "club": "Levante",
+   "j": 16,
+   "g": 2,
+   "n": 7,
+   "p": 7,
+   "bp": 22,
+   "bc": 30,
+   "pts": 13,
+   "forme": "NNDDN"
   },
   {
    "pos": 19,
@@ -247,7 +247,7 @@
   {
    "joueur": "Raphinha",
    "club": "Barça",
-   "buts": 22
+   "buts": 24
   },
   {
    "joueur": "Kylian Mbappé",
@@ -277,6 +277,11 @@
   {
    "joueur": "Roberto Fernández",
    "club": "Espanyol",
+   "buts": 9
+  },
+  {
+   "joueur": "Georges Mikautadze",
+   "club": "Villarreal",
    "buts": 8
   },
   {
@@ -320,11 +325,6 @@
    "buts": 6
   },
   {
-   "joueur": "Georges Mikautadze",
-   "club": "Villarreal",
-   "buts": 6
-  },
-  {
    "joueur": "Alex Berenguer",
    "club": "Athletic Bilbao",
    "buts": 6
@@ -339,6 +339,11 @@
   {
    "joueur": "Alberto Moleiro",
    "club": "Villarreal",
+   "passes": 7
+  },
+  {
+   "joueur": "Arda Güler",
+   "club": "Real Madrid",
    "passes": 7
   },
   {
@@ -357,7 +362,7 @@
    "passes": 6
   },
   {
-   "joueur": "Arda Güler",
+   "joueur": "Jude Bellingham",
    "club": "Real Madrid",
    "passes": 6
   },
@@ -372,18 +377,23 @@
    "passes": 5
   },
   {
+   "joueur": "Ángel Pérez",
+   "club": "Alavés",
+   "passes": 5
+  },
+  {
    "joueur": "Alex Berenguer",
    "club": "Athletic Bilbao",
    "passes": 5
   },
   {
-   "joueur": "Mikel Oyarzabal",
-   "club": "Real Sociedad",
+   "joueur": "Raphinha",
+   "club": "Barça",
    "passes": 5
   },
   {
-   "joueur": "Ángel Pérez",
-   "club": "Alavés",
+   "joueur": "Mikel Oyarzabal",
+   "club": "Real Sociedad",
    "passes": 5
   },
   {
@@ -400,70 +410,30 @@
    "joueur": "Dani Olmo",
    "club": "Barça",
    "passes": 4
-  },
-  {
-   "joueur": "Karim Adeyemi",
-   "club": "Barça",
-   "passes": 4
-  },
-  {
-   "joueur": "Álex Baena",
-   "club": "Atlético",
-   "passes": 4
   }
  ],
  "derniere_journee": {
-  "label": "16e journée (vendredi 11 au lundi 14 décembre 2026)",
+  "label": "17e journée (en cours : matchs du samedi 19 décembre 2026 ; suite les 20 et 21 décembre)",
   "matchs": [
    {
-    "dom": "Elche",
-    "ext": "Séville",
-    "score": "0-0"
-   },
-   {
-    "dom": "Levante",
-    "ext": "Alavés",
-    "score": "3-3"
-   },
-   {
-    "dom": "Villarreal",
-    "ext": "Rayo Vallecano",
-    "score": "2-0"
-   },
-   {
-    "dom": "Malaga",
-    "ext": "Barça",
-    "score": "0-6"
-   },
-   {
-    "dom": "Betis",
+    "dom": "Séville",
     "ext": "Racing Santander",
-    "score": "1-1"
+    "score": "4-0"
    },
    {
-    "dom": "Atlético",
-    "ext": "Valence",
-    "score": "2-2"
+    "dom": "Valence",
+    "ext": "Espanyol",
+    "score": "0-2"
    },
    {
-    "dom": "La Corogne",
-    "ext": "Athletic Bilbao",
-    "score": "1-1"
+    "dom": "Osasuna",
+    "ext": "Villarreal",
+    "score": "1-3"
    },
    {
-    "dom": "Real Sociedad",
-    "ext": "Getafe",
-    "score": "2-0"
-   },
-   {
-    "dom": "Real Madrid",
-    "ext": "Osasuna",
-    "score": "5-0"
-   },
-   {
-    "dom": "Espanyol",
-    "ext": "Celta Vigo",
-    "score": "1-1"
+    "dom": "Barça",
+    "ext": "Real Sociedad",
+    "score": "3-0"
    }
   ]
  },
@@ -551,84 +521,24 @@
  },
  "sources": [
   {
+   "nom": "Maxifoot – Liga 2026-2027 : résultats de la 17e journée et classement (mis à jour le 19 déc. 2026 à 23 h 02, après Barça-Real Sociedad)",
+   "url": "https://www.maxifoot.fr/resultat-liga-espagne.htm"
+  },
+  {
+   "nom": "Foot Mercato – buteurs Liga 2026/2027 (relevé du 19 déc. 2026 au soir)",
+   "url": "https://www.footmercato.net/espagne/liga/buteur"
+  },
+  {
+   "nom": "Foot Mercato – passeurs Liga 2026/2027 (relevé du 20 déc. 2026, 5 h 23)",
+   "url": "https://www.footmercato.net/espagne/liga/passeur"
+  },
+  {
    "nom": "Foot Mercato – résultats du lundi 14 décembre 2026 avec buteurs (Hull 2-0 Tottenham, Espanyol 1-1 Celta Vigo, Atalanta 3-0 Genoa, Juventus 1-2 Monza)",
    "url": "https://www.footmercato.net/live/2026-12-14"
   },
   {
    "nom": "Foot Mercato – résultats du dimanche 13 décembre 2026 (Ligue 1, Premier League, Liga) avec buteurs",
    "url": "https://www.footmercato.net/live/2026-12-13"
-  },
-  {
-   "nom": "Maxifoot – Liga 2026-2027, 16e journée : calendrier (dont Espanyol-Celta lundi 14 déc., 21 h) et classement avant les matchs du dimanche",
-   "url": "https://www.maxifoot.fr/resultat-liga-espagne.htm"
-  },
-  {
-   "nom": "Foot Mercato – résultats du samedi 12 décembre 2026 (Ligue 1, Premier League, Liga, Serie A, Bundesliga) avec buteurs",
-   "url": "https://www.footmercato.net/live/2026-12-12"
-  },
-  {
-   "nom": "Foot Mercato – buteurs Liga 2026/2027 (relevé du 13 déc. 2026)",
-   "url": "https://www.footmercato.net/espagne/liga/buteur"
-  },
-  {
-   "nom": "Foot Mercato – passeurs Liga 2026/2027 (relevé du 13 déc. 2026)",
-   "url": "https://www.footmercato.net/espagne/liga/passeur"
-  },
-  {
-   "nom": "Medicine Hat News (The Canadian Press/AP) – Hambourg 1-3 Schalke, Udinese 2-3 Frosinone, Auxerre 1-1 Toulouse, Elche 0-0 Séville (11 déc. 2026)",
-   "url": "https://medicinehatnews.com/sports/national-sports/2026/12/11/schalke-and-frosinone-grab-three-goal-wins-as-struggling-elche-celebrates-point-against-sevilla/"
-  },
-  {
-   "nom": "LaLiga – Rayo Vallecano 0-5 Athletic Club (8e journée, joué le 9 déc. 2026)",
-   "url": "https://www.laliga.com/en-FR/match/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-athletic-club-8"
-  },
-  {
-   "nom": "Foot Mercato – résultats du mercredi 9 décembre 2026 (Rayo Vallecano 0-5 Athletic Bilbao)",
-   "url": "https://www.footmercato.net/live/2026-12-09"
-  },
-  {
-   "nom": "Foot Mercato – résultats du lundi 7 décembre 2026 (Séville 6-1 Malaga, Venise 2-1 Sassuolo, Fiorentina 3-1 Cagliari)",
-   "url": "https://www.footmercato.net/live/2026-12-07"
-  },
-  {
-   "nom": "Infobae (EFE) – 6-1 : le Séville se déchaîne et s'accroche à la 5e place, Malaga s'enfonce (7 déc. 2026)",
-   "url": "https://www.infobae.com/espana/agencias/2026/12/07/6-1-el-sevilla-se-desata-para-aferrarse-a-la-quinta-plaza-y-hunde-aun-mas-al-malaga/"
-  },
-  {
-   "nom": "La Nación – Séville bat Malaga 6-1 (7 déc. 2026)",
-   "url": "https://www.lanacion.com.ar/deportes/canchallena/sevilla-vencio-6-1-a-malaga-por-la-liga-de-espana-2026-nid07122026/"
-  },
-  {
-   "nom": "Foot Mercato – résultats du samedi 5 décembre 2026 (Ligue 1, Premier League, Liga)",
-   "url": "https://www.footmercato.net/live/2026-12-05"
-  },
-  {
-   "nom": "LaLiga – résultats et programme de la 15e journée LALIGA EA SPORTS 2026/27",
-   "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-15"
-  },
-  {
-   "nom": "La Grada – résultats et buteurs de la 15e journée de LaLiga 26-27 (5 déc. 2026)",
-   "url": "https://lagrada.org/laliga-26-27-jornada-15-resultados-clasificacion-cronica-resumen-partidos-alaves-espanyol-sabado/"
-  },
-  {
-   "nom": "La Hora – le Barça bat le Celta 4-1 et conforte sa première place (5 déc. 2026)",
-   "url": "https://lahora.gt/secciones-para-ti/deportes/hbeteta/2026/12/05/con-un-marcador-de-4-1-ante-el-celta-el-barcelona-consolida-su-primer-lugar-en-laliga/"
-  },
-  {
-   "nom": "La Nación – Alavés 2-2 Espanyol (4 déc. 2026)",
-   "url": "https://www.lanacion.com.ar/deportes/canchallena/alaves-empato-2-2-con-espanyol-por-la-liga-de-espana-nid04122026/"
-  },
-  {
-   "nom": "Estrella Digital – Athletic 1-1 Real Madrid (Laporte, Huijsen ; Tchouaméni expulsé), Getafe 0-3 Valence, Osasuna 2-0 Elche et classement (6 déc. 2026)",
-   "url": "https://www.estrelladigital.es/deportes/futbol/athletic-real-madrid-1-1-huijsen-laporte-tchouameni-getafe-valencia-osasuna-elche-clasificacion-laliga/20261206211932454724.html"
-  },
-  {
-   "nom": "The Sports Encounter – le Betis gagne 6-5 chez l'Atlético, le Real Madrid accroché (7 déc. 2026)",
-   "url": "https://thesportsencounter.com/2026/12/07/la-liga-results-betis-atletico-11-goal-thriller-madrid/"
-  },
-  {
-   "nom": "La Nación (AP) – tour d'Europe du 6 déc. 2026",
-   "url": "https://www.lanacion.com.ar/usa/real-madrid-drops-more-points-in-spain-mussolini-scores-for-unbeaten-lazio-and-arsenal-scrapes-draw-nid06122026/"
   }
  ]
 }

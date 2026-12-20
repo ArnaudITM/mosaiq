@@ -3,22 +3,34 @@
  "nom": "Bundesliga",
  "pays": "Allemagne",
  "saison": "2026-27",
- "maj": "14e journée en cours : un match joué le vendredi 18 décembre 2026, Bayern 2-0 Brême (Luis Díaz 13e sur passe d'Alphonso Davies, Upamecano 66e sur corner de Tom Bischof), selon bundesliga.com ; les huit autres matchs se jouent les 19 et 20 décembre. Bayern et Brême comptent 14 matchs, les autres clubs 13 ; le Bayern remonte provisoirement à la 2e place. Évolution laissée à la 13e journée tant que la 14e n'est pas complète. Buteurs et passeurs : relevés Foot Mercato du lundi 14 décembre au matin ; les buts de Díaz et Upamecano et les passes de Davies et Bischof du 18 décembre ne sont pas intégrés (totaux non vérifiés)",
+ "maj": "Classement au 20 décembre 2026, 14e journée en cours : six matchs joués, Bayern 2-0 Brême le vendredi 18 décembre puis, le samedi 19 décembre, Mayence 2-2 Cologne, Augsbourg 3-2 Paderborn, Leverkusen 4-1 Francfort, Elversberg 1-1 Hambourg et Leipzig 2-0 Dortmund, selon Maxifoot (mise à jour du 19 décembre à 20 h 23). Leverkusen prend la tête avec un point d'avance sur Dortmund. Fribourg, Stuttgart, Union Berlin, Hoffenheim, Schalke et Gladbach comptent 13 matchs (trois matchs dimanche 20 décembre), les autres clubs 14. Évolution laissée à la 13e journée tant que la 14e n'est pas complète. Buteurs : relevé Foot Mercato du 20 décembre (4 h 33). Passeurs : relevé Foot Mercato du lundi 14 décembre, passes décisives des 18 et 19 décembre non intégrées (page des passeurs inaccessible le 20 décembre)",
  "classement": [
   {
    "pos": 1,
-   "club": "Dortmund",
-   "j": 13,
-   "g": 9,
-   "n": 3,
-   "p": 1,
-   "bp": 23,
-   "bc": 11,
-   "pts": 30,
-   "forme": "VVDVV"
+   "club": "Leverkusen",
+   "j": 14,
+   "g": 10,
+   "n": 1,
+   "p": 3,
+   "bp": 36,
+   "bc": 20,
+   "pts": 31,
+   "forme": "VVVVV"
   },
   {
    "pos": 2,
+   "club": "Dortmund",
+   "j": 14,
+   "g": 9,
+   "n": 3,
+   "p": 2,
+   "bp": 23,
+   "bc": 13,
+   "pts": 30,
+   "forme": "VDVVD"
+  },
+  {
+   "pos": 3,
    "club": "Bayern",
    "j": 14,
    "g": 8,
@@ -28,18 +40,6 @@
    "bc": 13,
    "pts": 29,
    "forme": "NNVDV"
-  },
-  {
-   "pos": 3,
-   "club": "Leverkusen",
-   "j": 13,
-   "g": 9,
-   "n": 1,
-   "p": 3,
-   "bp": 32,
-   "bc": 19,
-   "pts": 28,
-   "forme": "VVVVV"
   },
   {
    "pos": 4,
@@ -56,29 +56,53 @@
   {
    "pos": 5,
    "club": "Leipzig",
-   "j": 13,
-   "g": 7,
+   "j": 14,
+   "g": 8,
    "n": 1,
    "p": 5,
-   "bp": 36,
+   "bp": 38,
    "bc": 23,
-   "pts": 22,
-   "forme": "VVNDD"
+   "pts": 25,
+   "forme": "VNDDV"
   },
   {
    "pos": 6,
-   "club": "Francfort",
-   "j": 13,
-   "g": 5,
-   "n": 5,
-   "p": 3,
-   "bp": 22,
-   "bc": 25,
-   "pts": 20,
-   "forme": "NVNVN"
+   "club": "Augsbourg",
+   "j": 14,
+   "g": 6,
+   "n": 3,
+   "p": 5,
+   "bp": 34,
+   "bc": 27,
+   "pts": 21,
+   "forme": "VVVDV"
   },
   {
    "pos": 7,
+   "club": "Elversberg",
+   "j": 14,
+   "g": 6,
+   "n": 2,
+   "p": 6,
+   "bp": 27,
+   "bc": 28,
+   "pts": 20,
+   "forme": "DDVVN"
+  },
+  {
+   "pos": 8,
+   "club": "Francfort",
+   "j": 14,
+   "g": 5,
+   "n": 5,
+   "p": 4,
+   "bp": 23,
+   "bc": 29,
+   "pts": 20,
+   "forme": "VNVND"
+  },
+  {
+   "pos": 9,
    "club": "Brême",
    "j": 14,
    "g": 5,
@@ -90,31 +114,19 @@
    "forme": "VNDDD"
   },
   {
-   "pos": 8,
-   "club": "Elversberg",
-   "j": 13,
-   "g": 6,
-   "n": 1,
-   "p": 6,
-   "bp": 26,
-   "bc": 27,
-   "pts": 19,
-   "forme": "DDDVV"
-  },
-  {
-   "pos": 9,
-   "club": "Augsbourg",
-   "j": 13,
-   "g": 5,
-   "n": 3,
-   "p": 5,
-   "bp": 31,
-   "bc": 25,
-   "pts": 18,
-   "forme": "DVVVD"
-  },
-  {
    "pos": 10,
+   "club": "Cologne",
+   "j": 14,
+   "g": 4,
+   "n": 5,
+   "p": 5,
+   "bp": 22,
+   "bc": 20,
+   "pts": 17,
+   "forme": "NVDVN"
+  },
+  {
+   "pos": 11,
    "club": "Stuttgart",
    "j": 13,
    "g": 5,
@@ -126,31 +138,31 @@
    "forme": "VNNDV"
   },
   {
-   "pos": 11,
-   "club": "Cologne",
-   "j": 13,
-   "g": 4,
-   "n": 4,
-   "p": 5,
-   "bp": 20,
-   "bc": 18,
-   "pts": 16,
-   "forme": "DNVDV"
-  },
-  {
    "pos": 12,
    "club": "Mayence",
-   "j": 13,
+   "j": 14,
    "g": 5,
-   "n": 1,
+   "n": 2,
    "p": 7,
-   "bp": 25,
-   "bc": 28,
-   "pts": 16,
-   "forme": "DDVVD"
+   "bp": 27,
+   "bc": 30,
+   "pts": 17,
+   "forme": "DVVDN"
   },
   {
    "pos": 13,
+   "club": "Hambourg",
+   "j": 14,
+   "g": 5,
+   "n": 2,
+   "p": 7,
+   "bp": 14,
+   "bc": 29,
+   "pts": 17,
+   "forme": "DNVDN"
+  },
+  {
+   "pos": 14,
    "club": "Hoffenheim",
    "j": 13,
    "g": 5,
@@ -162,28 +174,16 @@
    "forme": "VDDNV"
   },
   {
-   "pos": 14,
-   "club": "Hambourg",
-   "j": 13,
-   "g": 5,
-   "n": 1,
-   "p": 7,
-   "bp": 13,
-   "bc": 28,
-   "pts": 16,
-   "forme": "VDNVD"
-  },
-  {
    "pos": 15,
    "club": "Paderborn",
-   "j": 13,
+   "j": 14,
    "g": 3,
    "n": 4,
-   "p": 6,
-   "bp": 17,
-   "bc": 21,
+   "p": 7,
+   "bp": 19,
+   "bc": 24,
    "pts": 13,
-   "forme": "NDVDD"
+   "forme": "DVDDD"
   },
   {
    "pos": 16,
@@ -226,12 +226,27 @@
   {
    "joueur": "Patrik Schick",
    "club": "Leverkusen",
-   "buts": 13
+   "buts": 14
   },
   {
    "joueur": "Niclas Füllkrug",
    "club": "Brême",
    "buts": 11
+  },
+  {
+   "joueur": "Phillip Tietz",
+   "club": "Mayence",
+   "buts": 9
+  },
+  {
+   "joueur": "Christopher Nkunku",
+   "club": "Leipzig",
+   "buts": 8
+  },
+  {
+   "joueur": "Michael Gregoritsch",
+   "club": "Augsbourg",
+   "buts": 8
   },
   {
    "joueur": "Younes Ebnoutalib",
@@ -244,29 +259,19 @@
    "buts": 8
   },
   {
-   "joueur": "Phillip Tietz",
-   "club": "Mayence",
-   "buts": 8
-  },
-  {
-   "joueur": "Michael Gregoritsch",
-   "club": "Augsbourg",
+   "joueur": "Michael Olise",
+   "club": "Bayern",
    "buts": 7
   },
   {
-   "joueur": "Michael Olise",
-   "club": "Bayern",
+   "joueur": "Said El Mala",
+   "club": "Cologne",
    "buts": 7
   },
   {
    "joueur": "Felix Nmecha",
    "club": "Dortmund",
    "buts": 7
-  },
-  {
-   "joueur": "Christopher Nkunku",
-   "club": "Leipzig",
-   "buts": 6
   },
   {
    "joueur": "Rômulo",
@@ -279,11 +284,6 @@
    "buts": 6
   },
   {
-   "joueur": "Said El Mala",
-   "club": "Cologne",
-   "buts": 6
-  },
-  {
    "joueur": "Jonathan Burkardt",
    "club": "Francfort",
    "buts": 6
@@ -291,6 +291,16 @@
   {
    "joueur": "Mats Krattenmacher",
    "club": "Elversberg",
+   "buts": 5
+  },
+  {
+   "joueur": "F. Onyeka",
+   "club": "Elversberg",
+   "buts": 5
+  },
+  {
+   "joueur": "Luis Díaz",
+   "club": "Bayern",
    "buts": 5
   },
   {
@@ -387,11 +397,36 @@
   }
  ],
  "derniere_journee": {
-  "label": "14e journée (en cours : match du vendredi 18 décembre 2026 ; suite les 19 et 20 décembre)",
+  "label": "14e journée (en cours : matchs des vendredi 18 et samedi 19 décembre 2026 ; suite le 20 décembre)",
   "matchs": [
    {
     "dom": "Bayern",
     "ext": "Brême",
+    "score": "2-0"
+   },
+   {
+    "dom": "Mayence",
+    "ext": "Cologne",
+    "score": "2-2"
+   },
+   {
+    "dom": "Augsbourg",
+    "ext": "Paderborn",
+    "score": "3-2"
+   },
+   {
+    "dom": "Leverkusen",
+    "ext": "Francfort",
+    "score": "4-1"
+   },
+   {
+    "dom": "Elversberg",
+    "ext": "Hambourg",
+    "score": "1-1"
+   },
+   {
+    "dom": "Leipzig",
+    "ext": "Dortmund",
     "score": "2-0"
    }
   ]
@@ -480,84 +515,28 @@
  },
  "sources": [
   {
+   "nom": "Maxifoot – Bundesliga 2026-2027 : résultats de la 14e journée et classement (mis à jour le 19 déc. 2026 à 20 h 23, après Leipzig-Dortmund)",
+   "url": "https://www.maxifoot.fr/resultat-bundesliga-allemagne.htm"
+  },
+  {
+   "nom": "Foot Mercato – résultats du vendredi 18 décembre 2026 avec buteurs (Bayern 2-0 Brême)",
+   "url": "https://www.footmercato.net/live/2026-12-18"
+  },
+  {
+   "nom": "Foot Mercato – buteurs Bundesliga 2026/2027 (relevé du 20 déc. 2026, 4 h 33)",
+   "url": "https://www.footmercato.net/allemagne/bundesliga/buteur"
+  },
+  {
    "nom": "Bundesliga – Bayern 2-0 Werder Brême, compte rendu de la 14e journée (18 déc. 2026)",
    "url": "https://www.bundesliga.com/de/bundesliga/news/fc-bayern-muenchen-sv-werder-bremen-spieltag-14-spielbericht-highlights-40477"
-  },
-  {
-   "nom": "ZDFheute – Le Bayern bat le Werder (18 déc. 2026)",
-   "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-fc-bayern-muenchen-sv-werder-bremen-spieltag-14-100.html"
-  },
-  {
-   "nom": "Foot Mercato – résultats du mardi 15 au jeudi 17 décembre 2026 (aucun match de Bundesliga)",
-   "url": "https://www.footmercato.net/live/2026-12-16"
-  },
-  {
-   "nom": "Foot Mercato – résultats du dimanche 13 décembre 2026 avec buteurs (Mayence 1-4 Fribourg, Hoffenheim 3-1 Bayern, Brême 0-3 Leverkusen)",
-   "url": "https://www.footmercato.net/live/2026-12-13"
-  },
-  {
-   "nom": "Foot Mercato – buteurs Bundesliga 2026/2027 (relevé du 14 déc. 2026)",
-   "url": "https://www.footmercato.net/allemagne/bundesliga/buteur"
   },
   {
    "nom": "Foot Mercato – passeurs Bundesliga 2026/2027 (relevé du 14 déc. 2026)",
    "url": "https://www.footmercato.net/allemagne/bundesliga/passeur"
   },
   {
-   "nom": "Foot Mercato – résultats du samedi 12 décembre 2026 (Ligue 1, Premier League, Liga, Serie A, Bundesliga) avec buteurs",
-   "url": "https://www.footmercato.net/live/2026-12-12"
-  },
-  {
-   "nom": "Medicine Hat News (The Canadian Press/AP) – Hambourg 1-3 Schalke, Udinese 2-3 Frosinone, Auxerre 1-1 Toulouse, Elche 0-0 Séville (11 déc. 2026)",
-   "url": "https://medicinehatnews.com/sports/national-sports/2026/12/11/schalke-and-frosinone-grab-three-goal-wins-as-struggling-elche-celebrates-point-against-sevilla/"
-  },
-  {
-   "nom": "Foot Africa – Moussa Sylla inscrit son premier but en Bundesliga, Schalke bat Hambourg (11 déc. 2026)",
-   "url": "https://foot-africa.com/actualites/moussa-sylla-inscrit-son-premier-but-en-bundesliga-alors-que-schalke-bat-hambourg-1446827"
-  },
-  {
-   "nom": "Foot Mercato – résultats du dimanche 6 décembre 2026 (Schalke 0-1 Dortmund, Elversberg 5-2 Stuttgart)",
-   "url": "https://www.footmercato.net/live/2026-12-06"
-  },
-  {
-   "nom": "Flashscore – Schalke 0-1 Dortmund : Guirassy (19e) sur passe de Beier, Dortmund repasse en tête (6 déc. 2026)",
-   "url": "https://www.flashscore.com/news/schalke-dortmund-match-report-december-06-2026/0x0iETd4/"
-  },
-  {
    "nom": "Bundesliga – Elversberg 5-2 Stuttgart : Onyeka, Futkeu (x2), Krattenmacher, Günther ; Undav, Pejčinović (6 déc. 2026)",
    "url": "https://www.bundesliga.com/en/bundesliga/news/elversberg-vfb-stuttgart-match-report-highlights-matchday-12-40321"
-  },
-  {
-   "nom": "ESPN – Schalke 0-1 Dortmund, résultat final (6 déc. 2026)",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401884711"
-  },
-  {
-   "nom": "Foot Mercato – résultats du samedi 5 décembre 2026 (six matchs de la 12e journée de Bundesliga)",
-   "url": "https://www.footmercato.net/live/2026-12-05"
-  },
-  {
-   "nom": "ORF Sport – 12e journée : buteurs de Leipzig-Mayence, Leverkusen-Gladbach (triplé de Schick), Fribourg-Hoffenheim, Augsbourg-Cologne, Union-HSV (5 déc. 2026)",
-   "url": "https://sport.orf.at/stories/3165871"
-  },
-  {
-   "nom": "buten un binnen – Francfort 2-1 Brême : Schmetgens, Friedl c.s.c., Chaibi (5 déc. 2026)",
-   "url": "https://www.butenunbinnen.de/sport/fussball-werder-bundesliga-frankfurt-100.html"
-  },
-  {
-   "nom": "Sport News Africa – Leverkusen 3-1 Gladbach, triplé tardif de Schick (5 déc. 2026)",
-   "url": "https://sportnewsafrica.com/en/news/schick-hat-trick-completes-leverkusen-comeback-against-gladbach/"
-  },
-  {
-   "nom": "Foot Mercato – résultats du vendredi 4 décembre 2026 (Toulouse 0-2 PSG, Alavés 2-2 Espanyol, Bayern 1-0 Paderborn, Bologne 1-0 Roma)",
-   "url": "https://www.footmercato.net/live/2026-12-04"
-  },
-  {
-   "nom": "Flashscore – Bayern 1-0 Paderborn : but de Michael Olise sur passe de Lennart Karl, le Bayern provisoirement en tête (4 déc. 2026)",
-   "url": "https://www.flashscore.com/news/bayern-paderborn-bundesliga-report-december-4-2026/Y14xuqgM/"
-  },
-  {
-   "nom": "ESPN Deportes – Bayern 1-0 Paderborn, résultat final (4 déc. 2026)",
-   "url": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401884718"
   }
  ]
 }

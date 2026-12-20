@@ -1,5 +1,5 @@
 {
- "maj": "19 décembre 2026, 5h20 (heure de Paris) – semaine 15 : Chargers-49ers (21-31, jeudi 17 décembre, heure de l'Est) intégré ; aucun match du samedi encore joué. Bilans et ordre des équipes selon le classement Sportradar (Browns devant Steelers à 8-5 dans l'AFC Nord). 49ers champions de la NFC Ouest ; Chargers, Dolphins, Titans, Falcons, Saints et Cardinals éliminés de la course aux play-offs, selon Sportradar. Leaders statistiques selon Pro-Football-Reference (pages révisées le 18 décembre). Programme de la semaine 15 selon Sportradar ; diffuseurs américains à confirmer sauf SNF et MNF. Heure de Paris = heure de l'Est + 6 h.",
+ "maj": "20 décembre 2026, 5h35 (heure de Paris) – semaine 15 : Eagles-Seahawks (17-25, samedi 19 décembre, heure de l'Est) intégré ; Bills-Bears encore en cours à l'heure de la mise à jour (bilans arrêtés avant ce match), après Chargers-49ers (21-31) jeudi. Bilans et ordre des équipes selon le classement Sportradar (Browns devant Steelers à 8-5 dans l'AFC Nord). 49ers champions de la NFC Ouest ; Eagles, Chargers, Dolphins, Titans, Falcons, Saints et Cardinals éliminés de la course aux play-offs, selon Sportradar. Leaders statistiques selon Pro-Football-Reference (pages révisées le 18 décembre, page saison révisée le 19 décembre au matin, sans changement des leaders). Programme selon Sportradar ; diffuseurs américains à confirmer sauf SNF et MNF. Heure de Paris = heure de l'Est + 6 h.",
  "divisions": [
   {
    "nom": "AFC Est",
@@ -141,7 +141,7 @@
     {
      "equipe": "Eagles",
      "v": 4,
-     "d": 9,
+     "d": 10,
      "n": 0
     }
    ]
@@ -215,7 +215,7 @@
     },
     {
      "equipe": "Seahawks",
-     "v": 8,
+     "v": 9,
      "d": 5,
      "n": 0
     },
@@ -345,6 +345,13 @@
   ]
  },
  "derniers": [
+  {
+   "date": "2026-12-19",
+   "dom": "Eagles",
+   "ext": "Seahawks",
+   "score_dom": 17,
+   "score_ext": 25
+  },
   {
    "date": "2026-12-17",
    "dom": "Chargers",
@@ -477,32 +484,11 @@
    "ext": "Bills",
    "score_dom": 26,
    "score_ext": 24
-  },
-  {
-   "date": "2026-12-06",
-   "dom": "Cardinals",
-   "ext": "Eagles",
-   "score_dom": 39,
-   "score_ext": 38
   }
  ],
  "a_venir": {
-  "semaine": "Semaine 15 (17 au 21 décembre, heure de l'Est) – matchs restants, dates et heures de Paris",
+  "semaine": "Fin de la semaine 15 (20 et 21 décembre, heure de l'Est) puis début de la semaine 16 (24 et 25 décembre) – dates et heures de Paris",
   "matchs": [
-   {
-    "date": "2026-12-19",
-    "heure_paris": "23:00",
-    "dom": "Eagles",
-    "ext": "Seahawks",
-    "tv_us": "à confirmer"
-   },
-   {
-    "date": "2026-12-20",
-    "heure_paris": "02:20",
-    "dom": "Bills",
-    "ext": "Bears",
-    "tv_us": "à confirmer"
-   },
    {
     "date": "2026-12-20",
     "heure_paris": "19:00",
@@ -593,6 +579,34 @@
     "dom": "Chiefs",
     "ext": "Patriots",
     "tv_us": "à confirmer (MNF)"
+   },
+   {
+    "date": "2026-12-25",
+    "heure_paris": "02:15",
+    "dom": "Eagles",
+    "ext": "Texans",
+    "tv_us": "à confirmer (TNF)"
+   },
+   {
+    "date": "2026-12-25",
+    "heure_paris": "19:00",
+    "dom": "Bears",
+    "ext": "Packers",
+    "tv_us": "à confirmer"
+   },
+   {
+    "date": "2026-12-25",
+    "heure_paris": "22:30",
+    "dom": "Broncos",
+    "ext": "Bills",
+    "tv_us": "à confirmer"
+   },
+   {
+    "date": "2026-12-26",
+    "heure_paris": "02:15",
+    "dom": "Seahawks",
+    "ext": "Rams",
+    "tv_us": "à confirmer"
    }
   ],
   "exempts": [
@@ -600,6 +614,30 @@
   ]
  },
  "infos": [
+  {
+   "titre": "Seattle s'impose à Philadelphie, les Eagles éliminés",
+   "texte": "Les Seahawks ont battu les Eagles 25-17 samedi (heure de l'Est) à Philadelphie, selon la feuille de match Sportradar. Menés 17-9 après une passe de 73 yards de Joe Milton pour DeVonta Smith au troisième quart-temps, ils ont inscrit les 16 derniers points : Sam Darnold (21 passes complétées sur 28, 221 yards) a trouvé Jaxon Smith-Njigba puis Cooper Kupp pour deux touchdowns, et Jason Myers a réussi ses quatre field goals. La défense de Seattle a réussi quatre sacks, dont deux de Byron Murphy II, et une interception de Nick Emmanwori face à Tanner McKee. Seattle passe à 9-5 ; Philadelphie (4-10) est éliminé de la course aux play-offs, selon Sportradar.",
+   "source": {
+    "nom": "Sportradar – fil de données NFL (classements, scores, feuille de match et programme, consultés le 20 déc. 2026 à 5h35)",
+    "url": "https://www.nfl.com/standings/league/2026/reg"
+   }
+  },
+  {
+   "titre": "Bills-Bears en cours à Buffalo",
+   "texte": "Le duel entre Buffalo et Chicago, deux équipes à 11 victoires pour 2 défaites, était encore en cours dans le quatrième quart-temps à l'heure de la mise à jour, selon le fil de données Sportradar. Le résultat sera intégré dans la prochaine édition.",
+   "source": {
+    "nom": "Sportradar – fil de données NFL (classements, scores, feuille de match et programme, consultés le 20 déc. 2026 à 5h35)",
+    "url": "https://www.nfl.com/standings/league/2026/reg"
+   }
+  },
+  {
+   "titre": "Dimanche : Packers-Dolphins, Steelers-Ravens, Lions à Minneapolis",
+   "texte": "La semaine 15 se poursuit dimanche avec treize matchs, dont huit à 19h (heure de Paris), selon le programme Sportradar. Les probabilités de victoire Sportradar donnent Green Bay (89 %%) favori face à Miami, Pittsburgh (57 %%) face à Baltimore et Denver (74 %%) à Las Vegas. Le choc de la NFC Nord, Vikings-Lions (10-3 chacun), est programmé en Sunday Night Football (lundi 2h20), avant Chiefs-Patriots lundi soir (mardi 2h15).",
+   "source": {
+    "nom": "Sportradar – fil de données NFL (classements, scores, feuille de match et programme, consultés le 20 déc. 2026 à 5h35)",
+    "url": "https://www.nfl.com/standings/league/2026/reg"
+   }
+  },
   {
    "titre": "TNF : San Francisco bat les Chargers 31-21 et passe à 13-1",
    "texte": "Les 49ers se sont imposés 31-21 à Inglewood jeudi soir (heure de l'Est), en ouverture de la semaine 15, selon la feuille de match Sportradar. Brock Purdy a complété 24 passes sur 33 pour 327 yards, trois touchdowns (Christian McCaffrey sur 50 yards, George Kittle, Kyle Juszczyk) et une interception ; McCaffrey a terminé avec 7 réceptions pour 113 yards, Mike Evans avec 5 pour 106 yards, et Kaelon Black a marqué à la course. Menés 31-7, les Chargers ont réduit l'écart en fin de match, notamment sur un field goal de San Francisco contré et ramené en touchdown à 1 min 29 de la fin ; Justin Herbert a complété 29 passes sur 45 pour 291 yards et deux touchdowns, et subi quatre sacks. Avant le match, l'AP rappelait que San Francisco, premier qualifié pour les play-offs et déjà champion de la NFC Ouest, occupait la première place de la NFC avec un match d'avance sur Chicago. Les Chargers tombent à 2-12.",
@@ -631,41 +669,17 @@
     "nom": "Sportradar – fil de données NFL (scores et programme, consultés le 15 déc. 2026 à 5h20)",
     "url": "https://www.nfl.com/standings/league/2026/reg"
    }
-  },
-  {
-   "titre": "Cincinnati bat Kansas City et prend la tête de l'AFC Nord",
-   "texte": "Les Bengals ont battu les Chiefs 30-20, selon la feuille de match Sportradar. À 20-20 dans le dernier quart-temps, Evan McPherson a donné l'avantage à Cincinnati (field goal de 48 yards, son troisième du match après un de 56 yards), puis Dexter Lawrence II a sacké Patrick Mahomes dans sa zone d'en-but et récupéré le ballon pour un touchdown à 11 secondes de la fin. Mahomes a lancé deux touchdowns (Travis Kelce, 7 réceptions pour 100 yards, et Cyrus Allen) et deux interceptions ; Kansas City a été pénalisé 14 fois pour 129 yards. Les Bengals (9-4) sont en tête de la division ; les Chiefs (9-4) sont désormais à un match de Denver.",
-   "source": {
-    "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 14 déc. 2026 à 5h20)",
-    "url": "https://www.nfl.com/standings/league/2026/reg"
-   }
-  },
-  {
-   "titre": "San Francisco remporte la NFC Ouest",
-   "texte": "Les 49ers ont battu les Rams 27-12 et s'assurent le titre de la NFC Ouest, selon les données Sportradar. Brock Purdy a complété 20 passes sur 28 pour 217 yards et deux touchdowns (George Kittle, Kyle Juszczyk), Kaelon Black a marqué sur une course de 24 yards et la défense a réussi quatre sacks et deux interceptions de Matthew Stafford. Les Rams n'ont inscrit que quatre field goals de Brandon McManus. San Francisco (12-1) conserve le meilleur bilan de la NFL ; Los Angeles tombe à 7-6.",
-   "source": {
-    "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 14 déc. 2026 à 5h20)",
-    "url": "https://www.nfl.com/standings/league/2026/reg"
-   }
-  },
-  {
-   "titre": "Indianapolis blanchit Philadelphie, Carolina en tête de la NFC Sud",
-   "texte": "Les Colts ont gagné 27-0 à Philadelphie, selon les données Sportradar ; les Eagles tombent à 4-9. Les Panthers ont battu les Saints 52-35 et passent à 7-6, seuls en tête de la NFC Sud ; Falcons et Saints (3-10), comme les Cardinals (4-9), sont éliminés de la course aux play-offs selon Sportradar. Tampa Bay s'est imposé 33-32 à Baltimore.",
-   "source": {
-    "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 14 déc. 2026 à 5h20)",
-    "url": "https://www.nfl.com/standings/league/2026/reg"
-   }
-  },
-  {
-   "titre": "Denver, Chicago et Seattle gagnent ; les Chargers explosent les Raiders",
-   "texte": "Les Broncos ont gagné 24-22 chez les Jets et passent à 10-3, seuls en tête de l'AFC Ouest ; les Bears se sont imposés 29-23 à Miami (11-2) et les Seahawks ont battu les Giants 38-10 (8-5), selon les données Sportradar. Les Chargers ont gagné 41-18 à Las Vegas, Detroit a battu Tennessee 31-24, Washington a dominé Houston 22-19 et Cleveland a battu Atlanta 27-13.",
-   "source": {
-    "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 14 déc. 2026 à 5h20)",
-    "url": "https://www.nfl.com/standings/league/2026/reg"
-   }
   }
  ],
  "sources": [
+  {
+   "nom": "Sportradar – fil de données NFL (classements, scores, feuille de match et programme, consultés le 20 déc. 2026 à 5h35)",
+   "url": "https://www.nfl.com/standings/league/2026/reg"
+  },
+  {
+   "nom": "Pro-Football-Reference – saison 2026 (page révisée le 19 déc. 2026)",
+   "url": "https://www.pro-football-reference.com/years/2026/"
+  },
   {
    "nom": "Sportradar – fil de données NFL (classements, scores, feuille de match et programme, consultés le 19 déc. 2026 à 5h20)",
    "url": "https://www.nfl.com/standings/league/2026/reg"
@@ -685,31 +699,12 @@
   {
    "nom": "Sportradar – fil de données NFL (classements, scores et programme, consultés le 17 déc. 2026 à 5h20)",
    "url": "https://www.nfl.com/standings/league/2026/reg"
-  },
-  {
-   "nom": "Sportradar – fil de données NFL (scores et programme, consultés le 15 déc. 2026 à 5h20)",
-   "url": "https://www.nfl.com/standings/league/2026/reg"
-  },
-  {
-   "nom": "ESPN – scores NFL du 14 décembre 2026 (bilans avant match)",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261214"
-  },
-  {
-   "nom": "Sportradar – fil de données NFL (scores, bilans, feuilles de match et programme, consultés le 14 déc. 2026 à 5h20)",
-   "url": "https://www.nfl.com/standings/league/2026/reg"
-  },
-  {
-   "nom": "Fox Sports – Vikings 10-9 Patriots, feuille de match (semaine 14, 10 déc. 2026)",
-   "url": "https://www.foxsports.com/nfl/week-14-minnesota-vikings-vs-new-england-patriots-dec-10-2026-game-boxscore-11311"
-  },
-  {
-   "nom": "NFL.com – Classement 2026 de la saison régulière (avant la journée du 13 décembre)",
-   "url": "https://www.nfl.com/standings/league/2026/reg"
   }
  ],
  "a_verifier": [
-  "Diffuseurs américains de la semaine 15 hors SNF et MNF.",
-  "Leaders statistiques : pages Pro-Football-Reference révisées le 18 décembre, intégration du match Chargers-49ers non confirmée.",
-  "Nom du joueur des Chargers ayant ramené le field goal contré (« D. Jackson » dans le fil Sportradar) non vérifié."
+  "Bills-Bears en cours à la mise à jour : bilans de Buffalo et Chicago arrêtés avant ce match.",
+  "Diffuseurs américains de la fin de semaine 15 (hors SNF et MNF) et des matchs de Noël.",
+  "Leaders statistiques : pages Pro-Football-Reference révisées les 18-19 décembre, matchs Chargers-49ers et Eagles-Seahawks non intégrés.",
+  "Numérotation de la semaine (15) selon le programme Sportradar et les éditions précédentes."
  ]
 }
