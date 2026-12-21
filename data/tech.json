@@ -1,8 +1,8 @@
 {
- "maj": "20 décembre 2026",
+ "maj": "21 décembre 2026",
  "bourse": {
   "date": "2026-12-18",
-  "note": "Clôtures du vendredi 18 décembre, dernière séance de la semaine : Wall Street a enchaîné une troisième séance de hausse (Nasdaq +1,92 %, S&P 500 +1,46 %), malgré le recul de 6,2 % de Micron après des prévisions jugées décevantes, selon The Company Chronicle ; Apple a profité d'un accord d'approvisionnement en puces mémoire avec Micron, selon The Motley Fool. Seul TSMC (ADR coté à New York) a reculé (-0,56 %), selon StockAnalysis. Cours de Nvidia, Apple et Meta confirmés par Yahoo Finance (clôture 16 h, heure de New York).",
+  "note": "Clôtures du vendredi 18 décembre, dernière séance de la semaine : Wall Street a enchaîné une troisième séance de hausse (Nasdaq +1,92 %, S&P 500 +1,46 %), malgré le recul de 6,2 % de Micron après des prévisions jugées décevantes, selon The Company Chronicle ; Apple a profité d'un accord d'approvisionnement en puces mémoire avec Micron, selon The Motley Fool. Seul TSMC (ADR coté à New York) a reculé (-0,56 %), selon StockAnalysis. Cours de Nvidia, Apple et Meta confirmés par Yahoo Finance (clôture 16 h, heure de New York) ; Microsoft, Alphabet et Amazon par MarketAlleys ; TSMC par StockAnalysis. Pas de séance depuis, la prochaine ouvre lundi 21 décembre.",
   "titres": [
    {
     "nom": "Nvidia",
@@ -86,14 +86,14 @@
  },
  "agenda": [
   {
-   "date": "2026-12-20",
-   "titre": "Dernier jour de la conférence IEEE ROBIO 2026",
-   "lieu": "Tengchong, Chine",
-   "theme": "robotique",
-   "texte": "La conférence internationale de l'IEEE sur la robotique et la biomimétique, ouverte le 16 décembre, s'achève le 20 décembre, selon le calendrier de l'IEEE Robotics and Automation Society.",
+   "date": "2026-12-21",
+   "titre": "Puces d'IA : la Chambre peut examiner les contrôles à l'exportation",
+   "lieu": "Washington, États-Unis",
+   "theme": "regulation",
+   "texte": "Adopté à l'unanimité par le Sénat, le texte S. 6088 (restrictions sur les puces d'IA et les équipements de fabrication destinés à la Chine et à l'Iran, suivi de la localisation des puces avancées) pourrait être examiné par la Chambre des représentants dès lundi, selon TechCrunch ; date non confirmée.",
    "source": {
-    "nom": "IEEE Robotics and Automation Society",
-    "url": "https://www.ieee-ras.org/event/2026-ieee-international-conference-on-robotics-and-biomimetics-robio-70439/"
+    "nom": "TechCrunch – US Senate passes new chip export controls (20/12/2026)",
+    "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
    }
   },
   {
@@ -108,25 +108,14 @@
    }
   },
   {
-   "date": "2026-12-22",
-   "titre": "Avio : échéance théorique de l'examen de l'offre d'ICEYE par la Consob",
-   "lieu": "Rome, Italie",
-   "theme": "espace",
-   "texte": "Saisie le 7 décembre du document d'offre de 2,05 milliards d'euros du finlandais ICEYE sur le constructeur du lanceur Vega C, la Consob se prononce en principe sous quinze jours, délai prolongeable, selon European Spaceflight ; date indicative.",
-   "source": {
-    "nom": "European Spaceflight",
-    "url": "https://europeanspaceflight.com/iceye-moves-forward-with-avio-takeover-bid-submitting-key-regulatory-filing/"
-   }
-  },
-  {
    "date": "2026-12-23",
-   "titre": "Vega C : six satellites italiens IRIDE",
+   "titre": "Vega C : six satellites radar italiens IRIDE",
    "lieu": "Kourou, Guyane (France)",
    "theme": "espace",
-   "texte": "Le lanceur européen Vega C doit emporter, pas avant le 23 décembre, six satellites radar IRIDE-NIMBUS construits par Thales Alenia Space pour la constellation italienne d'observation de la Terre, selon Next Spaceflight (date non reconfirmée au 19 décembre) ; Avio évoquait un lancement « proche de Noël ».",
+   "texte": "Le vol VV31, 31e lancement de la famille Vega opéré par Avio, doit décoller à 6 h 44 heure de Kourou (10 h 44 à Paris) avec six satellites radar Nimbus SAR construits par Thales Alenia Space pour le programme italien IRIDE ; le dernier satellite doit être séparé environ 107 minutes après le décollage, selon le CNES.",
    "source": {
-    "nom": "Next Spaceflight",
-    "url": "https://nextspaceflight.com/launches/"
+    "nom": "CNES – VV31 : lancement de Vega-C avec 6 satellites du programme IRIDE",
+    "url": "https://cnes.fr/en/node/3008"
    }
   },
   {
@@ -135,6 +124,17 @@
    "lieu": "Hambourg, Allemagne",
    "theme": "cyber",
    "texte": "Le congrès annuel du Chaos Computer Club, consacré à la sécurité informatique, aux libertés numériques et à la culture hacker, se tient du 27 au 30 décembre, pour la première fois au parc des expositions Hamburg Messe, selon les organisateurs.",
+   "source": {
+    "nom": "Chaos Computer Club – events.ccc.de",
+    "url": "https://events.ccc.de/"
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "titre": "40C3 : journée des jeunes hackers",
+   "lieu": "Hambourg, Allemagne",
+   "theme": "grandpublic",
+   "texte": "Une journée destinée aux jeunes participants (Junghacker:innentag) est organisée de 10 h à 17 h environ pendant le congrès du Chaos Computer Club, dont les quelque 200 conférences sont aussi retransmises dans des lieux partenaires (Bâle, Bielefeld, Erfurt…), selon les organisateurs.",
    "source": {
     "nom": "Chaos Computer Club – events.ccc.de",
     "url": "https://events.ccc.de/"
@@ -164,17 +164,6 @@
   },
   {
    "date": "2026-12-31",
-   "titre": "Volkswagen : mise en vente attendue de la borne bidirectionnelle Elli",
-   "lieu": "Allemagne",
-   "theme": "energie",
-   "texte": "La borne de 11 kW permettant aux voitures électriques du groupe de réinjecter du courant dans le réseau doit être mise en vente en décembre en Allemagne, à 1 995 euros hors installation, selon newmobility.news ; date de mise en vente précise non communiquée.",
-   "source": {
-    "nom": "newmobility.news – VW brings V2G to the masses with €1,995 bidirectional wallbox (27/11/2026)",
-    "url": "https://newmobility.news/en/2026/11/27/vw-brings-v2g-to-the-masses-with-e1995-bidirectional-wallbox/"
-   }
-  },
-  {
-   "date": "2026-12-31",
    "titre": "Tesla : premières livraisons du Cybercab à des particuliers attendues",
    "lieu": "Austin, Texas, États-Unis",
    "theme": "auto",
@@ -185,14 +174,14 @@
    }
   },
   {
-   "date": "2027-01-01",
-   "titre": "Guyane : EDF prend la concession de l'électricité des 22 communes",
-   "lieu": "Guyane (France)",
-   "theme": "energie",
-   "texte": "Le contrat de concession de la distribution publique d'électricité signé avec le syndicat d'énergie de la Guyane (SMEGUY) entre en vigueur pour trente ans, EDF prévoyant 12 millions d'euros d'investissements sur cinq ans, selon Outremers360.",
+   "date": "2026-12-31",
+   "titre": "Zoox : service commercial de robotaxis attendu à Los Angeles",
+   "lieu": "Los Angeles, Californie, États-Unis",
+   "theme": "robotique",
+   "texte": "La filiale d'Amazon, déjà disponible sur l'application Uber à Las Vegas depuis le 16 novembre, prévoit de lancer un service commercial à Los Angeles cette année, selon TechCrunch ; aucune date précise communiquée.",
    "source": {
-    "nom": "Outremers360 – Guyane : le SMEGUY confie à EDF la distribution de l'électricité (12/12/2026)",
-    "url": "https://outremers360.com/bassin-atlantique-appli/guyane-le-smeguy-confie-a-edf-la-distribution-de-lelectricite-dans-les-22-communes-pour-30-ans"
+    "nom": "TechCrunch – Zoox robotaxis are now on the Uber app in Las Vegas (16/11/2026)",
+    "url": "https://techcrunch.com/2026/11/16/zoox-robotaxis-are-now-on-the-uber-app-in-las-vegas/"
    }
   },
   {
@@ -204,6 +193,17 @@
    "source": {
     "nom": "Le Tribunal du Net – Bornes de recharge : la carte bancaire obligatoire au 1er janvier 2027 (11/12/2026)",
     "url": "https://www.letribunaldunet.fr/automobile/bornes-recharge-carte-bancaire-obligatoire-1er-janvier-2027-afir.html"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "titre": "Électricité et gaz : nouvelles mentions obligatoires sur les factures",
+   "lieu": "France",
+   "theme": "energie",
+   "texte": "En application d'un arrêté publié au Journal officiel le 18 août 2026, les factures devront afficher les prix du kWh et de l'abonnement toutes taxes comprises, l'outil de comparaison du médiateur de l'énergie, la consommation annuelle utilisée pour les estimations et l'existence d'éventuels frais de résiliation, selon MoneyVox.",
+   "source": {
+    "nom": "MoneyVox – Électricité et gaz : de nouvelles informations sur vos factures en 2027 (19/08/2026)",
+    "url": "https://www.moneyvox.fr/energie/actualites/110058/electricite-et-gaz-de-nouvelles-informations-sur-vos-factures-en-2027"
    }
   },
   {
@@ -259,6 +259,45 @@
    }
   },
   {
+   "date": "2026-12-18",
+   "nom": "INTELLECT-4",
+   "editeur": "Prime Intellect",
+   "pays": "États-Unis",
+   "type": "ouvert",
+   "usage": "modèle de langage pour tâches d'agents de longue durée",
+   "note": "Modèle à « mélange d'experts » de 284 milliards de paramètres, dont 13 milliards actifs, contexte d'un million de jetons, post-entraîné pour le travail agentique de longue durée ; poids publiés, selon le suivi des sorties de NoCode MBA (page de l'éditeur non consultable) ; licence non précisée.",
+   "source": {
+    "nom": "NoCode MBA – AI release tracker, décembre 2026",
+    "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "nom": "Nemotron-Labs Cascade-3",
+   "editeur": "Nvidia",
+   "pays": "États-Unis",
+   "type": "ouvert",
+   "usage": "programmation par agents",
+   "note": "Modèle à « mélange d'experts » de 30 milliards de paramètres, dont 3 milliards actifs, entraîné sur des environnements de génie logiciel, de terminal, de développement web, de cybersécurité et de création 3D ; scores détaillés renvoyés à la fiche Hugging Face et rapport technique à venir, selon Nvidia Research ; licence non précisée sur la page.",
+   "source": {
+    "nom": "Nvidia Research – Nemotron-Cascade-3 (18/12/2026)",
+    "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "nom": "GPT-Live-1.2",
+   "editeur": "OpenAI",
+   "pays": "États-Unis",
+   "type": "fermé",
+   "usage": "voix et vidéo en temps réel",
+   "note": "Modèle vocal capable d'écouter, de parler et de voir simultanément (caméra ou partage d'écran du téléphone) ; modèle vocal par défaut de ChatGPT pour les abonnés Plus, Pro, Business et Enterprise, variante « Quip » pour les offres gratuite et Go, disponible dans l'API ; OpenAI revendique la première place ou l'égalité sur 4 de 5 tests vidéo, d'après ses propres évaluations, et reconnaît qu'il peut mal lire les petits textes ; prix non précisé.",
+   "source": {
+    "nom": "OpenAI – Introducing GPT-Live-1.2 (18/12/2026)",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+   }
+  },
+  {
    "date": "2026-12-17",
    "nom": "Mistral 5 Flash et Mistral 5 Nano",
    "editeur": "Mistral AI",
@@ -282,45 +321,6 @@
    "source": {
     "nom": "Gradium – Phonon gets smaller (15/12/2026)",
     "url": "https://gradium.ai/blog/phonon-gets-smaller-dec-2026"
-   }
-  },
-  {
-   "date": "2026-12-15",
-   "nom": "Nemotron 3.5 Decision",
-   "editeur": "Nvidia",
-   "pays": "États-Unis",
-   "type": "ouvert",
-   "usage": "modèle de décision pour agents d'IA",
-   "note": "Modèle de 8 milliards de paramètres, à poids ouverts et adaptable, destiné à prendre des décisions au sein de tâches menées par des agents d'IA ; CrowdStrike, SAP ou ServiceNow figurent parmi les premiers utilisateurs cités ; nom de la licence et prix non précisés, selon SixSix AI.",
-   "source": {
-    "nom": "SixSix AI – AI briefing, 16 December 2026",
-    "url": "https://sixsixai.com/news/2026-12-16-ai-news/"
-   }
-  },
-  {
-   "date": "2026-12-14",
-   "nom": "DeepSeek V4.1-Flash-1214",
-   "editeur": "DeepSeek",
-   "pays": "Chine",
-   "type": "ouvert",
-   "usage": "modèle de langage, pilotage autonome d'un ordinateur",
-   "note": "Nouvelle version du modèle Flash de DeepSeek, publiée avec des poids ouverts sous licence MIT et capable de piloter un ordinateur de bureau de façon autonome, selon VentureBeat.",
-   "source": {
-    "nom": "VentureBeat – DeepSeek V4.1-Flash-1214",
-    "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"
-   }
-  },
-  {
-   "date": "2026-12-13",
-   "nom": "Bienenelfe-Mini",
-   "editeur": "Aleph Alpha",
-   "pays": "Allemagne",
-   "type": "ouvert",
-   "usage": "modèle de langage anglais-allemand à héberger soi-même",
-   "note": "Petit modèle à « mélange d'experts » de 11,9 milliards de paramètres, dont 0,65 milliard actifs, avec quatre niveaux de raisonnement et l'appel d'outils ; poids sur Hugging Face sous licence Apache 2.0. Aleph Alpha revendique 65,5 sur ses propres tests, contre 59,4 pour Qwen3.5 4B et 77,5 pour Inkling 2 Mini, sans évaluation indépendante citée, selon MarkTechPost.",
-   "source": {
-    "nom": "MarkTechPost – Aleph Alpha Bienenelfe-Mini (13/12/2026)",
-    "url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/"
    }
   }
  ],
@@ -432,16 +432,29 @@
  ],
  "attendus": [
   {
+   "quand": "21 décembre",
+   "date_tri": "2026-12-21",
+   "titre": "Chambre des représentants : vote possible sur les contrôles d'exportation de puces",
+   "acteur": "Congrès des États-Unis",
+   "theme": "regulation",
+   "statut": "officiel",
+   "texte": "Après son adoption à l'unanimité au Sénat, le texte réunissant l'AI Overwatch Act, le Chip Security Act et le Match Act pourrait être examiné par la Chambre dès lundi, selon TechCrunch ; il viserait notamment les ventes de Nvidia et d'ASML vers la Chine, selon Bloomberg Law.",
+   "source": {
+    "nom": "TechCrunch – US Senate passes new chip export controls (20/12/2026)",
+    "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+   }
+  },
+  {
    "quand": "23 décembre",
    "date_tri": "2026-12-23",
    "titre": "Vega C : lancement de six satellites IRIDE",
    "acteur": "Avio",
    "theme": "espace",
    "statut": "officiel",
-   "texte": "Retardé par la livraison tardive des satellites, selon le PDG d'Avio, Giulio Ranzo, le vol est désormais inscrit au 23 décembre dans le calendrier de Next Spaceflight ; date susceptible d'évoluer.",
+   "texte": "Le vol VV31 d'Avio doit décoller de Kourou le 23 décembre à 6 h 44 heure locale (10 h 44 à Paris) avec six satellites radar Nimbus SAR du programme italien IRIDE, selon le CNES ; la constellation doit à terme en compter douze.",
    "source": {
-    "nom": "Next Spaceflight",
-    "url": "https://nextspaceflight.com/launches/"
+    "nom": "CNES – VV31 : lancement de Vega-C avec 6 satellites du programme IRIDE",
+    "url": "https://cnes.fr/en/node/3008"
    }
   },
   {
@@ -484,19 +497,6 @@
    }
   },
   {
-   "quand": "premier trimestre 2027",
-   "date_tri": "2027-03-31",
-   "titre": "Égypte : lancement d'Axis Acceptance, offre d'encaissement pour commerçants",
-   "acteur": "Axis",
-   "theme": "startups",
-   "statut": "officiel",
-   "texte": "La fintech égyptienne, qui vient de lever 34,5 millions de dollars, prévoit de lancer son produit d'acceptation des paiements pour commerçants au premier trimestre 2027 et de passer de 26 à 50 agences d'ici fin 2027, selon Disrupt Africa.",
-   "source": {
-    "nom": "Disrupt Africa",
-    "url": "https://disruptafrica.com/2026/12/17/egyptian-fintech-axis-raises-34-5m-series-a-funding-to-drive-growth/"
-   }
-  },
-  {
    "quand": "début 2027",
    "date_tri": "2027-03-31",
    "titre": "Starship : premier lancement depuis la Floride",
@@ -536,6 +536,17 @@
    }
   },
   {
+   "date": "2026-12-31",
+   "date_fin": null,
+   "titre": "develoPPP Ventures Nigeria : clôture des candidatures",
+   "lieu": "Lagos, Nigeria",
+   "texte": "Les start-up nigérianes déjà rentables en chiffre d'affaires, ayant levé au plus 2 millions d'euros, peuvent candidater jusqu'au 31 décembre à un financement non dilutif allant jusqu'à 100 000 euros, accordé en contrepartie d'au moins autant de fonds externes ; programme financé par le ministère allemand de la Coopération (BMZ), mis en œuvre par la GIZ avec GreenTec Capital Partners et Mesh Venture Partners, selon un communiqué publié par Techpoint Africa.",
+   "source": {
+    "nom": "Techpoint Africa (Brand Press)",
+    "url": "https://techpoint.africa/brandpress/developpp-ventures-opens-e100000-funding-window/"
+   }
+  },
+  {
    "date": "2027-01-21",
    "date_fin": null,
    "titre": "Valternative dévoile ses offres pour flottes d'entreprise",
@@ -566,17 +577,6 @@
    "source": {
     "nom": "Techpoint Africa",
     "url": "https://techpoint.africa/brandpress/lagos-tech-fest-2027-to-bring-1000-companies-from-25-countries-to-nigerias-tech-capital/"
-   }
-  },
-  {
-   "date": "2027-02-25",
-   "date_fin": "2027-02-27",
-   "titre": "Tech Revolution Africa 3.0",
-   "lieu": "Lagos, Nigeria",
-   "texte": "La troisième édition, sur le thème « Built to Last », doit réunir plus de 6 500 participants au Landmark Event Centre de Victoria Island autour de l'IA, de la fintech, du cloud, de l'investissement et de la régulation, selon un communiqué sponsorisé publié par Techpoint Africa.",
-   "source": {
-    "nom": "Techpoint Africa",
-    "url": "https://techpoint.africa/brandpress/tech-revolution-africa-3-0-lagos-to-host-6500-technology-stakeholders/"
    }
   }
  ]

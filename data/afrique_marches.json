@@ -1,15 +1,15 @@
 {
- "maj": "Mise à jour du dimanche 20 décembre 2026 au matin (Paris) ; week-end, pas de nouvelle séance. Actualisés au vendredi 18/12 : franc CFA et rand (cours de référence BCE, confirmés), dirham (cours de virement de Bank Al-Maghrib), cedi, shilling kényan, livre égyptienne, birr et shilling tanzanien (Trading Economics, cours de matinée ; changement de source pour le birr et le shilling tanzanien), cacao, or, cuivre et café arabica (Trading Economics), Brent (clôture européenne, Reuters via Boursorama). Naira : dernière clôture NFEM lue au 16/12 (Nairametrics). Cobalt : cotation du 17/12 (Trading Economics), inchangée depuis le 3/12. Taux directeurs : BEAC, maintien confirmé le 14/12 (4,50 %, Financial Afrik) ; Banque centrale d'Égypte, maintien le 17/12 (dépôt 20 %, prêt 21 %) ; autres décisions sans nouvelle vérification : Bank Al-Maghrib 2,25 % le 15/12 ; CBK (Kenya) 8,75 % le 9/12 ; BCEAO 3 % (2/12) ; CBN 23 % (24/11) ; SARB 7,25 % (19/11) ; Banque du Ghana 11 % (18/11).",
+ "maj": "Mise à jour du lundi 21 décembre 2026 au matin (Paris), avant l'ouverture européenne. Actualisés au lundi 21/12 (cotations de début de séance asiatique, Trading Economics) : Brent, or et cuivre. Naira : clôture NFEM du jeudi 17/12 (Nairametrics) ; aucune clôture du 18/12 lue. Inchangés, au vendredi 18/12 : franc CFA et rand (cours de référence BCE, aucun nouveau fixing depuis, vérifié sur le site de la BCE), dirham (cours de virement de Bank Al-Maghrib), cedi, shilling kényan, livre égyptienne, birr et shilling tanzanien (Trading Economics), cacao et café arabica (Trading Economics). Cobalt : cotation du 17/12 (Trading Economics), toujours la dernière publiée le 20/12. Taux directeurs sans changement depuis la dernière mise à jour : BEAC 4,50 % (14/12) ; Banque centrale d'Égypte, dépôt 20 % (17/12) ; Bank Al-Maghrib 2,25 % (15/12) ; CBK (Kenya) 8,75 % (9/12) ; BCEAO 3 % (2/12) ; CBN 23 % (24/11) ; SARB 7,25 % (19/11) ; Banque du Ghana 11 % (18/11). Aucune réunion de politique monétaire africaine repérée avant la décision de la SARB du 28/01/2027.",
  "convention": "Cours en unités de monnaie locale pour 1 dollar. La variation sur un mois est négative quand la monnaie locale s'est affaiblie face au dollar.",
  "devises": [
   {
    "code": "NGN",
    "nom": "naira nigérian",
    "pays": "Nigeria",
-   "usd": 1393.01,
-   "date": "2026-12-16",
-   "var_1m": "-4,3 %",
-   "note": "Clôture du marché officiel (NFEM) du mercredi 16/12 : 1 393,01 nairas pour 1 dollar (+11,99 nairas sur la séance), après 1 405 le 15/12 (plus bas depuis neuf mois) et 1 397,25 le 14/12, selon Nairametrics (17/12). WithinNigeria affichait le 17/12 un « taux NFEM officiel » de 1 399,38, sans préciser la séance ; Trading Economics cotait 1 377,57 le 18/12, sur une autre base de cotation. Aucune clôture NFEM des 17 et 18/12 lue. Sur le marché parallèle, les cambistes vendaient le dollar à 1 530 nairas le 18/12 au matin. Variation calculée par rapport à la clôture NFEM du 9 octobre (1 332,49), soit sur environ deux mois et demi."
+   "usd": 1397.5,
+   "date": "2026-12-17",
+   "var_1m": "-4,7 %",
+   "note": "Clôture du marché officiel (NFEM) du jeudi 17/12 : 1 397,50 nairas pour 1 dollar (−4,49 nairas sur la séance), après 1 393,01 le 16/12 et 1 405 le 15/12 (plus bas depuis neuf mois), selon Nairametrics (18/12). Legit.ng donnait pour la même séance un taux de clôture de 1 396,71 (contre 1 399,38 la veille). Aucune clôture NFEM du vendredi 18/12 lue ; Trading Economics cotait 1 378,13 le 18/12, sur une autre base de cotation. Sur le marché parallèle, les cambistes vendaient le dollar à 1 530 nairas le 18/12 au matin. Variation calculée par rapport à la clôture NFEM du 9 octobre (1 332,49), soit sur environ deux mois et demi."
   },
   {
    "code": "ZAR",
@@ -96,26 +96,26 @@
   {
    "nom": "Or",
    "unite": "USD/once",
-   "valeur": 3654.53,
-   "date": "2026-12-18",
-   "var_1m": "+0,8 %",
-   "enjeu": "Ressource clé du Ghana, du Mali, du Burkina Faso, de l'Afrique du Sud et du Soudan. L'once d'or cotait 3 654,53 dollars le vendredi 18/12 (−1,06 % sur la séance, +0,78 % sur un mois), au plus bas depuis deux semaines et en route vers une deuxième baisse hebdomadaire, selon Trading Economics, qui cite la fermeté du dollar, la hausse des rendements américains et les anticipations de nouveaux relèvements de taux de la Fed. USAGold donnait l'or au comptant à 3 650,18 dollars (−1,38 %) en début de séance new-yorkaise."
+   "valeur": 3655.96,
+   "date": "2026-12-21",
+   "var_1m": "+0,6 %",
+   "enjeu": "Ressource clé du Ghana, du Mali, du Burkina Faso, de l'Afrique du Sud et du Soudan. L'once d'or cotait 3 655,96 dollars le lundi 21/12 en début de séance asiatique (+0,04 % sur la séance, +0,58 % sur un mois), selon Trading Economics, dont le texte indique 3 657,52 dollars (+0,08 %). Le vendredi 18/12, l'or avait reculé de 1,06 %, à 3 654,53 dollars, au plus bas depuis deux semaines, selon le même site, qui citait la fermeté du dollar, la hausse des rendements américains et les anticipations de nouveaux relèvements de taux de la Fed."
   },
   {
    "nom": "Pétrole Brent",
    "unite": "USD/baril",
-   "valeur": 89.86,
-   "date": "2026-12-18",
-   "var_1m": "-2,1 %",
-   "enjeu": "Concerne directement le Nigeria, l'Angola, l'Algérie et la Libye. Le Brent s'établissait à 89,86 dollars le baril (+0,22 %) le vendredi 18/12 à la clôture européenne, en hausse d'environ 6,2 % sur la semaine, selon Reuters (via Boursorama). Ce cours n'est pas un règlement de fin de séance. Trading Economics le cotait à 90,02 dollars le 18/12 (−2,13 % sur un mois), après trois séances de hausse depuis un plus bas de quatre mois proche de 83 dollars, sur fond d'attaques répétées contre des pétroliers dans le golfe Persique. L'OPEP+ a reporté le 29/11 sa décision sur la production de 2027 à sa réunion du 6 juin 2027."
+   "valeur": 90.42,
+   "date": "2026-12-21",
+   "var_1m": "+1,2 %",
+   "enjeu": "Concerne directement le Nigeria, l'Angola, l'Algérie et la Libye. Le Brent cotait 90,42 dollars le baril le lundi 21/12 en début de séance asiatique (+0,44 % par rapport à la veille, +1,17 % sur un mois), selon Trading Economics, dont les prix proviennent de contrats CFD et ne sont pas un règlement. Le vendredi 18/12, il s'établissait à 89,86 dollars à la clôture européenne, en hausse d'environ 6,2 % sur la semaine, selon Reuters (via Boursorama), après trois séances de hausse depuis un plus bas de quatre mois proche de 83 dollars, sur fond d'attaques répétées contre des pétroliers dans le golfe Persique (Trading Economics). L'OPEP+ a reporté le 29/11 sa décision sur la production de 2027 à sa réunion du 6 juin 2027."
   },
   {
    "nom": "Cuivre (COMEX)",
    "unite": "USD/livre",
-   "valeur": 5.38,
-   "date": "2026-12-18",
-   "var_1m": "-4,5 %",
-   "enjeu": "Premier produit d'exportation de la Zambie et de la RD Congo. Le cuivre cotait 5,38 dollars la livre le 18/12 (−0,53 % sur la séance, −4,45 % sur un mois) selon le tableau de Trading Economics, dont le texte indique 5,40 dollars (−0,22 %). Le métal était tombé le 15/12 vers 5,20-5,25 dollars, au plus bas depuis un an, sur fond de Fed restrictive et de doutes sur la demande liée aux infrastructures d'IA, avant de rebondir le 17/12, selon le même site."
+   "valeur": 5.44,
+   "date": "2026-12-21",
+   "var_1m": "-3,3 %",
+   "enjeu": "Premier produit d'exportation de la Zambie et de la RD Congo. Le cuivre cotait 5,44 dollars la livre le lundi 21/12 en début de séance asiatique (+1,19 % sur la séance, −3,32 % sur un mois) selon le tableau de Trading Economics, dont le texte indique +1,11 % et −3,40 %. Il avait fini la semaine vers 5,38 dollars le 18/12, après être tombé le 15/12 vers 5,20-5,25 dollars, au plus bas depuis un an, sur fond de Fed restrictive et de doutes sur la demande liée aux infrastructures d'IA, selon le même site."
   },
   {
    "nom": "Cobalt",
@@ -1423,6 +1423,26 @@
   {
    "nom": "Financial Afrik – CEMAC : la BEAC maintient son taux directeur à 4,5 % (15/12/2026)",
    "url": "https://www.financialafrik.com/2026/12/15/cemac-la-beac-maintient-son-taux-directeur-a-45/"
+  },
+  {
+   "nom": "Trading Economics – Brent (21/12/2026, début de séance)",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "nom": "Trading Economics – or (21/12/2026, début de séance)",
+   "url": "https://tradingeconomics.com/commodity/gold"
+  },
+  {
+   "nom": "Trading Economics – cuivre (21/12/2026, début de séance)",
+   "url": "https://tradingeconomics.com/commodity/copper"
+  },
+  {
+   "nom": "Nairametrics – Naira slides to N1,397.50 as December losses widen (18/12/2026)",
+   "url": "https://nairametrics.com/2026/12/18/naira-slides-to-n1397-50-as-december-losses-widen/"
+  },
+  {
+   "nom": "Legit.ng – Naira records first December gain as interbank FX trading falls 91 per cent (18/12/2026)",
+   "url": "https://legit.ng/business-economy/economy/1747499-naira-records-december-gain-interbank-fx-trading-falls-91-cent"
   }
  ]
 }

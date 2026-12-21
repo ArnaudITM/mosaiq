@@ -11,8 +11,8 @@
   },
   "statut": "qualifications",
   "tenant": "Sénégal (2025, titre rétabli par le TAS le 24 novembre 2026)",
-  "maj": "14 décembre 2026",
-  "resume": "Après quatre des six journées de la phase de groupes des éliminatoires, neuf des 24 places sont attribuées : les trois pays hôtes (Kenya, Ouganda, Tanzanie) et six qualifiés sur le terrain (Maroc, Sénégal, Cameroun, Bénin, Burkina Faso, Mali). Les 5e et 6e journées, prévues du 22 au 30 mars 2027, attribueront les 15 places restantes. Le 24 novembre 2026, le Tribunal arbitral du sport a rendu au Sénégal le titre de la CAN 2025, que la CAF avait attribué au Maroc sur tapis vert. La Fédération royale marocaine a indiqué « explorer les voies de recours » contre cette sentence ; au 29 novembre, aucun recours devant le Tribunal fédéral suisse (délai de 30 jours après notification de la sentence motivée) n'avait été officiellement annoncé, selon Senego. La CAF a désigné le 21 novembre 2026 six villes hôtes (Nairobi au Kenya ; Dar es Salaam, Arusha et Zanzibar en Tanzanie ; Kampala et Hoima en Ouganda), selon Afrik-Foot, puis annoncé le 11 décembre que chacun des trois pays organiserait une cérémonie d'ouverture ; les lieux du match d'ouverture, de la finale et du tirage au sort restent à annoncer.",
+  "maj": "21 décembre 2026",
+  "resume": "Après quatre des six journées de la phase de groupes des éliminatoires, neuf des 24 places sont attribuées : les trois pays hôtes (Kenya, Ouganda, Tanzanie) et six qualifiés sur le terrain (Maroc, Sénégal, Cameroun, Bénin, Burkina Faso, Mali). Les 5e et 6e journées, prévues du 22 au 30 mars 2027, attribueront les 15 places restantes. Le 24 novembre 2026, le Tribunal arbitral du sport a rendu au Sénégal le titre de la CAN 2025, que la CAF avait attribué au Maroc sur tapis vert. La Fédération royale marocaine a indiqué « explorer les voies de recours » contre cette sentence ; au 29 novembre, aucun recours devant le Tribunal fédéral suisse (délai de 30 jours après notification de la sentence motivée) n'avait été officiellement annoncé, selon Senego. Selon Le Soleil (Dakar), relayé par AllAfrica le 17 décembre, le Conseil international de l'arbitrage en matière de sport (CIAS) a classé, faute de preuves, la demande de récusation de l'arbitre Ulrich Haas déposée par la FRMF le 24 novembre ; la décision du TAS n'est pas remise en cause. La CAF a désigné le 21 novembre 2026 six villes hôtes (Nairobi au Kenya ; Dar es Salaam, Arusha et Zanzibar en Tanzanie ; Kampala et Hoima en Ouganda), selon Afrik-Foot, puis annoncé le 11 décembre que chacun des trois pays organiserait une cérémonie d'ouverture ; les lieux du match d'ouverture, de la finale et du tirage au sort restent à annoncer.",
   "etapes": [
     {
       "date": "2026-03-25",
@@ -47,6 +47,11 @@
     {
       "date": "2026-12-11",
       "titre": "La CAF annonce une cérémonie d'ouverture dans chacun des trois pays hôtes",
+      "fait": true
+    },
+    {
+      "date": "2026-12-17",
+      "titre": "Le CIAS rejette, faute de preuves, la demande marocaine de récusation d'un arbitre du TAS ; la sentence sur la finale 2025 n'est pas remise en cause",
       "fait": true
     },
     {
@@ -1802,6 +1807,10 @@
     {
       "nom": "Africanews – Le Sénégal rétabli vainqueur de la CAN (24 nov. 2026)",
       "url": "https://www.africanews.com/2026/11/24/senegal-reinstated-as-afcon-winners-after-cas-rules-against-morocco/"
+    },
+    {
+      "nom": "Le Soleil via AllAfrica – Récusation d'un arbitre du TAS rejetée (17 déc. 2026)",
+      "url": "https://fr.allafrica.com/stories/202612170623.html"
     },
     {
       "nom": "CAF – Dates de la CAN PAMOJA 2027",

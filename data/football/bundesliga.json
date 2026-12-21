@@ -3,7 +3,7 @@
  "nom": "Bundesliga",
  "pays": "Allemagne",
  "saison": "2026-27",
- "maj": "Classement au 20 décembre 2026, 14e journée en cours : six matchs joués, Bayern 2-0 Brême le vendredi 18 décembre puis, le samedi 19 décembre, Mayence 2-2 Cologne, Augsbourg 3-2 Paderborn, Leverkusen 4-1 Francfort, Elversberg 1-1 Hambourg et Leipzig 2-0 Dortmund, selon Maxifoot (mise à jour du 19 décembre à 20 h 23). Leverkusen prend la tête avec un point d'avance sur Dortmund. Fribourg, Stuttgart, Union Berlin, Hoffenheim, Schalke et Gladbach comptent 13 matchs (trois matchs dimanche 20 décembre), les autres clubs 14. Évolution laissée à la 13e journée tant que la 14e n'est pas complète. Buteurs : relevé Foot Mercato du 20 décembre (4 h 33). Passeurs : relevé Foot Mercato du lundi 14 décembre, passes décisives des 18 et 19 décembre non intégrées (page des passeurs inaccessible le 20 décembre)",
+ "maj": "14e journée terminée : aux matchs des 18 et 19 décembre (selon Maxifoot) s'ajoutent ceux du dimanche 20 décembre, Fribourg 2-1 Stuttgart, Union Berlin 1-5 Hoffenheim et Schalke 2-1 Gladbach, selon Foot Mercato ; les 18 clubs comptent 14 matchs. Classement recalculé à partir de ces résultats (Maxifoot pas encore mis à jour lors du relevé) ; égalités départagées à la différence de buts puis aux buts marqués (Brême et Hoffenheim sont à égalité parfaite, 19 points, 25 buts marqués et 25 encaissés : ordre non vérifié). Fribourg remonte à la 2e place, à un point de Leverkusen. Évolution prolongée à la 14e journée. Trêve hivernale jusqu'au 8 janvier 2027. Buteurs : relevé Foot Mercato du 21 décembre, après les matchs du dimanche. Passeurs : relevé Foot Mercato du lundi 14 décembre, passes décisives des 18, 19 et 20 décembre non intégrées (page des passeurs inaccessible)",
  "classement": [
   {
    "pos": 1,
@@ -19,6 +19,18 @@
   },
   {
    "pos": 2,
+   "club": "Fribourg",
+   "j": 14,
+   "g": 9,
+   "n": 3,
+   "p": 2,
+   "bp": 30,
+   "bc": 15,
+   "pts": 30,
+   "forme": "VNNVV"
+  },
+  {
+   "pos": 3,
    "club": "Dortmund",
    "j": 14,
    "g": 9,
@@ -30,7 +42,7 @@
    "forme": "VDVVD"
   },
   {
-   "pos": 3,
+   "pos": 4,
    "club": "Bayern",
    "j": 14,
    "g": 8,
@@ -40,18 +52,6 @@
    "bc": 13,
    "pts": 29,
    "forme": "NNVDV"
-  },
-  {
-   "pos": 4,
-   "club": "Fribourg",
-   "j": 13,
-   "g": 8,
-   "n": 3,
-   "p": 2,
-   "bp": 28,
-   "bc": 14,
-   "pts": 27,
-   "forme": "VVNNV"
   },
   {
    "pos": 5,
@@ -115,6 +115,18 @@
   },
   {
    "pos": 10,
+   "club": "Hoffenheim",
+   "j": 14,
+   "g": 6,
+   "n": 1,
+   "p": 7,
+   "bp": 25,
+   "bc": 25,
+   "pts": 19,
+   "forme": "DDNVV"
+  },
+  {
+   "pos": 11,
    "club": "Cologne",
    "j": 14,
    "g": 4,
@@ -124,18 +136,6 @@
    "bc": 20,
    "pts": 17,
    "forme": "NVDVN"
-  },
-  {
-   "pos": 11,
-   "club": "Stuttgart",
-   "j": 13,
-   "g": 5,
-   "n": 2,
-   "p": 6,
-   "bp": 21,
-   "bc": 23,
-   "pts": 17,
-   "forme": "VNNDV"
   },
   {
    "pos": 12,
@@ -151,6 +151,18 @@
   },
   {
    "pos": 13,
+   "club": "Stuttgart",
+   "j": 14,
+   "g": 5,
+   "n": 2,
+   "p": 7,
+   "bp": 22,
+   "bc": 25,
+   "pts": 17,
+   "forme": "NNDVD"
+  },
+  {
+   "pos": 14,
    "club": "Hambourg",
    "j": 14,
    "g": 5,
@@ -160,18 +172,6 @@
    "bc": 29,
    "pts": 17,
    "forme": "DNVDN"
-  },
-  {
-   "pos": 14,
-   "club": "Hoffenheim",
-   "j": 13,
-   "g": 5,
-   "n": 1,
-   "p": 7,
-   "bp": 20,
-   "bc": 24,
-   "pts": 16,
-   "forme": "VDDNV"
   },
   {
    "pos": 15,
@@ -188,38 +188,38 @@
   {
    "pos": 16,
    "club": "Schalke",
-   "j": 13,
-   "g": 2,
+   "j": 14,
+   "g": 3,
    "n": 4,
    "p": 7,
-   "bp": 9,
-   "bc": 21,
-   "pts": 10,
-   "forme": "DNDDV"
+   "bp": 11,
+   "bc": 22,
+   "pts": 13,
+   "forme": "NDDVV"
   },
   {
    "pos": 17,
    "club": "Union Berlin",
-   "j": 13,
+   "j": 14,
    "g": 1,
    "n": 4,
-   "p": 8,
-   "bp": 11,
-   "bc": 32,
+   "p": 9,
+   "bp": 12,
+   "bc": 37,
    "pts": 7,
    "forme": "DDDDD"
   },
   {
    "pos": 18,
    "club": "Gladbach",
-   "j": 13,
+   "j": 14,
    "g": 1,
    "n": 3,
-   "p": 9,
-   "bp": 18,
-   "bc": 34,
+   "p": 10,
+   "bp": 19,
+   "bc": 36,
    "pts": 6,
-   "forme": "DDNDN"
+   "forme": "DNDND"
   }
  ],
  "buteurs": [
@@ -264,6 +264,11 @@
    "buts": 7
   },
   {
+   "joueur": "Yuito Suzuki",
+   "club": "Fribourg",
+   "buts": 7
+  },
+  {
    "joueur": "Said El Mala",
    "club": "Cologne",
    "buts": 7
@@ -276,11 +281,6 @@
   {
    "joueur": "Rômulo",
    "club": "Leipzig",
-   "buts": 6
-  },
-  {
-   "joueur": "Yuito Suzuki",
-   "club": "Fribourg",
    "buts": 6
   },
   {
@@ -304,6 +304,11 @@
    "buts": 5
   },
   {
+   "joueur": "Adam Hložek",
+   "club": "Hoffenheim",
+   "buts": 5
+  },
+  {
    "joueur": "Ermedin Demirović",
    "club": "Stuttgart",
    "buts": 5
@@ -319,8 +324,18 @@
    "buts": 5
   },
   {
+   "joueur": "A. Daghim",
+   "club": "Hoffenheim",
+   "buts": 5
+  },
+  {
    "joueur": "Antonio Nusa",
    "club": "Leipzig",
+   "buts": 5
+  },
+  {
+   "joueur": "Afonso Moreira",
+   "club": "Leverkusen",
    "buts": 5
   }
  ],
@@ -397,7 +412,7 @@
   }
  ],
  "derniere_journee": {
-  "label": "14e journée (en cours : matchs des vendredi 18 et samedi 19 décembre 2026 ; suite le 20 décembre)",
+  "label": "14e journée (terminée : 18, 19 et 20 décembre 2026)",
   "matchs": [
    {
     "dom": "Bayern",
@@ -428,6 +443,21 @@
     "dom": "Leipzig",
     "ext": "Dortmund",
     "score": "2-0"
+   },
+   {
+    "dom": "Fribourg",
+    "ext": "Stuttgart",
+    "score": "2-1"
+   },
+   {
+    "dom": "Union Berlin",
+    "ext": "Hoffenheim",
+    "score": "1-5"
+   },
+   {
+    "dom": "Schalke",
+    "ext": "Gladbach",
+    "score": "2-1"
    }
   ]
  },
@@ -442,7 +472,8 @@
    10,
    11,
    12,
-   13
+   13,
+   14
   ],
   "clubs": {
    "Bayern": [
@@ -454,7 +485,8 @@
     22,
     23,
     26,
-    26
+    26,
+    29
    ],
    "Dortmund": [
     13,
@@ -465,6 +497,7 @@
     24,
     24,
     27,
+    30,
     30
    ],
    "Fribourg": [
@@ -476,7 +509,8 @@
     22,
     23,
     24,
-    27
+    27,
+    30
    ],
    "Leipzig": [
     9,
@@ -487,7 +521,8 @@
     21,
     22,
     22,
-    22
+    22,
+    25
    ],
    "Leverkusen": [
     10,
@@ -498,7 +533,8 @@
     19,
     22,
     25,
-    28
+    28,
+    31
    ],
    "Brême": [
     8,
@@ -509,11 +545,20 @@
     18,
     19,
     19,
+    19,
     19
    ]
   }
  },
  "sources": [
+  {
+   "nom": "Foot Mercato – résultats du dimanche 20 décembre 2026 (Premier League, Liga, Serie A, Bundesliga, Coupe de France) avec buteurs",
+   "url": "https://www.footmercato.net/live/2026-12-20"
+  },
+  {
+   "nom": "Foot Mercato – buteurs Bundesliga 2026/2027 (relevé du 21 déc. 2026)",
+   "url": "https://www.footmercato.net/allemagne/bundesliga/buteur"
+  },
   {
    "nom": "Maxifoot – Bundesliga 2026-2027 : résultats de la 14e journée et classement (mis à jour le 19 déc. 2026 à 20 h 23, après Leipzig-Dortmund)",
    "url": "https://www.maxifoot.fr/resultat-bundesliga-allemagne.htm"
@@ -521,10 +566,6 @@
   {
    "nom": "Foot Mercato – résultats du vendredi 18 décembre 2026 avec buteurs (Bayern 2-0 Brême)",
    "url": "https://www.footmercato.net/live/2026-12-18"
-  },
-  {
-   "nom": "Foot Mercato – buteurs Bundesliga 2026/2027 (relevé du 20 déc. 2026, 4 h 33)",
-   "url": "https://www.footmercato.net/allemagne/bundesliga/buteur"
   },
   {
    "nom": "Bundesliga – Bayern 2-0 Werder Brême, compte rendu de la 14e journée (18 déc. 2026)",

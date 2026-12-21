@@ -3,7 +3,7 @@
  "nom": "Liga",
  "pays": "Espagne",
  "saison": "2026-27",
- "maj": "Classement au 20 décembre 2026, 17e journée en cours : quatre matchs joués le samedi 19 décembre (Séville 4-0 Racing Santander, Valence 0-2 Espanyol, Osasuna 1-3 Villarreal, Barça 3-0 Real Sociedad), selon Maxifoot (mise à jour du 19 décembre à 23 h 02). Le Barça et la Real Sociedad comptent 18 matchs ; Real Madrid, Atlético, Séville, Villarreal, Espanyol, Racing Santander, Osasuna et Valence 17 ; les autres clubs 16. Cinq matchs se jouent dimanche 20 décembre (dont La Corogne-Real Madrid à 21 h) et Athletic Bilbao-Betis lundi 21 décembre. Évolution laissée à la 16e journée tant que la 17e n'est pas complète. Ordre du classement repris de Maxifoot (la Liga départage d'abord les égalités par les confrontations directes : Alavés devant l'Espanyol). Buteurs : relevé Foot Mercato du 19 décembre au soir, après Barça-Real Sociedad (Raphinha 24). Passeurs : relevé Foot Mercato du 20 décembre (5 h 23)",
+ "maj": "Classement au 21 décembre 2026, 17e journée presque terminée : aux quatre matchs du samedi 19 décembre s'ajoutent ceux du dimanche 20 décembre, Rayo Vallecano 3-2 Malaga, Celta Vigo 0-2 Atlético, Alavés 2-0 Elche, Getafe 1-0 Levante et La Corogne 0-3 Real Madrid (doublé de Mbappé, Bellingham), selon Maxifoot (mise à jour du 20 décembre à 22 h 52) et Foot Mercato. Le Barça, le Real Madrid, l'Atlético et la Real Sociedad comptent 18 matchs, Betis et Athletic Bilbao 16 (Athletic Bilbao-Betis lundi 21 décembre à 21 h), les autres clubs 17. Évolution laissée à la 16e journée tant que la 17e n'est pas complète. Ordre du classement repris de Maxifoot (la Liga départage d'abord les égalités par les confrontations directes). Buteurs : relevé Foot Mercato du 20 décembre (23 h 54), après La Corogne-Real Madrid. Passeurs : relevé Foot Mercato du 21 décembre (4 h 57) ; à 4 passes, David, Adeyemi, Vinícius Júnior, Baena, Pedri et Iñaki Williams sont aussi ex aequo",
  "classement": [
   {
    "pos": 1,
@@ -20,26 +20,26 @@
   {
    "pos": 2,
    "club": "Real Madrid",
-   "j": 17,
-   "g": 13,
+   "j": 18,
+   "g": 14,
    "n": 1,
    "p": 3,
-   "bp": 44,
+   "bp": 47,
    "bc": 14,
-   "pts": 40,
-   "forme": "VDVNV"
+   "pts": 43,
+   "forme": "DVNVV"
   },
   {
    "pos": 3,
    "club": "Atlético",
-   "j": 17,
-   "g": 11,
+   "j": 18,
+   "g": 12,
    "n": 2,
    "p": 4,
-   "bp": 37,
+   "bp": 39,
    "bc": 22,
-   "pts": 35,
-   "forme": "VVDDN"
+   "pts": 38,
+   "forme": "VDDNV"
   },
   {
    "pos": 4,
@@ -91,6 +91,18 @@
   },
   {
    "pos": 8,
+   "club": "Alavés",
+   "j": 17,
+   "g": 6,
+   "n": 6,
+   "p": 5,
+   "bp": 27,
+   "bc": 24,
+   "pts": 24,
+   "forme": "VVNNV"
+  },
+  {
+   "pos": 9,
    "club": "Athletic Bilbao",
    "j": 16,
    "g": 6,
@@ -100,18 +112,6 @@
    "bc": 17,
    "pts": 24,
    "forme": "DVNVN"
-  },
-  {
-   "pos": 9,
-   "club": "Alavés",
-   "j": 16,
-   "g": 5,
-   "n": 6,
-   "p": 5,
-   "bp": 25,
-   "bc": 24,
-   "pts": 21,
-   "forme": "NVVNN"
   },
   {
    "pos": 10,
@@ -126,6 +126,17 @@
   },
   {
    "pos": 11,
+   "club": "Rayo Vallecano",
+   "j": 17,
+   "g": 6,
+   "n": 3,
+   "p": 8,
+   "bp": 21,
+   "bc": 32,
+   "pts": 21
+  },
+  {
+   "pos": 12,
    "club": "Racing Santander",
    "j": 17,
    "g": 6,
@@ -137,19 +148,19 @@
    "forme": "VVDND"
   },
   {
-   "pos": 12,
+   "pos": 13,
    "club": "La Corogne",
-   "j": 16,
+   "j": 17,
    "g": 4,
    "n": 7,
-   "p": 5,
+   "p": 6,
    "bp": 20,
-   "bc": 24,
+   "bc": 27,
    "pts": 19,
-   "forme": "NDDVN"
+   "forme": "DDVND"
   },
   {
-   "pos": 13,
+   "pos": 14,
    "club": "Osasuna",
    "j": 17,
    "g": 5,
@@ -159,17 +170,6 @@
    "bc": 32,
    "pts": 19,
    "forme": "VNVDD"
-  },
-  {
-   "pos": 14,
-   "club": "Rayo Vallecano",
-   "j": 16,
-   "g": 5,
-   "n": 3,
-   "p": 8,
-   "bp": 18,
-   "bc": 30,
-   "pts": 18
   },
   {
    "pos": 15,
@@ -185,61 +185,61 @@
   },
   {
    "pos": 16,
-   "club": "Celta Vigo",
-   "j": 16,
-   "g": 2,
-   "n": 8,
-   "p": 6,
-   "bp": 14,
-   "bc": 19,
-   "pts": 14,
-   "forme": "NDDDN"
+   "club": "Getafe",
+   "j": 17,
+   "g": 4,
+   "n": 4,
+   "p": 9,
+   "bp": 9,
+   "bc": 26,
+   "pts": 16,
+   "forme": "DNDDV"
   },
   {
    "pos": 17,
-   "club": "Getafe",
-   "j": 16,
-   "g": 3,
-   "n": 4,
-   "p": 9,
-   "bp": 8,
-   "bc": 26,
-   "pts": 13,
-   "forme": "DDNDD"
+   "club": "Celta Vigo",
+   "j": 17,
+   "g": 2,
+   "n": 8,
+   "p": 7,
+   "bp": 14,
+   "bc": 21,
+   "pts": 14,
+   "forme": "DDDND"
   },
   {
    "pos": 18,
    "club": "Levante",
-   "j": 16,
+   "j": 17,
    "g": 2,
    "n": 7,
-   "p": 7,
+   "p": 8,
    "bp": 22,
-   "bc": 30,
+   "bc": 31,
    "pts": 13,
-   "forme": "NNDDN"
+   "forme": "NDDND"
   },
   {
    "pos": 19,
    "club": "Elche",
-   "j": 16,
+   "j": 17,
    "g": 2,
    "n": 6,
-   "p": 8,
+   "p": 9,
    "bp": 17,
-   "bc": 26,
+   "bc": 28,
    "pts": 12,
-   "forme": "DNDDN"
+   "forme": "NDDND"
   },
   {
    "pos": 20,
    "club": "Malaga",
-   "j": 16,
+   "j": 17,
    "g": 0,
    "n": 5,
-   "p": 11,
-   "bp": 13,
-   "bc": 40,
+   "p": 12,
+   "bp": 15,
+   "bc": 43,
    "pts": 5
   }
  ],
@@ -252,7 +252,7 @@
   {
    "joueur": "Kylian Mbappé",
    "club": "Real Madrid",
-   "buts": 15
+   "buts": 17
   },
   {
    "joueur": "Yassir Zabiri",
@@ -275,6 +275,11 @@
    "buts": 10
   },
   {
+   "joueur": "Adrián Niño",
+   "club": "Malaga",
+   "buts": 9
+  },
+  {
    "joueur": "Roberto Fernández",
    "club": "Espanyol",
    "buts": 9
@@ -285,13 +290,18 @@
    "buts": 8
   },
   {
+   "joueur": "Lucas Boyé",
+   "club": "Alavés",
+   "buts": 8
+  },
+  {
    "joueur": "Alejandro Grimaldo",
    "club": "Atlético",
    "buts": 8
   },
   {
-   "joueur": "Adrián Niño",
-   "club": "Malaga",
+   "joueur": "Álex Baena",
+   "club": "Atlético",
    "buts": 7
   },
   {
@@ -300,23 +310,18 @@
    "buts": 7
   },
   {
-   "joueur": "Álex Baena",
-   "club": "Atlético",
-   "buts": 7
-  },
-  {
    "joueur": "Sergio Camello",
    "club": "Rayo Vallecano",
    "buts": 7
   },
   {
-   "joueur": "Lucas Boyé",
-   "club": "Alavés",
-   "buts": 7
-  },
-  {
    "joueur": "Luka Sučić",
    "club": "Real Sociedad",
+   "buts": 6
+  },
+  {
+   "joueur": "Jude Bellingham",
+   "club": "Real Madrid",
    "buts": 6
   },
   {
@@ -337,18 +342,23 @@
    "passes": 11
   },
   {
+   "joueur": "Arda Güler",
+   "club": "Real Madrid",
+   "passes": 8
+  },
+  {
    "joueur": "Alberto Moleiro",
    "club": "Villarreal",
    "passes": 7
   },
   {
-   "joueur": "Arda Güler",
-   "club": "Real Madrid",
+   "joueur": "Javi Hernández",
+   "club": "Espanyol",
    "passes": 7
   },
   {
-   "joueur": "Javi Hernández",
-   "club": "Espanyol",
+   "joueur": "Jude Bellingham",
+   "club": "Real Madrid",
    "passes": 7
   },
   {
@@ -362,7 +372,12 @@
    "passes": 6
   },
   {
-   "joueur": "Jude Bellingham",
+   "joueur": "Ángel Pérez",
+   "club": "Alavés",
+   "passes": 6
+  },
+  {
+   "joueur": "Kylian Mbappé",
    "club": "Real Madrid",
    "passes": 6
   },
@@ -374,11 +389,6 @@
   {
    "joueur": "Anthony Gordon",
    "club": "Barça",
-   "passes": 5
-  },
-  {
-   "joueur": "Ángel Pérez",
-   "club": "Alavés",
    "passes": 5
   },
   {
@@ -413,7 +423,7 @@
   }
  ],
  "derniere_journee": {
-  "label": "17e journée (en cours : matchs du samedi 19 décembre 2026 ; suite les 20 et 21 décembre)",
+  "label": "17e journée (19 et 20 décembre 2026 ; Athletic Bilbao-Betis lundi 21 décembre)",
   "matchs": [
    {
     "dom": "Séville",
@@ -434,6 +444,31 @@
     "dom": "Barça",
     "ext": "Real Sociedad",
     "score": "3-0"
+   },
+   {
+    "dom": "Rayo Vallecano",
+    "ext": "Malaga",
+    "score": "3-2"
+   },
+   {
+    "dom": "Celta Vigo",
+    "ext": "Atlético",
+    "score": "0-2"
+   },
+   {
+    "dom": "Alavés",
+    "ext": "Elche",
+    "score": "2-0"
+   },
+   {
+    "dom": "Getafe",
+    "ext": "Levante",
+    "score": "1-0"
+   },
+   {
+    "dom": "La Corogne",
+    "ext": "Real Madrid",
+    "score": "0-3"
    }
   ]
  },
@@ -521,15 +556,19 @@
  },
  "sources": [
   {
-   "nom": "Maxifoot – Liga 2026-2027 : résultats de la 17e journée et classement (mis à jour le 19 déc. 2026 à 23 h 02, après Barça-Real Sociedad)",
+   "nom": "Maxifoot – Liga 2026-2027 : 17e journée et classement (mis à jour le 20 déc. 2026 à 22 h 52, après La Corogne-Real Madrid)",
    "url": "https://www.maxifoot.fr/resultat-liga-espagne.htm"
   },
   {
-   "nom": "Foot Mercato – buteurs Liga 2026/2027 (relevé du 19 déc. 2026 au soir)",
+   "nom": "Foot Mercato – résultats du dimanche 20 décembre 2026 (Premier League, Liga, Serie A, Bundesliga, Coupe de France) avec buteurs",
+   "url": "https://www.footmercato.net/live/2026-12-20"
+  },
+  {
+   "nom": "Foot Mercato – buteurs Liga 2026/2027 (relevé du 20 déc. 2026, 23 h 54)",
    "url": "https://www.footmercato.net/espagne/liga/buteur"
   },
   {
-   "nom": "Foot Mercato – passeurs Liga 2026/2027 (relevé du 20 déc. 2026, 5 h 23)",
+   "nom": "Foot Mercato – passeurs Liga 2026/2027 (relevé du 21 déc. 2026, 4 h 57)",
    "url": "https://www.footmercato.net/espagne/liga/passeur"
   },
   {

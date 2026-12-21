@@ -1,6 +1,6 @@
 {
- "maj": "20 décembre 2026",
- "semaine": "20 décembre 2026 – 2 janvier 2027",
+ "maj": "21 décembre 2026",
+ "semaine": "21 décembre 2026 – 3 janvier 2027",
  "fuseau": "Heures de Paris (UTC+1). null = heure non confirmée par les sources consultées.",
  "evenements": [
   {
@@ -69,7 +69,7 @@
    "pays": "États-Unis",
    "type": "marchés",
    "titre": "Veille de Noël : clôture anticipée de Wall Street (13 h, heure de New York)",
-   "enjeu": "Séance écourtée avant la fermeture du 25 décembre ; les inscriptions hebdomadaires au chômage sont publiées à 14 h 30 et une intervention de Lisa Cook, gouverneure de la Fed, est prévue à 15 h 30 (heure de Paris, convertie depuis l'heure de New York), selon Finviz.",
+   "enjeu": "Séance écourtée avant la fermeture du 25 décembre ; les inscriptions hebdomadaires au chômage sont publiées à 14 h 30 et une intervention de Lisa Cook, gouverneure de la Fed, est prévue à 15 h 30 (heure de Paris, convertie depuis l'heure de New York), selon Finviz ; ABC Bourse place pour sa part les inscriptions au chômage au mercredi 23/12.",
    "source": {
     "nom": "Markets Unpacked – calendrier économique de décembre 2026",
     "url": "https://www.marketsunpacked.com/2026/11/december-2026-economic-calendar-dates.html"
@@ -197,6 +197,18 @@
   },
   {
    "date": "2026-12-31",
+   "heure": "02:30",
+   "pays": "Chine",
+   "type": "indicateur",
+   "titre": "Indices PMI officiels chinois de décembre (manufacturier et non manufacturier)",
+   "enjeu": "Premier baromètre de l'activité chinoise en fin d'année, après un PMI manufacturier à 49,4 en novembre (sous le seuil de 50) et un indice non manufacturier à 49,7, selon le Bureau national des statistiques. Date et heure (9 h 30 à Pékin) indiquées comme estimées par FinanceCalendar.",
+   "source": {
+    "nom": "FinanceCalendar – China Official PMI December 2026",
+    "url": "https://www.financecalendar.com/event/china-official-pmi-december-2026/"
+   }
+  },
+  {
+   "date": "2026-12-31",
    "heure": "14:30",
    "pays": "États-Unis",
    "type": "indicateur",
@@ -234,6 +246,14 @@
  ],
  "hors_fenetre": [
   {
+   "date": "2027-01-04",
+   "titre": "Indices PMI manufacturiers définitifs de décembre (zone euro, à 10 h heure de Paris ; États-Unis, S&P Global), premiers indicateurs de 2027 — les 2 et 3 janvier tombant un week-end et le 1er janvier étant férié",
+   "source": {
+    "nom": "Forex Fundamentals – Euro Area Manufacturing PMI, 4 January 2027",
+    "url": "https://forexfundamentals.com/economic-calendar/eur-pmi/2027-01-04"
+   }
+  },
+  {
    "date": "2027-01-28",
    "titre": "Prochaine décision de la Banque de réserve sud-africaine (SARB), après le maintien du taux à 7,25 % le 19 novembre",
    "source": {
@@ -250,5 +270,5 @@
    }
   }
  ],
- "non_trouve": "Aucun rendez-vous économique notable sourcé pour le dimanche 20, les samedi 26 et dimanche 27 décembre, ni le samedi 2 janvier. L'Insee n'annonce aucune publication du 21 décembre au 1er janvier (prochaines publications du 5 au 8 janvier 2027, selon son calendrier). La date de la confiance des consommateurs du Conference Board diverge selon les calendriers (29/12 pour FinanceCalendar et ABC Bourse, 22/12 pour Finviz) : 29/12 retenu. Non trouvés ou non vérifiés : indices PMI officiels chinois de décembre (date de publication non confirmée), inflation flash espagnole ou allemande de décembre, fermeture des places européennes le 28/12 et séance écourtée du 31/12, éventuelle réunion de l'OPEP+. Afrique : aucun rendez-vous sourcé dans la fenêtre (la BEAC a tenu son dernier comité le 14 décembre). Les heures Finviz, données sans fuseau, sont supposées à l'heure de New York (+6 h à Paris). Rendez-vous écartés pour respecter la limite de trois par jour : prix à l'importation allemands et confiance des consommateurs italiens (30/12), balance commerciale italienne (23/12), indicateurs avancés japonais (24/12)."
+ "non_trouve": "Aucun rendez-vous économique notable sourcé pour les samedi 26 et dimanche 27 décembre, ni pour le week-end des 2 et 3 janvier 2027 : les PMI manufacturiers définitifs de décembre (zone euro, États-Unis) sont attendus le lundi 4 janvier, hors fenêtre. L'Insee n'annonce aucune publication du 21 décembre au 1er janvier (prochaines publications du 5 au 8 janvier 2027, selon son calendrier). La date de la confiance des consommateurs du Conference Board diverge selon les calendriers (29/12 pour FinanceCalendar et ABC Bourse, 22/12 pour Finviz) : 29/12 retenu. Les inscriptions hebdomadaires au chômage américaines sont placées au 24/12 par Finviz et au 23/12 par ABC Bourse. Date des PMI officiels chinois (31/12) estimée par FinanceCalendar, non confirmée par le Bureau national des statistiques. Non trouvés ou non vérifiés : inflation flash espagnole ou allemande de décembre, fermeture des places européennes le 28/12 et séance écourtée du 31/12, éventuelle réunion de l'OPEP+. Afrique : aucun rendez-vous sourcé dans la fenêtre (la BEAC a tenu son dernier comité le 14 décembre). Les heures Finviz, données sans fuseau, sont supposées à l'heure de New York (+6 h à Paris). Rendez-vous écartés pour respecter la limite de trois par jour : prix à l'importation allemands et confiance des consommateurs italiens (30/12), balance commerciale italienne (23/12), indicateurs avancés japonais (24/12)."
 }

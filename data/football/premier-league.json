@@ -3,19 +3,19 @@
  "nom": "Premier League",
  "pays": "Angleterre",
  "saison": "2026-27",
- "maj": "Classement au 20 décembre 2026, 16e journée en cours : cinq matchs joués le samedi 19 décembre (Brentford 1-4 Newcastle, Bournemouth 1-1 Coventry, Man City 2-1 Hull, Leeds 3-0 Fulham, Liverpool 2-1 Tottenham), selon Maxifoot (mise à jour du 19 décembre à 20 h 23). Man City, Liverpool, Leeds, Brentford, Newcastle, Hull, Bournemouth, Tottenham, Coventry et Fulham comptent 16 matchs, les autres clubs 15 ; quatre matchs se jouent dimanche 20 décembre (dont Arsenal-Man United à 17 h 30) et Chelsea-Aston Villa lundi 21 décembre. Évolution laissée à la 15e journée tant que la 16e n'est pas complète. À points égaux, classement à la différence de buts. Buteurs et passeurs : relevés Foot Mercato du 20 décembre au matin (buteurs mis à jour à 5 h 19, passeurs à 4 h 59, heures affichées par la page sans date)",
+ "maj": "Classement au 21 décembre 2026, 16e journée presque terminée : aux cinq matchs du samedi 19 décembre (selon Maxifoot) s'ajoutent ceux du dimanche 20 décembre, Sunderland 2-2 Crystal Palace, Brighton 4-0 Ipswich, Nottingham Forest 2-1 Everton et Arsenal 3-2 Man United, selon Foot Mercato. Classement recalculé à partir de ces résultats (Maxifoot pas encore mis à jour lors du relevé). Seuls Chelsea et Aston Villa comptent 15 matchs (Chelsea-Aston Villa lundi 21 décembre à 21 h) ; les autres clubs 16. Évolution laissée à la 15e journée tant que la 16e n'est pas complète. À points égaux, classement à la différence de buts. Buteurs : relevé Foot Mercato du 21 décembre (5 h 15), après les matchs du dimanche ; à 5 buts, Lewis-Potter (Brentford), Mbeumo (Man United) et Ødegaard (Arsenal) sont aussi ex aequo. Passeurs : relevé Foot Mercato du 20 décembre au matin, passes décisives du dimanche non intégrées",
  "classement": [
   {
    "pos": 1,
    "club": "Arsenal",
-   "j": 15,
-   "g": 10,
+   "j": 16,
+   "g": 11,
    "n": 4,
    "p": 1,
-   "bp": 25,
-   "bc": 12,
-   "pts": 34,
-   "forme": "NNNNV"
+   "bp": 28,
+   "bc": 14,
+   "pts": 37,
+   "forme": "NNNVV"
   },
   {
    "pos": 2,
@@ -31,6 +31,18 @@
   },
   {
    "pos": 3,
+   "club": "Brighton",
+   "j": 16,
+   "g": 9,
+   "n": 3,
+   "p": 4,
+   "bp": 32,
+   "bc": 11,
+   "pts": 30,
+   "forme": "DNNVV"
+  },
+  {
+   "pos": 4,
    "club": "Liverpool",
    "j": 16,
    "g": 8,
@@ -40,18 +52,6 @@
    "bc": 16,
    "pts": 29,
    "forme": "NVDNV"
-  },
-  {
-   "pos": 4,
-   "club": "Brighton",
-   "j": 15,
-   "g": 8,
-   "n": 3,
-   "p": 4,
-   "bp": 28,
-   "bc": 11,
-   "pts": 27,
-   "forme": "DDNNV"
   },
   {
    "pos": 5,
@@ -151,18 +151,30 @@
   },
   {
    "pos": 13,
-   "club": "Everton",
-   "j": 15,
+   "club": "Nottingham Forest",
+   "j": 16,
    "g": 4,
    "n": 6,
-   "p": 5,
+   "p": 6,
    "bp": 17,
    "bc": 21,
    "pts": 18,
-   "forme": "DNDND"
+   "forme": "VNNNV"
   },
   {
    "pos": 14,
+   "club": "Everton",
+   "j": 16,
+   "g": 4,
+   "n": 6,
+   "p": 6,
+   "bp": 18,
+   "bc": 23,
+   "pts": 18,
+   "forme": "NDNDD"
+  },
+  {
+   "pos": 15,
    "club": "Coventry",
    "j": 16,
    "g": 5,
@@ -174,19 +186,19 @@
    "forme": "DVDDN"
   },
   {
-   "pos": 15,
-   "club": "Nottingham Forest",
-   "j": 15,
+   "pos": 16,
+   "club": "Sunderland",
+   "j": 16,
    "g": 3,
-   "n": 6,
-   "p": 6,
-   "bp": 15,
-   "bc": 20,
-   "pts": 15,
-   "forme": "DVNNN"
+   "n": 5,
+   "p": 8,
+   "bp": 14,
+   "bc": 25,
+   "pts": 14,
+   "forme": "DDVNN"
   },
   {
-   "pos": 16,
+   "pos": 17,
    "club": "Fulham",
    "j": 16,
    "g": 2,
@@ -198,52 +210,40 @@
    "forme": "DNNDD"
   },
   {
-   "pos": 17,
-   "club": "Sunderland",
-   "j": 15,
-   "g": 3,
-   "n": 4,
-   "p": 8,
-   "bp": 12,
-   "bc": 23,
-   "pts": 13,
-   "forme": "NDDVN"
-  },
-  {
    "pos": 18,
-   "club": "Ipswich",
-   "j": 15,
+   "club": "Crystal Palace",
+   "j": 16,
    "g": 3,
    "n": 3,
-   "p": 9,
-   "bp": 18,
-   "bc": 31,
+   "p": 10,
+   "bp": 22,
+   "bc": 38,
    "pts": 12,
-   "forme": "DNDDD"
+   "forme": "DDNVN"
   },
   {
    "pos": 19,
-   "club": "Man United",
-   "j": 15,
-   "g": 2,
-   "n": 5,
-   "p": 8,
-   "bp": 19,
-   "bc": 32,
-   "pts": 11,
-   "forme": "DDDVD"
+   "club": "Ipswich",
+   "j": 16,
+   "g": 3,
+   "n": 3,
+   "p": 10,
+   "bp": 18,
+   "bc": 35,
+   "pts": 12,
+   "forme": "NDDDD"
   },
   {
    "pos": 20,
-   "club": "Crystal Palace",
-   "j": 15,
-   "g": 3,
-   "n": 2,
-   "p": 10,
-   "bp": 20,
-   "bc": 36,
+   "club": "Man United",
+   "j": 16,
+   "g": 2,
+   "n": 5,
+   "p": 9,
+   "bp": 21,
+   "bc": 35,
    "pts": 11,
-   "forme": "DDDNV"
+   "forme": "DDVDD"
   }
  ],
  "buteurs": [
@@ -283,8 +283,18 @@
    "buts": 7
   },
   {
+   "joueur": "Bruno Fernandes",
+   "club": "Man United",
+   "buts": 7
+  },
+  {
    "joueur": "Alysson",
    "club": "Aston Villa",
+   "buts": 6
+  },
+  {
+   "joueur": "Kai Havertz",
+   "club": "Arsenal",
    "buts": 6
   },
   {
@@ -303,6 +313,11 @@
    "buts": 6
   },
   {
+   "joueur": "Pascal Groß",
+   "club": "Brighton",
+   "buts": 6
+  },
+  {
    "joueur": "Jean-Philippe Mateta",
    "club": "Crystal Palace",
    "buts": 5
@@ -318,13 +333,8 @@
    "buts": 5
   },
   {
-   "joueur": "Kai Havertz",
-   "club": "Arsenal",
-   "buts": 5
-  },
-  {
-   "joueur": "Bryan Mbeumo",
-   "club": "Man United",
+   "joueur": "Liam Delap",
+   "club": "Nottingham Forest",
    "buts": 5
   }
  ],
@@ -411,7 +421,7 @@
   }
  ],
  "derniere_journee": {
-  "label": "16e journée (en cours : matchs du samedi 19 décembre 2026 ; suite les 20 et 21 décembre)",
+  "label": "16e journée (19 et 20 décembre 2026 ; Chelsea-Aston Villa lundi 21 décembre)",
   "matchs": [
    {
     "dom": "Brentford",
@@ -437,6 +447,26 @@
     "dom": "Liverpool",
     "ext": "Tottenham",
     "score": "2-1"
+   },
+   {
+    "dom": "Sunderland",
+    "ext": "Crystal Palace",
+    "score": "2-2"
+   },
+   {
+    "dom": "Brighton",
+    "ext": "Ipswich",
+    "score": "4-0"
+   },
+   {
+    "dom": "Nottingham Forest",
+    "ext": "Everton",
+    "score": "2-1"
+   },
+   {
+    "dom": "Arsenal",
+    "ext": "Man United",
+    "score": "3-2"
    }
   ]
  },
@@ -559,11 +589,15 @@
  },
  "sources": [
   {
-   "nom": "Maxifoot – Premier League 2026-2027 : résultats de la 16e journée et classement (mis à jour le 19 déc. 2026 à 20 h 23, après Liverpool-Tottenham)",
+   "nom": "Foot Mercato – résultats du dimanche 20 décembre 2026 (Premier League, Liga, Serie A, Bundesliga, Coupe de France) avec buteurs",
+   "url": "https://www.footmercato.net/live/2026-12-20"
+  },
+  {
+   "nom": "Maxifoot – Premier League 2026-2027 : matchs du 19 déc. 2026 et classement (mis à jour le 19 déc. 2026 à 20 h 23)",
    "url": "https://www.maxifoot.fr/resultat-premier-league-angleterre.htm"
   },
   {
-   "nom": "Foot Mercato – buteurs Premier League 2026/2027 (relevé du 20 déc. 2026, 5 h 19)",
+   "nom": "Foot Mercato – buteurs Premier League 2026/2027 (relevé du 21 déc. 2026, 5 h 15)",
    "url": "https://www.footmercato.net/angleterre/premier-league/buteur"
   },
   {

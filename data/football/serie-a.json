@@ -3,7 +3,7 @@
  "nom": "Serie A",
  "pays": "Italie",
  "saison": "2026-27",
- "maj": "Classement au 20 décembre 2026, 16e journée en cours : cinq matchs joués, Frosinone 2-6 Lazio et Lecce 1-5 Inter le vendredi 18 décembre, puis Sassuolo 4-1 Parme, Milan 1-1 Côme et Roma 0-3 Juventus le samedi 19 décembre (Kolo Muani 18e, Woltemade s.p. 42e, F. Conceição 79e, selon t-online), d'après Maxifoot (mise à jour du 19 décembre à 22 h 38). Ces dix clubs comptent 16 matchs, les autres 15 ; cinq matchs se jouent dimanche 20 décembre (dont Atalanta-Naples à 20 h 45). Évolution laissée à la 15e journée tant que la 16e n'est pas complète. Ordre du classement repris de Maxifoot (la Serie A départage d'abord les égalités par les confrontations directes : Côme devant la Roma, Monza devant le Torino). Buteurs et passeurs : relevés Foot Mercato du 20 décembre au matin (5 h 05 et 5 h 23)",
+ "maj": "16e journée terminée : aux matchs des 18 et 19 décembre (selon Maxifoot) s'ajoutent ceux du dimanche 20 décembre, Fiorentina 1-3 Bologne, Torino 1-0 Cagliari, Venise 1-2 Monza, Genoa 0-2 Udinese et Atalanta 2-2 Naples, selon Foot Mercato ; les 20 clubs comptent 16 matchs. Classement recalculé à partir de ces résultats (Maxifoot pas encore mis à jour lors du relevé). Égalités : ordre précédent de Maxifoot (confrontations directes) conservé pour Côme devant la Roma, Monza devant le Torino, Parme devant Venise et Cagliari devant le Genoa ; Fiorentina placée devant l'Udinese à la différence de buts, confrontation directe non vérifiée. Évolution prolongée à la 16e journée. Buteurs et passeurs : relevés Foot Mercato du 21 décembre au matin, après les matchs du dimanche (à 5 buts, Woltemade, Soulé, McTominay, Maldini, Zaccagni, Paz et Calò aussi ex aequo)",
  "classement": [
   {
    "pos": 1,
@@ -92,86 +92,86 @@
   {
    "pos": 8,
    "club": "Bologne",
-   "j": 15,
-   "g": 6,
+   "j": 16,
+   "g": 7,
    "n": 4,
    "p": 5,
-   "bp": 19,
-   "bc": 17,
-   "pts": 22,
-   "forme": "VNNVD"
+   "bp": 22,
+   "bc": 18,
+   "pts": 25,
+   "forme": "NNVDV"
   },
   {
    "pos": 9,
    "club": "Atalanta",
-   "j": 15,
+   "j": 16,
    "g": 6,
-   "n": 4,
+   "n": 5,
    "p": 5,
-   "bp": 28,
-   "bc": 27,
-   "pts": 22,
-   "forme": "VNVNV"
+   "bp": 30,
+   "bc": 29,
+   "pts": 23,
+   "forme": "NVNVN"
   },
   {
    "pos": 10,
    "club": "Naples",
-   "j": 15,
+   "j": 16,
    "g": 5,
-   "n": 5,
+   "n": 6,
    "p": 5,
-   "bp": 20,
-   "bc": 16,
-   "pts": 20,
-   "forme": "NVNDN"
+   "bp": 22,
+   "bc": 18,
+   "pts": 21,
+   "forme": "VNDNN"
   },
   {
    "pos": 11,
-   "club": "Cagliari",
-   "j": 15,
-   "g": 5,
-   "n": 2,
-   "p": 8,
-   "bp": 11,
-   "bc": 21,
-   "pts": 17,
-   "forme": "VDDDN"
+   "club": "Monza",
+   "j": 16,
+   "g": 6,
+   "n": 1,
+   "p": 9,
+   "bp": 26,
+   "bc": 31,
+   "pts": 19,
+   "forme": "VDVVV"
   },
   {
    "pos": 12,
-   "club": "Genoa",
-   "j": 15,
+   "club": "Torino",
+   "j": 16,
    "g": 5,
-   "n": 2,
-   "p": 8,
-   "bp": 15,
+   "n": 4,
+   "p": 7,
+   "bp": 22,
    "bc": 25,
-   "pts": 17,
-   "forme": "DVDND"
+   "pts": 19,
+   "forme": "DDNNV"
   },
   {
    "pos": 13,
-   "club": "Monza",
-   "j": 15,
+   "club": "Cagliari",
+   "j": 16,
    "g": 5,
-   "n": 1,
+   "n": 2,
    "p": 9,
-   "bp": 24,
-   "bc": 30,
-   "pts": 16,
-   "forme": "DVDVV"
+   "bp": 11,
+   "bc": 22,
+   "pts": 17,
+   "forme": "DDDND"
   },
   {
    "pos": 14,
-   "club": "Torino",
-   "j": 15,
-   "g": 4,
-   "n": 4,
-   "p": 7,
-   "bp": 21,
-   "bc": 25,
-   "pts": 16,
-   "forme": "NDDNN"
+   "club": "Genoa",
+   "j": 16,
+   "g": 5,
+   "n": 2,
+   "p": 9,
+   "bp": 15,
+   "bc": 27,
+   "pts": 17,
+   "forme": "VDNDD"
   },
   {
    "pos": 15,
@@ -200,17 +200,29 @@
   {
    "pos": 17,
    "club": "Fiorentina",
-   "j": 15,
+   "j": 16,
    "g": 3,
    "n": 3,
-   "p": 9,
-   "bp": 20,
-   "bc": 31,
+   "p": 10,
+   "bp": 21,
+   "bc": 34,
    "pts": 12,
-   "forme": "NDDVD"
+   "forme": "DDVDD"
   },
   {
    "pos": 18,
+   "club": "Udinese",
+   "j": 16,
+   "g": 3,
+   "n": 3,
+   "p": 10,
+   "bp": 18,
+   "bc": 33,
+   "pts": 12,
+   "forme": "NVDDV"
+  },
+  {
+   "pos": 19,
    "club": "Parme",
    "j": 16,
    "g": 3,
@@ -222,28 +234,16 @@
    "forme": "DDDVD"
   },
   {
-   "pos": 19,
+   "pos": 20,
    "club": "Venise",
-   "j": 15,
+   "j": 16,
    "g": 3,
    "n": 2,
-   "p": 10,
-   "bp": 10,
-   "bc": 26,
+   "p": 11,
+   "bp": 11,
+   "bc": 28,
    "pts": 11,
-   "forme": "VDNVN"
-  },
-  {
-   "pos": 20,
-   "club": "Udinese",
-   "j": 15,
-   "g": 2,
-   "n": 3,
-   "p": 10,
-   "bp": 16,
-   "bc": 33,
-   "pts": 9,
-   "forme": "DNVDD"
+   "forme": "DNVND"
   }
  ],
  "buteurs": [
@@ -255,16 +255,16 @@
   {
    "joueur": "Gustavo Varela",
    "club": "Monza",
-   "buts": 12
-  },
-  {
-   "joueur": "Marcus Thuram",
-   "club": "Inter",
-   "buts": 10
+   "buts": 13
   },
   {
    "joueur": "Nikola Krstović",
    "club": "Atalanta",
+   "buts": 11
+  },
+  {
+   "joueur": "Marcus Thuram",
+   "club": "Inter",
    "buts": 10
   },
   {
@@ -293,6 +293,11 @@
    "buts": 7
   },
   {
+   "joueur": "Mateo Pellegrino",
+   "club": "Fiorentina",
+   "buts": 7
+  },
+  {
    "joueur": "Anastasios Douvikas",
    "club": "Côme",
    "buts": 7
@@ -318,11 +323,6 @@
    "buts": 6
   },
   {
-   "joueur": "Mateo Pellegrino",
-   "club": "Fiorentina",
-   "buts": 6
-  },
-  {
    "joueur": "Mirko Osmajić",
    "club": "Genoa",
    "buts": 6
@@ -343,18 +343,8 @@
    "buts": 5
   },
   {
-   "joueur": "Daniel Maldini",
-   "club": "Cagliari",
-   "buts": 5
-  },
-  {
-   "joueur": "Matías Soulé",
-   "club": "Roma",
-   "buts": 5
-  },
-  {
-   "joueur": "Mattia Zaccagni",
-   "club": "Lazio",
+   "joueur": "Scott McTominay",
+   "club": "Naples",
    "buts": 5
   }
  ],
@@ -362,7 +352,7 @@
   {
    "joueur": "Nicola Zalewski",
    "club": "Atalanta",
-   "passes": 7
+   "passes": 8
   },
   {
    "joueur": "Mattia Zaccagni",
@@ -430,6 +420,11 @@
    "passes": 4
   },
   {
+   "joueur": "Matteo Politano",
+   "club": "Naples",
+   "passes": 4
+  },
+  {
    "joueur": "Nuno Tavares",
    "club": "Lazio",
    "passes": 4
@@ -438,10 +433,15 @@
    "joueur": "D. Moreira",
    "club": "Milan",
    "passes": 4
+  },
+  {
+   "joueur": "Gustav Isaksen",
+   "club": "Lazio",
+   "passes": 4
   }
  ],
  "derniere_journee": {
-  "label": "16e journée (en cours : matchs des vendredi 18 et samedi 19 décembre 2026 ; suite le 20 décembre)",
+  "label": "16e journée (terminée : 18, 19 et 20 décembre 2026)",
   "matchs": [
    {
     "dom": "Frosinone",
@@ -467,6 +467,31 @@
     "dom": "Roma",
     "ext": "Juventus",
     "score": "0-3"
+   },
+   {
+    "dom": "Fiorentina",
+    "ext": "Bologne",
+    "score": "1-3"
+   },
+   {
+    "dom": "Torino",
+    "ext": "Cagliari",
+    "score": "1-0"
+   },
+   {
+    "dom": "Venise",
+    "ext": "Monza",
+    "score": "1-2"
+   },
+   {
+    "dom": "Genoa",
+    "ext": "Udinese",
+    "score": "0-2"
+   },
+   {
+    "dom": "Atalanta",
+    "ext": "Naples",
+    "score": "2-2"
    }
   ]
  },
@@ -482,7 +507,8 @@
    12,
    13,
    14,
-   15
+   15,
+   16
   ],
   "clubs": {
    "Lazio": [
@@ -495,7 +521,8 @@
     32,
     35,
     36,
-    39
+    39,
+    42
    ],
    "Inter": [
     16,
@@ -507,7 +534,8 @@
     29,
     32,
     33,
-    34
+    34,
+    37
    ],
    "Roma": [
     14,
@@ -517,6 +545,7 @@
     24,
     27,
     30,
+    33,
     33,
     33,
     33
@@ -531,7 +560,8 @@
     27,
     30,
     33,
-    34
+    34,
+    35
    ],
    "Côme": [
     11,
@@ -543,7 +573,8 @@
     26,
     29,
     29,
-    32
+    32,
+    33
    ],
    "Frosinone": [
     10,
@@ -555,11 +586,24 @@
     20,
     23,
     24,
+    27,
     27
    ]
   }
  },
  "sources": [
+  {
+   "nom": "Foot Mercato – résultats du dimanche 20 décembre 2026 (Premier League, Liga, Serie A, Bundesliga, Coupe de France) avec buteurs",
+   "url": "https://www.footmercato.net/live/2026-12-20"
+  },
+  {
+   "nom": "Foot Mercato – buteurs Serie A 2026/2027 (relevé du 21 déc. 2026)",
+   "url": "https://www.footmercato.net/italie/serie-a/buteur"
+  },
+  {
+   "nom": "Foot Mercato – passeurs Serie A 2026/2027 (relevé du 21 déc. 2026)",
+   "url": "https://www.footmercato.net/italie/serie-a/passeur"
+  },
   {
    "nom": "Maxifoot – Serie A 2026-2027 : résultats de la 16e journée et classement (mis à jour le 19 déc. 2026 à 22 h 38, après Roma-Juventus)",
    "url": "https://www.maxifoot.fr/resultat-serie-a-italie.htm"
@@ -571,14 +615,6 @@
   {
    "nom": "Foot Mercato – résultats du vendredi 18 décembre 2026 avec buteurs",
    "url": "https://www.footmercato.net/live/2026-12-18"
-  },
-  {
-   "nom": "Foot Mercato – buteurs Serie A 2026/2027 (relevé du 20 déc. 2026, 5 h 05)",
-   "url": "https://www.footmercato.net/italie/serie-a/buteur"
-  },
-  {
-   "nom": "Foot Mercato – passeurs Serie A 2026/2027 (relevé du 20 déc. 2026, 5 h 23)",
-   "url": "https://www.footmercato.net/italie/serie-a/passeur"
   },
   {
    "nom": "ANSA – Frosinone-Lazio 2-6, chronique (18 déc. 2026)",
