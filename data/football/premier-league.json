@@ -3,7 +3,7 @@
  "nom": "Premier League",
  "pays": "Angleterre",
  "saison": "2026-27",
- "maj": "Classement au 21 décembre 2026, 16e journée presque terminée : aux cinq matchs du samedi 19 décembre (selon Maxifoot) s'ajoutent ceux du dimanche 20 décembre, Sunderland 2-2 Crystal Palace, Brighton 4-0 Ipswich, Nottingham Forest 2-1 Everton et Arsenal 3-2 Man United, selon Foot Mercato. Classement recalculé à partir de ces résultats (Maxifoot pas encore mis à jour lors du relevé). Seuls Chelsea et Aston Villa comptent 15 matchs (Chelsea-Aston Villa lundi 21 décembre à 21 h) ; les autres clubs 16. Évolution laissée à la 15e journée tant que la 16e n'est pas complète. À points égaux, classement à la différence de buts. Buteurs : relevé Foot Mercato du 21 décembre (5 h 15), après les matchs du dimanche ; à 5 buts, Lewis-Potter (Brentford), Mbeumo (Man United) et Ødegaard (Arsenal) sont aussi ex aequo. Passeurs : relevé Foot Mercato du 20 décembre au matin, passes décisives du dimanche non intégrées",
+ "maj": "Classement au 22 décembre 2026, 16e journée terminée : Aston Villa s'est imposé 2-0 à Chelsea lundi 21 décembre (doublé d'Alysson, 9e et 37e minutes), selon Foot Mercato ; les 20 clubs comptent 16 matchs. Les neuf autres matchs (19 et 20 décembre) selon Maxifoot et Foot Mercato. Classement recalculé à partir de ces résultats (page Maxifoot pas encore mise à jour après Chelsea-Aston Villa lors du relevé) ; à points égaux, classement à la différence de buts. Évolution prolongée à la 16e journée. Buteurs : relevé Foot Mercato du 21 décembre (5 h 15), auquel sont ajoutés les deux buts d'Alysson lundi (8 buts) ; à 5 buts, Lewis-Potter (Brentford) et Mbeumo (Man United) sont aussi ex aequo. Passeurs : relevé Foot Mercato du 21 décembre (4 h 34), passes décisives de Chelsea-Aston Villa non intégrées (non indiquées par la source)",
  "classement": [
   {
    "pos": 1,
@@ -79,6 +79,18 @@
   },
   {
    "pos": 7,
+   "club": "Aston Villa",
+   "j": 16,
+   "g": 6,
+   "n": 7,
+   "p": 3,
+   "bp": 29,
+   "bc": 23,
+   "pts": 25,
+   "forme": "NVNVV"
+  },
+  {
+   "pos": 8,
    "club": "Newcastle",
    "j": 16,
    "g": 7,
@@ -90,7 +102,7 @@
    "forme": "VVDVV"
   },
   {
-   "pos": 8,
+   "pos": 9,
    "club": "Hull",
    "j": 16,
    "g": 6,
@@ -102,19 +114,19 @@
    "forme": "VNVVD"
   },
   {
-   "pos": 9,
+   "pos": 10,
    "club": "Chelsea",
-   "j": 15,
+   "j": 16,
    "g": 7,
    "n": 2,
-   "p": 6,
+   "p": 7,
    "bp": 30,
-   "bc": 27,
+   "bc": 29,
    "pts": 23,
-   "forme": "DDVVN"
+   "forme": "DVVND"
   },
   {
-   "pos": 10,
+   "pos": 11,
    "club": "Bournemouth",
    "j": 16,
    "g": 6,
@@ -124,18 +136,6 @@
    "bc": 22,
    "pts": 23,
    "forme": "VNDDN"
-  },
-  {
-   "pos": 11,
-   "club": "Aston Villa",
-   "j": 15,
-   "g": 5,
-   "n": 7,
-   "p": 3,
-   "bp": 27,
-   "bc": 23,
-   "pts": 22,
-   "forme": "NNVNV"
   },
   {
    "pos": 12,
@@ -268,6 +268,11 @@
    "buts": 8
   },
   {
+   "joueur": "Alysson",
+   "club": "Aston Villa",
+   "buts": 8
+  },
+  {
    "joueur": "Oli McBurnie",
    "club": "Hull",
    "buts": 7
@@ -286,11 +291,6 @@
    "joueur": "Bruno Fernandes",
    "club": "Man United",
    "buts": 7
-  },
-  {
-   "joueur": "Alysson",
-   "club": "Aston Villa",
-   "buts": 6
   },
   {
    "joueur": "Kai Havertz",
@@ -340,6 +340,11 @@
  ],
  "passeurs": [
   {
+   "joueur": "Johan Manzambi",
+   "club": "Aston Villa",
+   "passes": 7
+  },
+  {
    "joueur": "Declan Rice",
    "club": "Arsenal",
    "passes": 6
@@ -350,8 +355,8 @@
    "passes": 6
   },
   {
-   "joueur": "J. Manzambi",
-   "club": "Aston Villa",
+   "joueur": "Ben White",
+   "club": "Arsenal",
    "passes": 5
   },
   {
@@ -375,22 +380,27 @@
    "passes": 5
   },
   {
+   "joueur": "Maxim De Cuyper",
+   "club": "Brighton",
+   "passes": 5
+  },
+  {
    "joueur": "Evanilson",
    "club": "Bournemouth",
    "passes": 5
   },
   {
-   "joueur": "J. Murphy",
+   "joueur": "Jacob Murphy",
    "club": "Newcastle",
    "passes": 4
   },
   {
-   "joueur": "J. Anthony",
+   "joueur": "Jaidon Anthony",
    "club": "Brentford",
    "passes": 4
   },
   {
-   "joueur": "A. Robertson",
+   "joueur": "Andrew Robertson",
    "club": "Tottenham",
    "passes": 4
   },
@@ -405,6 +415,11 @@
    "passes": 4
   },
   {
+   "joueur": "Trai Hume",
+   "club": "Sunderland",
+   "passes": 4
+  },
+  {
    "joueur": "Bruno Fernandes",
    "club": "Man United",
    "passes": 4
@@ -415,13 +430,18 @@
    "passes": 4
   },
   {
-   "joueur": "D. Gómez",
+   "joueur": "Diego Gómez",
+   "club": "Brighton",
+   "passes": 4
+  },
+  {
+   "joueur": "Pascal Groß",
    "club": "Brighton",
    "passes": 4
   }
  ],
  "derniere_journee": {
-  "label": "16e journée (19 et 20 décembre 2026 ; Chelsea-Aston Villa lundi 21 décembre)",
+  "label": "16e journée (19, 20 et 21 décembre 2026)",
   "matchs": [
    {
     "dom": "Brentford",
@@ -467,6 +487,11 @@
     "dom": "Arsenal",
     "ext": "Man United",
     "score": "3-2"
+   },
+   {
+    "dom": "Chelsea",
+    "ext": "Aston Villa",
+    "score": "0-2"
    }
   ]
  },
@@ -486,7 +511,8 @@
    12,
    13,
    14,
-   15
+   15,
+   16
   ],
   "clubs": {
    "Arsenal": [
@@ -503,7 +529,8 @@
     29,
     30,
     31,
-    34
+    34,
+    37
    ],
    "Brighton": [
     3,
@@ -519,7 +546,8 @@
     22,
     23,
     24,
-    27
+    27,
+    30
    ],
    "Man City": [
     6,
@@ -535,7 +563,8 @@
     23,
     26,
     27,
-    28
+    28,
+    31
    ],
    "Liverpool": [
     2,
@@ -551,7 +580,8 @@
     22,
     25,
     25,
-    26
+    26,
+    29
    ],
    "Chelsea": [
     6,
@@ -567,6 +597,7 @@
     16,
     19,
     22,
+    23,
     23
    ],
    "Everton": [
@@ -583,17 +614,22 @@
     17,
     17,
     18,
+    18,
     18
    ]
   }
  },
  "sources": [
   {
+   "nom": "Foot Mercato – résultats du lundi 21 décembre 2026 avec buteurs (Chelsea 0-2 Aston Villa, Athletic Bilbao 2-1 Betis)",
+   "url": "https://www.footmercato.net/live/2026-12-21"
+  },
+  {
    "nom": "Foot Mercato – résultats du dimanche 20 décembre 2026 (Premier League, Liga, Serie A, Bundesliga, Coupe de France) avec buteurs",
    "url": "https://www.footmercato.net/live/2026-12-20"
   },
   {
-   "nom": "Maxifoot – Premier League 2026-2027 : matchs du 19 déc. 2026 et classement (mis à jour le 19 déc. 2026 à 20 h 23)",
+   "nom": "Maxifoot – Premier League 2026-2027 : 16e journée et classement (mis à jour le 20 déc. 2026 à 19 h 24)",
    "url": "https://www.maxifoot.fr/resultat-premier-league-angleterre.htm"
   },
   {
@@ -601,16 +637,8 @@
    "url": "https://www.footmercato.net/angleterre/premier-league/buteur"
   },
   {
-   "nom": "Foot Mercato – passeurs Premier League 2026/2027 (relevé du 20 déc. 2026, 4 h 59)",
+   "nom": "Foot Mercato – passeurs Premier League 2026/2027 (relevé du 21 déc. 2026, 4 h 34)",
    "url": "https://www.footmercato.net/angleterre/premier-league/passeur"
-  },
-  {
-   "nom": "Foot Mercato – résultats du lundi 14 décembre 2026 avec buteurs (Hull 2-0 Tottenham, Espanyol 1-1 Celta Vigo, Atalanta 3-0 Genoa, Juventus 1-2 Monza)",
-   "url": "https://www.footmercato.net/live/2026-12-14"
-  },
-  {
-   "nom": "Foot Mercato – résultats du dimanche 13 décembre 2026 (Ligue 1, Premier League, Liga) avec buteurs",
-   "url": "https://www.footmercato.net/live/2026-12-13"
   }
  ]
 }

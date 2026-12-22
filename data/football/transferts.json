@@ -1,5 +1,5 @@
 {
- "maj": "21 décembre 2026",
+ "maj": "22 décembre 2026",
  "fenetre": "Mercato d'hiver : ouverture le 1er janvier 2027 (dates selon les pays)",
  "dates_fenetre": [
   {
@@ -33,16 +33,128 @@
  ],
  "items": [
   {
+   "joueur": "Roberto Martínez",
+   "de": "",
+   "vers": "États-Unis (sélection)",
+   "championnat": "",
+   "type": "entraîneur",
+   "statut": "officiel",
+   "texte": "La Fédération américaine (US Soccer) a annoncé lundi 21 décembre la nomination de l'entraîneur espagnol de 53 ans à la tête de la sélection masculine, jusqu'à la Coupe du monde 2030, selon Foot Mercato. Il succède à Mauricio Pochettino, parti en novembre à Manchester United ; ses débuts sont prévus le 25 mars à Los Angeles contre le Mexique, en demi-finale de la Ligue des nations de la Concacaf.",
+   "source": {
+    "nom": "Foot Mercato (d'après US Soccer)",
+    "url": "https://www.footmercato.net/a7395938458309328089-roberto-martinez-est-le-nouveau-selectionneur-des-etats-unis"
+   },
+   "date": "2026-12-21"
+  },
+  {
+   "joueur": "Richarlison",
+   "de": "Tottenham",
+   "vers": "Trabzonspor",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "avancé",
+   "texte": "L'attaquant brésilien aurait donné son accord à Trabzonspor, dont l'offre d'environ 12 millions d'euros a été acceptée par Tottenham, selon Fabrizio Romano cité par Foot Mercato (21 décembre). À six mois de la fin de son contrat, il n'a plus joué avec les Spurs depuis fin août ; aucune annonce officielle constatée.",
+   "source": {
+    "nom": "Foot Mercato (d'après Fabrizio Romano)",
+    "url": "https://www.footmercato.net/a5519346122200108627-tottenham-richarlison-a-dit-oui-a-trabzonspor"
+   },
+   "date": "2026-12-21"
+  },
+  {
+   "joueur": "Mauricio Pochettino",
+   "de": "Man United",
+   "vers": "",
+   "championnat": "premier-league",
+   "type": "entraîneur",
+   "statut": "rumeur",
+   "texte": "Arrivé le 19 novembre, l'entraîneur argentin compte une victoire, deux nuls et cinq défaites en huit matchs, et Manchester United est dernier de Premier League. Les Glazer seraient de plus en plus enclins à le remplacer par Eddie Howe et pourraient geler les 120 millions d'euros prévus pour le mercato d'hiver, selon El País cité par Foot Mercato (21 décembre).",
+   "source": {
+    "nom": "Foot Mercato (d'après El País)",
+    "url": "https://www.footmercato.net/a1470107368383634416-manchester-united-ca-commence-a-chauffer-pour-lavenir-de-mauricio-pochettino"
+   },
+   "date": "2026-12-21"
+  },
+  {
+   "joueur": "Michael Olise",
+   "de": "Bayern",
+   "vers": "PSG",
+   "championnat": "bundesliga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le PSG et le Real Madrid suivent l'ailier français, sous contrat avec le Bayern jusqu'en 2029, selon Foot Mercato (21 décembre), qui cite le journaliste Christian Falk et Matteo Moretto (Radio Marca). Une négociation de prolongation est en cours avec le Bayern, sans accord à ce stade ; le club allemand n'envisage pas de le céder, selon la même source.",
+   "source": {
+    "nom": "Foot Mercato (d'après Christian Falk et Radio Marca)",
+    "url": "https://www.footmercato.net/a6516708151533742458-mercato-linteret-du-psg-pour-michael-olise-ne-fait-que-se-confirmer"
+   },
+   "date": "2026-12-21"
+  },
+  {
+   "joueur": "Karim Benzema",
+   "de": "",
+   "vers": "OL",
+   "championnat": "ligue-1",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Jean-Michel Aulas, ancien président de l'OL, a estimé sur Instagram qu'un retour de l'attaquant, sans club depuis le début de la saison, était « devenu possible », selon Foot Mercato (21 décembre). Benzema reste lié à l'Arabie saoudite par un contrat d'ambassadeur jusqu'en 2030, et le directeur sportif lyonnais Matthieu Louis-Jean avait qualifié la piste de « fantasme infaisable » cet été, selon la même source.",
+   "source": {
+    "nom": "Foot Mercato (d'après Jean-Michel Aulas sur Instagram)",
+    "url": "https://www.footmercato.net/a942119860390431700-ol-jean-michel-aulas-lache-une-bombe-sur-une-arrivee-de-karim-benzema"
+   },
+   "date": "2026-12-21"
+  },
+  {
+   "joueur": "Gary O'Neil",
+   "de": "Ipswich",
+   "vers": "",
+   "championnat": "premier-league",
+   "type": "entraîneur",
+   "statut": "officiel",
+   "texte": "Ipswich Town a annoncé dimanche soir mettre fin « avec effet immédiat » au contrat de son entraîneur, ancien du RC Strasbourg, quelques heures après la défaite 4-0 à Brighton, la dixième du promu en Premier League, selon Foot Mercato. Ipswich est 19e ; aucun successeur ni intérim annoncé dans l'article.",
+   "source": {
+    "nom": "Foot Mercato (d'après Ipswich Town)",
+    "url": "https://www.footmercato.net/a7666768110952946322-lancien-entraineur-de-strasbourg-gary-oneil-vire-dipswich-town"
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "joueur": "Abdoul Koné",
+   "de": "Leipzig",
+   "vers": "Paris FC",
+   "championnat": "bundesliga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le Paris FC s'est renseigné sur le défenseur de Leipzig, arrivé l'été dernier de Reims, selon Le Parisien cité par Foot Mercato (20 décembre). Rien n'est conclu : Leipzig a atteint son quota de six prêts à l'étranger et Al-Ittihad suit aussi le joueur, selon la même source.",
+   "source": {
+    "nom": "Foot Mercato (d'après Le Parisien)",
+    "url": "https://www.footmercato.net/a7245631067299820376-le-paris-fc-fonce-sur-abdoul-kone-pour-cet-hiver"
+   },
+   "date": "2026-12-20"
+  },
+  {
    "joueur": "Endrick",
    "de": "Real Madrid",
    "vers": "Milan",
    "championnat": "liga",
    "type": "transfert",
-   "statut": "avancé",
-   "texte": "L'attaquant brésilien aurait trouvé un accord verbal avec l'AC Milan pour un transfert dès janvier, selon Radio Marca cité par Foot Mercato (19 décembre, mis à jour le 20). Le Milan serait prêt à proposer près de 80 millions d'euros, selon le journaliste Matteo Moretto. José Mourinho, entraîneur du Real Madrid, s'est publiquement opposé à un départ ; Endrick n'a disputé que 261 minutes cette saison, selon la même source.",
+   "statut": "rumeur",
+   "texte": "Le Real Madrid a repoussé une offre de 80 millions d'euros de l'AC Milan, assortie d'une clause de rachat, et les négociations ont été stoppées, selon Globoesporte cité par Foot Mercato (19 décembre, mis à jour le 20). L'attaquant brésilien, qui s'était mis d'accord verbalement avec le Milan, devrait rester au moins jusqu'à la fin de la saison ; le Milan pourrait revenir à la charge l'été prochain, selon la même source.",
    "source": {
-    "nom": "Foot Mercato (d'après Radio Marca et Matteo Moretto)",
-    "url": "https://www.footmercato.net/a5183244394385363804-real-madrid-endrick-sest-mis-daccord-avec-lac-milan"
+    "nom": "Foot Mercato (d'après Globoesporte)",
+    "url": "https://www.footmercato.net/a8994645341287618171-le-real-madrid-repond-fermement-a-lac-milan-pour-endrick"
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "joueur": "Carlo Ancelotti",
+   "de": "Brésil (sélection)",
+   "vers": "",
+   "championnat": "",
+   "type": "entraîneur",
+   "statut": "rumeur",
+   "texte": "Sous contrat avec la sélection brésilienne jusqu'en 2030, l'entraîneur italien pourrait partir avant terme, mécontent de la Fédération brésilienne (engagements non tenus, choix des matchs amicaux, départ de deux membres de son staff), selon le quotidien O Globo cité par Foot Mercato (19 décembre). Il étudierait des offres de clubs européens ; aucune décision n'est prise, selon la même source.",
+   "source": {
+    "nom": "Foot Mercato (d'après O Globo)",
+    "url": "https://www.footmercato.net/a6610866429838576971-bresil-carlo-ancelotti-pourrait-deja-claquer-la-porte-de-la-selecao"
    },
    "date": "2026-12-19"
   },
@@ -61,20 +173,6 @@
    "date": "2026-12-19"
   },
   {
-   "joueur": "Carlo Ancelotti",
-   "de": "Brésil (sélection)",
-   "vers": "",
-   "championnat": "",
-   "type": "entraîneur",
-   "statut": "rumeur",
-   "texte": "Sous contrat avec la sélection brésilienne jusqu'en 2030, l'entraîneur italien pourrait partir avant terme, mécontent de la Fédération brésilienne (engagements non tenus, choix des matchs amicaux, départ de deux membres de son staff), selon le quotidien O Globo cité par Foot Mercato (19 décembre). Il étudierait des offres de clubs européens ; aucune décision n'est prise, selon la même source.",
-   "source": {
-    "nom": "Foot Mercato (d'après O Globo)",
-    "url": "https://www.footmercato.net/a6610866429838576971-bresil-carlo-ancelotti-pourrait-deja-claquer-la-porte-de-la-selecao"
-   },
-   "date": "2026-12-19"
-  },
-  {
    "joueur": "Lucas Chevalier",
    "de": "PSG",
    "vers": "",
@@ -87,92 +185,6 @@
     "url": "https://www.footmercato.net/a937744036653946745-psg-lucas-chevalier-va-rencontrer-luis-campos"
    },
    "date": "2026-12-19"
-  },
-  {
-   "joueur": "Ollie Watkins",
-   "de": "Al-Hilal",
-   "vers": "Arsenal, Man United, Tottenham ou Everton",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Arsenal, Manchester United, Tottenham et Everton envisageraient de recruter l'attaquant anglais d'Al-Hilal, selon le Daily Mail repris par la revue de presse de Sky Sports (19 décembre). Manchester United chercherait aussi un latéral gauche en janvier (Balde, Renato Veiga, Antonee Robinson cités), selon la même source.",
-   "source": {
-    "nom": "Sky Sports – revue de presse (d'après le Daily Mail)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk/13625963/paper-talkman-utd-and-arsenal-transfer-news-premier-league-rivals-in-race-to-sign-ollie-watkins-paper-talk"
-   },
-   "date": "2026-12-19"
-  },
-  {
-   "joueur": "Anis Soubeir",
-   "de": "Monaco",
-   "vers": "Monaco",
-   "championnat": "ligue-1",
-   "type": "prolongation",
-   "statut": "officiel",
-   "texte": "L'AS Monaco a annoncé la prolongation du contrat de son milieu de terrain de 19 ans, selon le communiqué du club cité par Foot Mercato (18 décembre, mis à jour le 19). Le communiqué et le message du club sur X évoquent trois saisons supplémentaires, jusqu'en 2031.",
-   "source": {
-    "nom": "Foot Mercato (d'après l'AS Monaco)",
-    "url": "https://www.footmercato.net/a1887285560161180890-monaco-prolonge-sa-pepite-anis-soubeir"
-   },
-   "date": "2026-12-18",
-   "a_verifier": "L'introduction de l'article de Foot Mercato mentionne juin 2028, le communiqué cité 2031."
-  },
-  {
-   "joueur": "Kai Havertz",
-   "de": "Arsenal",
-   "vers": "Bayern",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "L'attaquant allemand, sous contrat avec Arsenal jusqu'en juin 2028, serait ouvert à un transfert au Bayern Munich, dont le projet le séduirait, selon Sky Allemagne cité par Foot Mercato (18 décembre, mis à jour le 19). Aucune discussion n'aurait commencé et aucun mouvement n'est envisagé cet hiver, selon la même source.",
-   "source": {
-    "nom": "Foot Mercato (d'après Sky Allemagne)",
-    "url": "https://www.footmercato.net/a8530192227371387272-kai-havertz-est-chaud-pour-rejoindre-le-bayern"
-   },
-   "date": "2026-12-18"
-  },
-  {
-   "joueur": "Nicolás Tagliafico",
-   "de": "OL",
-   "vers": "River Plate",
-   "championnat": "ligue-1",
-   "type": "transfert",
-   "statut": "avancé",
-   "texte": "River Plate aurait trouvé un accord de principe avec le latéral argentin de l'OL, sous contrat à Lyon jusqu'à l'été 2027, selon TyC Sports cité par Foot Mercato (18 décembre). Il n'est pas établi que le transfert puisse se faire dès janvier ou s'il faudra attendre la fin de son contrat en juin ; l'Atlético Mineiro, Independiente et Boca Juniors seraient aussi intéressés.",
-   "source": {
-    "nom": "Foot Mercato (d'après TyC Sports)",
-    "url": "https://www.footmercato.net/a785508466952337928-ol-nicolas-tagliafico-a-trouve-un-accord-de-principe-pour-rejoindre-un-club"
-   },
-   "date": "2026-12-18"
-  },
-  {
-   "joueur": "Roberto Martínez",
-   "de": "",
-   "vers": "États-Unis (sélection)",
-   "championnat": "",
-   "type": "entraîneur",
-   "statut": "avancé",
-   "texte": "L'entraîneur espagnol de 53 ans doit succéder à Mauricio Pochettino, parti le mois dernier à Manchester United, à la tête de la sélection des États-Unis, selon Fox Sports cité par Foot Mercato, qui évoquait une annonce possible dès le vendredi 18 décembre. Aucune officialisation constatée ; son premier match serait la demi-finale de la Ligue des nations de la Concacaf contre le Mexique, le 25 mars.",
-   "source": {
-    "nom": "Foot Mercato (d'après Fox Sports)",
-    "url": "https://www.footmercato.net/a5071251648293595680-roberto-martinez-va-succeder-a-mauricio-pochettino-aux-etats-unis"
-   },
-   "date": "2026-12-18",
-   "a_verifier": "Date de publication de l'article non affichée ; officialisation éventuelle du 18 décembre non vérifiée."
-  },
-  {
-   "joueur": "Antonio Nusa",
-   "de": "Leipzig",
-   "vers": "Arsenal",
-   "championnat": "bundesliga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Un accord de principe aurait été trouvé entre l'entourage de l'ailier norvégien et Arsenal pour un départ en janvier, selon Sky Allemagne cité par Foot Mercato (17 décembre, mis à jour le 18) ; la presse anglaise évoque un prix de 100 millions d'euros attendu par Leipzig. Le directeur sportif du club allemand, Marcel Schäfer, a toutefois déclaré à Sky Allemagne : « Nous allons garder Antonio à Leipzig au-delà du mercato hivernal. » Un départ à l'été 2027 reste évoqué.",
-   "source": {
-    "nom": "Foot Mercato (d'après Sky Allemagne)",
-    "url": "https://www.footmercato.net/a411277906697015546-arsenal-grille-le-psg-et-trouve-un-accord-avec-antonio-nusa"
-   },
-   "date": "2026-12-18"
   },
   {
    "joueur": "Ousmane Dembélé et Khvicha Kvaratskhelia",
@@ -189,32 +201,18 @@
    "date": "2026-12-18"
   },
   {
-   "joueur": "Piero Ausilio",
-   "de": "",
-   "vers": "Man United",
-   "championnat": "premier-league",
-   "type": "dirigeant",
+   "joueur": "Antonio Nusa",
+   "de": "Leipzig",
+   "vers": "Arsenal",
+   "championnat": "bundesliga",
+   "type": "transfert",
    "statut": "rumeur",
-   "texte": "L'ancien directeur sportif de l'Inter figure parmi les noms étudiés par Manchester United pour son poste de directeur sportif, selon le Daily Mail, cité par la revue de presse de Sky Sports (journaux du vendredi 18 décembre). Aucune négociation rapportée.",
+   "texte": "Un accord de principe aurait été trouvé entre l'entourage de l'ailier norvégien et Arsenal pour un départ en janvier, selon Sky Allemagne cité par Foot Mercato (17 décembre, mis à jour le 18) ; la presse anglaise évoque un prix de 100 millions d'euros attendu par Leipzig. Le directeur sportif du club allemand, Marcel Schäfer, a toutefois déclaré à Sky Allemagne : « Nous allons garder Antonio à Leipzig au-delà du mercato hivernal. » Un départ à l'été 2027 reste évoqué.",
    "source": {
-    "nom": "Sky Sports (d'après le Daily Mail)",
-    "url": "https://www.skysports.com/football/transfer-paper-talk/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk"
+    "nom": "Foot Mercato (d'après Sky Allemagne)",
+    "url": "https://www.footmercato.net/a411277906697015546-arsenal-grille-le-psg-et-trouve-un-accord-avec-antonio-nusa"
    },
    "date": "2026-12-18"
-  },
-  {
-   "joueur": "Walid Regragui",
-   "de": "",
-   "vers": "Rennes",
-   "championnat": "ligue-1",
-   "type": "entraîneur",
-   "statut": "officiel",
-   "texte": "Walid Regragui devient le nouvel entraîneur du Stade Rennais, annonce Foot Mercato, qui présente l'information comme officielle (lundi 14 décembre). La durée du contrat n'a pas été vérifiée.",
-   "source": {
-    "nom": "Foot Mercato",
-    "url": "https://www.footmercato.net/a3649800651020703997-walid-regragui-devient-le-nouvel-entraineur-du-stade-rennais"
-   },
-   "date": "2026-12-14"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "maj": "21 décembre 2026",
+ "maj": "22 décembre 2026",
  "competitions": [
   {
    "id": "ligue-1",
@@ -82,14 +82,8 @@
   {
    "id": "premier-league",
    "nom": "Premier League",
-   "journee": "16e journée (fin, lundi 21 décembre) et 17e journée (26-27 décembre)",
+   "journee": "17e journée (Boxing Day, 26-27 décembre) et début de la 18e (29 décembre)",
    "matchs": [
-    {
-     "date": "2026-12-21",
-     "heure": "21:00",
-     "dom": "Chelsea",
-     "ext": "Aston Villa"
-    },
     {
      "date": "2026-12-26",
      "heure": "13:30",
@@ -149,21 +143,33 @@
      "heure": "20:00",
      "dom": "Crystal Palace",
      "ext": "Arsenal"
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "20:30",
+     "dom": "Hull City",
+     "ext": "Leeds"
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "20:30",
+     "dom": "Tottenham",
+     "ext": "Brighton"
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "21:15",
+     "dom": "Everton",
+     "ext": "Man City"
     }
    ],
-   "note": "Dimanche 20 décembre (16e journée), selon Foot Mercato : Arsenal 3-2 Man United (Tzolis, Hincapié, Havertz ; doublé de Bruno Fernandes), Brighton 4-0 Ipswich, Nottingham Forest 2-1 Everton, Sunderland 2-2 Crystal Palace. Arsenal (37 points) compte six points d'avance sur Man City (31) ; Chelsea reçoit Aston Villa lundi soir pour clore la journée. Programme de la 17e journée (heure de Paris) selon Maxifoot et Football Web Pages."
+   "note": "Lundi 21 décembre, Aston Villa a gagné 2-0 à Chelsea (doublé d'Alysson), selon Foot Mercato, et clôt la 16e journée. Arsenal (37 points) compte six points d'avance sur Man City (31) et sept sur Brighton (30) ; Man United est dernier (11). Programme du Boxing Day (heure de Paris) selon Maxifoot et Football Web Pages ; trois matchs de la 18e journée le mardi 29 décembre selon Maxifoot, le reste de la journée non encore vérifié. Coupe de la Ligue : demi-finales Everton-Man City et Liverpool-Crystal Palace, aller le 11 janvier et retour le 1er février, finale le 21 mars à Wembley, selon Sports Illustrated."
   },
   {
    "id": "liga",
    "nom": "Liga",
-   "journee": "17e journée (fin, lundi 21 décembre) et 18e journée (2-4 janvier 2027)",
+   "journee": "18e journée (2-4 janvier 2027)",
    "matchs": [
-    {
-     "date": "2026-12-21",
-     "heure": "21:00",
-     "dom": "Athletic Bilbao",
-     "ext": "Betis"
-    },
     {
      "date": "2027-01-02",
      "heure": "14:00",
@@ -225,7 +231,21 @@
      "ext": "Alavés"
     }
    ],
-   "note": "Dimanche 20 décembre (17e journée), selon Maxifoot et Foot Mercato : La Corogne 0-3 Real Madrid (doublé de Mbappé, Bellingham), Celta Vigo 0-2 Atlético, Alavés 2-0 Elche, Getafe 1-0 Levante, Rayo Vallecano 3-2 Malaga. Le Barça (51 points) devance le Real Madrid (43) et l'Atlético (38). Programme complet de la 18e journée selon Maxifoot (mise à jour du 20 décembre)."
+   "note": "Lundi 21 décembre (fin de la 17e journée), l'Athletic Bilbao a battu le Betis 2-1 (Navarro, Nico Williams ; Deossa pour le Betis), selon Maxifoot et Foot Mercato. Le Barça (51 points) devance le Real Madrid (43) et l'Atlético (38). Programme complet de la 18e journée selon Maxifoot (mise à jour du 20 décembre)."
+  },
+  {
+   "id": "supercoupe-italie",
+   "nom": "Supercoupe d'Italie",
+   "journee": "Finale (match unique, mardi 22 décembre)",
+   "note": "Finale de la 39e édition de la Supercoupe d'Italie entre l'Inter et la Lazio, mardi 22 décembre à 21 h à San Siro (Milan), selon l'Inter ; prolongation puis tirs au but en cas d'égalité. Match également annoncé par Foot Mercato.",
+   "matchs": [
+    {
+     "date": "2026-12-22",
+     "heure": "21:00",
+     "dom": "Inter",
+     "ext": "Lazio"
+    }
+   ]
   },
   {
    "id": "serie-a",
@@ -497,12 +517,32 @@
  ],
  "sources": [
   {
-   "nom": "Foot Mercato – résultats du dimanche 20 décembre 2026 (championnats européens et Coupe de France)",
-   "url": "https://www.footmercato.net/live/2026-12-20"
+   "nom": "Foot Mercato – résultats du lundi 21 décembre 2026 (Chelsea 0-2 Aston Villa, Athletic Bilbao 2-1 Betis)",
+   "url": "https://www.footmercato.net/live/2026-12-21"
   },
   {
-   "nom": "Maxifoot – Premier League 2026-2027, 16e journée et classement (19 déc. 2026, 20 h 23)",
-   "url": "https://www.maxifoot.fr/resultat-premier-league-angleterre.htm"
+   "nom": "Foot Mercato – programme du mardi 22 décembre 2026 (dont Inter-Lazio, Supercoupe d'Italie)",
+   "url": "https://www.footmercato.net/live/2026-12-22"
+  },
+  {
+   "nom": "Maxifoot – compétitions des prochains jours (22-29 déc. 2026)",
+   "url": "https://www.maxifoot.fr/resultat-prochain.htm"
+  },
+  {
+   "nom": "Inter – Supercoppa Italiana : Inter-Lazio le 22 décembre 2026 à San Siro (1er oct. 2026)",
+   "url": "https://www.inter.it/it/notizie/supercoppa-italiana-inter-lazio-22-dicembre-2026-san-siro"
+  },
+  {
+   "nom": "Sports Illustrated – tirage des demi-finales de la Carabao Cup 2026-27 (17 déc. 2026)",
+   "url": "https://www.si.com/soccer/2026-27-carabao-cup-semifinal-draw-all-fixtures"
+  },
+  {
+   "nom": "Maxifoot – Liga 2026-2027, 17e journée et programme de la 18e (21 déc. 2026, 23 h 02)",
+   "url": "https://www.maxifoot.fr/resultat-liga-espagne.htm"
+  },
+  {
+   "nom": "Foot Mercato – résultats du dimanche 20 décembre 2026 (championnats européens et Coupe de France)",
+   "url": "https://www.footmercato.net/live/2026-12-20"
   },
   {
    "nom": "Football Web Pages – Premier League, programme du 26 décembre 2026",
@@ -511,10 +551,6 @@
   {
    "nom": "Football Web Pages – Premier League, programme du 27 décembre 2026",
    "url": "https://www.footballwebpages.co.uk/premier-league/20261227"
-  },
-  {
-   "nom": "Maxifoot – Liga 2026-2027, 17e journée et programme de la 18e (20 déc. 2026, 22 h 52)",
-   "url": "https://www.maxifoot.fr/resultat-liga-espagne.htm"
   },
   {
    "nom": "Maxifoot – Serie A 2026-2027, 16e journée (19 déc. 2026, 22 h 38)",

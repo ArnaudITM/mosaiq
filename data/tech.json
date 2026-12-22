@@ -1,110 +1,91 @@
 {
- "maj": "21 décembre 2026",
+ "maj": "22 décembre 2026",
  "bourse": {
-  "date": "2026-12-18",
-  "note": "Clôtures du vendredi 18 décembre, dernière séance de la semaine : Wall Street a enchaîné une troisième séance de hausse (Nasdaq +1,92 %, S&P 500 +1,46 %), malgré le recul de 6,2 % de Micron après des prévisions jugées décevantes, selon The Company Chronicle ; Apple a profité d'un accord d'approvisionnement en puces mémoire avec Micron, selon The Motley Fool. Seul TSMC (ADR coté à New York) a reculé (-0,56 %), selon StockAnalysis. Cours de Nvidia, Apple et Meta confirmés par Yahoo Finance (clôture 16 h, heure de New York) ; Microsoft, Alphabet et Amazon par MarketAlleys ; TSMC par StockAnalysis. Pas de séance depuis, la prochaine ouvre lundi 21 décembre.",
+  "date": "2026-12-21",
+  "note": "Clôtures du lundi 21 décembre, première séance d'une semaine écourtée par Noël : les sept valeurs ont terminé en hausse, Alphabet en tête (+2,72 %), devant Amazon (+1,98 %) et Microsoft (+1,46 %), tandis que Nvidia est restée quasi stable (+0,16 %). Cours de Nvidia, Apple, Microsoft, Alphabet, Amazon et Meta relevés sur MarketAlleys (flux Finnhub, données du 21/12 à 21 h UTC, soit la clôture de 16 h à New York) ; TSMC (ADR coté à New York) sur Benzinga (clôture du 21 décembre, 16 h). Chaque variation est cohérente avec les clôtures du vendredi 18 décembre publiées par Yahoo Finance et StockAnalysis. Aucun commentaire de marché sur la séance n'a été consulté.",
   "titres": [
    {
     "nom": "Nvidia",
     "ticker": "NVDA",
-    "cours": 141.22,
+    "cours": 141.44,
     "devise": "USD",
-    "var": 2.5,
+    "var": 0.16,
     "capi": null
    },
    {
     "nom": "Apple",
     "ticker": "AAPL",
-    "cours": 337.76,
+    "cours": 342.01,
     "devise": "USD",
-    "var": 2.75,
+    "var": 1.26,
     "capi": null
    },
    {
     "nom": "Microsoft",
     "ticker": "MSFT",
-    "cours": 452.15,
+    "cours": 458.76,
     "devise": "USD",
-    "var": 2.95,
+    "var": 1.46,
     "capi": null
    },
    {
     "nom": "Alphabet",
     "ticker": "GOOGL",
-    "cours": 282.49,
+    "cours": 290.16,
     "devise": "USD",
-    "var": 0.92,
+    "var": 2.72,
     "capi": null
    },
    {
     "nom": "Amazon",
     "ticker": "AMZN",
-    "cours": 264.38,
+    "cours": 269.62,
     "devise": "USD",
-    "var": 1.91,
+    "var": 1.98,
     "capi": null
    },
    {
     "nom": "Meta",
     "ticker": "META",
-    "cours": 712.46,
+    "cours": 722.49,
     "devise": "USD",
-    "var": 1.23,
+    "var": 1.41,
     "capi": null
    },
    {
     "nom": "TSMC",
     "ticker": "TSM",
-    "cours": 355.06,
+    "cours": 358.04,
     "devise": "USD",
-    "var": -0.56,
+    "var": 0.84,
     "capi": null
    }
   ],
   "sources": [
    {
-    "nom": "MarketAlleys – Stocks, cours du 18/12/2026 (21 h UTC)",
+    "nom": "MarketAlleys – Stocks, cours du 21/12/2026 (21 h UTC)",
     "url": "https://www.marketalleys.com/markets/stocks"
    },
    {
-    "nom": "Yahoo Finance – NVDA, AAPL, META, clôture du 18/12/2026",
-    "url": "https://finance.yahoo.com/quote/NVDA/"
+    "nom": "Benzinga – TSM, clôture du 21/12/2026",
+    "url": "https://www.benzinga.com/quote/TSM?nid=50884765"
    },
    {
-    "nom": "StockAnalysis – TSM, clôture du 18/12/2026",
+    "nom": "StockAnalysis – TSM, clôture du 18/12/2026 (référence)",
     "url": "https://stockanalysis.com/stocks/tsm/"
-   },
-   {
-    "nom": "The Motley Fool – Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/"
-   },
-   {
-    "nom": "The Company Chronicle – Stocks close higher a third day (18/12/2026)",
-    "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
    }
   ]
  },
  "agenda": [
   {
-   "date": "2026-12-21",
-   "titre": "Puces d'IA : la Chambre peut examiner les contrôles à l'exportation",
-   "lieu": "Washington, États-Unis",
-   "theme": "regulation",
-   "texte": "Adopté à l'unanimité par le Sénat, le texte S. 6088 (restrictions sur les puces d'IA et les équipements de fabrication destinés à la Chine et à l'Iran, suivi de la localisation des puces avancées) pourrait être examiné par la Chambre des représentants dès lundi, selon TechCrunch ; date non confirmée.",
-   "source": {
-    "nom": "TechCrunch – US Senate passes new chip export controls (20/12/2026)",
-    "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
-   }
-  },
-  {
-   "date": "2026-12-21",
-   "titre": "NASA : rencontre sur le contrôle de mission de la future base lunaire",
-   "lieu": "Houston, Texas, États-Unis",
+   "date": "2026-12-22",
+   "titre": "Ariane 6 : lancement du satellite météo Metop-SGB1",
+   "lieu": "Kourou, Guyane (France)",
    "theme": "espace",
-   "texte": "Échange public au centre spatial Johnson avec l'ancien directeur de vol Gene Kranz et l'administrateur de la NASA Jared Isaacman, à 10 h 30 (heure de l'Est), selon Starlust.",
+   "texte": "Après deux reports (problème de systèmes au sol le 17 décembre, météo le 21), Arianespace vise un décollage le 22 décembre à 21 h 36 heure locale (0 h 36 UTC le 23) pour placer en orbite polaire à environ 800 km ce satellite développé par l'ESA, construit par Airbus et exploité par Eumetsat, selon Spaceflight Now.",
    "source": {
-    "nom": "Starlust – Space weekly recap, December 12 - December 18, 2026",
-    "url": "https://starlust.org/space-weekly-recap-december-12-december-18-2026-key-stories-you-may-have-missed/"
+    "nom": "Spaceflight Now – Live coverage: Arianespace to launch Metop-SGB1 (20/12/2026, mis à jour)",
+    "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/"
    }
   },
   {
@@ -116,6 +97,17 @@
    "source": {
     "nom": "CNES – VV31 : lancement de Vega-C avec 6 satellites du programme IRIDE",
     "url": "https://cnes.fr/en/node/3008"
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "titre": "NORAD suit le Père Noël pour la 71e année",
+   "lieu": "Colorado, États-Unis",
+   "theme": "grandpublic",
+   "texte": "Le commandement nord-américain de défense aérospatiale ouvre sa ligne téléphonique (1-877-HI-NORAD) le 24 décembre de 4 h à minuit (heure des Rocheuses), en complément du site noradsanta.org et de l'application NORAD Tracks Santa, selon Stars and Stripes.",
+   "source": {
+    "nom": "Stars and Stripes – NORAD Tracks Santa journey website (01/12/2026)",
+    "url": "https://www.stripes.com/branches/air_force/2026-12-01/norad-tracks-santa-journey-website-23632046.html"
    }
   },
   {
@@ -216,9 +208,57 @@
     "nom": "Frankfurt Kurnit Klein & Selz – California's Digital Age Assurance Act takes effect January 1, 2027",
     "url": "https://fkks.com/passle-post/update-your-app-again-californias-digital-age-assurance-act-takes-effect-january-1-2027/"
    }
+  },
+  {
+   "date": "2027-01-03",
+   "titre": "Claude : fin de la promotion doublant les limites d'usage",
+   "lieu": "En ligne",
+   "theme": "ia",
+   "texte": "La promotion de fin d'année qui double les limites d'usage pour les comptes éligibles, annoncée avec la sortie de Claude Opus 5.6 et Sonnet 5.6, court jusqu'au 3 janvier 2027, selon The Decoder.",
+   "source": {
+    "nom": "The Decoder – Anthropic launches Claude Opus 5.6 and Sonnet 5.6 (21/12/2026)",
+    "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
+   }
+  },
+  {
+   "date": "2027-01-04",
+   "titre": "CES 2027 : ouverture des journées presse à Las Vegas",
+   "lieu": "Las Vegas, Nevada, États-Unis",
+   "theme": "grandpublic",
+   "texte": "Les journées réservées aux médias s'ouvrent le 4 janvier avec la présentation « Tech Trends to Watch » de la CTA (15 h, heure du Pacifique) puis CES Unveiled (16 h-19 h, plus de 100 exposants) à Mandalay Bay ; le salon ouvre au public professionnel du 6 au 9 janvier, selon la CTA.",
+   "source": {
+    "nom": "CTA – CTA announces expanded official CES 2027 Media Days schedule (17/11/2026)",
+    "url": "https://www.ces.tech/press-releases/cta-announces-expanded-official-ces-2027-media-days-schedule"
+   }
   }
  ],
  "modeles": [
+  {
+   "date": "2026-12-21",
+   "nom": "Claude Opus 5.6 et Claude Sonnet 5.6",
+   "editeur": "Anthropic",
+   "pays": "États-Unis",
+   "type": "fermé",
+   "usage": "modèles de langage généralistes, agents et utilisation d'ordinateur",
+   "note": "Prix inchangés (Opus : 4 dollars par million de jetons en entrée, 20 en sortie ; Sonnet : 2 et 10), Sonnet 5.6 devient le modèle par défaut de l'offre gratuite ; Opus 5.6 obtient 65 à l'indice indépendant d'Artificial Analysis (première place, devant Fable 5.2 à 62 et GPT-6.3 Astra à 61) et Sonnet 5.6 59 contre 52 pour son prédécesseur ; filtres de sécurité renforcés (cybersécurité, biologie, cryptanalyse, pré-entraînement de modèles), selon The Decoder ; les autres scores sont ceux d'Anthropic.",
+   "source": {
+    "nom": "The Decoder – Anthropic launches Claude Opus 5.6 and Sonnet 5.6 (21/12/2026)",
+    "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "nom": "GPT-Ada",
+   "editeur": "OpenAI",
+   "pays": "États-Unis",
+   "type": "fermé",
+   "usage": "programmation et création de mondes 3D (jeu vidéo)",
+   "note": "Modèle expérimental de programmation réservé aux entreprises et institutions sélectionnées du programme d'accès anticipé « Voyager », utilisable dans Codex ; selon OpenAI, il génère des mondes 3D modifiables, et deux jeux ont été construits en deux semaines sous Unreal Engine 5.9 avec environ 600 objets destructibles supplémentaires, rapporte The Decoder ; pas d'ouverture au grand public annoncée.",
+   "source": {
+    "nom": "The Decoder – OpenAI unveils GPT-Ada (21/12/2026)",
+    "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/"
+   }
+  },
   {
    "date": "2026-12-18",
    "nom": "Gemini Helium",
@@ -260,19 +300,6 @@
   },
   {
    "date": "2026-12-18",
-   "nom": "INTELLECT-4",
-   "editeur": "Prime Intellect",
-   "pays": "États-Unis",
-   "type": "ouvert",
-   "usage": "modèle de langage pour tâches d'agents de longue durée",
-   "note": "Modèle à « mélange d'experts » de 284 milliards de paramètres, dont 13 milliards actifs, contexte d'un million de jetons, post-entraîné pour le travail agentique de longue durée ; poids publiés, selon le suivi des sorties de NoCode MBA (page de l'éditeur non consultable) ; licence non précisée.",
-   "source": {
-    "nom": "NoCode MBA – AI release tracker, décembre 2026",
-    "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
-   }
-  },
-  {
-   "date": "2026-12-18",
    "nom": "Nemotron-Labs Cascade-3",
    "editeur": "Nvidia",
    "pays": "États-Unis",
@@ -309,22 +336,22 @@
     "nom": "Startup Fortune – Mistral releases Nano and Flash 5 open models (18/12/2026)",
     "url": "https://startupfortune.com/mistral-releases-nano-and-flash-5-open-models-to-take-on-deepseek-and-kimi/"
    }
-  },
-  {
-   "date": "2026-12-15",
-   "nom": "Phonon 4.5M, 6.8M et 13M",
-   "editeur": "Gradium",
-   "pays": "France",
-   "type": "ouvert",
-   "usage": "synthèse vocale hors ligne",
-   "note": "Trois très petits modèles de synthèse vocale (11,5 à 22,1 Mo) fonctionnant sans serveur ni réseau, en anglais uniquement, dont deux acceptent des voix créées ou clonées ; le 13M dépasserait l'ancien modèle de 31 millions de paramètres en naturel et en taux d'erreur, et tourne environ 9 fois plus vite que le temps réel sur un cœur de Raspberry Pi 5, selon la start-up parisienne ; poids sur Hugging Face sous licence non commerciale CC-BY-NC.",
-   "source": {
-    "nom": "Gradium – Phonon gets smaller (15/12/2026)",
-    "url": "https://gradium.ai/blog/phonon-gets-smaller-dec-2026"
-   }
   }
  ],
  "afrique": [
+  {
+   "date": "2026-12-21",
+   "nom": "Grey (Paycheck)",
+   "pays": "Nigeria",
+   "secteur": "fintech / comptes multidevises et salaires",
+   "montant": null,
+   "type": "lancement",
+   "texte": "La fintech nigériane de paiements transfrontaliers indique que Paycheck, son compte salaire lancé le 28 octobre pour les professionnels payés en dollars, livres ou euros, a traité un million de dollars de paiements lors de son premier mois ; l'offre comprend répartition automatique du salaire et épargne mieux rémunérée, et un tirage mensuel « Double Salary » versant un salaire supplémentaire à cinq utilisateurs, selon Disrupt Africa.",
+   "source": {
+    "nom": "Disrupt Africa",
+    "url": "https://disruptafrica.com/2026/12/21/nigerian-startup-greys-salary-account-paycheck-processes-1m-in-first-month/"
+   }
+  },
   {
    "date": "2026-12-18",
    "nom": "Bullion",
@@ -415,35 +442,9 @@
     "nom": "Disrupt Africa",
     "url": "https://disruptafrica.com/2026/12/14/nala-acquires-fca-authorised-uk-payment-institution-mon-remit/"
    }
-  },
-  {
-   "date": "2026-12-11",
-   "nom": "Zuri Health",
-   "pays": "Kenya",
-   "secteur": "e-santé",
-   "montant": null,
-   "type": "rachat",
-   "texte": "La start-up kényane de télésanté lancée en 2021 (consultations par SMS, USSD, téléphone et application, cliniques mobiles, pharmacie) rachète 80 % de la participation de son investisseur de 2022, Launch Africa Ventures, qui reste actionnaire ; montant non divulgué. C'est le troisième rachat de parts mené par ses fondateurs dans le cadre d'un programme de liquidité ; elle revendique plus d'un million d'utilisateurs actifs dans neuf marchés africains, selon Disrupt Africa.",
-   "source": {
-    "nom": "Disrupt Africa",
-    "url": "https://disruptafrica.com/2026/12/11/kenyas-zuri-health-completes-3rd-founder-led-buyback-acquiring-80-of-launch-africas-stake/"
-   }
   }
  ],
  "attendus": [
-  {
-   "quand": "21 décembre",
-   "date_tri": "2026-12-21",
-   "titre": "Chambre des représentants : vote possible sur les contrôles d'exportation de puces",
-   "acteur": "Congrès des États-Unis",
-   "theme": "regulation",
-   "statut": "officiel",
-   "texte": "Après son adoption à l'unanimité au Sénat, le texte réunissant l'AI Overwatch Act, le Chip Security Act et le Match Act pourrait être examiné par la Chambre dès lundi, selon TechCrunch ; il viserait notamment les ventes de Nvidia et d'ASML vers la Chine, selon Bloomberg Law.",
-   "source": {
-    "nom": "TechCrunch – US Senate passes new chip export controls (20/12/2026)",
-    "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
-   }
-  },
   {
    "quand": "23 décembre",
    "date_tri": "2026-12-23",
@@ -481,6 +482,19 @@
    "source": {
     "nom": "Electrek",
     "url": "https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/"
+   }
+  },
+  {
+   "quand": "6-9 janvier",
+   "date_tri": "2027-01-06",
+   "titre": "CES 2027 : ouverture du salon à Las Vegas",
+   "acteur": "Consumer Technology Association",
+   "theme": "grandpublic",
+   "statut": "officiel",
+   "texte": "Le salon ouvre le 6 janvier à 10 h (heure du Pacifique), après deux journées presse les 4 et 5 janvier marquées notamment par une conférence de la codirigeante de Waymo, Tekedra Mawakana, le 5 au soir, selon la CTA.",
+   "source": {
+    "nom": "CTA – CES 2027 Media Days schedule (17/11/2026)",
+    "url": "https://www.ces.tech/press-releases/cta-announces-expanded-official-ces-2027-media-days-schedule"
    }
   },
   {
@@ -558,6 +572,17 @@
    }
   },
   {
+   "date": "2027-01-22",
+   "date_fin": null,
+   "titre": "Africa AiPreneur Prize : clôture des candidatures",
+   "lieu": "Kigali, Rwanda",
+   "texte": "Les entreprises d'IA basées principalement en Afrique, avec un produit sur le marché et des revenus ou une traction documentée, peuvent candidater jusqu'au 22 janvier au prix organisé par Cassava Technologies et AISCA (200 000 dollars et 100 000 dollars de calcul pour le lauréat) ; dix finalistes concourront à Kigali le 22 mars, selon Opportunity Desk.",
+   "source": {
+    "nom": "Opportunity Desk – Africa AiPreneur Prize 2027 (18/12/2026)",
+    "url": "https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027/"
+   }
+  },
+  {
    "date": "2027-02-10",
    "date_fin": "2027-02-11",
    "titre": "Africa Tech Summit Nairobi 2027",
@@ -566,17 +591,6 @@
    "source": {
     "nom": "Disrupt Africa",
     "url": "https://disruptafrica.com/2026/12/04/africa-tech-summit-nairobi-to-return-in-february-2027-focus-on-ai-fintech/"
-   }
-  },
-  {
-   "date": "2027-02-22",
-   "date_fin": "2027-02-23",
-   "titre": "Lagos Tech Fest 2027",
-   "lieu": "Lagos, Nigeria",
-   "texte": "Le festival, sur le thème « Building a Winning Playbook for Nigeria's Tech », prévoit une table ronde le 22 février au Civic Centre puis la journée principale le 23 février au Landmark Event Centre, avec plus de 4 000 participants et 1 000 entreprises de 25 pays attendus selon l'organisateur Eventhive, dans un communiqué sponsorisé publié par Techpoint Africa.",
-   "source": {
-    "nom": "Techpoint Africa",
-    "url": "https://techpoint.africa/brandpress/lagos-tech-fest-2027-to-bring-1000-companies-from-25-countries-to-nigerias-tech-capital/"
    }
   }
  ]

@@ -1,5 +1,5 @@
 {
- "maj": "clôture du vendredi 18 décembre 2026 (pas de séance le week-end) : CAC 40 à 8 154,31 (+0,99 %, −0,92 % sur la semaine, selon Reuters via Boursorama), S&P 500 à 7 301,33 (+1,46 %) et Nasdaq Composite à 24 888,18 (+1,92 %), selon Reuters via Boursorama ; EUR/USD : cours de référence BCE du 18 décembre (1,0704, confirmé sur le site de la BCE). Mis à jour le lundi 21 décembre 2026 au matin (Paris), avant l'ouverture : aucune nouvelle séance depuis vendredi ; fenêtre depuis le 20 novembre (21 séances).",
+ "maj": "clôture du lundi 21 décembre 2026 : CAC 40 à 8 221,56 (+0,82 %, selon Boursorama), S&P 500 à 7 349,16 (+0,66 %) et Nasdaq Composite à 25 017,28 (+0,52 %), quatrième séance de hausse d'affilée à Wall Street, selon Reuters (via MarketScreener) ; EUR/USD : cours de référence BCE du 21 décembre (1,0707, confirmé sur le site de la BCE et par la Banque d'Italie). Mis à jour le mardi 22 décembre 2026 au matin (Paris) ; fenêtre depuis le 23 novembre (21 séances à Paris).",
  "frequence": "quotidienne",
  "series": [
   {
@@ -7,10 +7,6 @@
    "nom": "CAC 40",
    "unite": "pts",
    "points": [
-    [
-     "2026-11-20",
-     7927.75
-    ],
     [
      "2026-11-23",
      8044.84
@@ -90,6 +86,10 @@
     [
      "2026-12-18",
      8154.31
+    ],
+    [
+     "2026-12-21",
+     8221.56
     ]
    ]
   },
@@ -98,10 +98,6 @@
    "nom": "S&P 500",
    "unite": "pts",
    "points": [
-    [
-     "2026-11-20",
-     6910.39
-    ],
     [
      "2026-11-23",
      7237.17
@@ -177,6 +173,10 @@
     [
      "2026-12-18",
      7301.33
+    ],
+    [
+     "2026-12-21",
+     7349.16
     ]
    ]
   },
@@ -185,10 +185,6 @@
    "nom": "Nasdaq Composite",
    "unite": "pts",
    "points": [
-    [
-     "2026-11-20",
-     22617.73
-    ],
     [
      "2026-11-23",
      24089.56
@@ -264,6 +260,10 @@
     [
      "2026-12-18",
      24888.18
+    ],
+    [
+     "2026-12-21",
+     25017.28
     ]
    ]
   },
@@ -273,10 +273,6 @@
    "unite": "USD pour 1 EUR",
    "note": "Cours de référence quotidien de la BCE (fixing vers 14h15 CET), et non cours de clôture de marché.",
    "points": [
-    [
-     "2026-11-20",
-     1.099
-    ],
     [
      "2026-11-23",
      1.0939
@@ -356,6 +352,10 @@
     [
      "2026-12-18",
      1.0704
+    ],
+    [
+     "2026-12-21",
+     1.0707
     ]
    ]
   }

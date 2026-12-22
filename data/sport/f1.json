@@ -1,5 +1,5 @@
 {
-  "maj": "21 décembre 2026, 5h30 – Hors saison. Classements finaux de la saison 2026 conservés (définitifs depuis le rejet, le 12 décembre, du droit de révision de McLaren, selon Autosport). Calendrier 2027 (24 GP) revérifié sur Formula1.com le 21 décembre : essais d'avant-saison à Bahreïn du 24 au 27 février, ouverture à Bahreïn du 12 au 14 mars, clôture à Abu Dhabi du 10 au 12 décembre. Ferrari toujours sans directeur d'équipe : Benedetto Vigna assure l'intérim et promet un successeur avant la saison (Formula1.com, Racer). Pas de nouvelle actualité vérifiée le 20 décembre.",
+  "maj": "22 décembre 2026, 5h30 – Hors saison. Classements finaux de la saison 2026 conservés (définitifs depuis le rejet, le 12 décembre, du droit de révision de McLaren, selon Autosport). Calendrier 2027 (24 GP) revérifié sur Formula1.com le 22 décembre : essais d'avant-saison à Bahreïn du 24 au 27 février, ouverture à Bahreïn du 12 au 14 mars, clôture à Abu Dhabi du 10 au 12 décembre. Nouveauté du 21 décembre : Andy Cowell quitte Aston Martin, qui recrute David George (Formula1.com). Ferrari toujours sans directeur d'équipe (intérim de Benedetto Vigna).",
   "pilotes": [
     {
       "pos": 1,
@@ -383,7 +383,7 @@
       "fait": false
     }
   ],
-  "titre": "Ferrari sans directeur d'équipe, la SF-27 présentée le 17 février : Fred Vasseur, directeur de l'équipe depuis 2023, a quitté Ferrari avec effet immédiat pour des « raisons personnelles », confirme Formula1.com, qui indique que le PDG Benedetto Vigna assure l'intérim. Lors du point presse de fin d'année à Maranello, Vigna a indiqué qu'un successeur serait nommé avant le début de la saison 2027 et qu'il consultait l'ensemble de l'équipe, pilotes compris, sans recourir à des consultants extérieurs : « Nous n'avons pas besoin de grands noms, nous avons besoin de leadership », a-t-il déclaré, selon Racer. Selon Formula1.com, la monoplace 2027 s'appellera SF-27 et sera dévoilée le 17 février ; Ferrari a annoncé le 18 décembre le départ de Matteo Togninalli, responsable de l'ingénierie de piste depuis 2015. Kimi Antonelli (Mercedes), sacré avec 442 points, a reçu son trophée le 12 décembre au gala de la FIA, rapportent GPFans et PlanetF1. Les essais d'avant-saison auront lieu à Bahreïn du 24 au 27 février, avant le premier Grand Prix, à Bahreïn, le 14 mars.",
+  "titre": "Andy Cowell quitte Aston Martin, Ferrari toujours sans directeur d'équipe : Andy Cowell, directeur d'équipe d'Aston Martin en 2025 puis directeur de la stratégie en 2026, quittera l'écurie fin décembre, a annoncé lundi Formula1.com ; David George, passé par Honda, le remplace sur l'intégration du moteur avec le titre de directeur technique chargé de l'intégration et de la performance du groupe propulseur, sous la responsabilité d'Enrico Cardile. Mike Krack doit lui aussi partir avant 2027, selon la même source. Chez Ferrari, le PDG Benedetto Vigna assure l'intérim depuis le départ de Fred Vasseur et a promis un successeur avant la saison 2027 : « Nous n'avons pas besoin de grands noms, nous avons besoin de leadership », a-t-il déclaré, selon Racer. La SF-27 sera dévoilée le 17 février, selon Formula1.com. Les essais d'avant-saison auront lieu à Bahreïn du 24 au 27 février, avant le premier Grand Prix, à Bahreïn, le 14 mars.",
   "francais": "Parti en pole position, la première de sa carrière, Isack Hadjar (Red Bull) a terminé 8e du Grand Prix d'Abu Dhabi dimanche, selon Formula1.com et RaceFans ; il finit la saison 8e du championnat avec 130 points. Mardi, il a signé le meilleur temps des essais post-saison à Yas Marina en 1'24\"870, avec 0\"582 d'avance sur Lando Norris, selon F1i. Pierre Gasly (Alpine), 9e dimanche malgré une pénalité de 5 secondes, achève la saison 10e avec 54 points. Esteban Ocon (Haas), qui ne courait plus, termine 17e avec 7 points.",
   "evolution": {
     "gps": [
@@ -516,6 +516,10 @@
     "note": "Cumul calculé à partir des résultats course et sprint du tableau Wikipedia (barème 25-18-15-12-10-8-6-4-2-1, sprint 8 à 1) jusqu'à Las Vegas, puis des résultats du GP du Qatar (Formula1.com) et du GP d'Abu Dhabi (RaceFans, corrigé de la pénalité de Norris annoncée par Formula1.com) ; les totaux concordent avec le classement officiel avant le Qatar."
   },
   "sources": [
+    {
+      "nom": "Formula1.com – Andy Cowell quitte Aston Martin, l'équipe annonce une nouvelle recrue (21 déc. 2026)",
+      "url": "https://www.formula1.com/en/latest/article/andy-cowell-departs-aston-martin-as-team-confirm-new-senior-addition.2T31IZYK1F9xIe4HeBTJ8l"
+    },
     {
       "nom": "Racer – Comment le PDG de Ferrari veut construire l'après-Vasseur (16 déc. 2026)",
       "url": "https://racer.com/2026/12/16/how-ferrari-s-ceo-aims-to-craft-a-winning-culture-in-his-f1-team-s-post-vasseur-era"

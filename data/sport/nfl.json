@@ -1,5 +1,5 @@
 {
- "maj": "21 décembre 2026, 5h25 (heure de Paris) – semaine 15 : tous les matchs du week-end intégrés, dont Bills-Bears (34-28, samedi) et Vikings-Lions (24-27, Sunday Night Football) ; reste Chiefs-Patriots lundi soir (mardi 2h15, heure de Paris). Bilans et ordre des équipes selon le classement Sportradar (Bears devant Lions à 11-3 dans la NFC Nord). Bills (AFC Est), Jaguars (AFC Sud), Panthers (NFC Sud) et 49ers (NFC Ouest) champions de division ; Dolphins, Ravens, Colts, Titans, Chargers, Cowboys, Eagles, Buccaneers, Falcons, Saints et Cardinals éliminés de la course aux play-offs, selon Sportradar. Leaders statistiques selon Pro-Football-Reference (page saison révisée le 20 décembre au matin, après les matchs du samedi, avant ceux du dimanche). Programme selon Sportradar ; diffuseurs américains à confirmer sauf SNF. Heure de Paris = heure de l'Est + 6 h.",
+ "maj": "22 décembre 2026, vers 5h (heure de Paris) – semaine 15 complète : Chiefs-Patriots (20-23, Monday Night Football) intégré. Bilans et ordre des équipes selon le classement Sportradar (Bears devant Lions à 11-3 dans la NFC Nord). Bills (AFC Est), Jaguars (AFC Sud), Panthers (NFC Sud) et 49ers (NFC Ouest) champions de division ; Dolphins, Ravens, Colts, Titans, Chargers, Cowboys, Eagles, Buccaneers, Falcons, Saints et Cardinals éliminés de la course aux play-offs, selon Sportradar. Leaders statistiques selon Pro-Football-Reference (pages révisées le 21 décembre au matin, après les matchs du dimanche, avant Chiefs-Patriots). Programme de la semaine 16 et probabilités selon Sportradar ; diffuseurs américains à confirmer sauf TNF, SNF et MNF. Heure de Paris = heure de l'Est + 6 h.",
  "divisions": [
   {
    "nom": "AFC Est",
@@ -12,7 +12,7 @@
     },
     {
      "equipe": "Patriots",
-     "v": 7,
+     "v": 8,
      "d": 6,
      "n": 0
     },
@@ -100,7 +100,7 @@
     {
      "equipe": "Chiefs",
      "v": 9,
-     "d": 4,
+     "d": 5,
      "n": 0
     },
     {
@@ -239,39 +239,39 @@
    {
     "joueur": "Joe Burrow",
     "equipe": "Bengals",
-    "valeur": 3759
-   },
-   {
-    "joueur": "Jordan Love",
-    "equipe": "Packers",
-    "valeur": 3662
+    "valeur": 4016
    },
    {
     "joueur": "Kirk Cousins",
     "equipe": "Raiders / Vikings",
-    "valeur": 3616
+    "valeur": 3878
+   },
+   {
+    "joueur": "Jordan Love",
+    "equipe": "Packers",
+    "valeur": 3877
+   },
+   {
+    "joueur": "Bryce Young",
+    "equipe": "Panthers",
+    "valeur": 3862
    },
    {
     "joueur": "Jared Goff",
     "equipe": "Lions",
-    "valeur": 3573
-   },
-   {
-    "joueur": "Dak Prescott",
-    "equipe": "Cowboys",
-    "valeur": 3533
+    "valeur": 3740
    }
   ],
   "course_yards": [
    {
+    "joueur": "Jahmyr Gibbs",
+    "equipe": "Lions",
+    "valeur": 1470
+   },
+   {
     "joueur": "James Cook",
     "equipe": "Bills",
     "valeur": 1441
-   },
-   {
-    "joueur": "Jahmyr Gibbs",
-    "equipe": "Lions",
-    "valeur": 1337
    },
    {
     "joueur": "Chuba Hubbard",
@@ -345,6 +345,13 @@
   ]
  },
  "derniers": [
+  {
+   "date": "2026-12-21",
+   "dom": "Chiefs",
+   "ext": "Patriots",
+   "score_dom": 20,
+   "score_ext": 23
+  },
   {
    "date": "2026-12-20",
    "dom": "Vikings",
@@ -442,60 +449,11 @@
    "ext": "Seahawks",
    "score_dom": 17,
    "score_ext": 25
-  },
-  {
-   "date": "2026-12-17",
-   "dom": "Chargers",
-   "ext": "49ers",
-   "score_dom": 21,
-   "score_ext": 31
-  },
-  {
-   "date": "2026-12-14",
-   "dom": "Jaguars",
-   "ext": "Steelers",
-   "score_dom": 27,
-   "score_ext": 9
-  },
-  {
-   "date": "2026-12-13",
-   "dom": "Packers",
-   "ext": "Bills",
-   "score_dom": 37,
-   "score_ext": 40
-  },
-  {
-   "date": "2026-12-13",
-   "dom": "49ers",
-   "ext": "Rams",
-   "score_dom": 27,
-   "score_ext": 12
-  },
-  {
-   "date": "2026-12-13",
-   "dom": "Seahawks",
-   "ext": "Giants",
-   "score_dom": 38,
-   "score_ext": 10
-  },
-  {
-   "date": "2026-12-13",
-   "dom": "Raiders",
-   "ext": "Chargers",
-   "score_dom": 18,
-   "score_ext": 41
   }
  ],
  "a_venir": {
-  "semaine": "Fin de la semaine 15 (lundi 21 décembre, heure de l'Est) puis semaine 16 (24 au 27 décembre, heure de l'Est) – dates et heures de Paris",
+  "semaine": "Semaine 16 (jeudi 24 au lundi 28 décembre, heure de l'Est) – dates et heures de Paris",
   "matchs": [
-   {
-    "date": "2026-12-22",
-    "heure_paris": "02:15",
-    "dom": "Chiefs",
-    "ext": "Patriots",
-    "tv_us": "à confirmer (MNF)"
-   },
    {
     "date": "2026-12-25",
     "heure_paris": "02:15",
@@ -600,73 +558,61 @@
     "dom": "Cowboys",
     "ext": "Jaguars",
     "tv_us": "à confirmer (SNF)"
+   },
+   {
+    "date": "2026-12-29",
+    "heure_paris": "02:15",
+    "dom": "Lions",
+    "ext": "Giants",
+    "tv_us": "à confirmer (MNF)"
    }
   ],
-  "exempts": [
-   "Lions et Giants absents du programme Sportradar consulté (match à confirmer)"
-  ]
+  "exempts": []
  },
  "infos": [
   {
-   "titre": "Detroit gagne à Minneapolis et rejoint Chicago à 11-3",
-   "texte": "Les Lions ont battu les Vikings 27-24 dimanche soir (heure de l'Est), en Sunday Night Football, selon la feuille de match Sportradar. Jahmyr Gibbs a couru 133 yards en 26 courses avec deux touchdowns, dont un de 57 yards, et le cornerback D.J. Reed a ramené une interception de Kirk Cousins jusqu'en zone d'en-but au début du quatrième quart-temps. La défense de Detroit a réussi sept sacks, dont deux de Derrick Barnes. Cousins a complété 35 passes sur 44 pour 262 yards, trois touchdowns et deux interceptions. Detroit (11-3) égale Chicago en tête de la NFC Nord ; Minnesota tombe à 10-4.",
+   "titre": "New England gagne à Kansas City dans les dernières secondes",
+   "texte": "Les Patriots ont battu les Chiefs 23-20 lundi soir (heure de l'Est), en Monday Night Football, selon la feuille de match Sportradar. Menés 20-16 après un field goal d'Andy Borregales de 56 yards à 2 min 14 de la fin, ils ont pris l'avantage à 13 secondes du terme sur une passe de touchdown de 9 yards de Tommy DeVito pour Hunter Henry. DeVito a complété 23 passes sur 36 pour 245 yards et deux touchdowns, dont un de 49 yards pour Eli Raridon. Kenneth Walker III a couru 113 yards avec deux touchdowns pour Kansas City, mais Patrick Mahomes s'est limité à 13 passes réussies sur 27 pour 109 yards. New England passe à 8-6, Kansas City tombe à 9-5, deuxième de l'AFC Ouest derrière Denver (11-3).",
    "source": {
-    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme, consultés le 21 déc. 2026 à 5h25)",
+    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme, consultés le 22 déc. 2026 vers 5h)",
     "url": "https://www.nfl.com/standings/league/2026/reg"
    }
   },
   {
-   "titre": "Buffalo bat Chicago 34-28 et s'assure le titre de l'AFC Est",
-   "texte": "Les Bills ont battu les Bears 34-28 samedi soir (heure de l'Est), après avoir été menés 14-0, selon la feuille de match Sportradar. Josh Allen a lancé 296 yards et quatre touchdowns, dont deux pour DJ Moore ; Khalil Shakir a capté 5 ballons pour 130 yards. Caleb Williams a lancé 391 yards côté Chicago. Buffalo (12-2) est assuré du titre de division, selon Sportradar ; les Bears tombent à 11-3.",
+   "titre": "Fin de la semaine 15 : Detroit et Chicago à égalité dans la NFC Nord",
+   "texte": "Les Lions ont battu les Vikings 27-24 dimanche soir (heure de l'Est) avec 133 yards et deux touchdowns de Jahmyr Gibbs, selon la feuille de match Sportradar. Detroit (11-3) rejoint Chicago, battu 34-28 à Buffalo samedi, en tête de la NFC Nord. Gibbs prend la tête de la ligue à la course avec 1 470 yards, devant James Cook (1 441), selon Pro-Football-Reference. Les Bills (12-2), les Jaguars (10-4), les Panthers (8-6) et les 49ers (13-1) sont champions de division, selon Sportradar.",
    "source": {
-    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme, consultés le 21 déc. 2026 à 5h25)",
+    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme, consultés le 22 déc. 2026 vers 5h)",
     "url": "https://www.nfl.com/standings/league/2026/reg"
    }
   },
   {
-   "titre": "Pittsburgh et Baltimore se séparent sur un nul 13-13",
-   "texte": "Les Steelers et les Ravens ont fait match nul 13-13 après prolongation, selon la feuille de match Sportradar. Tyler Loop a égalisé pour Baltimore sur un field goal de 43 yards à 19 secondes de la fin du temps réglementaire, et aucune équipe n'a marqué en prolongation. T.J. Watt a réussi trois sacks. Pittsburgh (8-5-1) reste deuxième de l'AFC Nord derrière Cincinnati (9-5), battu 45-20 à Carolina ; les Panthers (8-6) sont champions de la NFC Sud, selon Sportradar.",
+   "titre": "Trois matchs le jour de Noël",
+   "texte": "La semaine 16 débute jeudi soir (vendredi 2h15, heure de Paris) avec Eagles-Texans, Houston étant donné vainqueur à 76,5 % par les probabilités Sportradar. Le 25 décembre, Chicago reçoit Green Bay (19h, heure de Paris), Denver reçoit Buffalo (22h30) et Seattle reçoit les Rams (samedi 2h15). Les Bears sont favoris à 64,5 %, les Bills à 60,9 % et les Seahawks à 65,1 %, selon Sportradar. La semaine s'achève lundi 28 avec Lions-Giants (mardi 2h15).",
    "source": {
-    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme, consultés le 21 déc. 2026 à 5h25)",
-    "url": "https://www.nfl.com/standings/league/2026/reg"
-   }
-  },
-  {
-   "titre": "Denver gagne d'un point, Jacksonville champion de l'AFC Sud",
-   "texte": "Les Broncos se sont imposés 31-30 à Las Vegas et passent à 11-3, selon le fil de données Sportradar. Jacksonville a gagné 16-10 à Houston et s'assure le titre de l'AFC Sud. Les Giants ont battu Cleveland 21-13 (8-5-1), les Packers ont dominé Miami 28-7, les Rams ont battu Dallas 30-23, et les Jets ont gagné 35-14 en Arizona. La Nouvelle-Orléans s'est imposée 32-20 à Tampa, Tennessee a battu Indianapolis 20-14 et Atlanta a gagné 22-21 à Washington.",
-   "source": {
-    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme, consultés le 21 déc. 2026 à 5h25)",
-    "url": "https://www.nfl.com/standings/league/2026/reg"
-   }
-  },
-  {
-   "titre": "Lundi soir Chiefs-Patriots, puis trois matchs à Noël",
-   "texte": "La semaine 15 s'achève avec Chiefs-Patriots lundi soir (mardi 2h15, heure de Paris), Kansas City étant donné vainqueur à 84 % par les probabilités Sportradar. La semaine 16 débute jeudi avec Eagles-Texans, puis trois matchs le jour de Noël : Bears-Packers (19h), Broncos-Bills (22h30) et Seahawks-Rams (samedi 2h15), selon le programme Sportradar.",
-   "source": {
-    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme, consultés le 21 déc. 2026 à 5h25)",
+    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme, consultés le 22 déc. 2026 vers 5h)",
     "url": "https://www.nfl.com/standings/league/2026/reg"
    }
   }
  ],
  "sources": [
   {
-   "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme, consultés le 21 déc. 2026 à 5h25)",
+   "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme, consultés le 22 déc. 2026 vers 5h)",
    "url": "https://www.nfl.com/standings/league/2026/reg"
   },
   {
-   "nom": "Pro-Football-Reference – saison 2026 (page révisée le 20 déc. 2026)",
+   "nom": "Pro-Football-Reference – saison 2026 (page révisée le 21 déc. 2026)",
    "url": "https://www.pro-football-reference.com/years/2026/"
   },
   {
-   "nom": "Pro-Football-Reference – statistiques 2026 (passes, courses, réceptions, défense ; pages révisées le 18 déc. 2026)",
+   "nom": "Pro-Football-Reference – passes 2026 (page révisée le 21 déc. 2026)",
    "url": "https://www.pro-football-reference.com/years/2026/passing.htm"
   }
  ],
  "a_verifier": [
-  "Leaders statistiques arrêtés avant les matchs du dimanche 20 décembre (Pro-Football-Reference révisée le 20 déc. au matin) ; seuls les premiers de chaque catégorie (Burrow 3 759, Cook 1 441, Smith-Njigba 1 613) ont été revérifiés, les autres valeurs et les sacks datent des pages du 18 décembre. Gibbs a couru 133 yards dimanche soir selon Sportradar.",
-  "Diffuseurs américains de la semaine 16 (hors SNF).",
-  "Lions et Giants absents du programme de semaine 16 dans le fil Sportradar consulté.",
-  "Numérotation de la semaine (15 pour le week-end des 19-21 décembre) selon le calendrier Sportradar et les éditions précédentes.",
+  "Leaders : seuls les passeurs (top 5), Gibbs (1 470) et Smith-Njigba (1 613, n°1) ont été relus le 21 décembre ; Cook (1 441) date du 20 décembre ; les autres coureurs, receveurs et les sacks datent des pages du 18 décembre, avant les matchs du week-end.",
+  "Diffuseurs américains des matchs de Noël et du dimanche 27 décembre.",
+  "Numérotation : week-end des 19-21 décembre = semaine 15, Noël = semaine 16, selon le calendrier Sportradar (fin de saison régulière le 10 janvier, semaine 18).",
   "Titre de division des Panthers (8-6) : selon Sportradar, non recoupé."
  ]
 }

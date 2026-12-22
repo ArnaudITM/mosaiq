@@ -1,7 +1,7 @@
 {
-  "maj": "21 décembre 2026, 5h30 – Classement ATP : le dernier classement officiel publié sur atptour.com reste celui du 14 décembre 2026 (intersaison, aucun classement plus récent affiché à la consultation) ; top 20 inchangé. Français du top 100 ATP conservés tels que publiés le 7 décembre (la page consultée n'affiche pas les nationalités ; Fils 6e confirmé). WTA : top 20 et 34e place de Diane Parry revérifiés sur wtatennis.com (classement de décembre 2026, jour de publication non affiché) ; Jeanjean et Ferro (89e, 98e) non revérifiés. Tournoi phare à venir : United Cup (1er-10 janvier, Perth et Sydney), la France jouant dans le groupe D à Sydney (2-6 janvier) ; exhibition Six Kings Slam les 27, 28 et 30 décembre à Riyad. Pas de nouvelle actualité vérifiée le 20 décembre.",
+  "maj": "22 décembre 2026, 5h30 – Classement ATP : dernier classement officiel publié = 14 décembre 2026 (intersaison) ; la page atptour.com consultée le 22 décembre n'affiche pas le tableau (rendu dynamique), top 20 et Français conservés. WTA : top 20 et 34e place de Diane Parry revérifiés sur wtatennis.com (classement de décembre 2026, inchangé) ; Jeanjean et Ferro (89e, 98e) non revérifiés. Tournoi phare à venir : United Cup (1er-10 janvier, Perth et Sydney), France dans le groupe D à Sydney (2-6 janvier) ; Brisbane (3-10 janvier) annonce un tableau féminin avec Rybakina, Andreeva, Sabalenka et Swiatek ; exhibition Six Kings Slam les 27, 28 et 30 décembre à Riyad. Pas de nouvelle actualité vérifiée le 21 décembre.",
   "atp": {
-    "date": "14 décembre 2026 (dernier classement officiel ATP publié, vérifié sur atptour.com le 21 décembre ; intersaison)",
+    "date": "14 décembre 2026 (dernier classement officiel ATP publié ; intersaison, pas de nouveau classement avant la reprise de janvier – tableau non lisible sur atptour.com lors de la consultation du 22 décembre)",
     "top": [
       {
         "rang": 1,
@@ -126,7 +126,7 @@
     ]
   },
   "wta": {
-    "date": "classement de décembre 2026 en vigueur sur wtatennis.com, consulté le 21 décembre 2026 (inchangé depuis le 7 décembre)",
+    "date": "classement de décembre 2026 en vigueur sur wtatennis.com, consulté le 22 décembre 2026 (inchangé depuis le 7 décembre)",
     "top": [
       {
         "rang": 1,
@@ -432,6 +432,12 @@
       "type": "United Cup"
     },
     {
+      "dates": "3-10 janvier 2027",
+      "nom": "Brisbane International (WTA 500 ; Rybakina, Andreeva, Sabalenka, Swiatek, Pegula annoncées)",
+      "lieu": "Brisbane (Australie)",
+      "type": "WTA 500"
+    },
+    {
       "dates": "17-31 janvier 2027 (Opening Week dès le 11 janvier)",
       "nom": "Open d'Australie",
       "lieu": "Melbourne Park (Australie)",
@@ -445,6 +451,14 @@
       "source": {
         "nom": "LTA – United Cup : la Grande-Bretagne tirée avec la France et l'Australie (12 nov. 2026)",
         "url": "https://www.lta.org.uk/fan-zone/united-cup/gb-drawn-against-france-and-australia-with-emma-raducanu-and-arthur-fery-set-to-star/"
+      }
+    },
+    {
+      "titre": "Brisbane : sept membres du top 10 attendus, Swiatek y lancera sa saison",
+      "texte": "Le tournoi de Brisbane, disputé du 3 au 10 janvier, réunira notamment Elena Rybakina, n°1 mondiale, Mirra Andreeva, Aryna Sabalenka, double tenante du titre, Jessica Pegula, Karolina Muchova, Iga Swiatek et Marta Kostyuk, selon la WTA, qui souligne que Rybakina ne compte que 293 points d'avance sur Andreeva au classement. Swiatek a choisi Brisbane plutôt que la United Cup pour commencer 2027 ; Maja Chwalinska la remplace dans l'équipe de Pologne, selon Tennis Uptodate.",
+      "source": {
+        "nom": "WTA – Rybakina, Andreeva et Sabalenka en tête d'un tableau relevé à Brisbane (9 déc. 2026)",
+        "url": "https://wtatennis.com/news/4621171/elena-rybakina-mirra-andreeva-aryna-sabalenka-headline-loaded-brisbane-field"
       }
     },
     {
@@ -665,6 +679,14 @@
     }
   ],
   "sources": [
+    {
+      "nom": "WTA – Rybakina, Andreeva et Sabalenka en tête d'un tableau relevé à Brisbane (9 déc. 2026)",
+      "url": "https://wtatennis.com/news/4621171/elena-rybakina-mirra-andreeva-aryna-sabalenka-headline-loaded-brisbane-field"
+    },
+    {
+      "nom": "Tennis Uptodate – Swiatek renonce à la United Cup et débutera 2027 à Brisbane (2 nov. 2026)",
+      "url": "https://tennisuptodate.com/wta/iga-swiatek-set-to-skip-united-cup-for-first-time-with-different-event-chosen-to-commence-2027-campaign"
+    },
     {
       "nom": "Tennis Uptodate – United Cup 2027 : les groupes (12 nov. 2026)",
       "url": "https://tennisuptodate.com/tennis-news/united-cup-2027-groups-confirmed-as-coco-gauff-holger-rune-and-emma-raducanu-headline-star-studded-field"

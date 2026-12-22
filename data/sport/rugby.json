@@ -1,6 +1,6 @@
 {
   "top14": {
-    "maj": "21 décembre 2026, 5h30 – classement après la 12e journée complète (saison 2026-2027), repris du tableau publié par RugbyPass après Bordeaux-Bègles 7-30 Pau (dimanche 20 décembre). Cohérence vérifiée par Mosaiq : +23 de différence pour Pau et -23 pour Bordeaux-Bègles, 5 points pour Pau (victoire bonifiée), somme des différences nulle ; Bayonne à +17 (désormais aussi chez RugbyPass). Égalité Perpignan-Vannes (16 points) départagée selon RugbyPass. Score du match de dimanche lu uniquement dans les résultats RugbyPass (aucun compte rendu consulté) ; classement officiel LNR non consulté (page indisponible).",
+    "maj": "22 décembre 2026, 5h30 – classement après la 12e journée complète (19-20 décembre, saison 2026-2027), dernière journée jouée : aucune rencontre de Top 14 le week-end du 21 décembre au-delà du dimanche 20. Résultats de la 12e journée confirmés sur le site officiel de la LNR (top14.lnr.fr) ; tableau repris de RugbyPass (cohérence vérifiée par Mosaiq). Égalité Perpignan-Vannes (16 points) départagée selon RugbyPass. Prochaine journée (13e) le week-end du 26-27 décembre, programme complet non vérifié.",
     "classement": [
       {
         "pos": 1,
@@ -102,8 +102,23 @@
       }
     ],
     "prochaine": {
-      "journee": "3e journée des Coupes d'Europe (9-10 janvier 2027), selon le programme publié par RugbyPass – horaires à confirmer ; date de la 13e journée de Top 14 non vérifiée",
+      "journee": "13e journée de Top 14 (week-end des 26-27 décembre 2026), selon RugbyPass – programme partiel, autres rencontres et horaires à confirmer ; Coupes d'Europe (3e journée) les 9-10 janvier 2027",
       "matchs": [
+        {
+          "date": "dimanche 27 décembre",
+          "dom": "Pau",
+          "ext": "Clermont"
+        },
+        {
+          "date": "dimanche 27 décembre",
+          "dom": "Castres",
+          "ext": "Bordeaux-Bègles"
+        },
+        {
+          "date": "dimanche 27 décembre",
+          "dom": "Toulouse",
+          "ext": "Toulon"
+        },
         {
           "date": "samedi 9 janvier",
           "dom": "Exeter",
@@ -192,6 +207,30 @@
     "texte": "Le XV de France a remporté le premier Championnat des nations en battant l'Afrique du Sud 40-34 dimanche 29 novembre à Twickenham, selon Sky Sports et ABC News : menés après un retour sud-africain en seconde période, les Bleus l'ont emporté sur un essai de Théo Attissogbe dans le temps additionnel. Thomas Ramos a réussi quatre transformations et quatre pénalités, selon Sky Sports. Bilan des Bleus dans la compétition : six victoires et une défaite (34-32 en Nouvelle-Zélande en juillet)."
   },
   "infos": [
+    {
+      "titre": "Castres recrute l'ouvreur irlandais Ross Byrne jusqu'à la fin de saison",
+      "texte": "Castres, 12e du Top 14, a officialisé lundi soir le prêt par Gloucester de l'ouvreur irlandais Ross Byrne (31 ans, 22 sélections) jusqu'à la fin de la saison, selon RugbyPass, qui indique que le club tarnais a devancé le Munster. Le joueur, qui retournera à Gloucester en juillet, pourrait débuter le 27 décembre face à Bordeaux-Bègles.",
+      "source": {
+        "nom": "RugbyPass – Ross Byrne prêté à Castres, c'est officiel (21 déc. 2026)",
+        "url": "https://www.rugbypass.com/fr/news/ross-byrne-castres-officiel/"
+      }
+    },
+    {
+      "titre": "XV de France : Barassi, Depoortere et Taofifenua blessés",
+      "texte": "Le centre toulousain Pierre-Louis Barassi, sorti sur commotion après un quart d'heure samedi face au Stade Français, « pourrait manquer plusieurs mois », rapporte RugbyPass ; Nicolas Depoortere (Bordeaux-Bègles) est lui aussi sorti sur commotion dimanche contre Pau, et Romain Taofifenua (Racing 92) s'est blessé à un genou contre Vannes. Julien Marchand (Toulouse) a marqué un essai pour son retour.",
+      "source": {
+        "nom": "RugbyPass – Les Bleus du Top 14 : retours et blessures après la 12e journée (21 déc. 2026)",
+        "url": "https://www.rugbypass.com/fr/news/les-bleus-du-top-14-retours-et-blessures-apres-la-12e-journee/"
+      }
+    },
+    {
+      "titre": "Top 14 : la 13e journée le 27 décembre, Toulouse reçoit Toulon",
+      "texte": "Le Top 14 reprend dès le week-end de Noël avec la 13e journée : Toulouse recevra Toulon au stade Ernest-Wallon et Pau, leader, accueillera Clermont au stade du Hameau dimanche 27 décembre, selon les fiches de match de RugbyPass. Les Coupes d'Europe reprendront les 9 et 10 janvier.",
+      "source": {
+        "nom": "RugbyPass – Toulouse-Toulon, Top 14, 13e journée (27 déc. 2026)",
+        "url": "https://www.rugbypass.com/fr/live/toulon-vs-toulouse/"
+      }
+    },
     {
       "titre": "Top 14 : Pau s'impose à Bordeaux-Bègles et termine l'année en tête",
       "texte": "Pau a battu Bordeaux-Bègles 30-7 dimanche soir en clôture de la 12e journée du Top 14, selon les résultats publiés par RugbyPass. Avec le bonus offensif, la Section paloise compte 42 points et reprend seule la tête, quatre points devant Toulouse (38), battu la veille au Stade de France, d'après le classement de RugbyPass. Bordeaux-Bègles, sans point, reste 5e avec 32 points. Le Top 14 laisse place aux Coupes d'Europe, dont la 3e journée se jouera les 9 et 10 janvier.",
@@ -370,6 +409,26 @@
     }
   ],
   "sources": [
+    {
+      "nom": "RugbyPass – Ross Byrne prêté à Castres, c'est officiel (21 déc. 2026)",
+      "url": "https://www.rugbypass.com/fr/news/ross-byrne-castres-officiel/"
+    },
+    {
+      "nom": "RugbyPass – Les Bleus du Top 14 : retours et blessures après la 12e journée (21 déc. 2026)",
+      "url": "https://www.rugbypass.com/fr/news/les-bleus-du-top-14-retours-et-blessures-apres-la-12e-journee/"
+    },
+    {
+      "nom": "RugbyPass – Toulouse-Toulon, Top 14, 13e journée (27 déc. 2026)",
+      "url": "https://www.rugbypass.com/fr/live/toulon-vs-toulouse/"
+    },
+    {
+      "nom": "RugbyPass – Pau-Clermont, Top 14, 13e journée (27 déc. 2026)",
+      "url": "https://www.rugbypass.com/fr/live/clermont-vs-pau/"
+    },
+    {
+      "nom": "LNR – Top 14, calendrier et résultats : 12e journée (consulté le 22 déc. 2026)",
+      "url": "https://top14.lnr.fr/calendrier-et-resultats"
+    },
     {
       "nom": "RugbyPass – classement du Top 14 après la 12e journée (consulté le 21 déc. 2026)",
       "url": "https://www.rugbypass.com/fr/live/bordeaux-vs-pau/table/"
@@ -615,5 +674,5 @@
       "url": "https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures"
     }
   ],
-  "maj": "21 décembre 2026"
+  "maj": "22 décembre 2026"
 }
