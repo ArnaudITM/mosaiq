@@ -1719,6 +1719,7 @@ function mountZRows(){[].forEach.call(document.querySelectorAll('.zblk'),functio
 document.addEventListener('click',function(ev){var z=ev.target.closest('.zarr');if(!z)return;var row=z.closest('.zblk').querySelector('.cards');var card=row.firstElementChild,step=card?card.getBoundingClientRect().width+14:row.clientWidth;row.scrollBy({left:+z.getAttribute('data-d')*step,behavior:'smooth'});});
 function route(){if(audio.on&&window.speechSynthesis){speechSynthesis.cancel();audio.on=false;}
   var h=(location.hash||'#accueil').slice(1)||'accueil',app=document.getElementById('app'),active=h,html='',after=null,sp=null,p;
+  var edq=/^edition-(\d{4}-\d{2}-\d{2})\/(.+)$/.exec(h),ed=null;if(edq){ed=edq[1];h=edq[2];active=h;}
   var go=function(){
     document.getElementById('ed-label').textContent='Édition du '+state.current.date_longue;
     if(h==='accueil'||h.indexOf('edition-')===0){active='accueil';html=pageAccueil();}
@@ -1761,7 +1762,8 @@ function route(){if(audio.on&&window.speechSynthesis){speechSynthesis.cancel();a
     }
     nav(active);app.innerHTML=html;if(after)after();mountFocus();mountGmaps();mountNets();mountZRows();applyGlossary(app);mountMarkets();mountAudio();window.scrollTo(0,0);var zt=document.querySelector('.ztabs a[aria-current]');if(zt&&zt.parentNode.scrollWidth>zt.parentNode.clientWidth)zt.parentNode.scrollLeft=zt.offsetLeft-zt.parentNode.clientWidth/2+zt.offsetWidth/2;
   };
-  if(h.indexOf('edition-')===0){p=loadEdition(h.slice(8)).then(function(e){state.current=e;});}
+  if(ed){p=loadEdition(ed).then(function(e){state.current=e;});}
+  else if(h.indexOf('edition-')===0){p=loadEdition(h.slice(8)).then(function(e){state.current=e;});}
   else if((h.indexOf('geo-')===0||h==='geopolitique')&&state.index){p=Promise.all(state.index.editions.slice(0,5).map(function(x){return loadEdition(x.date).catch(function(){});}));}
   else if(h==='foot-selections'||h.indexOf('sel-')===0)p=loadSels();
   else p=Promise.resolve();
