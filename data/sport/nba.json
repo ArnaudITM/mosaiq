@@ -1,5 +1,5 @@
 {
- "maj": "au 22 décembre 2026, vers 5h (heure de Paris) – matchs de la nuit du 21 au 22 décembre (lundi 21, heure US) intégrés, ainsi que Clippers-Pacers (124-132) de la nuit précédente ; Lakers-Pacers et Clippers-Nuggets encore en cours à l'heure de la mise à jour (bilans de ces quatre équipes arrêtés avant ces matchs), selon le fil de données Sportradar. Bilans et ordre des équipes selon le classement Sportradar ; écarts et séries calculés par Mosaiq, hors finale de NBA Cup. Leaders et moyennes saison des joueurs français : Basketball-Reference (pages révisées le 21 décembre à 5h, avant les matchs du 21). Programme des nuits du 22 au 23 et du 23 au 24 décembre selon Sportradar ; matchs de Noël selon NBC New York ; heure de Paris = heure de l'Est + 6 h.",
+ "maj": "au 23 décembre 2026, vers 5h30 (heure de Paris) – matchs de la nuit du 22 au 23 décembre (mardi 22, heure US) intégrés : Wizards-Raptors et Thunder-Pistons terminés ; Warriors-Mavericks encore en cours à l'heure de la mise à jour (bilans de ces deux équipes arrêtés avant ce match). Lakers-Pacers et Clippers-Nuggets, en cours lors de la précédente mise à jour, intégrés. Bilans et ordre des équipes selon le classement Sportradar ; écarts et séries calculés par Mosaiq, hors finale de NBA Cup. Leaders et moyennes saison des joueurs français : Basketball-Reference (pages révisées le 22 décembre à 5h). Programme des nuits du 23 au 24 décembre et des matchs de Noël (25-26 décembre, heure de Paris) selon Sportradar ; heure de Paris = heure de l'Est + 6 h.",
  "est": [
   {
    "pos": 1,
@@ -45,11 +45,11 @@
    "pos": 5,
    "equipe": "Pistons",
    "ville": "Detroit",
-   "v": 16,
+   "v": 17,
    "d": 12,
-   "pct": ".571",
-   "ecart": "4.5",
-   "serie": "D1"
+   "pct": ".586",
+   "ecart": "4",
+   "serie": "V1"
   },
   {
    "pos": 6,
@@ -86,23 +86,13 @@
    "equipe": "Raptors",
    "ville": "Toronto",
    "v": 12,
-   "d": 16,
-   "pct": ".429",
-   "ecart": "8.5",
-   "serie": "V2"
+   "d": 17,
+   "pct": ".414",
+   "ecart": "9",
+   "serie": "D1"
   },
   {
    "pos": 10,
-   "equipe": "Pacers",
-   "ville": "Indiana",
-   "v": 12,
-   "d": 16,
-   "pct": ".429",
-   "ecart": "8.5",
-   "serie": "V1"
-  },
-  {
-   "pos": 11,
    "equipe": "Bulls",
    "ville": "Chicago",
    "v": 12,
@@ -110,6 +100,16 @@
    "pct": ".414",
    "ecart": "9",
    "serie": "D2"
+  },
+  {
+   "pos": 11,
+   "equipe": "Pacers",
+   "ville": "Indiana",
+   "v": 12,
+   "d": 17,
+   "pct": ".414",
+   "ecart": "9",
+   "serie": "D1"
   },
   {
    "pos": 12,
@@ -123,6 +123,16 @@
   },
   {
    "pos": 13,
+   "equipe": "Wizards",
+   "ville": "Washington",
+   "v": 11,
+   "d": 19,
+   "pct": ".367",
+   "ecart": "10.5",
+   "serie": "V1"
+  },
+  {
+   "pos": 14,
    "equipe": "Hornets",
    "ville": "Charlotte",
    "v": 10,
@@ -130,16 +140,6 @@
    "pct": ".357",
    "ecart": "10.5",
    "serie": "V1"
-  },
-  {
-   "pos": 14,
-   "equipe": "Wizards",
-   "ville": "Washington",
-   "v": 10,
-   "d": 19,
-   "pct": ".345",
-   "ecart": "11",
-   "serie": "D1"
   },
   {
    "pos": 15,
@@ -167,11 +167,11 @@
    "pos": 2,
    "equipe": "Lakers",
    "ville": "Los Angeles",
-   "v": 22,
+   "v": 23,
    "d": 6,
-   "pct": ".786",
-   "ecart": "1.5",
-   "serie": "V4"
+   "pct": ".793",
+   "ecart": "1",
+   "serie": "V5"
   },
   {
    "pos": 3,
@@ -227,16 +227,16 @@
    "pos": 8,
    "equipe": "Nuggets",
    "ville": "Denver",
-   "v": 14,
+   "v": 15,
    "d": 12,
-   "pct": ".538",
-   "ecart": "8.5",
-   "serie": "D2"
+   "pct": ".556",
+   "ecart": "8",
+   "serie": "V1"
   },
   {
    "pos": 9,
-   "equipe": "Thunder",
-   "ville": "Oklahoma City",
+   "equipe": "Warriors",
+   "ville": "Golden State",
    "v": 15,
    "d": 13,
    "pct": ".536",
@@ -245,13 +245,13 @@
   },
   {
    "pos": 10,
-   "equipe": "Warriors",
-   "ville": "Golden State",
+   "equipe": "Thunder",
+   "ville": "Oklahoma City",
    "v": 15,
-   "d": 13,
-   "pct": ".536",
-   "ecart": "8.5",
-   "serie": "V1"
+   "d": 14,
+   "pct": ".517",
+   "ecart": "9",
+   "serie": "D1"
   },
   {
    "pos": 11,
@@ -288,10 +288,10 @@
    "equipe": "Clippers",
    "ville": "Los Angeles",
    "v": 5,
-   "d": 22,
-   "pct": ".185",
-   "ecart": "18",
-   "serie": "D7"
+   "d": 23,
+   "pct": ".179",
+   "ecart": "18.5",
+   "serie": "D8"
   },
   {
    "pos": 15,
@@ -309,12 +309,7 @@
    {
     "joueur": "Luka Dončić",
     "equipe": "Lakers",
-    "valeur": 36.4
-   },
-   {
-    "joueur": "Anthony Edwards",
-    "equipe": "Timberwolves",
-    "valeur": 33.3
+    "valeur": 36.5
    },
    {
     "joueur": "Victor Wembanyama",
@@ -327,31 +322,36 @@
     "valeur": 30.9
    },
    {
-    "joueur": "Stephen Curry",
-    "equipe": "Warriors",
-    "valeur": 28.9
-   },
-   {
     "joueur": "Scottie Barnes",
     "equipe": "Raptors",
     "valeur": 28.1
+   },
+   {
+    "joueur": "Jayson Tatum",
+    "equipe": "Celtics",
+    "valeur": 27.7
+   },
+   {
+    "joueur": "Giannis Antetokounmpo",
+    "equipe": "Heat",
+    "valeur": 27.4
    }
   ],
   "rebonds": [
    {
     "joueur": "Karl-Anthony Towns",
     "equipe": "Knicks",
-    "valeur": 13.2
+    "valeur": 13.4
    },
    {
     "joueur": "Domantas Sabonis",
     "equipe": "Kings",
-    "valeur": 13.1
+    "valeur": 12.9
    },
    {
     "joueur": "Giannis Antetokounmpo",
     "equipe": "Heat",
-    "valeur": 12.9
+    "valeur": 12.7
    },
    {
     "joueur": "Victor Wembanyama",
@@ -359,13 +359,13 @@
     "valeur": 12.5
    },
    {
-    "joueur": "Anthony Davis",
-    "equipe": "Wizards",
-    "valeur": 11.1
-   },
-   {
     "joueur": "Walker Kessler",
     "equipe": "Lakers",
+    "valeur": 11.4
+   },
+   {
+    "joueur": "Anthony Davis",
+    "equipe": "Wizards",
     "valeur": 11.1
    }
   ],
@@ -376,24 +376,24 @@
     "valeur": 8.9
    },
    {
+    "joueur": "Nikola Jokić",
+    "equipe": "Nuggets",
+    "valeur": 8.9
+   },
+   {
     "joueur": "Davion Mitchell",
     "equipe": "Heat",
     "valeur": 8.9
    },
    {
-    "joueur": "Nikola Jokić",
-    "equipe": "Nuggets",
-    "valeur": 8.7
-   },
-   {
     "joueur": "Josh Giddey",
     "equipe": "Bulls",
-    "valeur": 8.7
+    "valeur": 8.9
    },
    {
-    "joueur": "Cade Cunningham",
-    "equipe": "Pistons",
-    "valeur": 8.3
+    "joueur": "Luka Dončić",
+    "equipe": "Lakers",
+    "valeur": 7.8
    }
   ]
  },
@@ -402,94 +402,122 @@
    "joueur": "Victor Wembanyama",
    "equipe": "Spurs",
    "stats": "31,9 pts, 12,5 rbd, 3,8 contres (28 matchs)",
-   "texte": "N'apparaît pas sur la feuille de match Sportradar de la victoire 118-103 des Spurs contre Milwaukee dans la nuit de lundi à mardi (raison non précisée dans le fil consulté). San Antonio (25-6), en tête de l'Ouest, joue à Brooklyn dans la nuit de mercredi à jeudi (1h30, heure de Paris), puis à New York le jour de Noël (18h)."
+   "texte": "Les Spurs (25-6), en tête de l'Ouest, n'ont pas joué dans la nuit de mardi à mercredi ; Wembanyama était absent de la feuille de match lors de la victoire contre Milwaukee lundi (motif non précisé dans le fil consulté). San Antonio joue à Brooklyn dans la nuit de mercredi à jeudi (1h30, heure de Paris ; Spurs favoris à 82,1 % selon Sportradar), puis à New York le jour de Noël (18h)."
   },
   {
    "joueur": "Zaccharie Risacher",
    "equipe": "Mavericks",
-   "stats": "9,0 pts, 4,4 rbd, 1,1 pd (26 matchs)",
-   "texte": "Les Mavericks (16-11) n'ont pas joué dans la nuit de lundi à mardi. Dallas joue à Golden State dans la nuit de mardi à mercredi (4h30, heure de Paris), puis à Sacramento dans la nuit de mercredi à jeudi (4h), selon le programme Sportradar."
+   "stats": "9,3 pts, 4,4 rbd, 1,1 pd (27 matchs)",
+   "texte": "Les Mavericks (16-11) jouaient à Golden State à l'heure de la mise à jour (41-36 pour Dallas au deuxième quart-temps, selon le fil Sportradar). Dallas joue à Sacramento dans la nuit de mercredi à jeudi (4h, heure de Paris)."
   },
   {
    "joueur": "Noa Essengue",
    "equipe": "Bulls",
-   "stats": "5,8 pts, 2,9 rbd (25 matchs)",
-   "texte": "9 points (4 sur 8 au tir) et 5 rebonds en 14 minutes dans la défaite 122-128 des Bulls à Miami dans la nuit de lundi à mardi, selon la feuille de match Sportradar. Chicago (12-17) rejoue à Miami dans la nuit de mercredi à jeudi (1h30, heure de Paris)."
+   "stats": "6,0 pts, 3,0 rbd (26 matchs)",
+   "texte": "Pas de match pour Chicago (12-17) dans la nuit de mardi à mercredi. Les Bulls rejouent à Miami dans la nuit de mercredi à jeudi (1h30, heure de Paris), trois jours après leur défaite 122-128 en Floride."
   },
   {
    "joueur": "Sidy Cissoko",
    "equipe": "Trail Blazers",
-   "stats": "7,7 pts, 3,8 rbd, 1,8 pd (28 matchs)",
-   "texte": "1 point (0 sur 6 au tir), 2 passes décisives et 1 contre en 24 minutes dans la défaite 95-112 de Portland à Brooklyn, selon la feuille de match Sportradar. Les Trail Blazers (17-12) jouent à Boston dans la nuit de mercredi à jeudi (1h30)."
+   "stats": "7,5 pts, 3,7 rbd, 1,8 pd (29 matchs)",
+   "texte": "Pas de match pour Portland (17-12) dans la nuit de mardi à mercredi. Les Trail Blazers jouent à Boston dans la nuit de mercredi à jeudi (1h30, heure de Paris)."
   },
   {
    "joueur": "Moussa Diabaté",
    "equipe": "Hornets",
-   "stats": "10,1 pts, 10,3 rbd, 2,2 pd (24 matchs)",
-   "texte": "3 points, 7 rebonds (dont 5 offensifs) et 4 passes décisives en 21 minutes dans la victoire 107-96 de Charlotte contre Philadelphie, selon la feuille de match Sportradar. Les Hornets (10-18) jouent à Orlando dans la nuit de mercredi à jeudi (1h, heure de Paris)."
+   "stats": "9,8 pts, 10,2 rbd, 2,2 pd (25 matchs)",
+   "texte": "Pas de match pour Charlotte (10-18) dans la nuit de mardi à mercredi. Les Hornets jouent à Orlando dans la nuit de mercredi à jeudi (1h, heure de Paris)."
   },
   {
    "joueur": "Tidjane Salaün",
    "equipe": "Hornets",
-   "stats": "5,4 pts, 3,0 rbd (23 matchs)",
-   "texte": "10 points à 3 sur 3 au tir (2 sur 2 à trois points) et 2 rebonds en 15 minutes dans la victoire 107-96 des Hornets contre Philadelphie, selon la feuille de match Sportradar. Charlotte (10-18) joue à Orlando dans la nuit de mercredi à jeudi (1h)."
+   "stats": "5,6 pts, 3,0 rbd (24 matchs)",
+   "texte": "Pas de match pour les Hornets (10-18) dans la nuit de mardi à mercredi. Charlotte joue à Orlando dans la nuit de mercredi à jeudi (1h)."
   },
   {
    "joueur": "Rudy Gobert",
    "equipe": "Timberwolves",
-   "stats": "8,8 pts, 10,0 rbd, 1,1 contre (27 matchs)",
-   "texte": "13 points, 14 rebonds et 6 passes décisives dans la défaite 113-119 de Minnesota contre Phoenix, selon la feuille de match Sportradar ; troisième défaite de suite pour les Timberwolves (20-10), qui jouent à Milwaukee dans la nuit de mercredi à jeudi (2h, heure de Paris), puis reçoivent Oklahoma City à Noël (vendredi 2h)."
+   "stats": "9,0 pts, 10,2 rbd, 1,0 contre (28 matchs)",
+   "texte": "Les Timberwolves (20-10), sur trois défaites de suite, n'ont pas joué dans la nuit de mardi à mercredi. Ils jouent à Milwaukee dans la nuit de mercredi à jeudi (2h, heure de Paris ; favoris à 80,2 % selon Sportradar), puis reçoivent Oklahoma City à Noël (samedi 2h)."
   },
   {
    "joueur": "Joan Beringer",
    "equipe": "Timberwolves",
    "stats": "5,3 pts, 6,2 rbd, 1,4 contre (25 matchs)",
-   "texte": "N'apparaît pas sur la feuille de match Sportradar consultée (liste limitée à dix joueurs) de la défaite 113-119 de Minnesota contre Phoenix. Les Timberwolves (20-10) jouent à Milwaukee dans la nuit de mercredi à jeudi (2h)."
+   "texte": "Pas de match pour Minnesota (20-10) dans la nuit de mardi à mercredi. Les Timberwolves jouent à Milwaukee dans la nuit de mercredi à jeudi (2h)."
   },
   {
    "joueur": "Alex Sarr",
    "equipe": "Wizards",
    "stats": "10,4 pts, 6,2 rbd, 1,6 pd (28 matchs)",
-   "texte": "Les Wizards (10-19) n'ont pas joué dans la nuit de lundi à mardi. Washington reçoit Toronto dans la nuit de mardi à mercredi (1h, heure de Paris), puis Cleveland dans la nuit de mercredi à jeudi (1h), selon le programme Sportradar."
+   "texte": "12 points (2 sur 2 à trois points), 5 rebonds et 2 contres en 27 minutes dans la victoire 109-102 des Wizards contre Toronto, selon la feuille de match Sportradar. Washington (11-19) reçoit Cleveland dans la nuit de mercredi à jeudi (1h, heure de Paris)."
   },
   {
    "joueur": "Bilal Coulibaly",
    "equipe": "Wizards",
    "stats": "6,3 pts, 3,6 rbd, 0,8 pd (28 matchs)",
-   "texte": "Pas de match pour Washington dans la nuit de lundi à mardi. Les Wizards (10-19) reçoivent Toronto dans la nuit de mardi à mercredi (1h), selon le programme Sportradar."
+   "texte": "8 points (2 sur 5 au tir, 3 sur 4 aux lancers francs) et 2 rebonds en 26 minutes dans la victoire 109-102 des Wizards contre Toronto, selon la feuille de match Sportradar. Washington (11-19) reçoit Cleveland dans la nuit de mercredi à jeudi (1h)."
   },
   {
    "joueur": "Nolan Traoré",
    "equipe": "Nets",
    "stats": "12,9 pts, 1,6 rbd, 2,7 pd (14 matchs)",
-   "texte": "N'apparaît pas sur la feuille de match Sportradar consultée de la victoire 112-95 des Nets contre Portland ; forfait (ischio-jambiers) selon une édition antérieure, non revérifié. Brooklyn (11-18) reçoit San Antonio dans la nuit de mercredi à jeudi (1h30)."
+   "texte": "Pas de match pour Brooklyn (11-18) dans la nuit de mardi à mercredi ; absent des feuilles de match Sportradar consultées lors des derniers matchs des Nets (forfait aux ischio-jambiers selon une édition antérieure, non revérifié). Les Nets reçoivent San Antonio dans la nuit de mercredi à jeudi (1h30)."
   },
   {
    "joueur": "Mohamed Diawara",
    "equipe": "Knicks",
    "stats": "3,1 pts, 1,9 rbd, 1,1 pd (16 matchs)",
-   "texte": "N'apparaît pas sur la feuille de match Sportradar consultée de la défaite 100-107 des Knicks à Cleveland. New York (15-14) reçoit Utah dans la nuit de mercredi à jeudi (1h30, heure de Paris), puis San Antonio le jour de Noël (18h)."
+   "texte": "Pas de match pour les Knicks (15-14) dans la nuit de mardi à mercredi. New York reçoit Utah dans la nuit de mercredi à jeudi (1h30, heure de Paris), puis San Antonio le jour de Noël (18h)."
   },
   {
    "joueur": "Pacôme Dadiet",
    "equipe": "Knicks",
-   "stats": "3,2 pts, 0,8 rbd (13 matchs)",
-   "texte": "12 points (3 sur 8 à trois points) en 14 minutes dans la défaite 100-107 des Knicks à Cleveland, selon la feuille de match Sportradar. New York (15-14) reçoit Utah dans la nuit de mercredi à jeudi (1h30)."
+   "stats": "3,8 pts, 0,8 rbd (14 matchs)",
+   "texte": "Pas de match pour New York (15-14) dans la nuit de mardi à mercredi, après ses 12 points à Cleveland lundi. Les Knicks reçoivent Utah dans la nuit de mercredi à jeudi (1h30), puis les Spurs à Noël (18h)."
   },
   {
    "joueur": "Ousmane Dieng",
    "equipe": "Bucks",
-   "stats": "5,9 pts, 2,7 rbd, 3,0 pd (20 matchs)",
-   "texte": "12 points (5 sur 10 au tir), 4 rebonds et 6 passes décisives en 27 minutes dans la défaite 103-118 des Bucks à San Antonio, selon la feuille de match Sportradar. Milwaukee (5-26), qui compte huit défaites de suite, reçoit Minnesota dans la nuit de mercredi à jeudi (2h)."
+   "stats": "6,2 pts, 2,8 rbd, 3,1 pd (21 matchs)",
+   "texte": "Pas de match pour Milwaukee (5-26), sur huit défaites de suite, dans la nuit de mardi à mercredi. Les Bucks reçoivent Minnesota dans la nuit de mercredi à jeudi (2h, heure de Paris)."
   },
   {
    "joueur": "Maxime Raynaud",
    "equipe": "Kings",
-   "stats": "8,1 pts, 4,3 rbd, 2,4 pd (7 matchs comptabilisés par Basketball-Reference)",
-   "texte": "9 points, 7 rebonds et 4 passes décisives en 21 minutes dans la défaite 103-136 de Sacramento à Orlando, selon la feuille de match Sportradar. Les Kings (4-24), derniers de l'Ouest, reçoivent Dallas dans la nuit de mercredi à jeudi (4h)."
+   "stats": "8,3 pts, 4,6 rbd, 2,6 pd (8 matchs comptabilisés par Basketball-Reference)",
+   "texte": "Pas de match pour Sacramento (4-24), dernier de l'Ouest, dans la nuit de mardi à mercredi. Les Kings reçoivent Dallas dans la nuit de mercredi à jeudi (4h, heure de Paris)."
   }
  ],
  "derniers": [
+  {
+   "date": "2026-12-22",
+   "dom": "Wizards",
+   "ext": "Raptors",
+   "score_dom": 109,
+   "score_ext": 102
+  },
+  {
+   "date": "2026-12-22",
+   "dom": "Thunder",
+   "ext": "Pistons",
+   "score_dom": 117,
+   "score_ext": 127
+  },
+  {
+   "date": "2026-12-21",
+   "dom": "Lakers",
+   "ext": "Pacers",
+   "score_dom": 109,
+   "score_ext": 108
+  },
+  {
+   "date": "2026-12-21",
+   "dom": "Clippers",
+   "ext": "Nuggets",
+   "score_dom": 88,
+   "score_ext": 126
+  },
   {
    "date": "2026-12-21",
    "dom": "Spurs",
@@ -545,97 +573,9 @@
    "ext": "Grizzlies",
    "score_dom": 90,
    "score_ext": 102
-  },
-  {
-   "date": "2026-12-20",
-   "dom": "Clippers",
-   "ext": "Pacers",
-   "score_dom": 124,
-   "score_ext": 132
-  },
-  {
-   "date": "2026-12-20",
-   "dom": "Nets",
-   "ext": "Wizards",
-   "score_dom": 105,
-   "score_ext": 102
-  },
-  {
-   "date": "2026-12-20",
-   "dom": "Raptors",
-   "ext": "Rockets",
-   "score_dom": 108,
-   "score_ext": 106
-  },
-  {
-   "date": "2026-12-20",
-   "dom": "Grizzlies",
-   "ext": "Suns",
-   "score_dom": 96,
-   "score_ext": 105
-  },
-  {
-   "date": "2026-12-20",
-   "dom": "Cavaliers",
-   "ext": "Jazz",
-   "score_dom": 119,
-   "score_ext": 115
-  },
-  {
-   "date": "2026-12-20",
-   "dom": "Heat",
-   "ext": "Kings",
-   "score_dom": 119,
-   "score_ext": 107
-  },
-  {
-   "date": "2026-12-20",
-   "dom": "Hawks",
-   "ext": "Thunder",
-   "score_dom": 110,
-   "score_ext": 120
-  },
-  {
-   "date": "2026-12-20",
-   "dom": "Pelicans",
-   "ext": "Spurs",
-   "score_dom": 96,
-   "score_ext": 109
-  },
-  {
-   "date": "2026-12-20",
-   "dom": "Bucks",
-   "ext": "Warriors",
-   "score_dom": 101,
-   "score_ext": 116
-  },
-  {
-   "date": "2026-12-20",
-   "dom": "Celtics",
-   "ext": "Pistons",
-   "score_dom": 118,
-   "score_ext": 115
   }
  ],
  "a_venir": [
-  {
-   "date": "2026-12-23",
-   "heure_paris": "01:00",
-   "dom": "Wizards",
-   "ext": "Raptors"
-  },
-  {
-   "date": "2026-12-23",
-   "heure_paris": "02:00",
-   "dom": "Thunder",
-   "ext": "Pistons"
-  },
-  {
-   "date": "2026-12-23",
-   "heure_paris": "04:30",
-   "dom": "Warriors",
-   "ext": "Mavericks"
-  },
   {
    "date": "2026-12-24",
    "heure_paris": "01:00",
@@ -759,40 +699,32 @@
  ],
  "infos": [
   {
-   "titre": "San Antonio bat Milwaukee sans Wembanyama sur la feuille de match",
-   "texte": "Les Spurs ont battu les Bucks 118-103 dans la nuit de lundi à mardi (heure de Paris), selon la feuille de match Sportradar, sur laquelle Victor Wembanyama n'apparaît pas. Dylan Harper a marqué 30 points (11 sur 21 au tir) avec 7 passes décisives, Stephon Castle 25 points et Carter Bryant 19 points (4 sur 5 à trois points), 8 rebonds et 5 interceptions. San Antonio a remporté le dernier quart-temps 40-28. Ryan Rollins (20 points) a été le meilleur marqueur de Milwaukee, qui concède une huitième défaite de suite. Les Spurs (25-6) gardent la tête de l'Ouest.",
+   "titre": "Detroit s'impose à Oklahoma City avec 20 tirs à trois points",
+   "texte": "Les Pistons ont battu le Thunder 127-117 dans la nuit de mardi à mercredi (heure de Paris), selon la feuille de match Sportradar, avec 20 tirs à trois points réussis sur 42 et 36 passes décisives. Duncan Robinson a marqué 22 points (5 sur 8 à trois points), Daniss Jenkins 21 et Ausar Thompson a compilé 12 points et 13 passes. Shai Gilgeous-Alexander a inscrit 31 points (10 sur 27 au tir) pour Oklahoma City. Detroit (17-12) remonte au 5e rang de l'Est ; le Thunder (15-14) est 10e de l'Ouest.",
    "source": {
-    "nom": "Sportradar – fil de données NBA (scores, classements, feuilles de match et programme, consultés le 22 déc. 2026 vers 5h)",
+    "nom": "Sportradar – fil de données NBA (scores, classements, feuilles de match et programme, consultés le 23 déc. 2026 vers 5h30)",
     "url": "https://www.cbssports.com/nba/schedule/"
    }
   },
   {
-   "titre": "Charlotte domine Philadelphie, Miami résiste à Norman Powell",
-   "texte": "Les Hornets ont battu les 76ers 107-96 avec 22 points de Grayson Allen (5 sur 8 à trois points), 18 de Coby White et un double-double de Naz Reid (17 points, 16 rebonds), selon la feuille de match Sportradar ; Jaylen Brown (25 points) et LeBron James (21 points, 9 passes) ont mené Philadelphie (19-10). Le Heat a battu les Bulls 128-122 : Bam Adebayo et Giannis Antetokounmpo, sorti pour six fautes, ont marqué 24 points chacun, Pelle Larsson 20 points et 10 rebonds. Norman Powell a inscrit 40 points (17 sur 19 aux lancers francs) pour Chicago et Josh Giddey a réussi un triple-double (14 points, 10 rebonds, 14 passes). Miami (20-9) est deuxième de l'Est.",
+   "titre": "Washington bat Toronto malgré 40 points d'Immanuel Quickley",
+   "texte": "Les Wizards ont battu les Raptors 109-102, selon la feuille de match Sportradar, après avoir remporté le dernier quart-temps 31-19. AJ Dybantsa et Kyshawn George ont marqué 23 points chacun, Anthony Davis a pris 16 rebonds et Trae Young a distribué 11 passes décisives ; Alex Sarr a ajouté 12 points et Bilal Coulibaly 8. Immanuel Quickley a inscrit 40 points (16 sur 16 aux lancers francs) et Collin Murray-Boyles 22 points et 11 rebonds pour Toronto. Washington passe à 11-19.",
    "source": {
-    "nom": "Sportradar – fil de données NBA (scores, classements, feuilles de match et programme, consultés le 22 déc. 2026 vers 5h)",
+    "nom": "Sportradar – fil de données NBA (scores, classements, feuilles de match et programme, consultés le 23 déc. 2026 vers 5h30)",
     "url": "https://www.cbssports.com/nba/schedule/"
    }
   },
   {
-   "titre": "Booker et Phoenix gagnent à Minneapolis",
-   "texte": "Les Suns se sont imposés 119-113 à Minnesota, selon la feuille de match Sportradar. Devin Booker a marqué 40 points, dont 17 sur 18 aux lancers francs, et Miles Bridges 23. Côté Timberwolves, LaMelo Ball a inscrit 39 points (16 sur 29 au tir) et Rudy Gobert a compilé 13 points, 14 rebonds et 6 passes décisives. Phoenix (15-14) compte cinq victoires de suite, selon le calcul de Mosaiq ; Minnesota (20-10) enchaîne une troisième défaite.",
+   "titre": "Les Lakers battent Indiana d'un point, Denver écrase les Clippers",
+   "texte": "Dans les deux matchs encore en cours lors de la précédente mise à jour, les Lakers ont battu les Pacers 109-108 avec 39 points de Luka Dončić et 17 points et 20 rebonds de Walker Kessler, selon la feuille de match Sportradar ; Aaron Nesmith (23 points) et Pascal Siakam (22) ont mené Indiana. Los Angeles (23-6) compte cinq victoires de suite, selon le calcul de Mosaiq. Les Nuggets ont battu les Clippers 126-88 (23 points de Rui Hachimura, 13 points et 12 passes de Nikola Jokić) ; les Clippers (5-23) enchaînent une huitième défaite. Warriors-Mavericks était en cours à l'heure de la mise à jour (41-36 pour Dallas au deuxième quart-temps).",
    "source": {
-    "nom": "Sportradar – fil de données NBA (scores, classements, feuilles de match et programme, consultés le 22 déc. 2026 vers 5h)",
+    "nom": "Sportradar – fil de données NBA (scores, classements, feuilles de match et programme, consultés le 23 déc. 2026 vers 5h30)",
     "url": "https://www.cbssports.com/nba/schedule/"
    }
   },
   {
-   "titre": "Les autres résultats de la nuit",
-   "texte": "Orlando a écrasé Sacramento 136-103 avec 30 points de Desmond Bane (7 sur 9 à trois points) et 22 points et 11 passes de Jalen Suggs. Cleveland a battu New York 107-100 (26 points et 8 tirs à trois points de Sam Merrill, 22 points et 12 rebonds d'Evan Mobley ; 22 points et 19 rebonds de Karl-Anthony Towns côté Knicks). Brooklyn a battu Portland 112-95 et Memphis s'est imposé 102-90 à La Nouvelle-Orléans, selon le fil de données Sportradar. Dans la nuit précédente, Indiana avait gagné 132-124 chez les Clippers. Lakers-Pacers (55-55 à la mi-temps) et Clippers-Nuggets étaient en cours à l'heure de la mise à jour.",
-   "source": {
-    "nom": "Sportradar – fil de données NBA (scores, classements, feuilles de match et programme, consultés le 22 déc. 2026 vers 5h)",
-    "url": "https://www.cbssports.com/nba/schedule/"
-   }
-  },
-  {
-   "titre": "Cinq matchs le jour de Noël",
-   "texte": "La NBA propose cinq matchs le 25 décembre, tous diffusés par ABC/ESPN aux États-Unis, selon NBC New York : Knicks-Spurs (18h, heure de Paris), Celtics-Heat (20h30), Lakers-76ers (23h), Timberwolves-Thunder (samedi 2h) et Warriors-Nuggets (samedi 4h30). Victor Wembanyama et les Spurs affrontent donc Mohamed Diawara et Pacôme Dadiet à New York.",
+   "titre": "Quinze matchs avant Noël, cinq le 25 décembre",
+   "texte": "La NBA programme quinze matchs dans la nuit de mercredi à jeudi (heure de Paris), dont Nets-Spurs, Celtics-Trail Blazers et Lakers-Nuggets, selon Sportradar. Aucun match n'est prévu le 24 décembre (heure US). Le jour de Noël, cinq matchs sont au programme : Knicks-Spurs (18h, heure de Paris), Celtics-Heat (20h30), Lakers-76ers (23h), Timberwolves-Thunder (samedi 2h) et Warriors-Nuggets (samedi 4h30), selon Sportradar et NBC New York.",
    "source": {
     "nom": "NBC New York – NBA Christmas schedule 2026: games, times, teams (17 déc. 2026)",
     "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-times-teams-watch/6585441/"
@@ -801,7 +733,7 @@
  ],
  "sources": [
   {
-   "nom": "Sportradar – fil de données NBA (scores, classements, feuilles de match et programme, consultés le 22 déc. 2026 vers 5h)",
+   "nom": "Sportradar – fil de données NBA (scores, classements, feuilles de match et programme, consultés le 23 déc. 2026 vers 5h30)",
    "url": "https://www.cbssports.com/nba/schedule/"
   },
   {
@@ -809,20 +741,19 @@
    "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-times-teams-watch/6585441/"
   },
   {
-   "nom": "Basketball-Reference – saison 2026-27 (page révisée le 21 déc. 2026)",
+   "nom": "Basketball-Reference – saison 2026-27 (page révisée le 22 déc. 2026)",
    "url": "https://www.basketball-reference.com/leagues/NBA_2027.html"
   },
   {
-   "nom": "Basketball-Reference – statistiques par match 2026-27 (révisée le 21 déc. 2026)",
+   "nom": "Basketball-Reference – statistiques par match 2026-27 (révisée le 22 déc. 2026)",
    "url": "https://www.basketball-reference.com/leagues/NBA_2027_per_game.html"
   }
  ],
  "a_verifier": [
-  "Lakers-Pacers et Clippers-Nuggets en cours à la mise à jour : bilans, séries et classement de ces quatre équipes arrêtés avant ces matchs.",
-  "Absence de Victor Wembanyama contre Milwaukee : constatée sur la feuille de match Sportradar (la somme des points des joueurs listés égale le total des Spurs), motif non trouvé.",
-  "Feuilles de match Sportradar limitées à une dizaine de joueurs par équipe : présence de Joan Beringer, Nolan Traoré et Mohamed Diawara non vérifiée.",
-  "Anthony Edwards (33,3 pts) classé 2e marqueur sur la page Basketball-Reference ; il ne figurait pas dans le classement des éditions précédentes (seuil de matchs joués à vérifier).",
-  "Moyennes de Zaccharie Risacher reprises de l'édition précédente (non relues sur la page du 21 décembre).",
+  "Warriors-Mavericks en cours à la mise à jour : bilans, séries et classement de ces deux équipes arrêtés avant ce match.",
+  "Leaders : Anthony Edwards, Stephen Curry et Cade Cunningham, présents dans l'édition précédente, n'apparaissent plus dans les classements relevés sur la page Basketball-Reference du 22 décembre (seuil de matchs joués probable, non vérifié) ; égalité à 8,9 passes entre quatre joueurs.",
+  "Absence de Victor Wembanyama contre Milwaukee (21 déc.) : motif non trouvé ; statut pour Nets-Spurs non confirmé.",
+  "Moyennes de Mohamed Diawara reprises de l'édition précédente (non trouvé sur la page du 22 décembre) ; heure exacte de révision des pages Basketball-Reference (fuseau non précisé).",
   "Séries des Celtics et des Spurs : calculées hors finale de NBA Cup."
  ]
 }

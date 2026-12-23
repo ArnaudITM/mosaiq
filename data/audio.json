@@ -1,5 +1,49 @@
 {
  "editions": {
+  "2026-12-23": {
+   "fichier": "2026-12-23.mp3",
+   "duree": "4 min 40",
+   "secondes": 280,
+   "voix": "Romain (ElevenLabs)",
+   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le mercredi 23 décembre. Au sommaire ce matin… Trump reçoit Gadi Eisenkot sans plan immédiat contre l'Iran. Guerre contre l'Iran : le Sénat américain convoque Pete Hegseth, et Téhéran promet vengeance après une frappe en Irak. Et en Inde, les étrangers et les titulaires de la carte de citoyen indien d'outre-mer sont interdits de manifester.\n\nPour leur première rencontre, mardi à Mar-a-Lago, Donald Trump a assuré à Gadi Eisenkot n'avoir « aucun plan immédiat » contre l'Iran. Il s'est dit prêt, en revanche, à soutenir une reprise des combats israéliens si le Hamas ne désarme pas, selon The Times of Israel. Et les lectures divergent. En Israël, The Times of Israel souligne le contraste entre un président qui a répondu longuement et un Premier ministre qui s'est limité à remercier son hôte. Au Qatar, Al Jazeera y voit une opération de réparation plutôt que de décision. À Londres, Middle East Eye rappelle que l'enjeu est l'aide militaire de 3,8 milliards de dollars par an. Ailleurs dans le monde… Le Sénat américain convoque le secrétaire à la Défense, Pete Hegseth, le 12 janvier, pour une audition publique sur la guerre contre l'Iran. Téhéran promet une « vengeance douloureuse » après une frappe de drone en Irak, attribuée aux États-Unis par Axios, qui a tué 3 Iraniens. En Inde, les étrangers et les titulaires de cette carte de la diaspora ne peuvent plus manifester contre le gouvernement.\n\nEn France, les budgets 2027 attendent le Conseil constitutionnel, qui doit trancher au plus tard le 31 décembre, selon LCP. … Après la révélation d'un projet d'envoi de ricine au siège de La France insoumise, le ministre de l'Intérieur juge inutile de renforcer la protection des partis. Le parquet national antiterroriste promet un protocole d'information.\n\nEn Libye, Saddam Haftar remplace son père Khalifa, 83 ans, à la tête de l'armée de l'Est, selon Africanews. En République démocratique du Congo, Kinshasa accuse le Rwanda d'appuyer l'offensive rebelle vers la ville d'Uvira, dans le Sud-Kivu. Au Ghana, Fidelity Bank réussit la plus grosse introduction bancaire à la Bourse d'Accra, avec une offre d'environ 1,65 milliard de cédis. Et au Burundi, l'opposant Agathon Rwasa, exclu de la présidentielle du 3 mai 2027, dépose un ultime recours.\n\nDans les Outre-mer… En Polynésie, la dépression Zita place 4 atolls des Tuamotu en alerte cyclonique : Rangiroa, Tikehau, Mataiva et Makatea. Des rafales de 130 à 150 kilomètres heure sont attendues. À Mayotte, près de 70 conteneurs d'eau sont attendus dès ce mercredi, face à la pollution au manganèse de l'eau du robinet.\n\nCôté économie, le CAC 40 aligne une 4e hausse d'affilée : plus 0,55 % mardi, à 8 267,09 points. À Wall Street, le Nasdaq perd 1,08 %, entraîné par les fabricants de puces. Le pétrole bondit d'environ 3 %, et le taux français à 10 ans monte à 4,65 %. En tech et sciences, le Sénat américain adopte à l'unanimité 3 lois sur les exportations de puces d'intelligence artificielle. Et au Texas, SpaceX a rattrapé pour la première fois un propulseur Super Heavy de 3e génération, lors d'un vol d'essai de Starship.\n\nFally Ipupa, Tiakola, Himra… les stades africains sont en fête. De Libreville à Praia, plusieurs têtes d'affiche des musiques urbaines et de la rumba se produisent entre Noël et le 4 janvier. … Le prix Senghor 2026 récompense Jocelyn Danga pour son premier roman, « Né sur des pissenlits », qui suit un Kinois exilé à Metz.\n\nPour finir, le sport. En football, la Lazio bat l'Inter 2 à 1 et remporte la Supercoupe d'Italie, grâce à un doublé de Gustav Isaksen. En NBA, Detroit gagne 127 à 117 à Oklahoma City, malgré 31 points de Shai Gilgeous-Alexander. Et Washington bat Toronto 109 à 102, avec 12 points d'Alex Sarr et 8 de Bilal Coulibaly.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
+   "chapitres": [
+    {
+     "id": "monde",
+     "debut": 30.41,
+     "fin": 91.97
+    },
+    {
+     "id": "france",
+     "debut": 92.07,
+     "fin": 116.83
+    },
+    {
+     "id": "afrique",
+     "debut": 116.93,
+     "fin": 151.21
+    },
+    {
+     "id": "outremer",
+     "debut": 151.31,
+     "fin": 176.71
+    },
+    {
+     "id": "eco",
+     "debut": 176.81,
+     "fin": 215.25
+    },
+    {
+     "id": "culture",
+     "debut": 215.35,
+     "fin": 238.43
+    },
+    {
+     "id": "sport",
+     "debut": 238.53,
+     "fin": 264.49
+    }
+   ]
+  },
   "2026-12-22": {
    "fichier": "2026-12-22.mp3",
    "duree": "4 min 34",
@@ -263,51 +307,7 @@
      "fin": 264.89
     }
    ]
-  },
-  "2026-12-16": {
-   "fichier": "2026-12-16.mp3",
-   "duree": "4 min 49",
-   "secondes": 289,
-   "voix": "Romain (ElevenLabs)",
-   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le mercredi 16 décembre. Au sommaire ce matin… À Ormuz, 4 navires attaqués lundi, dont un méthanier qatari. Au G20, Donald Trump et Xi Jinping se quittent sans accord majeur. Et en Ukraine, Moscou et Kyiv confirment 3 trêves pour les fêtes.\n\nL'agence britannique de sécurité maritime a signalé mardi 2 attaques supplémentaires contre des navires dans le détroit d'Ormuz. Le total confirmé atteint 4 pour la seule journée de lundi, rapporte ABC News. La compagnie qatarie Nakilat fait état de dégâts sur un méthanier, mais d'aucun blessé. Et les lectures divergent. À Téhéran, la marine iranienne affirme que 4 pétroliers ont heurté des mines, après avoir coupé leurs systèmes d'identification. À Londres, l'agence maritime parle d'attaques, et d'un pétrolier touché par un « projectile inconnu », sans désigner d'auteur. À Riyad, le prince héritier Mohammed ben Salmane défend la liberté de navigation dans un détroit qu'il qualifie de « pilier fondamental » de l'économie mondiale. Ailleurs dans le monde… En Floride, Donald Trump et Xi Jinping ont clos le G20 sans accord majeur, ni sur le commerce, ni sur l'intelligence artificielle, rapporte l'Associated Press. Leur trêve commerciale expire le 10 janvier. Et la Russie et l'Ukraine observeront 3 cessez-le-feu de 48 heures, entre le 24 décembre et le 8 janvier, selon l'Agence France-Presse.\n\nEn France, les budgets 2027 doivent revenir au Sénat ce mercredi. La majorité sénatoriale s'orientait vers un rejet sans nouvelle discussion, selon Public Sénat. Un dernier 49.3 est ensuite attendu à l'Assemblée nationale. Réseaux sociaux : la Commission européenne ne s'oppose pas au projet français d'interdiction aux moins de 15 ans, rapporte LCP. Emmanuel Macron veut l'appliquer « le plus vite possible »… mais aucune date n'est fixée.\n\nAu Ghana, les députés ont de nouveau adopté un texte révisé visant les personnes LGBT. Il attend l'approbation du président John Mahama, rapporte AllAfrica. Au Zimbabwe, 20 millions de dollars supplémentaires ont été versés aux fermiers blancs dont les terres avaient été saisies. Le total atteint 60 millions. Au Soudan, la présidente de l'organisation humanitaire War Child décrit Khartoum comme une « ville fantôme », après 3 semaines dans le pays. Et au Nigeria, plus de 15 400 personnes ont été tuées dans des violences liées aux conflits entre le début de l'année et le 30 novembre, selon l'ACLED, une organisation qui recense les conflits armés.\n\nDans les Outre-mer… En Polynésie, Air Tahiti Nui relie de nouveau Papeete à Sydney, une ligne directe fermée depuis 2009. Et en Guyane, les pompiers sont désormais habilités à intervenir à l'étranger après une catastrophe, notamment dans la Caraïbe, rapporte Outremers360.\n\nCôté économie, les Bourses européennes ont toutes terminé en baisse mardi, sur fond de doutes liés à l'intelligence artificielle. À Paris, le CAC 40 a cédé 1,12 %, à 8 124 points. À New York, le Dow Jones a perdu 786 points et efface ses gains de 2026. Au Maroc, la banque centrale maintient son taux directeur à 2,25 %. En tech et sciences, le premier vol de Callisto, démonstrateur de fusée réutilisable de la France, de l'Allemagne et du Japon, glisse à 2028, selon le site European Spaceflight.\n\nEn culture, les fleurs de la photographe japonaise Mika Ninagawa s'exposent à partir d'aujourd'hui au Grand Palais, à Paris, jusqu'au 21 mars. Et au Maroc, le Festival international de cinéma et mémoire commune se poursuit à Nador jusqu'à jeudi, avec 28 films en compétition officielle.\n\nPour finir, le sport. En basket, dans le championnat nord-américain, la NBA, San Antonio s'impose 117 à 113 à Cleveland. Victor Wembanyama a marqué 39 points et pris 12 rebonds. La nuit précédente, Charlotte a battu Toronto 110 à 99, avec 16 rebonds de Moussa Diabaté. Et Dallas a dominé Milwaukee 119 à 104, avec 18 points de Zaccharie Risacher.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
-   "chapitres": [
-    {
-     "id": "monde",
-     "debut": 25.77,
-     "fin": 92.05
-    },
-    {
-     "id": "france",
-     "debut": 92.15,
-     "fin": 122.27
-    },
-    {
-     "id": "afrique",
-     "debut": 122.37,
-     "fin": 164.97
-    },
-    {
-     "id": "outremer",
-     "debut": 165.07,
-     "fin": 186.15
-    },
-    {
-     "id": "eco",
-     "debut": 186.25,
-     "fin": 223.81
-    },
-    {
-     "id": "culture",
-     "debut": 223.91,
-     "fin": 243.79
-    },
-    {
-     "id": "sport",
-     "debut": 243.89,
-     "fin": 272.57
-    }
-   ]
   }
  },
- "maj": "2026-12-22"
+ "maj": "2026-12-23"
 }

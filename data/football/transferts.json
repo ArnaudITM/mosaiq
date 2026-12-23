@@ -1,5 +1,5 @@
 {
- "maj": "22 décembre 2026",
+ "maj": "23 décembre 2026",
  "fenetre": "Mercato d'hiver : ouverture le 1er janvier 2027 (dates selon les pays)",
  "dates_fenetre": [
   {
@@ -33,6 +33,118 @@
  ],
  "items": [
   {
+   "joueur": "Richarlison",
+   "de": "Tottenham",
+   "vers": "Trabzonspor",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "avancé",
+   "texte": "L'attaquant brésilien a passé la première partie de sa visite médicale à Londres, selon Foot Mercato (22 décembre), qui cite Sky Sports pour l'accord du joueur. Tottenham a accepté une offre estimée à 12 millions d'euros ; à six mois de la fin de son contrat, il doit encore signer avant une annonce officielle, selon la même source.",
+   "source": {
+    "nom": "Foot Mercato (d'après Sky Sports)",
+    "url": "https://www.footmercato.net/a2503439341071121180-tottenham-richarlison-passe-sa-visite-medicale-avec-trabzonspor"
+   },
+   "date": "2026-12-22"
+  },
+  {
+   "joueur": "Nico O'Reilly",
+   "de": "Man City",
+   "vers": "Man City",
+   "championnat": "premier-league",
+   "type": "prolongation",
+   "statut": "avancé",
+   "texte": "Manchester City et le jeune joueur formé au club se seraient entendus sur un contrat plus long et un salaire revu à la hausse, selon les informations de Foot Mercato (22 décembre), accord également relayé par Fabrizio Romano. La durée du nouveau bail n'est pas précisée ; aucune annonce du club constatée.",
+   "source": {
+    "nom": "Foot Mercato (et Fabrizio Romano)",
+    "url": "https://www.footmercato.net/a7494525884735383855-manchester-city-blinde-sa-pepite-nico-oreilly"
+   },
+   "date": "2026-12-22"
+  },
+  {
+   "joueur": "Holmes Junior",
+   "de": "Gérone",
+   "vers": "Man City",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Manchester City paierait la clause libératoire, d'environ 10 millions d'euros, du défenseur central de 17 ans de Gérone, club comme lui membre du City Football Group, pour une arrivée à l'été 2027, selon la radio espagnole Cadena SER citée par Foot Mercato (22 décembre). Aucune confirmation officielle des clubs.",
+   "source": {
+    "nom": "Foot Mercato (d'après Cadena SER)",
+    "url": "https://www.footmercato.net/a1982695581710810281-manchester-city-a-signe-sa-premiere-recrue-estivale-2027-pour-10-meur"
+   },
+   "date": "2026-12-22"
+  },
+  {
+   "joueur": "Rio Ngumoha",
+   "de": "Liverpool",
+   "vers": "Bayern",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le Bayern Munich multiplie les contacts avec l'entourage de l'ailier de 18 ans, sous contrat avec Liverpool jusqu'en 2028, avant une éventuelle offre au club anglais, selon Sky Sports Allemagne cité par Foot Mercato (22 décembre). Liverpool lui a proposé une prolongation ; aucune offre du Bayern n'a été formulée à ce stade.",
+   "source": {
+    "nom": "Foot Mercato (d'après Sky Sports Allemagne)",
+    "url": "https://www.footmercato.net/a6904229825120016376-le-bayern-munich-pousse-a-fond-pour-recruter-rio-ngumoha"
+   },
+   "date": "2026-12-22"
+  },
+  {
+   "joueur": "Joshua Zirkzee",
+   "de": "Man United",
+   "vers": "Côme",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Manchester United a placé l'attaquant néerlandais sur la liste des joueurs dont il souhaite se séparer, selon The Sun, et Côme a relancé son intérêt, selon Marca, d'après Foot Mercato (22 décembre). Aucun montant n'est avancé ; son avenir doit être tranché en interne avant l'ouverture du mercato.",
+   "source": {
+    "nom": "Foot Mercato (d'après The Sun et Marca)",
+    "url": "https://www.footmercato.net/a8767220530253614195-un-indesirable-de-manchester-united-tout-proche-de-come"
+   },
+   "date": "2026-12-22"
+  },
+  {
+   "joueur": "Harry Amass",
+   "de": "Man United",
+   "vers": "OM",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "L'OM suit le latéral gauche de 19 ans de Manchester United, prêté ces dix-huit derniers mois à Sheffield Wednesday puis à Norwich, selon Sky Sports cité par Foot Mercato (22 décembre). Aucune offre n'est mentionnée ; l'AC Milan, West Ham et l'Eintracht Francfort s'intéressent aussi au joueur, selon la même source.",
+   "source": {
+    "nom": "Foot Mercato (d'après Sky Sports)",
+    "url": "https://www.footmercato.net/a6103800605757099746-lom-tente-daller-piocher-a-manchester-united-pour-son-mercato"
+   },
+   "date": "2026-12-22"
+  },
+  {
+   "joueur": "Alejandro Balde",
+   "de": "FC Barcelone",
+   "vers": "",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le Barça serait prêt à discuter d'un départ du latéral gauche de 23 ans à partir de 30 millions d'euros, un prix légèrement revu à la baisse, selon le média catalan 3Cat cité par Foot Mercato (22 décembre). Manchester United et Liverpool se sont manifestés ; sous contrat jusqu'en 2028, il n'a été titulaire que deux fois cette saison.",
+   "source": {
+    "nom": "Foot Mercato (d'après 3Cat)",
+    "url": "https://www.footmercato.net/a164595384181430921-le-fc-barcelone-revoit-son-prix-pour-alejandro-balde"
+   },
+   "date": "2026-12-22"
+  },
+  {
+   "joueur": "Karim Benzema",
+   "de": "",
+   "vers": "OL",
+   "championnat": "ligue-1",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "L'attaquant de 39 ans, libre depuis la résiliation de son contrat avec Al-Hilal, aimerait revenir à l'OL, mais L'Équipe juge ce retour « quasi impossible » en raison de son contrat de droits d'image avec l'Arabie saoudite jusqu'en 2030, selon Foot Mercato (22 décembre). La veille, Jean-Michel Aulas l'avait jugé « possible ».",
+   "source": {
+    "nom": "Foot Mercato (d'après L'Équipe)",
+    "url": "https://www.footmercato.net/a3224654546589965035-karim-benzema-aimerait-revenir-a-lol-mais"
+   },
+   "date": "2026-12-22"
+  },
+  {
    "joueur": "Roberto Martínez",
    "de": "",
    "vers": "États-Unis (sélection)",
@@ -43,20 +155,6 @@
    "source": {
     "nom": "Foot Mercato (d'après US Soccer)",
     "url": "https://www.footmercato.net/a7395938458309328089-roberto-martinez-est-le-nouveau-selectionneur-des-etats-unis"
-   },
-   "date": "2026-12-21"
-  },
-  {
-   "joueur": "Richarlison",
-   "de": "Tottenham",
-   "vers": "Trabzonspor",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "avancé",
-   "texte": "L'attaquant brésilien aurait donné son accord à Trabzonspor, dont l'offre d'environ 12 millions d'euros a été acceptée par Tottenham, selon Fabrizio Romano cité par Foot Mercato (21 décembre). À six mois de la fin de son contrat, il n'a plus joué avec les Spurs depuis fin août ; aucune annonce officielle constatée.",
-   "source": {
-    "nom": "Foot Mercato (d'après Fabrizio Romano)",
-    "url": "https://www.footmercato.net/a5519346122200108627-tottenham-richarlison-a-dit-oui-a-trabzonspor"
    },
    "date": "2026-12-21"
   },
@@ -89,20 +187,6 @@
    "date": "2026-12-21"
   },
   {
-   "joueur": "Karim Benzema",
-   "de": "",
-   "vers": "OL",
-   "championnat": "ligue-1",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Jean-Michel Aulas, ancien président de l'OL, a estimé sur Instagram qu'un retour de l'attaquant, sans club depuis le début de la saison, était « devenu possible », selon Foot Mercato (21 décembre). Benzema reste lié à l'Arabie saoudite par un contrat d'ambassadeur jusqu'en 2030, et le directeur sportif lyonnais Matthieu Louis-Jean avait qualifié la piste de « fantasme infaisable » cet été, selon la même source.",
-   "source": {
-    "nom": "Foot Mercato (d'après Jean-Michel Aulas sur Instagram)",
-    "url": "https://www.footmercato.net/a942119860390431700-ol-jean-michel-aulas-lache-une-bombe-sur-une-arrivee-de-karim-benzema"
-   },
-   "date": "2026-12-21"
-  },
-  {
    "joueur": "Gary O'Neil",
    "de": "Ipswich",
    "vers": "",
@@ -117,76 +201,6 @@
    "date": "2026-12-20"
   },
   {
-   "joueur": "Abdoul Koné",
-   "de": "Leipzig",
-   "vers": "Paris FC",
-   "championnat": "bundesliga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le Paris FC s'est renseigné sur le défenseur de Leipzig, arrivé l'été dernier de Reims, selon Le Parisien cité par Foot Mercato (20 décembre). Rien n'est conclu : Leipzig a atteint son quota de six prêts à l'étranger et Al-Ittihad suit aussi le joueur, selon la même source.",
-   "source": {
-    "nom": "Foot Mercato (d'après Le Parisien)",
-    "url": "https://www.footmercato.net/a7245631067299820376-le-paris-fc-fonce-sur-abdoul-kone-pour-cet-hiver"
-   },
-   "date": "2026-12-20"
-  },
-  {
-   "joueur": "Endrick",
-   "de": "Real Madrid",
-   "vers": "Milan",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le Real Madrid a repoussé une offre de 80 millions d'euros de l'AC Milan, assortie d'une clause de rachat, et les négociations ont été stoppées, selon Globoesporte cité par Foot Mercato (19 décembre, mis à jour le 20). L'attaquant brésilien, qui s'était mis d'accord verbalement avec le Milan, devrait rester au moins jusqu'à la fin de la saison ; le Milan pourrait revenir à la charge l'été prochain, selon la même source.",
-   "source": {
-    "nom": "Foot Mercato (d'après Globoesporte)",
-    "url": "https://www.footmercato.net/a8994645341287618171-le-real-madrid-repond-fermement-a-lac-milan-pour-endrick"
-   },
-   "date": "2026-12-20"
-  },
-  {
-   "joueur": "Carlo Ancelotti",
-   "de": "Brésil (sélection)",
-   "vers": "",
-   "championnat": "",
-   "type": "entraîneur",
-   "statut": "rumeur",
-   "texte": "Sous contrat avec la sélection brésilienne jusqu'en 2030, l'entraîneur italien pourrait partir avant terme, mécontent de la Fédération brésilienne (engagements non tenus, choix des matchs amicaux, départ de deux membres de son staff), selon le quotidien O Globo cité par Foot Mercato (19 décembre). Il étudierait des offres de clubs européens ; aucune décision n'est prise, selon la même source.",
-   "source": {
-    "nom": "Foot Mercato (d'après O Globo)",
-    "url": "https://www.footmercato.net/a6610866429838576971-bresil-carlo-ancelotti-pourrait-deja-claquer-la-porte-de-la-selecao"
-   },
-   "date": "2026-12-19"
-  },
-  {
-   "joueur": "Oleksandr Zinchenko",
-   "de": "",
-   "vers": "Royal Antwerp",
-   "championnat": "",
-   "type": "transfert",
-   "statut": "officiel",
-   "texte": "Libre de tout contrat, le défenseur ukrainien s'est engagé avec le Royal Antwerp jusqu'en juin 2027, a annoncé le club belge sur ses réseaux sociaux, selon Foot Mercato (19 décembre).",
-   "source": {
-    "nom": "Foot Mercato (d'après le Royal Antwerp)",
-    "url": "https://www.footmercato.net/a633777682854808549-oleksandr-zinchenko-rebondit-au-royal-antwerp"
-   },
-   "date": "2026-12-19"
-  },
-  {
-   "joueur": "Lucas Chevalier",
-   "de": "PSG",
-   "vers": "",
-   "championnat": "ligue-1",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Doublure de Matvey Safonov, le gardien du PSG doit rencontrer la direction sportive pendant la trêve, selon RMC Sport cité par Foot Mercato (19 décembre). Il n'a pas officiellement demandé à partir ; en cas de demande, le club ne le laisserait filer en janvier qu'après avoir trouvé une doublure, selon la même source.",
-   "source": {
-    "nom": "Foot Mercato (d'après RMC Sport)",
-    "url": "https://www.footmercato.net/a937744036653946745-psg-lucas-chevalier-va-rencontrer-luis-campos"
-   },
-   "date": "2026-12-19"
-  },
-  {
    "joueur": "Ousmane Dembélé et Khvicha Kvaratskhelia",
    "de": "PSG",
    "vers": "PSG",
@@ -197,20 +211,6 @@
    "source": {
     "nom": "Foot Mercato (d'après RMC Sport)",
     "url": "https://www.footmercato.net/a6557652186015922071-le-psg-prepare-un-enorme-cadeau-de-noel-avec-les-prolongations-de-dembele-et-kvaratskhelia"
-   },
-   "date": "2026-12-18"
-  },
-  {
-   "joueur": "Antonio Nusa",
-   "de": "Leipzig",
-   "vers": "Arsenal",
-   "championnat": "bundesliga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Un accord de principe aurait été trouvé entre l'entourage de l'ailier norvégien et Arsenal pour un départ en janvier, selon Sky Allemagne cité par Foot Mercato (17 décembre, mis à jour le 18) ; la presse anglaise évoque un prix de 100 millions d'euros attendu par Leipzig. Le directeur sportif du club allemand, Marcel Schäfer, a toutefois déclaré à Sky Allemagne : « Nous allons garder Antonio à Leipzig au-delà du mercato hivernal. » Un départ à l'été 2027 reste évoqué.",
-   "source": {
-    "nom": "Foot Mercato (d'après Sky Allemagne)",
-    "url": "https://www.footmercato.net/a411277906697015546-arsenal-grille-le-psg-et-trouve-un-accord-avec-antonio-nusa"
    },
    "date": "2026-12-18"
   }

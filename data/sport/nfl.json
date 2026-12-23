@@ -1,5 +1,5 @@
 {
- "maj": "22 décembre 2026, vers 5h (heure de Paris) – semaine 15 complète : Chiefs-Patriots (20-23, Monday Night Football) intégré. Bilans et ordre des équipes selon le classement Sportradar (Bears devant Lions à 11-3 dans la NFC Nord). Bills (AFC Est), Jaguars (AFC Sud), Panthers (NFC Sud) et 49ers (NFC Ouest) champions de division ; Dolphins, Ravens, Colts, Titans, Chargers, Cowboys, Eagles, Buccaneers, Falcons, Saints et Cardinals éliminés de la course aux play-offs, selon Sportradar. Leaders statistiques selon Pro-Football-Reference (pages révisées le 21 décembre au matin, après les matchs du dimanche, avant Chiefs-Patriots). Programme de la semaine 16 et probabilités selon Sportradar ; diffuseurs américains à confirmer sauf TNF, SNF et MNF. Heure de Paris = heure de l'Est + 6 h.",
+ "maj": "23 décembre 2026, vers 5h30 (heure de Paris) – aucun match depuis la fin de la semaine 15 (Chiefs-Patriots, 20-23, lundi 21). Bilans et ordre des équipes selon le classement Sportradar, recoupés avec ESPN (Bears devant Lions à 11-3 dans la NFC Nord). Bills (AFC Est), Jaguars (AFC Sud), Panthers (NFC Sud) et 49ers (NFC Ouest) champions de division selon Sportradar et ESPN ; Dolphins, Jets, Ravens, Texans, Colts, Titans, Raiders, Chargers, Cowboys, Eagles, Buccaneers, Falcons, Saints et Cardinals éliminés de la course aux play-offs, selon ESPN. Leaders statistiques selon Pro-Football-Reference (page révisée le 22 décembre au matin). Programme de la semaine 16 et probabilités selon Sportradar ; diffuseurs des matchs de Noël selon Sports Illustrated. Heure de Paris = heure de l'Est + 6 h.",
  "divisions": [
   {
    "nom": "AFC Est",
@@ -466,21 +466,21 @@
     "heure_paris": "19:00",
     "dom": "Bears",
     "ext": "Packers",
-    "tv_us": "à confirmer"
+    "tv_us": "Netflix"
    },
    {
     "date": "2026-12-25",
     "heure_paris": "22:30",
     "dom": "Broncos",
     "ext": "Bills",
-    "tv_us": "à confirmer"
+    "tv_us": "Netflix"
    },
    {
     "date": "2026-12-26",
     "heure_paris": "02:15",
     "dom": "Seahawks",
     "ext": "Rams",
-    "tv_us": "à confirmer"
+    "tv_us": "Fox"
    },
    {
     "date": "2026-12-26",
@@ -571,37 +571,45 @@
  },
  "infos": [
   {
-   "titre": "New England gagne à Kansas City dans les dernières secondes",
-   "texte": "Les Patriots ont battu les Chiefs 23-20 lundi soir (heure de l'Est), en Monday Night Football, selon la feuille de match Sportradar. Menés 20-16 après un field goal d'Andy Borregales de 56 yards à 2 min 14 de la fin, ils ont pris l'avantage à 13 secondes du terme sur une passe de touchdown de 9 yards de Tommy DeVito pour Hunter Henry. DeVito a complété 23 passes sur 36 pour 245 yards et deux touchdowns, dont un de 49 yards pour Eli Raridon. Kenneth Walker III a couru 113 yards avec deux touchdowns pour Kansas City, mais Patrick Mahomes s'est limité à 13 passes réussies sur 27 pour 109 yards. New England passe à 8-6, Kansas City tombe à 9-5, deuxième de l'AFC Ouest derrière Denver (11-3).",
+   "titre": "Semaine 16 : Philadelphie-Houston en ouverture jeudi",
+   "texte": "La semaine 16 débute jeudi 24 décembre au soir (vendredi 2h15, heure de Paris) avec Eagles-Texans en Thursday Night Football ; Houston est donné vainqueur à 77,3 % par les probabilités Sportradar. Les deux équipes, à 4-10 et 5-9, sont éliminées de la course aux play-offs, selon ESPN. La semaine s'achève lundi 28 avec Lions-Giants (mardi 2h15, heure de Paris), selon Sportradar.",
    "source": {
-    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme, consultés le 22 déc. 2026 vers 5h)",
+    "nom": "Sportradar – fil de données NFL (classements, scores et programme, consultés le 23 déc. 2026 vers 5h30)",
     "url": "https://www.nfl.com/standings/league/2026/reg"
    }
   },
   {
-   "titre": "Fin de la semaine 15 : Detroit et Chicago à égalité dans la NFC Nord",
-   "texte": "Les Lions ont battu les Vikings 27-24 dimanche soir (heure de l'Est) avec 133 yards et deux touchdowns de Jahmyr Gibbs, selon la feuille de match Sportradar. Detroit (11-3) rejoint Chicago, battu 34-28 à Buffalo samedi, en tête de la NFC Nord. Gibbs prend la tête de la ligue à la course avec 1 470 yards, devant James Cook (1 441), selon Pro-Football-Reference. Les Bills (12-2), les Jaguars (10-4), les Panthers (8-6) et les 49ers (13-1) sont champions de division, selon Sportradar.",
+   "titre": "Trois matchs le jour de Noël, dont deux sur Netflix",
+   "texte": "Le 25 décembre, Chicago reçoit Green Bay (19h, heure de Paris) et Denver reçoit Buffalo (22h30), deux matchs diffusés par Netflix aux États-Unis, puis Seattle reçoit les Rams (samedi 2h15) sur Fox, selon Sports Illustrated. Les Bears sont favoris à 64,3 %, les Bills à 61,4 % et les Seahawks à 64 %, selon Sportradar. Chicago et Detroit (11-3) se partagent la tête de la NFC Nord, Minnesota suit à 10-4 ; Denver (11-3) devance Kansas City (9-5) dans l'AFC Ouest.",
    "source": {
-    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme, consultés le 22 déc. 2026 vers 5h)",
-    "url": "https://www.nfl.com/standings/league/2026/reg"
+    "nom": "Sports Illustrated – NFL Christmas Day schedule 2026: teams, times & how to watch (15 mai 2026)",
+    "url": "https://www.si.com/nfl/nfl-christmas-day-schedule-2026-teams-times-how-to-watch"
    }
   },
   {
-   "titre": "Trois matchs le jour de Noël",
-   "texte": "La semaine 16 débute jeudi soir (vendredi 2h15, heure de Paris) avec Eagles-Texans, Houston étant donné vainqueur à 76,5 % par les probabilités Sportradar. Le 25 décembre, Chicago reçoit Green Bay (19h, heure de Paris), Denver reçoit Buffalo (22h30) et Seattle reçoit les Rams (samedi 2h15). Les Bears sont favoris à 64,5 %, les Bills à 60,9 % et les Seahawks à 65,1 %, selon Sportradar. La semaine s'achève lundi 28 avec Lions-Giants (mardi 2h15).",
+   "titre": "Quatorze équipes déjà éliminées",
+   "texte": "Selon le classement d'ESPN, quatorze équipes ne peuvent plus se qualifier pour les play-offs à trois journées de la fin de la saison régulière : les Jets, les Texans et les Raiders s'ajoutent notamment à Miami (1-13), aux Chargers (2-12) et à Tennessee (3-11). Buffalo (12-2), Jacksonville (10-4), Carolina (8-6) et San Francisco (13-1) ont déjà remporté leur division. New England (8-6) s'est relancé en battant Kansas City 23-20 lundi soir.",
    "source": {
-    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme, consultés le 22 déc. 2026 vers 5h)",
-    "url": "https://www.nfl.com/standings/league/2026/reg"
+    "nom": "ESPN – NFL standings 2026 (consulté le 23 déc. 2026)",
+    "url": "https://www.espn.com/nfl/standings"
    }
   }
  ],
  "sources": [
   {
-   "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme, consultés le 22 déc. 2026 vers 5h)",
+   "nom": "Sportradar – fil de données NFL (classements, scores et programme, consultés le 23 déc. 2026 vers 5h30)",
    "url": "https://www.nfl.com/standings/league/2026/reg"
   },
   {
-   "nom": "Pro-Football-Reference – saison 2026 (page révisée le 21 déc. 2026)",
+   "nom": "ESPN – NFL standings 2026 (consulté le 23 déc. 2026)",
+   "url": "https://www.espn.com/nfl/standings"
+  },
+  {
+   "nom": "Sports Illustrated – NFL Christmas Day schedule 2026: teams, times & how to watch (15 mai 2026)",
+   "url": "https://www.si.com/nfl/nfl-christmas-day-schedule-2026-teams-times-how-to-watch"
+  },
+  {
+   "nom": "Pro-Football-Reference – saison 2026 (page révisée le 22 déc. 2026)",
    "url": "https://www.pro-football-reference.com/years/2026/"
   },
   {
@@ -610,9 +618,9 @@
   }
  ],
  "a_verifier": [
-  "Leaders : seuls les passeurs (top 5), Gibbs (1 470) et Smith-Njigba (1 613, n°1) ont été relus le 21 décembre ; Cook (1 441) date du 20 décembre ; les autres coureurs, receveurs et les sacks datent des pages du 18 décembre, avant les matchs du week-end.",
-  "Diffuseurs américains des matchs de Noël et du dimanche 27 décembre.",
-  "Numérotation : week-end des 19-21 décembre = semaine 15, Noël = semaine 16, selon le calendrier Sportradar (fin de saison régulière le 10 janvier, semaine 18).",
-  "Titre de division des Panthers (8-6) : selon Sportradar, non recoupé."
+  "Leaders : seuls les n°1 (Burrow 4 016, Gibbs 1 470, Smith-Njigba 1 613) ont été relus sur la page du 22 décembre ; les autres valeurs reprennent l'édition précédente (pages des 18-21 décembre).",
+  "Diffuseurs des matchs de Noël selon le calendrier publié en mai par Sports Illustrated ; diffuseurs du TNF, du dimanche 27 et du MNF non vérifiés.",
+  "Éliminations des Jets, Texans et Raiders : selon ESPN uniquement (page relevée le 22 déc. au soir).",
+  "Numérotation : week-end des 19-21 décembre = semaine 15, Noël = semaine 16, selon le calendrier Sportradar."
  ]
 }

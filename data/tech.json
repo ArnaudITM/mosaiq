@@ -1,93 +1,82 @@
 {
- "maj": "22 décembre 2026",
+ "maj": "23 décembre 2026",
  "bourse": {
-  "date": "2026-12-21",
-  "note": "Clôtures du lundi 21 décembre, première séance d'une semaine écourtée par Noël : les sept valeurs ont terminé en hausse, Alphabet en tête (+2,72 %), devant Amazon (+1,98 %) et Microsoft (+1,46 %), tandis que Nvidia est restée quasi stable (+0,16 %). Cours de Nvidia, Apple, Microsoft, Alphabet, Amazon et Meta relevés sur MarketAlleys (flux Finnhub, données du 21/12 à 21 h UTC, soit la clôture de 16 h à New York) ; TSMC (ADR coté à New York) sur Benzinga (clôture du 21 décembre, 16 h). Chaque variation est cohérente avec les clôtures du vendredi 18 décembre publiées par Yahoo Finance et StockAnalysis. Aucun commentaire de marché sur la séance n'a été consulté.",
+  "date": "2026-12-22",
+  "note": "Clôtures du mardi 22 décembre : séance contrastée pour les valeurs des semi-conducteurs, en net recul (Nvidia -4,60 % à 134,93 dollars, TSMC -3,06 %), tandis que Meta (+1,32 %) et Amazon (+1,19 %) progressent et qu'Apple, Microsoft et Alphabet terminent quasi stables. Cours de Nvidia, Apple, Microsoft, Alphabet, Amazon et Meta relevés sur MarketAlleys (flux Finnhub, données du 22/12 à 21 h UTC, soit la clôture de 16 h à New York) ; clôture de Nvidia confirmée par Yahoo Finance (« At close: December 22, 4:00 PM EST », clôture précédente 141,44). TSMC (ADR coté à New York) : clôture officielle du 22 décembre (16 h 10) relevée sur la page de cotations FinancialContent hébergée par le Chronicle Journal, clôture précédente 358,04. Chaque variation est cohérente avec les clôtures du lundi 21 décembre. Aucun commentaire de marché expliquant la baisse des semi-conducteurs n'a été consulté.",
   "titres": [
    {
     "nom": "Nvidia",
     "ticker": "NVDA",
-    "cours": 141.44,
+    "cours": 134.93,
     "devise": "USD",
-    "var": 0.16,
+    "var": -4.6,
     "capi": null
    },
    {
     "nom": "Apple",
     "ticker": "AAPL",
-    "cours": 342.01,
+    "cours": 341.54,
     "devise": "USD",
-    "var": 1.26,
+    "var": -0.14,
     "capi": null
    },
    {
     "nom": "Microsoft",
     "ticker": "MSFT",
-    "cours": 458.76,
+    "cours": 458.91,
     "devise": "USD",
-    "var": 1.46,
+    "var": 0.03,
     "capi": null
    },
    {
     "nom": "Alphabet",
     "ticker": "GOOGL",
-    "cours": 290.16,
+    "cours": 289.92,
     "devise": "USD",
-    "var": 2.72,
+    "var": -0.08,
     "capi": null
    },
    {
     "nom": "Amazon",
     "ticker": "AMZN",
-    "cours": 269.62,
+    "cours": 272.83,
     "devise": "USD",
-    "var": 1.98,
+    "var": 1.19,
     "capi": null
    },
    {
     "nom": "Meta",
     "ticker": "META",
-    "cours": 722.49,
+    "cours": 732.04,
     "devise": "USD",
-    "var": 1.41,
+    "var": 1.32,
     "capi": null
    },
    {
     "nom": "TSMC",
     "ticker": "TSM",
-    "cours": 358.04,
+    "cours": 347.09,
     "devise": "USD",
-    "var": 0.84,
+    "var": -3.06,
     "capi": null
    }
   ],
   "sources": [
    {
-    "nom": "MarketAlleys – Stocks, cours du 21/12/2026 (21 h UTC)",
+    "nom": "MarketAlleys – Stocks, cours du 22/12/2026 (21 h UTC)",
     "url": "https://www.marketalleys.com/markets/stocks"
    },
    {
-    "nom": "Benzinga – TSM, clôture du 21/12/2026",
-    "url": "https://www.benzinga.com/quote/TSM?nid=50884765"
+    "nom": "Yahoo Finance – NVDA, clôture du 22/12/2026",
+    "url": "https://finance.yahoo.com/quote/NVDA/"
    },
    {
-    "nom": "StockAnalysis – TSM, clôture du 18/12/2026 (référence)",
-    "url": "https://stockanalysis.com/stocks/tsm/"
+    "nom": "Chronicle Journal / FinancialContent – TSM, clôture du 22/12/2026",
+    "url": "https://markets.chroniclejournal.com/thepilotnews/quote?Symbol=NY%3ATSM"
    }
   ]
  },
  "agenda": [
-  {
-   "date": "2026-12-22",
-   "titre": "Ariane 6 : lancement du satellite météo Metop-SGB1",
-   "lieu": "Kourou, Guyane (France)",
-   "theme": "espace",
-   "texte": "Après deux reports (problème de systèmes au sol le 17 décembre, météo le 21), Arianespace vise un décollage le 22 décembre à 21 h 36 heure locale (0 h 36 UTC le 23) pour placer en orbite polaire à environ 800 km ce satellite développé par l'ESA, construit par Airbus et exploité par Eumetsat, selon Spaceflight Now.",
-   "source": {
-    "nom": "Spaceflight Now – Live coverage: Arianespace to launch Metop-SGB1 (20/12/2026, mis à jour)",
-    "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/"
-   }
-  },
   {
    "date": "2026-12-23",
    "titre": "Vega C : six satellites radar italiens IRIDE",
@@ -226,6 +215,17 @@
    "lieu": "Las Vegas, Nevada, États-Unis",
    "theme": "grandpublic",
    "texte": "Les journées réservées aux médias s'ouvrent le 4 janvier avec la présentation « Tech Trends to Watch » de la CTA (15 h, heure du Pacifique) puis CES Unveiled (16 h-19 h, plus de 100 exposants) à Mandalay Bay ; le salon ouvre au public professionnel du 6 au 9 janvier, selon la CTA.",
+   "source": {
+    "nom": "CTA – CTA announces expanded official CES 2027 Media Days schedule (17/11/2026)",
+    "url": "https://www.ces.tech/press-releases/cta-announces-expanded-official-ces-2027-media-days-schedule"
+   }
+  },
+  {
+   "date": "2027-01-05",
+   "titre": "CES 2027 : conférence de la codirigeante de Waymo",
+   "lieu": "Las Vegas, Nevada, États-Unis",
+   "theme": "auto",
+   "texte": "Au deuxième jour des journées presse, Tekedra Mawakana, codirigeante de Waymo (robotaxis, groupe Alphabet), donne une conférence le 5 janvier au soir, à la veille de l'ouverture du salon au public professionnel (6-9 janvier), selon la CTA.",
    "source": {
     "nom": "CTA – CTA announces expanded official CES 2027 Media Days schedule (17/11/2026)",
     "url": "https://www.ces.tech/press-releases/cta-announces-expanded-official-ces-2027-media-days-schedule"

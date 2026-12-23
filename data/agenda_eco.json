@@ -1,32 +1,8 @@
 {
- "maj": "22 décembre 2026",
- "semaine": "22 décembre 2026 – 4 janvier 2027",
+ "maj": "23 décembre 2026",
+ "semaine": "23 décembre 2026 – 5 janvier 2027",
  "fuseau": "Heures de Paris (UTC+1). null = heure non confirmée par les sources consultées.",
  "evenements": [
-  {
-   "date": "2026-12-22",
-   "heure": "08:00",
-   "pays": "Royaume-Uni",
-   "type": "indicateur",
-   "titre": "PIB britannique du 3e trimestre (estimation finale) et balance courante",
-   "enjeu": "Le consensus relevé par ABC Bourse attend une croissance trimestrielle de 0,7 %, inchangée par rapport à l'estimation précédente.",
-   "source": {
-    "nom": "ABC Bourse – calendrier économique du 21 au 25 décembre 2026",
-    "url": "https://www.abcbourse.com/marches/stats_eco/-0"
-   }
-  },
-  {
-   "date": "2026-12-22",
-   "heure": "16:00",
-   "pays": "États-Unis",
-   "type": "indicateur",
-   "titre": "Confiance des consommateurs du Conference Board (décembre)",
-   "enjeu": "Moral des ménages américains après la hausse des taux de la Fed du 9 décembre ; consensus à 101,6 après 103,3, selon Finviz (10 h à New York). Trading Economics annonce également la publication pour ce mardi ; FinanceCalendar et ABC Bourse la plaçaient au 29 décembre.",
-   "source": {
-    "nom": "Finviz – calendrier économique (semaine du 21 décembre 2026)",
-    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-21"
-   }
-  },
   {
    "date": "2026-12-23",
    "heure": "14:30",
@@ -45,7 +21,7 @@
    "pays": "États-Unis",
    "type": "marchés",
    "titre": "Veille de Noël : clôture anticipée de Wall Street (13 h, heure de New York)",
-   "enjeu": "Séance écourtée avant la fermeture du 25 décembre ; les inscriptions hebdomadaires au chômage sont publiées à 14 h 30 et une intervention de Lisa Cook, gouverneure de la Fed, est prévue à 15 h 30 (heure de Paris, convertie depuis l'heure de New York), selon Finviz ; ABC Bourse place pour sa part les inscriptions au chômage au mercredi 23/12.",
+   "enjeu": "Séance écourtée avant la fermeture du 25 décembre ; les inscriptions hebdomadaires au chômage sont publiées à 14 h 30 et une intervention de Lisa Cook, gouverneure de la Fed, est prévue à 15 h 30 (heure de Paris, convertie depuis l'heure de New York), selon Finviz ; ABC Bourse et FinanceCalendar placent pour leur part les inscriptions au chômage au mercredi 23/12.",
    "source": {
     "nom": "Markets Unpacked – calendrier économique de décembre 2026",
     "url": "https://www.marketsunpacked.com/2026/11/december-2026-economic-calendar-dates.html"
@@ -230,6 +206,30 @@
     "nom": "Finviz – calendrier économique (semaine du 4 janvier 2027)",
     "url": "https://finviz.com/calendar/economic?dateFrom=2027-01-04"
    }
+  },
+  {
+   "date": "2027-01-05",
+   "heure": "16:00",
+   "pays": "États-Unis",
+   "type": "indicateur",
+   "titre": "Offres d'emploi JOLTS de novembre",
+   "enjeu": "Indicateur des tensions sur le marché du travail américain suivi par la Fed, qui pourrait relever ses taux en janvier ; 7,739 millions d'offres au relevé précédent, selon Finviz (10 h à New York, heure convertie).",
+   "source": {
+    "nom": "Finviz – calendrier économique (semaine du 4 janvier 2027)",
+    "url": "https://finviz.com/calendar/economic?dateFrom=2027-01-04"
+   }
+  },
+  {
+   "date": "2027-01-05",
+   "heure": null,
+   "pays": "Allemagne",
+   "type": "indicateur",
+   "titre": "Inflation allemande de décembre (estimation provisoire)",
+   "enjeu": "Première mesure de l'inflation de fin d'année dans la première économie de la zone euro, avant l'estimation flash de la zone euro ; date indiquée par FinanceCalendar, heure non précisée et non confirmée par Destatis.",
+   "source": {
+    "nom": "FinanceCalendar – indicateurs économiques du 5 janvier 2027",
+    "url": "https://www.financecalendar.com/events/category/economic-indicators/day/2027-01-05/"
+   }
   }
  ],
  "hors_fenetre": [
@@ -250,5 +250,5 @@
    }
   }
  ],
- "non_trouve": "Aucun rendez-vous économique notable sourcé pour les samedi 26 et dimanche 27 décembre, ni pour le week-end des 2 et 3 janvier 2027. L'Insee n'annonce aucune publication du 21 décembre au 1er janvier (prochaines publications du 5 au 8 janvier 2027, selon son calendrier). La confiance des consommateurs du Conference Board a été déplacée au 22/12 (Finviz et Trading Economics), FinanceCalendar et ABC Bourse l'ayant annoncée au 29/12. Les inscriptions hebdomadaires au chômage américaines sont placées au 24/12 par Finviz et au 23/12 par ABC Bourse. Date des PMI officiels chinois (31/12) estimée par FinanceCalendar, non confirmée par le Bureau national des statistiques. Non trouvés ou non vérifiés : inflation flash espagnole ou allemande de décembre, fermeture des places européennes le 28/12 et séance écourtée du 31/12, éventuelle réunion de l'OPEP+, PMI manufacturier américain de S&P Global du 4/1. Afrique : aucun rendez-vous sourcé dans la fenêtre (la BEAC a tenu son dernier comité le 14 décembre). Les heures Finviz, données sans fuseau, sont supposées à l'heure de New York (+6 h à Paris). Rendez-vous écartés pour respecter la limite de trois par jour ou jugés secondaires : indice manufacturier de la Fed de Richmond et adjudication d'obligations à 20 ans (22/12), prix à la production italiens (22/12), prix à l'importation allemands et confiance des consommateurs italiens (30/12), balance commerciale italienne (23/12), indicateurs avancés japonais (24/12)."
+ "non_trouve": "Aucun rendez-vous économique notable sourcé pour les samedi 26 et dimanche 27 décembre, ni pour le week-end des 2 et 3 janvier 2027. L'Insee n'annonçait aucune publication du 21 décembre au 1er janvier (prochaines publications du 5 au 8 janvier 2027, selon son calendrier). Les inscriptions hebdomadaires au chômage américaines sont placées au 24/12 par Finviz et au 23/12 par ABC Bourse et FinanceCalendar. Date des PMI officiels chinois (31/12) estimée par FinanceCalendar, non confirmée par le Bureau national des statistiques. Non trouvés ou non vérifiés : inflation flash espagnole de décembre, fermeture des places européennes le 28/12 et séance écourtée du 31/12, éventuelle réunion de l'OPEP+, PMI manufacturier américain de S&P Global du 4/1, heure de l'inflation allemande provisoire du 5/1. Afrique : aucun rendez-vous sourcé dans la fenêtre (la BEAC a tenu son dernier comité le 14 décembre). Les heures Finviz, données sans fuseau, sont supposées à l'heure de New York (+6 h à Paris). Rendez-vous écartés pour respecter la limite de trois par jour ou jugés secondaires : indice des directeurs logistiques LMI (5/1), prix à l'importation allemands et confiance des consommateurs italiens (30/12), balance commerciale italienne (23/12), indicateurs avancés japonais (24/12)."
 }
