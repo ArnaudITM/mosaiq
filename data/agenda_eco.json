@@ -1,18 +1,18 @@
 {
- "maj": "23 décembre 2026",
- "semaine": "23 décembre 2026 – 5 janvier 2027",
+ "maj": "24 décembre 2026",
+ "semaine": "24 décembre 2026 – 6 janvier 2027",
  "fuseau": "Heures de Paris (UTC+1). null = heure non confirmée par les sources consultées.",
  "evenements": [
   {
-   "date": "2026-12-23",
-   "heure": "14:30",
-   "pays": "États-Unis",
-   "type": "indicateur",
-   "titre": "Indice des prix PCE de novembre et PIB du 3e trimestre (troisième estimation)",
-   "enjeu": "Mesure d'inflation privilégiée par la Fed, deux semaines après la hausse de taux du 9 décembre (PCE à 3,8 % sur douze mois au dernier relevé, selon Latin Times). Commandes de biens durables, revenus et dépenses des ménages paraissent à la même heure, puis les ventes de logements neufs à 16 h.",
+   "date": "2026-12-24",
+   "heure": "14:00",
+   "pays": "Europe",
+   "type": "marchés",
+   "titre": "Veille de Noël : séance écourtée à Paris et à Londres (clôture à 14 h)",
+   "enjeu": "Demi-séance après cinq hausses consécutives du CAC 40, terminé mercredi à 8 355,68 points (+1,07 %), selon Zonebourse ; les places européennes restent fermées le 25 décembre.",
    "source": {
-    "nom": "Finviz – calendrier économique ; Matasec – Upcoming Events, December 2026",
-    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-21"
+    "nom": "Zonebourse – Le CAC 40 reçu 5 sur 5 (23/12/2026)",
+    "url": "https://www.zonebourse.com/actualite-bourse/le-cac-40-recu-5-sur-5-ce7959dade8cf524"
    }
   },
   {
@@ -230,6 +230,42 @@
     "nom": "FinanceCalendar – indicateurs économiques du 5 janvier 2027",
     "url": "https://www.financecalendar.com/events/category/economic-indicators/day/2027-01-05/"
    }
+  },
+  {
+   "date": "2027-01-06",
+   "heure": "14:15",
+   "pays": "États-Unis",
+   "type": "indicateur",
+   "titre": "Créations d'emplois privés ADP (décembre)",
+   "enjeu": "Avant-goût du rapport officiel sur l'emploi du vendredi 8 janvier ; le précédent relevé ADP faisait état de 76 000 créations, selon Finviz. Heure convertie depuis 8 h 15 (heure de New York).",
+   "source": {
+    "nom": "Finviz – calendrier économique (semaine du 4 janvier 2027)",
+    "url": "https://finviz.com/calendar/economic?dateFrom=2027-01-04"
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "heure": "16:00",
+   "pays": "États-Unis",
+   "type": "indicateur",
+   "titre": "Indice ISM des services américain (décembre)",
+   "enjeu": "Climat des affaires dans les services, principal moteur de l'économie américaine, publié le même jour que les stocks hebdomadaires de pétrole de l'EIA (16 h 30). Heure convertie depuis 10 h (heure de New York).",
+   "source": {
+    "nom": "Finviz – calendrier économique (semaine du 4 janvier 2027)",
+    "url": "https://finviz.com/calendar/economic?dateFrom=2027-01-04"
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "heure": null,
+   "pays": "Zone euro",
+   "type": "indicateur",
+   "titre": "Inflation de la zone euro en décembre (estimation rapide)",
+   "enjeu": "Premier chiffre d'inflation publié en 2027 pour la zone euro ; date indiquée par FinanceCalendar, non confirmée par le calendrier d'Eurostat, sans heure précisée.",
+   "source": {
+    "nom": "FinanceCalendar – indicateurs économiques du 6 janvier 2027",
+    "url": "https://www.financecalendar.com/events/category/economic-indicators/day/2027-01-06/"
+   }
   }
  ],
  "hors_fenetre": [
@@ -250,5 +286,5 @@
    }
   }
  ],
- "non_trouve": "Aucun rendez-vous économique notable sourcé pour les samedi 26 et dimanche 27 décembre, ni pour le week-end des 2 et 3 janvier 2027. L'Insee n'annonçait aucune publication du 21 décembre au 1er janvier (prochaines publications du 5 au 8 janvier 2027, selon son calendrier). Les inscriptions hebdomadaires au chômage américaines sont placées au 24/12 par Finviz et au 23/12 par ABC Bourse et FinanceCalendar. Date des PMI officiels chinois (31/12) estimée par FinanceCalendar, non confirmée par le Bureau national des statistiques. Non trouvés ou non vérifiés : inflation flash espagnole de décembre, fermeture des places européennes le 28/12 et séance écourtée du 31/12, éventuelle réunion de l'OPEP+, PMI manufacturier américain de S&P Global du 4/1, heure de l'inflation allemande provisoire du 5/1. Afrique : aucun rendez-vous sourcé dans la fenêtre (la BEAC a tenu son dernier comité le 14 décembre). Les heures Finviz, données sans fuseau, sont supposées à l'heure de New York (+6 h à Paris). Rendez-vous écartés pour respecter la limite de trois par jour ou jugés secondaires : indice des directeurs logistiques LMI (5/1), prix à l'importation allemands et confiance des consommateurs italiens (30/12), balance commerciale italienne (23/12), indicateurs avancés japonais (24/12)."
+ "non_trouve": "Aucun rendez-vous économique notable sourcé pour les samedi 26 et dimanche 27 décembre, ni pour le week-end des 2 et 3 janvier 2027. L'Insee n'annonçait aucune publication du 21 décembre au 1er janvier (prochaines publications du 5 au 8 janvier 2027, selon son calendrier). Inscriptions hebdomadaires au chômage américaines : placées au 24/12 par Finviz (attendues à 190 000, après 181 000), au 23/12 par ABC Bourse et FinanceCalendar. Date des PMI officiels chinois (31/12) estimée par FinanceCalendar, non confirmée par le Bureau national des statistiques. Inflation flash de la zone euro placée au 6/1 par FinanceCalendar, non vérifiée sur le calendrier d'Eurostat. L'ISM manufacturier américain est placé au 4/1 par Finviz et au 5/1 par FinanceCalendar. Non trouvés ou non vérifiés : inflation flash espagnole et française de décembre, fermeture des places européennes le 28/12 et séance écourtée du 31/12, éventuelle réunion de l'OPEP+, PMI manufacturier américain de S&P Global du 4/1, heure de l'inflation allemande provisoire du 5/1, PMI des services de la zone euro du 6/1. Afrique : aucun rendez-vous sourcé dans la fenêtre (la BEAC a tenu son dernier comité le 14 décembre ; aucune annonce de fermeture de la BRVM relevée sur son site). Les heures Finviz, données sans fuseau, sont supposées à l'heure de New York (+6 h à Paris). Rendez-vous écartés pour respecter la limite de trois par jour ou jugés secondaires : indice des directeurs logistiques LMI (5/1), prix à la consommation australiens et stocks pétroliers EIA (6/1), prix à l'importation allemands et confiance des consommateurs italiens (30/12), indicateurs avancés japonais (24/12)."
 }

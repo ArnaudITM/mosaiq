@@ -1,5 +1,5 @@
 {
- "maj": "clôture du mardi 22 décembre 2026 : CAC 40 à 8 267,09 (+0,55 %, selon l'AFP via Boursorama et Trading Economics), S&P 500 à 7 318,09 (−0,42 %) et Nasdaq Composite à 24 745,98 (−1,08 %), Wall Street étant pénalisée par les valeurs de semi-conducteurs, selon Reuters (via Boursorama), et mettant fin à quatre séances de hausse, selon Trading Economics ; EUR/USD : cours de référence BCE du 22 décembre (1,0690, lu sur le site de la BCE). Mis à jour le mercredi 23 décembre 2026 au matin (Paris) ; fenêtre depuis le 24 novembre (21 séances à Paris).",
+ "maj": "clôture du mercredi 23 décembre 2026 : CAC 40 à 8 355,68 (+1,07 %, cinquième séance de hausse consécutive, selon Zonebourse et Trading Economics), S&P 500 à 7 378,44 (+0,82 %) et Nasdaq Composite à 25 028,96 (+1,14 %), selon AP (via La Nación) et AWP/AFP (via Zonebourse), Wall Street ayant fini en hausse avec le rebond de Nvidia, selon Reuters (via Zonebourse) ; EUR/USD : cours de référence BCE du 23 décembre (1,0678, lu sur le site de la BCE). Mis à jour le jeudi 24 décembre 2026 au matin (Paris) ; fenêtre depuis le 24 novembre (22 séances à Paris).",
  "frequence": "quotidienne",
  "series": [
   {
@@ -90,6 +90,10 @@
     [
      "2026-12-22",
      8267.09
+    ],
+    [
+     "2026-12-23",
+     8355.68
     ]
    ]
   },
@@ -177,6 +181,10 @@
     [
      "2026-12-22",
      7318.09
+    ],
+    [
+     "2026-12-23",
+     7378.44
     ]
    ]
   },
@@ -264,6 +272,10 @@
     [
      "2026-12-22",
      24745.98
+    ],
+    [
+     "2026-12-23",
+     25028.96
     ]
    ]
   },
@@ -356,6 +368,10 @@
     [
      "2026-12-22",
      1.069
+    ],
+    [
+     "2026-12-23",
+     1.0678
     ]
    ]
   }
@@ -740,6 +756,30 @@
   },
   {
    "nom": "BCE – cours de référence du 22/12/2026 (USD 1,0690, ZAR 19,0987)",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+  },
+  {
+   "nom": "Zonebourse – Le CAC 40 reçu 5 sur 5 (23/12/2026, CAC 40 à 8 355,68, +1,07 %)",
+   "url": "https://www.zonebourse.com/actualite-bourse/le-cac-40-recu-5-sur-5-ce7959dade8cf524"
+  },
+  {
+   "nom": "Trading Economics – CAC 40 (clôture du 23/12/2026, +1,07 %)",
+   "url": "https://tradingeconomics.com/france/stock-market"
+  },
+  {
+   "nom": "AP via La Nación – How major US stock indexes fared Wednesday 12/23/2026",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-12232026-nid23122026/"
+  },
+  {
+   "nom": "AWP/AFP via Zonebourse – Les Bourses mondiales terminent en hausse à l'approche de Noël (23/12/2026)",
+   "url": "https://www.zonebourse.com/actualite-bourse/les-bourses-mondiales-terminent-en-hausse-a-l-approche-de-noel-ce7959dad18ff327"
+  },
+  {
+   "nom": "Reuters via Zonebourse – Point marchés : Wall Street en hausse avec le rebond de Nvidia (23/12/2026)",
+   "url": "https://www.zonebourse.com/actualite-bourse/point-marches-wall-street-en-hausse-avec-le-rebond-de-nvidia-mais-les-taux-preoccupent-ce7959dad18cf420"
+  },
+  {
+   "nom": "BCE – cours de référence du 23/12/2026 (USD 1,0678, ZAR 18,9923)",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
   }
  ]

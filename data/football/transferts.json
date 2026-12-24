@@ -1,5 +1,5 @@
 {
- "maj": "23 décembre 2026",
+ "maj": "24 décembre 2026",
  "fenetre": "Mercato d'hiver : ouverture le 1er janvier 2027 (dates selon les pays)",
  "dates_fenetre": [
   {
@@ -33,6 +33,132 @@
  ],
  "items": [
   {
+   "joueur": "Gianluca Prestianni",
+   "de": "Benfica",
+   "vers": "Benfica",
+   "championnat": "",
+   "type": "prolongation",
+   "statut": "officiel",
+   "texte": "Benfica a annoncé mercredi 23 décembre sur son compte X la prolongation de l'ailier argentin de 20 ans jusqu'en juin 2031, selon Maxifoot et Foot Mercato. Annoncé dans le viseur du PSG, il compte 15 buts en 27 matchs cette saison ; la presse portugaise évoque une clause libératoire de 110 millions d'euros, selon Maxifoot.",
+   "source": {
+    "nom": "Maxifoot (d'après Benfica)",
+    "url": "https://news.maxifoot.fr/benfica/prestianni-a-prolonge-officiel-foot-470164.htm"
+   },
+   "date": "2026-12-23"
+  },
+  {
+   "joueur": "Antonio Nusa",
+   "de": "RB Leipzig",
+   "vers": "",
+   "championnat": "bundesliga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le RB Leipzig réclamerait 120 millions d'euros pour l'ailier norvégien de 21 ans (5 buts et 8 passes décisives en 14 matchs de Bundesliga), suivi par le PSG et Arsenal, selon Kicker cité par Maxifoot (23 décembre). Le directeur général Marcel Schäfer a exclu un départ cet hiver, selon la même source.",
+   "source": {
+    "nom": "Maxifoot (d'après Kicker)",
+    "url": "https://www.maxifoot.fr/football/article-66952.htm"
+   },
+   "date": "2026-12-23"
+  },
+  {
+   "joueur": "Adrián Niño",
+   "de": "Malaga",
+   "vers": "OL",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "L'OL s'intéresse à l'attaquant de 22 ans formé à l'Atlético de Madrid, auteur de 9 buts en 13 matchs de Liga avec Malaga, dernier du championnat, selon Marca et Matteo Moretto cités par Foot Mercato (23 décembre). L'Atlético dispose d'une option de rachat de 2 millions d'euros ; aucune offre n'est mentionnée.",
+   "source": {
+    "nom": "Foot Mercato (d'après Marca et Matteo Moretto)",
+    "url": "https://www.footmercato.net/a2709756880401863908-lol-fonce-sur-lun-des-meilleurs-buteurs-de-liga"
+   },
+   "date": "2026-12-23"
+  },
+  {
+   "joueur": "Mohamed Bamba",
+   "de": "Lorient",
+   "vers": "Paphos",
+   "championnat": "ligue-1",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le club chypriote de Paphos a formulé une offre de prêt avec option d'achat estimée à 1,5 million d'euros pour l'attaquant ivoirien de 25 ans, qui n'a pas joué depuis le début de la saison, selon L'Équipe citée par Maxifoot (23 décembre). Lorient serait ouvert à un départ ; l'intérêt du joueur n'est pas connu.",
+   "source": {
+    "nom": "Maxifoot (d'après L'Équipe)",
+    "url": "https://news.maxifoot.fr/lorient/une-offre-recue-pour-bamba-foot-470165.htm"
+   },
+   "date": "2026-12-23"
+  },
+  {
+   "joueur": "Quentin Ndjantou",
+   "de": "PSG",
+   "vers": "AS Roma",
+   "championnat": "ligue-1",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "L'AS Roma, qui cherche un ailier pour l'hiver, a inscrit le jeune attaquant parisien sur sa liste aux côtés de Jamie Gittens et Callum Hudson-Odoi, selon le Corriere dello Sport cité par Foot Mercato (23 décembre). La piste est décrite comme la plus difficile des trois ; aucun montant n'est avancé.",
+   "source": {
+    "nom": "Foot Mercato (d'après le Corriere dello Sport)",
+    "url": "https://www.footmercato.net/a8694376295772640055-psg-un-premier-club-se-lance-a-lassaut-de-quentin-ndjantou"
+   },
+   "date": "2026-12-23"
+  },
+  {
+   "joueur": "Ethan Nwaneri",
+   "de": "Dortmund (prêt d'Arsenal)",
+   "vers": "Arsenal",
+   "championnat": "bundesliga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Arsenal s'apprêterait à mettre fin au prêt du milieu offensif à Dortmund (17 apparitions, 534 minutes, une passe décisive), afin de lui trouver un nouveau club pour la seconde partie de saison, selon The Times cité par Foot Mercato (23 décembre). West Ham, qui le prêterait ensuite en Championship, est évoqué.",
+   "source": {
+    "nom": "Foot Mercato (d'après The Times)",
+    "url": "https://www.footmercato.net/a5421331145047407641-arsenal-va-rappeler-ethan-nwaneri"
+   },
+   "date": "2026-12-23"
+  },
+  {
+   "joueur": "Rayan Aït-Nouri",
+   "de": "Man City",
+   "vers": "",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "L'Atlético de Madrid et l'AS Roma suivent le joueur, qui n'a pas joué une minute de Premier League cette saison, selon Sky Sports cité par Foot Mercato (23 décembre). Manchester City étudierait une offre jugée satisfaisante ; la Juventus et l'AC Milan s'intéressent aussi au joueur, selon la même source.",
+   "source": {
+    "nom": "Foot Mercato (d'après Sky Sports)",
+    "url": "https://www.footmercato.net/a2849990689063358088-manchester-city-deux-nouveaux-pretendants-pour-rayan-ait-nouri"
+   },
+   "date": "2026-12-23"
+  },
+  {
+   "joueur": "Gianluigi Donnarumma",
+   "de": "Man City",
+   "vers": "",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le Bayern Munich a choisi Jonas Urbig (23 ans) pour succéder à Manuel Neuer et ne poursuivra pas la piste du gardien italien, selon Sky Sport cité par Foot Mercato (23 décembre). L'Inter et la Juventus le surveillent et un retour en Serie A fait partie des options étudiées par son entourage, selon la même source.",
+   "source": {
+    "nom": "Foot Mercato (d'après Sky Sport)",
+    "url": "https://www.footmercato.net/a6845597558256011482-le-bayern-munich-a-pris-une-decision-radicale-concernant-gianluigi-donnarumma"
+   },
+   "date": "2026-12-23"
+  },
+  {
+   "joueur": "Gustavo Varela",
+   "de": "Monza",
+   "vers": "Tottenham",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Tottenham s'intéresse à l'attaquant de 21 ans, recruté l'été dernier par Monza auprès de Benfica pour environ 2,5 millions d'euros et désormais évalué à 35 millions, selon le Corriere dello Sport cité par Foot Mercato (23 décembre). Aucune offre n'est mentionnée.",
+   "source": {
+    "nom": "Foot Mercato (d'après le Corriere dello Sport)",
+    "url": "https://www.footmercato.net/a1381225743413334216-tottenham-prepare-un-joli-cadeau-a-35-meur-pour-roberto-de-zerbi"
+   },
+   "date": "2026-12-23"
+  },
+  {
    "joueur": "Richarlison",
    "de": "Tottenham",
    "vers": "Trabzonspor",
@@ -43,104 +169,6 @@
    "source": {
     "nom": "Foot Mercato (d'après Sky Sports)",
     "url": "https://www.footmercato.net/a2503439341071121180-tottenham-richarlison-passe-sa-visite-medicale-avec-trabzonspor"
-   },
-   "date": "2026-12-22"
-  },
-  {
-   "joueur": "Nico O'Reilly",
-   "de": "Man City",
-   "vers": "Man City",
-   "championnat": "premier-league",
-   "type": "prolongation",
-   "statut": "avancé",
-   "texte": "Manchester City et le jeune joueur formé au club se seraient entendus sur un contrat plus long et un salaire revu à la hausse, selon les informations de Foot Mercato (22 décembre), accord également relayé par Fabrizio Romano. La durée du nouveau bail n'est pas précisée ; aucune annonce du club constatée.",
-   "source": {
-    "nom": "Foot Mercato (et Fabrizio Romano)",
-    "url": "https://www.footmercato.net/a7494525884735383855-manchester-city-blinde-sa-pepite-nico-oreilly"
-   },
-   "date": "2026-12-22"
-  },
-  {
-   "joueur": "Holmes Junior",
-   "de": "Gérone",
-   "vers": "Man City",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Manchester City paierait la clause libératoire, d'environ 10 millions d'euros, du défenseur central de 17 ans de Gérone, club comme lui membre du City Football Group, pour une arrivée à l'été 2027, selon la radio espagnole Cadena SER citée par Foot Mercato (22 décembre). Aucune confirmation officielle des clubs.",
-   "source": {
-    "nom": "Foot Mercato (d'après Cadena SER)",
-    "url": "https://www.footmercato.net/a1982695581710810281-manchester-city-a-signe-sa-premiere-recrue-estivale-2027-pour-10-meur"
-   },
-   "date": "2026-12-22"
-  },
-  {
-   "joueur": "Rio Ngumoha",
-   "de": "Liverpool",
-   "vers": "Bayern",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le Bayern Munich multiplie les contacts avec l'entourage de l'ailier de 18 ans, sous contrat avec Liverpool jusqu'en 2028, avant une éventuelle offre au club anglais, selon Sky Sports Allemagne cité par Foot Mercato (22 décembre). Liverpool lui a proposé une prolongation ; aucune offre du Bayern n'a été formulée à ce stade.",
-   "source": {
-    "nom": "Foot Mercato (d'après Sky Sports Allemagne)",
-    "url": "https://www.footmercato.net/a6904229825120016376-le-bayern-munich-pousse-a-fond-pour-recruter-rio-ngumoha"
-   },
-   "date": "2026-12-22"
-  },
-  {
-   "joueur": "Joshua Zirkzee",
-   "de": "Man United",
-   "vers": "Côme",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Manchester United a placé l'attaquant néerlandais sur la liste des joueurs dont il souhaite se séparer, selon The Sun, et Côme a relancé son intérêt, selon Marca, d'après Foot Mercato (22 décembre). Aucun montant n'est avancé ; son avenir doit être tranché en interne avant l'ouverture du mercato.",
-   "source": {
-    "nom": "Foot Mercato (d'après The Sun et Marca)",
-    "url": "https://www.footmercato.net/a8767220530253614195-un-indesirable-de-manchester-united-tout-proche-de-come"
-   },
-   "date": "2026-12-22"
-  },
-  {
-   "joueur": "Harry Amass",
-   "de": "Man United",
-   "vers": "OM",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "L'OM suit le latéral gauche de 19 ans de Manchester United, prêté ces dix-huit derniers mois à Sheffield Wednesday puis à Norwich, selon Sky Sports cité par Foot Mercato (22 décembre). Aucune offre n'est mentionnée ; l'AC Milan, West Ham et l'Eintracht Francfort s'intéressent aussi au joueur, selon la même source.",
-   "source": {
-    "nom": "Foot Mercato (d'après Sky Sports)",
-    "url": "https://www.footmercato.net/a6103800605757099746-lom-tente-daller-piocher-a-manchester-united-pour-son-mercato"
-   },
-   "date": "2026-12-22"
-  },
-  {
-   "joueur": "Alejandro Balde",
-   "de": "FC Barcelone",
-   "vers": "",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le Barça serait prêt à discuter d'un départ du latéral gauche de 23 ans à partir de 30 millions d'euros, un prix légèrement revu à la baisse, selon le média catalan 3Cat cité par Foot Mercato (22 décembre). Manchester United et Liverpool se sont manifestés ; sous contrat jusqu'en 2028, il n'a été titulaire que deux fois cette saison.",
-   "source": {
-    "nom": "Foot Mercato (d'après 3Cat)",
-    "url": "https://www.footmercato.net/a164595384181430921-le-fc-barcelone-revoit-son-prix-pour-alejandro-balde"
-   },
-   "date": "2026-12-22"
-  },
-  {
-   "joueur": "Karim Benzema",
-   "de": "",
-   "vers": "OL",
-   "championnat": "ligue-1",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "L'attaquant de 39 ans, libre depuis la résiliation de son contrat avec Al-Hilal, aimerait revenir à l'OL, mais L'Équipe juge ce retour « quasi impossible » en raison de son contrat de droits d'image avec l'Arabie saoudite jusqu'en 2030, selon Foot Mercato (22 décembre). La veille, Jean-Michel Aulas l'avait jugé « possible ».",
-   "source": {
-    "nom": "Foot Mercato (d'après L'Équipe)",
-    "url": "https://www.footmercato.net/a3224654546589965035-karim-benzema-aimerait-revenir-a-lol-mais"
    },
    "date": "2026-12-22"
   },
@@ -159,46 +187,18 @@
    "date": "2026-12-21"
   },
   {
-   "joueur": "Mauricio Pochettino",
-   "de": "Man United",
-   "vers": "",
+   "joueur": "Nico O'Reilly",
+   "de": "Man City",
+   "vers": "Man City",
    "championnat": "premier-league",
-   "type": "entraîneur",
-   "statut": "rumeur",
-   "texte": "Arrivé le 19 novembre, l'entraîneur argentin compte une victoire, deux nuls et cinq défaites en huit matchs, et Manchester United est dernier de Premier League. Les Glazer seraient de plus en plus enclins à le remplacer par Eddie Howe et pourraient geler les 120 millions d'euros prévus pour le mercato d'hiver, selon El País cité par Foot Mercato (21 décembre).",
+   "type": "prolongation",
+   "statut": "avancé",
+   "texte": "Manchester City et le jeune joueur formé au club se seraient entendus sur un contrat plus long et un salaire revu à la hausse, selon les informations de Foot Mercato (22 décembre), accord également relayé par Fabrizio Romano. La durée du nouveau bail n'est pas précisée ; aucune annonce du club constatée.",
    "source": {
-    "nom": "Foot Mercato (d'après El País)",
-    "url": "https://www.footmercato.net/a1470107368383634416-manchester-united-ca-commence-a-chauffer-pour-lavenir-de-mauricio-pochettino"
+    "nom": "Foot Mercato (et Fabrizio Romano)",
+    "url": "https://www.footmercato.net/a7494525884735383855-manchester-city-blinde-sa-pepite-nico-oreilly"
    },
-   "date": "2026-12-21"
-  },
-  {
-   "joueur": "Michael Olise",
-   "de": "Bayern",
-   "vers": "PSG",
-   "championnat": "bundesliga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le PSG et le Real Madrid suivent l'ailier français, sous contrat avec le Bayern jusqu'en 2029, selon Foot Mercato (21 décembre), qui cite le journaliste Christian Falk et Matteo Moretto (Radio Marca). Une négociation de prolongation est en cours avec le Bayern, sans accord à ce stade ; le club allemand n'envisage pas de le céder, selon la même source.",
-   "source": {
-    "nom": "Foot Mercato (d'après Christian Falk et Radio Marca)",
-    "url": "https://www.footmercato.net/a6516708151533742458-mercato-linteret-du-psg-pour-michael-olise-ne-fait-que-se-confirmer"
-   },
-   "date": "2026-12-21"
-  },
-  {
-   "joueur": "Gary O'Neil",
-   "de": "Ipswich",
-   "vers": "",
-   "championnat": "premier-league",
-   "type": "entraîneur",
-   "statut": "officiel",
-   "texte": "Ipswich Town a annoncé dimanche soir mettre fin « avec effet immédiat » au contrat de son entraîneur, ancien du RC Strasbourg, quelques heures après la défaite 4-0 à Brighton, la dixième du promu en Premier League, selon Foot Mercato. Ipswich est 19e ; aucun successeur ni intérim annoncé dans l'article.",
-   "source": {
-    "nom": "Foot Mercato (d'après Ipswich Town)",
-    "url": "https://www.footmercato.net/a7666768110952946322-lancien-entraineur-de-strasbourg-gary-oneil-vire-dipswich-town"
-   },
-   "date": "2026-12-20"
+   "date": "2026-12-22"
   },
   {
    "joueur": "Ousmane Dembélé et Khvicha Kvaratskhelia",
@@ -213,6 +213,20 @@
     "url": "https://www.footmercato.net/a6557652186015922071-le-psg-prepare-un-enorme-cadeau-de-noel-avec-les-prolongations-de-dembele-et-kvaratskhelia"
    },
    "date": "2026-12-18"
+  },
+  {
+   "joueur": "Gary O'Neil",
+   "de": "Ipswich",
+   "vers": "",
+   "championnat": "premier-league",
+   "type": "entraîneur",
+   "statut": "officiel",
+   "texte": "Ipswich Town a annoncé dimanche soir mettre fin « avec effet immédiat » au contrat de son entraîneur, ancien du RC Strasbourg, quelques heures après la défaite 4-0 à Brighton, la dixième du promu en Premier League, selon Foot Mercato. Ipswich est 19e ; aucun successeur ni intérim annoncé dans l'article.",
+   "source": {
+    "nom": "Foot Mercato (d'après Ipswich Town)",
+    "url": "https://www.footmercato.net/a7666768110952946322-lancien-entraineur-de-strasbourg-gary-oneil-vire-dipswich-town"
+   },
+   "date": "2026-12-20"
   }
  ]
 }

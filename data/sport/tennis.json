@@ -1,7 +1,7 @@
 {
- "maj": "23 décembre 2026, 5h50 – Classement ATP : le sélecteur de date d'atptour.com (consulté le 23 décembre) affiche le 21 décembre 2026 comme date la plus récente ; points du top 20 identiques à ceux du 14 décembre (intersaison). Nationalités non affichées sur la page : liste des Français du top 100 reprise du relevé précédent (Van Assche, Mannarino, Jacquet, Bonzi non revérifiés). WTA : top 20 et 34e place de Diane Parry revérifiés sur wtatennis.com (classement de décembre 2026, jour précis non affiché) ; Jeanjean et Ferro (89e, 98e) non revérifiés. Nouveautés : Fritz forfait pour le Six Kings Slam (27, 28 et 30 décembre), listes des qualifications de l'Open d'Australie (11-14 janvier) publiées, séparation Djokovic-Troicki et départ de Zangrillo de l'équipe médicale de Sinner (informations de presse non confirmées), Zverev sportif allemand de l'année.",
+ "maj": "24 décembre 2026, 6h – Intersaison : classements gelés. ATP : le classement du 21 décembre 2026 reste le plus récent publié sur atptour.com (top 20 revérifié, points inchangés). WTA : classement de décembre 2026 sur wtatennis.com (jour précis non affiché), top 20 et 34e place de Diane Parry revérifiés. Français du top 100 : nationalités non affichées sur atptour.com, liste ATP reprise du relevé précédent (Van Assche, Mannarino, Jacquet, Bonzi non revérifiés) ; Jeanjean et Ferro (89e, 98e) non revérifiés. Nouveautés : plateau définitif du Six Kings Slam (Ruud et Musetti remplacent Fritz et De Minaur, selon Netflix), exhibition The Six à Incheon du 25 au 27 décembre, forfait de João Fonseca à Brisbane, retraite annoncée de John Peers.",
  "atp": {
-  "date": "21 décembre 2026 (date la plus récente du sélecteur d'atptour.com, consulté le 23 décembre ; points du top 20 inchangés depuis le classement du 14 décembre, intersaison)",
+  "date": "21 décembre 2026 (classement le plus récent publié par l'ATP, sélecteur d'atptour.com consulté le 23-24 décembre ; intersaison, classement gelé, points du top 20 inchangés depuis le 14 décembre)",
   "top": [
    {
     "rang": 1,
@@ -126,7 +126,7 @@
   ]
  },
  "wta": {
-  "date": "classement de décembre 2026 en vigueur sur wtatennis.com (jour précis non affiché), consulté le 23 décembre 2026 ; top 20 inchangé",
+  "date": "classement de décembre 2026 en vigueur sur wtatennis.com (jour précis non affiché), consulté le 23-24 décembre 2026 ; intersaison, top 20 inchangé",
   "top": [
    {
     "rang": 1,
@@ -416,12 +416,18 @@
    }
   ],
   "resultats": [],
-  "texte": "La saison officielle 2027 s'ouvrira avec la United Cup, épreuve mixte par équipes disputée du 1er au 10 janvier à Perth et Sydney, selon la LTA et Tennis Uptodate. Emmenée par Arthur Fils (6e mondial) et Diane Parry, l'équipe de France, qui comprend aussi Léolia Jeanjean, Fiona Ferro, Geoffrey Blancaneaux et Manuel Guinard, affrontera l'Australie et la Grande-Bretagne d'Emma Raducanu dans le groupe D, à Sydney du 2 au 6 janvier, selon la LTA. Les demi-finales et la finale auront lieu à Sydney les 9 et 10 janvier. Auparavant, l'exhibition Six Kings Slam se tiendra à Riyad les 27, 28 et 30 décembre, sans Jannik Sinner ni Taylor Fritz, forfait sur blessure, selon Tennis Majors ; Alcaraz et Djokovic y entreront en demi-finale."
+  "texte": "La saison officielle 2027 s'ouvrira avec la United Cup, épreuve mixte par équipes disputée du 1er au 10 janvier à Perth et Sydney, selon la LTA et Tennis Uptodate. Emmenée par Arthur Fils (6e mondial) et Diane Parry, l'équipe de France, qui comprend aussi Léolia Jeanjean, Fiona Ferro, Geoffrey Blancaneaux et Manuel Guinard, affrontera l'Australie et la Grande-Bretagne d'Emma Raducanu dans le groupe D, à Sydney du 2 au 6 janvier, selon la LTA. Les demi-finales et la finale auront lieu à Sydney les 9 et 10 janvier. D'ici là, deux exhibitions sont programmées : The Six, réservée aux joueuses, à Incheon (Corée du Sud) du 25 au 27 décembre, selon Tennis Uptodate, et le Six Kings Slam à Riyad les 27, 28 et 30 décembre, où Casper Ruud et Lorenzo Musetti remplacent Taylor Fritz et Alex de Minaur, selon Netflix, diffuseur de l'épreuve."
  },
  "calendrier": [
   {
+   "dates": "25-27 décembre 2026",
+   "nom": "The Six (Sabalenka, Swiatek, Rybakina, Osaka, Andreeva, Paolini)",
+   "lieu": "Incheon (Corée du Sud)",
+   "type": "Exhibition"
+  },
+  {
    "dates": "27, 28 et 30 décembre 2026",
-   "nom": "Six Kings Slam (Alcaraz, Djokovic, Zverev, Medvedev ; Sinner et Fritz forfait)",
+   "nom": "Six Kings Slam (Alcaraz, Djokovic, Zverev, Medvedev, Ruud, Musetti ; Sinner et Fritz forfait)",
    "lieu": "Riyad (Arabie saoudite)",
    "type": "Exhibition"
   },
@@ -438,6 +444,12 @@
    "type": "WTA 500"
   },
   {
+   "dates": "11-16 janvier 2027",
+   "nom": "Adelaide International (ATP 250 ; Djokovic annoncé)",
+   "lieu": "Adélaïde (Australie)",
+   "type": "ATP 250"
+  },
+  {
    "dates": "17-31 janvier 2027 (qualifications du 11 au 14 janvier)",
    "nom": "Open d'Australie",
    "lieu": "Melbourne Park (Australie)",
@@ -445,6 +457,46 @@
   }
  ],
  "infos": [
+  {
+   "titre": "Six Kings Slam : Ruud et Musetti complètent le plateau à Riyad",
+   "texte": "Casper Ruud et Lorenzo Musetti, qui font leurs débuts dans l'épreuve, disputeront le Six Kings Slam à Riyad à la place de Taylor Fritz et d'Alex de Minaur, selon la page de Netflix, diffuseur de l'exhibition. Dimanche 27 décembre, Daniil Medvedev affrontera Musetti (17h30, heure de Paris), puis Alexander Zverev jouera Ruud (pas avant 19h). Carlos Alcaraz et Novak Djokovic entreront en lice le lundi 28 en demi-finale ; le match pour la 3e place et la finale auront lieu le mercredi 30.",
+   "source": {
+    "nom": "Netflix Tudum – Six Kings Slam 2026 : joueurs, programme, diffusion (consulté le 23 déc. 2026)",
+    "url": "https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-season-2026"
+   }
+  },
+  {
+   "titre": "The Six : six joueuses du top 20 à Incheon pour Noël",
+   "texte": "Aryna Sabalenka, Iga Swiatek, Elena Rybakina, Naomi Osaka, Mirra Andreeva et Jasmine Paolini disputent du 25 au 27 décembre The Six, exhibition organisée à l'Inspire Arena d'Incheon (Corée du Sud), selon Tennis Uptodate. Vendredi 25, Sabalenka affronte Osaka et Swiatek joue Paolini en quarts de finale ; Rybakina et Andreeva sont exemptées jusqu'aux demi-finales du 26. La dotation annoncée est de 1,1 million de dollars ; aucun point WTA n'est attribué.",
+   "source": {
+    "nom": "Tennis Uptodate – The Six : Sabalenka, Swiatek et Rybakina à Incheon pour Noël (24 déc. 2026)",
+    "url": "https://tennisuptodate.com/wta/how-to-watch-the-six-as-sabalenka-swiatek-and-rybakina-join-christmas-tennis-showdown"
+   }
+  },
+  {
+   "titre": "Fonseca forfait à Brisbane, l'Open d'Australie incertain",
+   "texte": "Le Brésilien João Fonseca a renoncé au tournoi de Brisbane en raison d'une blessure au genou gauche survenue en début de préparation, a-t-il confirmé mercredi sur Instagram, selon Tennis Uptodate, qui cite le média brésilien UOL. Il avait déjà déclaré forfait pour une exhibition face à Carlos Alcaraz le 12 décembre à São Paulo. Directement admis dans le tableau de l'Open d'Australie, il n'a pas confirmé sa participation.",
+   "source": {
+    "nom": "Tennis Uptodate – Fonseca forfait à Brisbane, l'Open d'Australie en doute (23 déc. 2026)",
+    "url": "https://tennisuptodate.com/atp/history-repeats-itself-for-joao-fonseca-as-another-injury-setback-casts-doubt-over-australian-open"
+   }
+  },
+  {
+   "titre": "John Peers annonce sa retraite",
+   "texte": "L'Australien John Peers, 38 ans, a annoncé que janvier serait son dernier mois sur le circuit, selon l'ATP. Ancien n°2 mondial en double, il compte 30 titres, dont l'Open d'Australie 2017 et deux Masters de fin d'année (2016, 2017) avec Henri Kontinen, ainsi que la médaille d'or olympique à Paris en 2024 avec Matthew Ebden.",
+   "source": {
+    "nom": "ATP Tour – John Peers annonce sa retraite (22 déc. 2026)",
+    "url": "https://www.atptour.com/en/news/peers-announces-upcoming-retirement-2027"
+   }
+  },
+  {
+   "titre": "Cruz Hewitt invité à Adélaïde",
+   "texte": "Cruz Hewitt, 18 ans, fils de Lleyton Hewitt, a reçu une invitation pour le tableau principal du tournoi ATP 250 d'Adélaïde (11-16 janvier), selon Tennis Uptodate, 29 ans après le titre de son père dans le même tournoi. Il est classé aux alentours de la 339e place mondiale, selon le site.",
+   "source": {
+    "nom": "Tennis Uptodate – Cruz Hewitt invité à Adélaïde (23 déc. 2026)",
+    "url": "https://tennisuptodate.com/atp/history-repeating-itself-cruz-hewitt-handed-adelaide-wildcard-29-years-after-fathers-famous-triumph"
+   }
+  },
   {
    "titre": "Sinner : son retour ne serait pas attendu avant la saison sur terre battue",
    "texte": "Jannik Sinner, opéré du genou droit fin novembre, manquera l'Open d'Australie, rapporte Tennis Majors. Selon le quotidien italien Quotidiano Sportivo, le médecin Alberto Zangrillo, coordinateur de son équipe médicale, aurait mis fin à leur collaboration après que l'Italien a sollicité un second avis aux États-Unis et choisi de se faire opérer en Finlande ; le journal évoque un retour fin 2027. Sky Sport Italia annonce au contraire une reprise entre fin février et début mars, avec Monte-Carlo pour objectif, sans mentionner de rupture. Ni Sinner, ni son équipe, ni Zangrillo n'ont réagi, selon Tennis Majors, qui n'a pas trouvé de confirmation indépendante.",
@@ -727,6 +779,26 @@
   }
  ],
  "sources": [
+  {
+   "nom": "Netflix Tudum – Six Kings Slam 2026 : joueurs, programme, diffusion (consulté le 23 déc. 2026)",
+   "url": "https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-season-2026"
+  },
+  {
+   "nom": "Tennis Uptodate – The Six : Sabalenka, Swiatek et Rybakina à Incheon pour Noël (24 déc. 2026)",
+   "url": "https://tennisuptodate.com/wta/how-to-watch-the-six-as-sabalenka-swiatek-and-rybakina-join-christmas-tennis-showdown"
+  },
+  {
+   "nom": "Tennis Uptodate – Fonseca forfait à Brisbane, l'Open d'Australie en doute (23 déc. 2026)",
+   "url": "https://tennisuptodate.com/atp/history-repeats-itself-for-joao-fonseca-as-another-injury-setback-casts-doubt-over-australian-open"
+  },
+  {
+   "nom": "ATP Tour – John Peers annonce sa retraite (22 déc. 2026)",
+   "url": "https://www.atptour.com/en/news/peers-announces-upcoming-retirement-2027"
+  },
+  {
+   "nom": "Tennis Uptodate – Cruz Hewitt invité à Adélaïde (23 déc. 2026)",
+   "url": "https://tennisuptodate.com/atp/history-repeating-itself-cruz-hewitt-handed-adelaide-wildcard-29-years-after-fathers-famous-triumph"
+  },
   {
    "nom": "Tennis Majors – Zangrillo aurait quitté l'équipe médicale de Sinner (21 déc. 2026)",
    "url": "https://www.tennismajors.com/atp/zangrillo-has-left-sinners-medical-team-and-a-return-is-not-expected-before-even-later-in-2027-report-868433.html"

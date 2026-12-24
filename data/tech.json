@@ -1,93 +1,86 @@
 {
- "maj": "23 décembre 2026",
+ "maj": "24 décembre 2026",
  "bourse": {
-  "date": "2026-12-22",
-  "note": "Clôtures du mardi 22 décembre : séance contrastée pour les valeurs des semi-conducteurs, en net recul (Nvidia -4,60 % à 134,93 dollars, TSMC -3,06 %), tandis que Meta (+1,32 %) et Amazon (+1,19 %) progressent et qu'Apple, Microsoft et Alphabet terminent quasi stables. Cours de Nvidia, Apple, Microsoft, Alphabet, Amazon et Meta relevés sur MarketAlleys (flux Finnhub, données du 22/12 à 21 h UTC, soit la clôture de 16 h à New York) ; clôture de Nvidia confirmée par Yahoo Finance (« At close: December 22, 4:00 PM EST », clôture précédente 141,44). TSMC (ADR coté à New York) : clôture officielle du 22 décembre (16 h 10) relevée sur la page de cotations FinancialContent hébergée par le Chronicle Journal, clôture précédente 358,04. Chaque variation est cohérente avec les clôtures du lundi 21 décembre. Aucun commentaire de marché expliquant la baisse des semi-conducteurs n'a été consulté.",
+  "date": "2026-12-23",
+  "note": "Clôtures du mercredi 23 décembre : rebond de Nvidia (+4,36 % à 140,81 dollars) après sa chute de la veille, TSMC (+0,80 %) remonte aussi, tandis qu'Apple, Microsoft et Amazon progressent légèrement et qu'Alphabet et Meta reculent légèrement. Clôtures de Nvidia et d'Apple confirmées par Yahoo Finance (« At close: December 23, 4:00 PM EST », clôtures précédentes 134,93 et 341,54) ; Microsoft, Alphabet, Amazon et Meta relevés sur MarketAlleys (flux Finnhub, données du 23/12 à 21 h UTC, soit la clôture de 16 h à New York), variations cohérentes avec les clôtures du 22 décembre. TSMC (ADR coté à New York) : clôture officielle du 23 décembre (16 h 10) relevée sur la page de cotations FinancialContent hébergée par le Chronicle Journal, clôture précédente 347,09. Aucun commentaire de marché expliquant le rebond de Nvidia n'a été consulté.",
   "titres": [
    {
     "nom": "Nvidia",
     "ticker": "NVDA",
-    "cours": 134.93,
+    "cours": 140.81,
     "devise": "USD",
-    "var": -4.6,
+    "var": 4.36,
     "capi": null
    },
    {
     "nom": "Apple",
     "ticker": "AAPL",
-    "cours": 341.54,
+    "cours": 342.43,
     "devise": "USD",
-    "var": -0.14,
+    "var": 0.26,
     "capi": null
    },
    {
     "nom": "Microsoft",
     "ticker": "MSFT",
-    "cours": 458.91,
+    "cours": 460.21,
     "devise": "USD",
-    "var": 0.03,
+    "var": 0.28,
     "capi": null
    },
    {
     "nom": "Alphabet",
     "ticker": "GOOGL",
-    "cours": 289.92,
+    "cours": 289.42,
     "devise": "USD",
-    "var": -0.08,
+    "var": -0.17,
     "capi": null
    },
    {
     "nom": "Amazon",
     "ticker": "AMZN",
-    "cours": 272.83,
+    "cours": 273.24,
     "devise": "USD",
-    "var": 1.19,
+    "var": 0.15,
     "capi": null
    },
    {
     "nom": "Meta",
     "ticker": "META",
-    "cours": 732.04,
+    "cours": 730.22,
     "devise": "USD",
-    "var": 1.32,
+    "var": -0.25,
     "capi": null
    },
    {
     "nom": "TSMC",
     "ticker": "TSM",
-    "cours": 347.09,
+    "cours": 349.85,
     "devise": "USD",
-    "var": -3.06,
+    "var": 0.8,
     "capi": null
    }
   ],
   "sources": [
    {
-    "nom": "MarketAlleys – Stocks, cours du 22/12/2026 (21 h UTC)",
-    "url": "https://www.marketalleys.com/markets/stocks"
-   },
-   {
-    "nom": "Yahoo Finance – NVDA, clôture du 22/12/2026",
+    "nom": "Yahoo Finance – NVDA, clôture du 23/12/2026",
     "url": "https://finance.yahoo.com/quote/NVDA/"
    },
    {
-    "nom": "Chronicle Journal / FinancialContent – TSM, clôture du 22/12/2026",
+    "nom": "Yahoo Finance – AAPL, clôture du 23/12/2026",
+    "url": "https://finance.yahoo.com/quote/AAPL/"
+   },
+   {
+    "nom": "MarketAlleys – Stocks, cours du 23/12/2026 (21 h UTC)",
+    "url": "https://www.marketalleys.com/markets/stocks"
+   },
+   {
+    "nom": "Chronicle Journal / FinancialContent – TSM, clôture du 23/12/2026",
     "url": "https://markets.chroniclejournal.com/thepilotnews/quote?Symbol=NY%3ATSM"
    }
   ]
  },
  "agenda": [
-  {
-   "date": "2026-12-23",
-   "titre": "Vega C : six satellites radar italiens IRIDE",
-   "lieu": "Kourou, Guyane (France)",
-   "theme": "espace",
-   "texte": "Le vol VV31, 31e lancement de la famille Vega opéré par Avio, doit décoller à 6 h 44 heure de Kourou (10 h 44 à Paris) avec six satellites radar Nimbus SAR construits par Thales Alenia Space pour le programme italien IRIDE ; le dernier satellite doit être séparé environ 107 minutes après le décollage, selon le CNES.",
-   "source": {
-    "nom": "CNES – VV31 : lancement de Vega-C avec 6 satellites du programme IRIDE",
-    "url": "https://cnes.fr/en/node/3008"
-   }
-  },
   {
    "date": "2026-12-24",
    "titre": "NORAD suit le Père Noël pour la 71e année",
@@ -97,6 +90,17 @@
    "source": {
     "nom": "Stars and Stripes – NORAD Tracks Santa journey website (01/12/2026)",
     "url": "https://www.stripes.com/branches/air_force/2026-12-01/norad-tracks-santa-journey-website-23632046.html"
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "titre": "eIDAS 2 : échéance pour les portefeuilles d'identité numérique",
+   "lieu": "Union européenne (dont France)",
+   "theme": "regulation",
+   "texte": "Date limite fixée par le règlement eIDAS 2 aux États membres pour proposer au moins un portefeuille européen d'identité numérique (EUDI Wallet), sans ouverture immédiate à tous les citoyens ; en France, la DINUM évoque une disponibilité « courant 2027 » via France Identité, selon Le Monde Informatique.",
+   "source": {
+    "nom": "Le Monde Informatique – Identité numérique européenne : le portefeuille EUDI attendu en France courant 2027 (23/12/2026)",
+    "url": "https://www.lemondeinformatique.fr/donnees-ia/identite-numerique-europeenne-le-portefeuille-eudi-attendu-en-france-courant-2027"
    }
   },
   {
@@ -189,13 +193,13 @@
   },
   {
    "date": "2027-01-01",
-   "titre": "Californie : entrée en vigueur du Digital Age Assurance Act",
-   "lieu": "Californie, États-Unis",
-   "theme": "grandpublic",
-   "texte": "Les fournisseurs de systèmes d'exploitation devront recueillir l'âge des utilisateurs lors de la création de nouveaux comptes et transmettre une tranche d'âge aux boutiques et aux développeurs d'applications ; les comptes existants ont jusqu'au 1er juillet 2027, selon le cabinet Frankfurt Kurnit Klein & Selz.",
+   "titre": "Nigeria : localisation obligatoire des données de paiement",
+   "lieu": "Lagos, Nigeria",
+   "theme": "regulation",
+   "texte": "Banques, fintechs, prestataires de paiement et banques de microfinance doivent traiter et conserver au Nigeria les données de paiement générées dans le pays ; la banque centrale exclut un report général mais examine les dossiers au cas par cas, selon Techpoint Africa.",
    "source": {
-    "nom": "Frankfurt Kurnit Klein & Selz – California's Digital Age Assurance Act takes effect January 1, 2027",
-    "url": "https://fkks.com/passle-post/update-your-app-again-californias-digital-age-assurance-act-takes-effect-january-1-2027/"
+    "nom": "Techpoint Africa – CBN holds firm on January 1 payment data localisation deadline (23/12/2026)",
+    "url": "https://techpoint.africa/news/cbn-data-localisation-deadline/"
    }
   },
   {
@@ -230,9 +234,33 @@
     "nom": "CTA – CTA announces expanded official CES 2027 Media Days schedule (17/11/2026)",
     "url": "https://www.ces.tech/press-releases/cta-announces-expanded-official-ces-2027-media-days-schedule"
    }
+  },
+  {
+   "date": "2027-01-06",
+   "titre": "CES 2027 : ouverture du salon au public professionnel",
+   "lieu": "Las Vegas, Nevada, États-Unis",
+   "theme": "grandpublic",
+   "texte": "Le salon de l'électronique grand public ouvre le 6 janvier à 10 h (heure du Pacifique) et se tient jusqu'au 9 janvier, après les journées presse des 4 et 5 janvier, selon la CTA.",
+   "source": {
+    "nom": "CTA – CTA announces expanded official CES 2027 Media Days schedule (17/11/2026)",
+    "url": "https://www.ces.tech/press-releases/cta-announces-expanded-official-ces-2027-media-days-schedule"
+   }
   }
  ],
  "modeles": [
+  {
+   "date": "2026-12-21",
+   "nom": "GPT-6.2 Cyber",
+   "editeur": "OpenAI",
+   "pays": "États-Unis",
+   "type": "fermé",
+   "usage": "cybersécurité : recherche, exploitation et correction de failles sans code source",
+   "note": "Modèle spécialisé analysant logiciels compilés et micrologiciels ; 83 % de réussite sur ExploitBench Plus contre 64 % pour Gemini Titanium et 37 % pour Claude Mythos 5.2, configurations de test différentes, selon SecurityWeek (82,7 % selon The Decoder) ; capacités classées « critiques » par OpenAI, accès réservé à des membres sélectionnés du programme Daybreak Red via Codex, l'API et Amazon Bedrock (approbation du gouvernement américain requise sur Bedrock) ; prix non communiqué.",
+   "source": {
+    "nom": "SecurityWeek – OpenAI's New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code (22/12/2026)",
+    "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/"
+   }
+  },
   {
    "date": "2026-12-21",
    "nom": "Claude Opus 5.6 et Claude Sonnet 5.6",
@@ -323,22 +351,35 @@
     "nom": "OpenAI – Introducing GPT-Live-1.2 (18/12/2026)",
     "url": "https://openai.com/index/introducing-gpt-live-1-2/"
    }
-  },
-  {
-   "date": "2026-12-17",
-   "nom": "Mistral 5 Flash et Mistral 5 Nano",
-   "editeur": "Mistral AI",
-   "pays": "France",
-   "type": "ouvert",
-   "usage": "modèles de langage multimodaux (texte et image en entrée)",
-   "note": "Versions préliminaires à poids ouverts pré-entraînées avec Nvidia : Flash compte 422 milliards de paramètres (24 milliards actifs), Nano 95 milliards (7 milliards actifs, une seule puce H100), contexte d'un million de jetons ; licence « Mistral Ecosystem Open-Weight 5 », MIT modifiée, payante au-delà d'un milliard de dollars de chiffre d'affaires ; Flash obtient 40,4 à l'indice d'Artificial Analysis contre 40,6 pour DeepSeek V4.1 Flash, selon AI Daily Digest et Startup Fortune.",
-   "source": {
-    "nom": "Startup Fortune – Mistral releases Nano and Flash 5 open models (18/12/2026)",
-    "url": "https://startupfortune.com/mistral-releases-nano-and-flash-5-open-models-to-take-on-deepseek-and-kimi/"
-   }
   }
  ],
  "afrique": [
+  {
+   "date": "2026-12-22",
+   "nom": "Pesapal",
+   "pays": "Kenya",
+   "secteur": "fintech / paiements pour commerçants",
+   "montant": null,
+   "type": "rachat",
+   "texte": "La banque kényane KCB Group a finalisé, plus d'un an après son annonce en novembre 2025, sa prise de participation dans Pesapal, société de paiements numériques agréée par la Banque centrale du Kenya et présente au Kenya, en Ouganda, en Tanzanie, au Rwanda et en Zambie ; taille de la participation et prix non communiqués (22,23 % selon un document réglementaire tanzanien cité par TechTrends), selon Techpoint Africa.",
+   "source": {
+    "nom": "Techpoint Africa",
+    "url": "https://techpoint.africa/news/kcb-completes-pesapal-acquisition"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "nom": "Reepeet",
+   "pays": "Nigeria",
+   "secteur": "edtech / musique et IA",
+   "montant": null,
+   "type": "lancement",
+   "texte": "La plateforme fondée par Emmanuel Edili, lancée le 17 décembre à Abuja, propose aux musiciens de reproduire des « appels » musicaux notés par une IA (hauteur, rythme, timbre, expression) ; gratuite pour quatre à six mois avant un système de crédits, elle vise 30 000 à 50 000 utilisateurs en douze mois, sans financement mentionné, selon Techpoint Africa.",
+   "source": {
+    "nom": "Techpoint Africa",
+    "url": "https://techpoint.africa/coverage/nigerian-startup-reepeet-launches/"
+   }
+  },
   {
    "date": "2026-12-21",
    "nom": "Grey (Paycheck)",
@@ -350,19 +391,6 @@
    "source": {
     "nom": "Disrupt Africa",
     "url": "https://disruptafrica.com/2026/12/21/nigerian-startup-greys-salary-account-paycheck-processes-1m-in-first-month/"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "nom": "Bullion",
-   "pays": "Nigeria",
-   "secteur": "fintech / services bancaires pour entreprises",
-   "montant": null,
-   "type": "lancement",
-   "texte": "La fintech fondée par Joshua Afolabi, immatriculée aux États-Unis et lancée d'abord au Nigeria, propose depuis novembre des comptes professionnels en dollars et en monnaie locale, des cartes d'entreprise, du change et des paiements internationaux ; elle a signé ses 11 premiers clients, lève un tour d'amorçage d'un million de dollars et prévoit des comptes en livres et en euros début 2027, selon Disrupt Africa.",
-   "source": {
-    "nom": "Disrupt Africa",
-    "url": "https://disruptafrica.com/2026/12/18/fintech-startup-bullion-offers-global-banking-treasury-platform-for-african-businesses/"
    }
   },
   {
@@ -429,35 +457,9 @@
     "nom": "Disrupt Africa",
     "url": "https://disruptafrica.com/2026/12/16/senegals-nixacom-launches-free-budgeting-app-through-new-foundation/"
    }
-  },
-  {
-   "date": "2026-12-14",
-   "nom": "NALA",
-   "pays": "Tanzanie",
-   "secteur": "fintech / paiements",
-   "montant": null,
-   "type": "rachat",
-   "texte": "La start-up de paiements transfrontaliers fondée par le Tanzanien Benjamin Fernandes rachète Mon Remit, société londonienne de transfert d'argent agréée par le régulateur britannique (FCA) depuis 2020, pour un montant non divulgué ; la FCA avait approuvé le changement de contrôle en octobre. NALA a levé plus de 60 millions de dollars et emploie plus de 160 personnes, selon Disrupt Africa.",
-   "source": {
-    "nom": "Disrupt Africa",
-    "url": "https://disruptafrica.com/2026/12/14/nala-acquires-fca-authorised-uk-payment-institution-mon-remit/"
-   }
   }
  ],
  "attendus": [
-  {
-   "quand": "23 décembre",
-   "date_tri": "2026-12-23",
-   "titre": "Vega C : lancement de six satellites IRIDE",
-   "acteur": "Avio",
-   "theme": "espace",
-   "statut": "officiel",
-   "texte": "Le vol VV31 d'Avio doit décoller de Kourou le 23 décembre à 6 h 44 heure locale (10 h 44 à Paris) avec six satellites radar Nimbus SAR du programme italien IRIDE, selon le CNES ; la constellation doit à terme en compter douze.",
-   "source": {
-    "nom": "CNES – VV31 : lancement de Vega-C avec 6 satellites du programme IRIDE",
-    "url": "https://cnes.fr/en/node/3008"
-   }
-  },
   {
    "quand": "d'ici fin décembre",
    "date_tri": "2026-12-31",
@@ -482,6 +484,19 @@
    "source": {
     "nom": "Electrek",
     "url": "https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/"
+   }
+  },
+  {
+   "quand": "1er janvier",
+   "date_tri": "2027-01-01",
+   "titre": "Nigeria : localisation des données de paiement",
+   "acteur": "Banque centrale du Nigeria",
+   "theme": "regulation",
+   "statut": "officiel",
+   "texte": "La circulaire du 15 juin 2026 impose de traiter et conserver au Nigeria les données de paiement générées dans le pays à partir du 1er janvier ; pas de report général, examen au cas par cas des établissements, selon Techpoint Africa.",
+   "source": {
+    "nom": "Techpoint Africa",
+    "url": "https://techpoint.africa/news/cbn-data-localisation-deadline/"
    }
   },
   {
@@ -561,6 +576,17 @@
    }
   },
   {
+   "date": "2027-01-01",
+   "date_fin": null,
+   "titre": "Nigeria : entrée en vigueur de la localisation des données de paiement",
+   "lieu": "Lagos, Nigeria",
+   "texte": "Les établissements financiers et de paiement doivent traiter et conserver dans le pays les données de paiement nigérianes ; une inspection conjointe CBN-NITDA-NIBSS des centres de données de Lagos a eu lieu le 22 décembre, selon Techpoint Africa.",
+   "source": {
+    "nom": "Techpoint Africa",
+    "url": "https://techpoint.africa/news/cbn-data-localisation-deadline/"
+   }
+  },
+  {
    "date": "2027-01-21",
    "date_fin": null,
    "titre": "Valternative dévoile ses offres pour flottes d'entreprise",
@@ -580,17 +606,6 @@
    "source": {
     "nom": "Opportunity Desk – Africa AiPreneur Prize 2027 (18/12/2026)",
     "url": "https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027/"
-   }
-  },
-  {
-   "date": "2027-02-10",
-   "date_fin": "2027-02-11",
-   "titre": "Africa Tech Summit Nairobi 2027",
-   "lieu": "Nairobi, Kenya",
-   "texte": "La neuvième édition se tient au Sarit Expo Centre, avec plus de 2 000 délégués attendus et des volets consacrés à la finance numérique, à l'IA, aux technologies climatiques et aux start-up, selon Disrupt Africa.",
-   "source": {
-    "nom": "Disrupt Africa",
-    "url": "https://disruptafrica.com/2026/12/04/africa-tech-summit-nairobi-to-return-in-february-2027-focus-on-ai-fintech/"
    }
   }
  ]

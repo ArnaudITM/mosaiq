@@ -1,5 +1,5 @@
 {
- "maj": "23 décembre 2026",
+ "maj": "24 décembre 2026",
  "competitions": [
   {
    "id": "ligue-1",
@@ -82,7 +82,7 @@
   {
    "id": "premier-league",
    "nom": "Premier League",
-   "journee": "17e journée (Boxing Day, 26-27 décembre) et début de la 18e (29 décembre)",
+   "journee": "17e journée (Boxing Day, 26-27 décembre) et 18e journée (29-30 décembre)",
    "matchs": [
     {
      "date": "2026-12-26",
@@ -161,9 +161,51 @@
      "heure": "21:15",
      "dom": "Everton",
      "ext": "Man City"
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "20:30",
+     "dom": "Coventry",
+     "ext": "Brentford"
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "20:30",
+     "dom": "Crystal Palace",
+     "ext": "Bournemouth"
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "20:30",
+     "dom": "Fulham",
+     "ext": "Arsenal"
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "20:30",
+     "dom": "Man United",
+     "ext": "Sunderland"
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "20:30",
+     "dom": "Newcastle",
+     "ext": "Nottingham Forest"
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "21:15",
+     "dom": "Aston Villa",
+     "ext": "Liverpool"
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "21:15",
+     "dom": "Ipswich",
+     "ext": "Chelsea"
     }
    ],
-   "note": "Lundi 21 décembre, Aston Villa a gagné 2-0 à Chelsea (doublé d'Alysson), selon Foot Mercato, et clôt la 16e journée. Arsenal (37 points) compte six points d'avance sur Man City (31) et sept sur Brighton (30) ; Man United est dernier (11). Programme du Boxing Day (heure de Paris) selon Maxifoot et Football Web Pages ; trois matchs de la 18e journée le mardi 29 décembre selon Maxifoot, le reste de la journée non encore vérifié. Coupe de la Ligue : demi-finales Everton-Man City et Liverpool-Crystal Palace, aller le 11 janvier et retour le 1er février, finale le 21 mars à Wembley, selon Sports Illustrated."
+   "note": "Aucun match de Premier League depuis lundi 21 décembre (Chelsea 0-2 Aston Villa, doublé d'Alysson, selon Foot Mercato). Arsenal (37 points) compte six points d'avance sur Man City (31) et sept sur Brighton (30) ; Man United est dernier (11). Programme du Boxing Day et de la 18e journée complète (29-30 décembre, heure de Paris) selon Maxifoot et Football Web Pages. Liverpool se déplace à Hull sans Hugo Ekitike, toujours en rééducation après sa rupture du tendon d'Achille et attendu vers la mi-février, selon Maxifoot (conférence de presse d'Andoni Iraola, 23 décembre). Coupe de la Ligue : demi-finales Everton-Man City et Liverpool-Crystal Palace, aller le 11 janvier et retour le 1er février, finale le 21 mars à Wembley, selon Sports Illustrated."
   },
   {
    "id": "liga",
@@ -515,15 +557,19 @@
    "url": "https://www.inter.it/it/notizie/supercoppa-italiana-inter-lazio-22-dicembre-2026-san-siro"
   },
   {
-   "nom": "Foot Mercato – programme du mercredi 23 décembre 2026 (aucun match des grands championnats)",
-   "url": "https://www.footmercato.net/live/2026-12-23"
+   "nom": "Maxifoot – page d'accueil (23 déc. 2026) : aucun résultat des grands championnats les 22 et 23 décembre",
+   "url": "https://www.maxifoot.fr"
+  },
+  {
+   "nom": "Maxifoot – Liverpool : Ekitike pas avant la mi-février (23 déc. 2026)",
+   "url": "https://www.maxifoot.fr/football/article-66955.htm"
   },
   {
    "nom": "Foot Mercato – résultats du lundi 21 décembre 2026 (Chelsea 0-2 Aston Villa, Athletic Bilbao 2-1 Betis)",
    "url": "https://www.footmercato.net/live/2026-12-21"
   },
   {
-   "nom": "Maxifoot – compétitions des prochains jours (22-29 déc. 2026)",
+   "nom": "Maxifoot – prochains matchs (Premier League 26-30 déc. 2026, relevé du 23 déc.)",
    "url": "https://www.maxifoot.fr/resultat-prochain.htm"
   },
   {
