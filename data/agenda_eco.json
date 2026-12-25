@@ -1,56 +1,8 @@
 {
- "maj": "24 décembre 2026",
- "semaine": "24 décembre 2026 – 6 janvier 2027",
+ "maj": "25 décembre 2026",
+ "semaine": "26 décembre 2026 – 8 janvier 2027",
  "fuseau": "Heures de Paris (UTC+1). null = heure non confirmée par les sources consultées.",
  "evenements": [
-  {
-   "date": "2026-12-24",
-   "heure": "14:00",
-   "pays": "Europe",
-   "type": "marchés",
-   "titre": "Veille de Noël : séance écourtée à Paris et à Londres (clôture à 14 h)",
-   "enjeu": "Demi-séance après cinq hausses consécutives du CAC 40, terminé mercredi à 8 355,68 points (+1,07 %), selon Zonebourse ; les places européennes restent fermées le 25 décembre.",
-   "source": {
-    "nom": "Zonebourse – Le CAC 40 reçu 5 sur 5 (23/12/2026)",
-    "url": "https://www.zonebourse.com/actualite-bourse/le-cac-40-recu-5-sur-5-ce7959dade8cf524"
-   }
-  },
-  {
-   "date": "2026-12-24",
-   "heure": "19:00",
-   "pays": "États-Unis",
-   "type": "marchés",
-   "titre": "Veille de Noël : clôture anticipée de Wall Street (13 h, heure de New York)",
-   "enjeu": "Séance écourtée avant la fermeture du 25 décembre ; les inscriptions hebdomadaires au chômage sont publiées à 14 h 30 et une intervention de Lisa Cook, gouverneure de la Fed, est prévue à 15 h 30 (heure de Paris, convertie depuis l'heure de New York), selon Finviz ; ABC Bourse et FinanceCalendar placent pour leur part les inscriptions au chômage au mercredi 23/12.",
-   "source": {
-    "nom": "Markets Unpacked – calendrier économique de décembre 2026",
-    "url": "https://www.marketsunpacked.com/2026/11/december-2026-economic-calendar-dates.html"
-   }
-  },
-  {
-   "date": "2026-12-25",
-   "heure": "00:30",
-   "pays": "Japon",
-   "type": "indicateur",
-   "titre": "Japon : taux de chômage (novembre) et prix à la consommation (décembre)",
-   "enjeu": "Une semaine après la réunion de la Banque du Japon des 17 et 18 décembre ; chômage attendu à 2,4 % et dernière inflation relevée à 2,8 %, selon ABC Bourse, qui ne précise pas si l'indice de décembre est celui de Tokyo (habituellement publié en avance sur l'indice national).",
-   "source": {
-    "nom": "ABC Bourse – calendrier économique du 21 au 25 décembre 2026",
-    "url": "https://www.abcbourse.com/marches/stats_eco/-0"
-   }
-  },
-  {
-   "date": "2026-12-25",
-   "heure": null,
-   "pays": "États-Unis",
-   "type": "marchés",
-   "titre": "Noël : marchés américains fermés",
-   "enjeu": "Pas de cotation à Wall Street ; la plupart des places européennes sont également fermées pour Noël.",
-   "source": {
-    "nom": "Markets Unpacked – calendrier économique de décembre 2026",
-    "url": "https://www.marketsunpacked.com/2026/11/december-2026-economic-calendar-dates.html"
-   }
-  },
   {
    "date": "2026-12-28",
    "heure": "00:50",
@@ -233,6 +185,18 @@
   },
   {
    "date": "2027-01-06",
+   "heure": "11:00",
+   "pays": "Zone euro",
+   "type": "indicateur",
+   "titre": "Inflation de la zone euro en décembre (estimation rapide)",
+   "enjeu": "Premier chiffre d'inflation publié en 2027 pour la zone euro, après 3,7 % en novembre, selon Forex Fundamentals (10 h UTC) ; la date du 6 janvier figure au calendrier statistique de la BCE (qui indique 15 h pour sa propre mise en ligne).",
+   "source": {
+    "nom": "Forex Fundamentals – Euro Area Inflation Rate (HICP), 6 January 2027",
+    "url": "https://forexfundamentals.com/economic-calendar/eur-cpi/2027-01-06"
+   }
+  },
+  {
+   "date": "2027-01-06",
    "heure": "14:15",
    "pays": "États-Unis",
    "type": "indicateur",
@@ -256,15 +220,51 @@
    }
   },
   {
-   "date": "2027-01-06",
+   "date": "2027-01-07",
+   "heure": "14:30",
+   "pays": "États-Unis",
+   "type": "indicateur",
+   "titre": "Balance commerciale américaine (novembre) et inscriptions hebdomadaires au chômage",
+   "enjeu": "Déficit commercial de 120,3 milliards de dollars au relevé précédent, selon Finviz (8 h 30 à New York, heure convertie) ; les commandes à l'industrie de novembre suivent à 16 h.",
+   "source": {
+    "nom": "Finviz – calendrier économique (semaine du 4 janvier 2027)",
+    "url": "https://finviz.com/calendar/economic?dateFrom=2027-01-04"
+   }
+  },
+  {
+   "date": "2027-01-07",
    "heure": null,
    "pays": "Zone euro",
    "type": "indicateur",
-   "titre": "Inflation de la zone euro en décembre (estimation rapide)",
-   "enjeu": "Premier chiffre d'inflation publié en 2027 pour la zone euro ; date indiquée par FinanceCalendar, non confirmée par le calendrier d'Eurostat, sans heure précisée.",
+   "titre": "Taux de chômage de la zone euro (novembre)",
+   "enjeu": "Point sur le marché du travail européen au lendemain de l'inflation flash ; date indiquée par FinanceCalendar, heure non précisée et non confirmée par Eurostat.",
    "source": {
-    "nom": "FinanceCalendar – indicateurs économiques du 6 janvier 2027",
-    "url": "https://www.financecalendar.com/events/category/economic-indicators/day/2027-01-06/"
+    "nom": "FinanceCalendar – indicateurs économiques du 7 janvier 2027",
+    "url": "https://www.financecalendar.com/events/category/economic-indicators/day/2027-01-07/"
+   }
+  },
+  {
+   "date": "2027-01-08",
+   "heure": "14:30",
+   "pays": "États-Unis",
+   "type": "indicateur",
+   "titre": "Rapport mensuel sur l'emploi américain (décembre)",
+   "enjeu": "Publié par le Bureau of Labor Statistics à 8 h 30 (heure de New York) ; le relevé précédent faisait état de 6 000 emplois détruits et d'un chômage à 4 %, selon Finviz. Rendez-vous clé avant la réunion de la Fed de fin janvier.",
+   "source": {
+    "nom": "BLS – calendrier des publications de janvier 2027",
+    "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+   }
+  },
+  {
+   "date": "2027-01-08",
+   "heure": "16:00",
+   "pays": "États-Unis",
+   "type": "indicateur",
+   "titre": "Confiance des consommateurs de l'université du Michigan (janvier, provisoire)",
+   "enjeu": "Indice à 56,4 et anticipations d'inflation à un an à 3,5 % au relevé précédent, selon Finviz (10 h à New York, heure convertie).",
+   "source": {
+    "nom": "Finviz – calendrier économique (semaine du 4 janvier 2027)",
+    "url": "https://finviz.com/calendar/economic?dateFrom=2027-01-04"
    }
   }
  ],
@@ -286,5 +286,5 @@
    }
   }
  ],
- "non_trouve": "Aucun rendez-vous économique notable sourcé pour les samedi 26 et dimanche 27 décembre, ni pour le week-end des 2 et 3 janvier 2027. L'Insee n'annonçait aucune publication du 21 décembre au 1er janvier (prochaines publications du 5 au 8 janvier 2027, selon son calendrier). Inscriptions hebdomadaires au chômage américaines : placées au 24/12 par Finviz (attendues à 190 000, après 181 000), au 23/12 par ABC Bourse et FinanceCalendar. Date des PMI officiels chinois (31/12) estimée par FinanceCalendar, non confirmée par le Bureau national des statistiques. Inflation flash de la zone euro placée au 6/1 par FinanceCalendar, non vérifiée sur le calendrier d'Eurostat. L'ISM manufacturier américain est placé au 4/1 par Finviz et au 5/1 par FinanceCalendar. Non trouvés ou non vérifiés : inflation flash espagnole et française de décembre, fermeture des places européennes le 28/12 et séance écourtée du 31/12, éventuelle réunion de l'OPEP+, PMI manufacturier américain de S&P Global du 4/1, heure de l'inflation allemande provisoire du 5/1, PMI des services de la zone euro du 6/1. Afrique : aucun rendez-vous sourcé dans la fenêtre (la BEAC a tenu son dernier comité le 14 décembre ; aucune annonce de fermeture de la BRVM relevée sur son site). Les heures Finviz, données sans fuseau, sont supposées à l'heure de New York (+6 h à Paris). Rendez-vous écartés pour respecter la limite de trois par jour ou jugés secondaires : indice des directeurs logistiques LMI (5/1), prix à la consommation australiens et stocks pétroliers EIA (6/1), prix à l'importation allemands et confiance des consommateurs italiens (30/12), indicateurs avancés japonais (24/12)."
+ "non_trouve": "Aucun rendez-vous économique notable sourcé pour les samedi 26 et dimanche 27 décembre, ni pour le week-end des 2 et 3 janvier 2027. L'Insee n'annonçait aucune publication du 21 décembre au 1er janvier (prochaines publications du 5 au 8 janvier 2027, selon son calendrier). Date des PMI officiels chinois (31/12) estimée par FinanceCalendar, non confirmée par le Bureau national des statistiques. L'ISM manufacturier américain est placé au 4/1 par Finviz et au 5/1 par FinanceCalendar ; l'ISM des services au 6/1 par Finviz et au 7/1 par FinanceCalendar. Non trouvés ou non vérifiés : inflation flash espagnole et française de décembre, fermeture des places européennes le 28/12 et séance écourtée du 31/12, éventuelle réunion de l'OPEP+, PMI manufacturier américain de S&P Global du 4/1, heure de l'inflation allemande provisoire du 5/1, PMI des services de la zone euro du 6/1, production industrielle allemande. Aucune réunion de politique monétaire de la Fed ni de la BCE dans la fenêtre (minutes de la Fed le 30/12). Afrique : aucun rendez-vous sourcé dans la fenêtre (prochaine décision de la SARB le 28/01/2027). Les heures Finviz, données sans fuseau, sont supposées à l'heure de New York (+6 h à Paris). Rendez-vous écartés pour respecter la limite de trois par jour ou jugés secondaires : indice LMI (5/1), prix à la consommation australiens et stocks pétroliers EIA (6/1), suppressions d'emplois Challenger (7/1), crédit à la consommation américain (8/1), prix à l'importation allemands et confiance des consommateurs italiens (30/12)."
 }

@@ -1,67 +1,67 @@
 {
  "titre": "Les Tesselles du week-end",
- "periode": "18-20 décembre 2026",
- "publie": "2026-12-18",
- "intro": "La fin de la saga Dune en salles, le pop surréalisme sur une barge parisienne, Blick Bassy en banlieue, une odyssée fluviale chez Delcourt et les dernières heures de la Biennale de Dakar : cinq sorties pour le week-end du 18 au 20 décembre.",
+ "periode": "25-27 décembre 2026",
+ "publie": "2026-12-25",
+ "intro": "Marion Cotillard dans la Rome de Bertrand Mandico, les bronzes de Sanxingdui au musée Guimet, le « Lac des cygnes » d'Angelin Preljocaj, l'écologie selon Reiser et le festival WeLovEya à Cotonou : cinq sorties pour le week-end de Noël, du 25 au 27 décembre.",
  "items": [
   {
    "n": 1,
    "discipline": "cinéma",
-   "titre": "Dune : Troisième Partie",
-   "qui": "Denis Villeneuve, avec Timothée Chalamet, Zendaya, Rebecca Ferguson, Florence Pugh et Robert Pattinson",
-   "quoi": "Dernier volet de la trilogie, adapté du « Messie de Dune » de Frank Herbert, dont l'action se situe une vingtaine d'années après la prise de pouvoir de Paul Atréides. Le film a réuni 225 874 spectateurs le jour de sa sortie en France, avant-premières comprises, selon AlloCiné.",
+   "titre": "Roma Elastica",
+   "qui": "Bertrand Mandico, avec Marion Cotillard, Noémie Merlant, Isabella Ferrari et Maurizio Lombardi",
+   "quoi": "En 1982, Eddie Mars, actrice américaine en fin de carrière, part tourner à Rome un film de science-fiction qui pourrait être son dernier, accompagnée de sa maquilleuse Valentina. Présenté en Séance de minuit au Festival de Cannes, le film dure 107 minutes.",
    "ou": "en salles",
-   "quand": "Sorti le mercredi 16 décembre 2026",
+   "quand": "Sorti le mercredi 23 décembre 2026 (séances du 25 décembre variables selon les cinémas)",
    "prix": null,
-   "pourquoi": "Selon la revue de presse de Superpouvoir, Peter Bradshaw, du Guardian, salue la photographie et les décors du film, quand d'autres critiques jugent l'intrigue confuse.",
-   "pays": "United States of America",
+   "pourquoi": "Pour Eudoxie Trofimenko, d'Unidivers, le film assume le « risque délicieux de l'excès », même si sa profusion frôle parfois la saturation.",
+   "pays": "France",
    "source": {
-    "nom": "Livres Hebdo",
-    "url": "https://www.livreshebdo.fr/article/sur-les-ecrans-cette-semaine-la-bola-negra-dune-avengers-doomsday"
+    "nom": "Unidivers",
+    "url": "https://unidivers.fr/roma-elastica-bertrand-mandico-cinema/"
    }
   },
   {
    "n": 2,
    "discipline": "arts",
-   "titre": "[IN]IMAGINABLE, introduction au lowbrow et au pop surréalisme",
-   "qui": "Ron English, Todd Schorr, Jeff Soto, Travis Louie, Tara McPherson, avec des installations d'Amandine Urruty et Marco Mazzoni",
-   "quoi": "L'exposition présente le lowbrow, mouvement né aux États-Unis à la fin des années 1970, nourri de bande dessinée, de skateboard et de Kustom Kulture, selon L'Agenda culturel. Elle se tient à bord de Fluctuart, barge amarrée près du pont des Invalides.",
-   "ou": "Fluctuart, barge près du pont des Invalides, Paris (RER C Pont de l'Alma)",
-   "quand": "Jusqu'au dimanche 20 décembre 2026 (horaires à vérifier)",
-   "prix": "Gratuit",
-   "pourquoi": "Sortir à Paris la retient parmi ses sorties du week-end, pour son dernier week-end d'ouverture.",
+   "titre": "Trésors de Sanxingdui et Jinsha",
+   "qui": "Commissariat : Huei Chung Tsao (musée Guimet) et Guo Juntao (musée du Sichuan)",
+   "quoi": "L'exposition réunit bronzes monumentaux, masques, jades et objets rituels de sites du Sichuan datés entre 1600 et 800 avant notre ère, dont certains sont montrés hors de Chine pour la première fois. Elle présente notamment les découvertes faites entre 2020 et 2022 dans six nouvelles fosses.",
+   "ou": "Musée Guimet, 6 place d'Iéna, Paris 16e",
+   "quand": "Ouverte depuis le 23 décembre ; fermée le vendredi 25 décembre, ouverte samedi 26 et dimanche 27 de 10 h à 18 h (jusqu'au 1er mars 2027)",
+   "prix": "15 € (réduit 12 €), gratuit pour les moins de 26 ans",
+   "pourquoi": "Sortir à Paris y voit une occasion rare de découvrir des trésors « rarely shown in France », présentés quelques mois seulement.",
    "pays": "France",
    "source": {
-    "nom": "L'Agenda culturel",
-    "url": "https://75.agendaculturel.fr/exposition/in-imaginable.html"
+    "nom": "Musée Guimet",
+    "url": "https://www.guimet.fr/fr/expositions/exposition-tresors-de-sanxingdui-et-jinsha"
    }
   },
   {
    "n": 3,
-   "discipline": "musique",
-   "titre": "Blick Bassy et Onkila",
-   "qui": "Blick Bassy, Onkila",
-   "quoi": "Le chanteur et guitariste camerounais partage l'affiche avec Onkila dans le cadre du festival Africolor. Le festival s'achèvera le 24 décembre à Bobigny avec un Noël mandingue.",
-   "ou": "Centre culturel Houdremont, La Courneuve",
-   "quand": "Vendredi 18 décembre 2026 à 19 h (à vérifier auprès de la salle)",
-   "prix": null,
-   "pourquoi": "Selon Oniva, le concert figure au programme de la 38e édition d'Africolor.",
+   "discipline": "scène",
+   "titre": "Le Lac des cygnes",
+   "qui": "Ballet Preljocaj, chorégraphie d'Angelin Preljocaj, sur la musique de Tchaïkovski",
+   "quoi": "Angelin Preljocaj transpose le ballet classique en fable écologique, dans une version créée en 2020 pour 26 danseurs, selon Time Out. Le spectacle dure 1 h 50.",
+   "ou": "La Seine Musicale (Grande Seine), île Seguin, Boulogne-Billancourt",
+   "quand": "Samedi 26 décembre à 20 h 30 et dimanche 27 décembre à 15 h (dernières représentations)",
+   "prix": "De 25 à 125 € selon les sources (Time Out, Offi)",
+   "pourquoi": "Time Out le présente comme une « histoire très contemporaine à découvrir durant les fêtes ».",
    "pays": "France",
    "source": {
-    "nom": "Oniva",
-    "url": "https://onivapp.com/blog/africolor-2026"
+    "nom": "Offi",
+    "url": "https://www.offi.fr/theatre/grande-seine-6496/angelin-preljocaj-le-lac-des-cygnes-80711.html"
    }
   },
   {
    "n": 4,
    "discipline": "BD",
-   "titre": "Les 5 Terres : Shin Taku",
-   "qui": "Lewelyn (scénario), Sylvain Guinebaud et Dimitris Martinos",
-   "quoi": "Album dérivé de la série Les 5 Terres, publié par Delcourt (72 pages). Un examinateur tombé en disgrâce doit escorter un prisonnier dangereux le long d'un fleuve.",
+   "titre": "Reiser, l'homme qui parlait au soleil : une histoire de l'écologie",
+   "qui": "Jean-Marc Reiser, textes de Jean-Marc Parisis (Glénat)",
+   "quoi": "L'ouvrage de 216 pages rassemble les idées écologiques du dessinateur sur l'énergie solaire, le recyclage ou l'habitat. Il mêle planches connues et inédits.",
    "ou": "en librairie",
-   "quand": "Paru le jeudi 10 décembre 2026 (Delcourt)",
-   "prix": "À partir de 16,50 €",
-   "pourquoi": "L'Éclaireur Fnac le retient dans son top des nouveautés BD de décembre.",
+   "quand": "Paru le mercredi 9 décembre 2026",
+   "prix": "À partir de 23 €",
+   "pourquoi": "L'Éclaireur Fnac salue un esprit « libre, mordant et terriblement actuel ».",
    "pays": "France",
    "source": {
     "nom": "L'Éclaireur Fnac",
@@ -70,18 +70,18 @@
   },
   {
    "n": 5,
-   "discipline": "arts",
-   "titre": "Dak'Art 2026, 16e Biennale de l'art africain contemporain",
-   "qui": "Morad Montazami (directeur artistique) ; 54 artistes dans l'exposition internationale",
-   "quoi": "La biennale, placée sous le thème « (Anti)fragilité : arts de la réparation et stratégies du contrecoup », réunit peinture, photographie, sculpture, installation et vidéo, avec la RD Congo en invitée d'honneur. Le grand prix Léopold-Sédar-Senghor a été attribué au Congolais Beau Disundi Nzazi.",
-   "ou": "Dakar, ancien palais de justice du Cap Manuel (exposition internationale et section Design)",
-   "quand": "Jusqu'au samedi 19 décembre 2026, de 10 h à 19 h",
-   "prix": "Gratuit",
-   "pourquoi": "Pour Fraternité Matin, les œuvres exposées « ne se contentent pas de représenter le monde » mais en interrogent les contradictions et les fragilités.",
-   "pays": "Senegal",
+   "discipline": "musique",
+   "titre": "WeLovEya 2026, 5e édition",
+   "qui": "Rick Ross, Offset, Aya Nakamura, Tiakola, Niska, Tayc, Singuila, Olamide, Angélique Kidjo, entre autres",
+   "quoi": "Le festival réunit à Cotonou des artistes béninois, africains, français et américains sur deux soirs. La répartition des artistes par soirée n'avait pas été publiée début décembre, selon la plateforme Iambeezy.",
+   "ou": "Place de l'Amazone, Cotonou (Bénin)",
+   "quand": "Samedi 26 et dimanche 27 décembre 2026 (horaires à vérifier auprès des organisateurs)",
+   "prix": "Pass à partir de 10 000 FCFA (Premium 50 000 FCFA, VIP 150 000 FCFA)",
+   "pourquoi": "Selon La Nouvelle Tribune, Angélique Kidjo s'est dite heureuse de revenir dans son pays pour cette édition.",
+   "pays": "Benin",
    "source": {
-    "nom": "The Rio Times",
-    "url": "https://www.riotimesonline.com/dakart-2026-final-week-prizewinners-2026/"
+    "nom": "La Nouvelle Tribune",
+    "url": "https://lanouvelletribune.info/2026/12/weloveya-2026-angelique-kidjo-de-retour-a-cotonou-pour-le-festival-des-26-et-27-decembre/"
    }
   }
  ]

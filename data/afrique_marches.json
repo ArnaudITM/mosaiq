@@ -1,137 +1,137 @@
 {
- "maj": "Mise à jour du jeudi 24 décembre 2026 au matin (Paris). Actualisés au jeudi 24/12 (cotations matinales, Trading Economics) : Brent, or et cuivre. Au mercredi 23/12 : franc CFA et rand (cours de référence BCE du 23/12, 1,0678 dollar pour 1 euro, lu sur le site de la BCE), cedi, shilling kényan, livre égyptienne et shilling tanzanien (Trading Economics), cacao et café (Trading Economics). Au mardi 22/12 : naira (clôture NFEM, Nairametrics), dirham (cours de virement de Bank Al-Maghrib), birr (Trading Economics, pas de relevé plus récent) et cobalt (Trading Economics, inchangé depuis le 3/12). Taux directeurs sans changement depuis la dernière mise à jour : BEAC 4,50 % (14/12) ; Banque centrale d'Égypte, dépôt 20 % (17/12) ; Bank Al-Maghrib 2,25 % (15/12) ; CBK (Kenya) 8,75 % (9/12) ; BCEAO 3 % (2/12) ; CBN 23 % (24/11) ; SARB 7,25 % (19/11) ; Banque du Ghana 11 % (18/11). Aucune réunion de politique monétaire africaine repérée avant la décision de la SARB du 28/01/2027.",
+ "maj": "Mise à jour du vendredi 25 décembre 2026 au matin (Paris), jour de Noël (marchés européens et américains fermés). Au jeudi 24/12 : franc CFA et rand (cours de référence BCE du 24/12, 1,0695 dollar pour 1 euro, lu sur le site de la BCE), dirham (cours de virement de Bank Al-Maghrib), naira, cedi, shilling kényan, livre égyptienne, birr et shilling tanzanien (Trading Economics), Brent, or et cuivre (Trading Economics). Au vendredi 25/12 : cacao et café (cours CFD de Trading Economics, bourse ICE fermée). Au mercredi 23/12 : cobalt (Trading Economics, inchangé depuis le 3/12). Taux directeurs sans changement depuis la dernière mise à jour : BEAC 4,50 % (14/12) ; Banque centrale d'Égypte, dépôt 20 % (17/12) ; Bank Al-Maghrib 2,25 % (15/12) ; CBK (Kenya) 8,75 % (9/12) ; BCEAO 3 % (2/12) ; CBN 23 % (24/11) ; SARB 7,25 % (19/11) ; Banque du Ghana 11 % (18/11). Aucune réunion de politique monétaire africaine repérée avant la décision de la SARB du 28/01/2027.",
  "convention": "Cours en unités de monnaie locale pour 1 dollar. La variation sur un mois est négative quand la monnaie locale s'est affaiblie face au dollar.",
  "devises": [
   {
    "code": "NGN",
    "nom": "naira nigérian",
    "pays": "Nigeria",
-   "usd": 1403.0,
-   "date": "2026-12-22",
-   "var_1m": "-5,0 %",
-   "note": "Clôture du marché officiel (NFEM) du mardi 22/12 : 1 403 nairas pour 1 dollar, en recul de 3,50 nairas par rapport au 21/12 (1 399,50), selon Nairametrics (23/12), qui chiffre à 21 nairas la perte du naira depuis début décembre. Trading Economics cotait 1 398,40 le mercredi 23/12 (+0,04 % pour le dollar sur la séance, affaiblissement de 3,16 % du naira sur un mois), sur une autre base de cotation. Variation calculée par rapport à la clôture NFEM du 9 octobre (1 332,49), soit sur environ deux mois et demi."
+   "usd": 1394.5,
+   "date": "2026-12-24",
+   "var_1m": "-2,6 %",
+   "note": "Cours indiqué par Trading Economics le jeudi 24/12 (1 394,50 nairas pour 1 dollar, −0,29 % pour le dollar sur la séance), le naira s'étant affaibli de 2,62 % sur un mois selon le même site. Changement de source : le relevé précédent était la clôture du marché officiel NFEM du 22/12 (1 403 nairas, selon Nairametrics) ; les deux bases de cotation ne sont pas strictement comparables. Aucune clôture NFEM du 23 ou du 24/12 lue lors de la consultation."
   },
   {
    "code": "ZAR",
    "nom": "rand sud-africain",
    "pays": "Afrique du Sud",
-   "usd": 17.79,
-   "date": "2026-12-23",
+   "usd": 17.75,
+   "date": "2026-12-24",
    "var_1m": null,
-   "note": "Cours croisé tiré des cours de référence BCE du mercredi 23/12 : 18,9923 rands pour 1 euro et 1,0678 dollar pour 1 euro (site de la BCE), soit 17,786 rands pour 1 dollar (calcul Mosaiq, contre 17,87 le 22/12). Ce cours est relevé dans l'après-midi et n'est pas une clôture de marché. La SARB a maintenu son taux à 7,25 % en novembre ; prochaine décision le 28 janvier 2027."
+   "note": "Cours croisé tiré des cours de référence BCE du jeudi 24/12 : 18,9841 rands pour 1 euro et 1,0695 dollar pour 1 euro (site de la BCE), soit 17,750 rands pour 1 dollar (calcul Mosaiq, contre 17,79 le 23/12). Ce cours est relevé dans l'après-midi et n'est pas une clôture de marché. La SARB a maintenu son taux à 7,25 % en novembre ; prochaine décision le 28 janvier 2027."
   },
   {
    "code": "GHS",
    "nom": "cedi ghanéen",
    "pays": "Ghana",
-   "usd": 12.01,
-   "date": "2026-12-23",
-   "var_1m": "-1,5 %",
-   "note": "Cours indiqué par Trading Economics le mercredi 23/12 (12,0099 cedis pour 1 dollar, stable sur la séance, contre 11,98 relevé le 22/12) ; le cedi a perdu 1,50 % sur un mois et environ 8,2 % sur un an selon le même site (contre 5,04 % sur un an affiché la veille : chiffre à prendre avec prudence). Le chiffre n'est ni une clôture ni un cours officiel de la Banque du Ghana."
+   "usd": 12.02,
+   "date": "2026-12-24",
+   "var_1m": "-1,3 %",
+   "note": "Cours indiqué par Trading Economics le jeudi 24/12 (12,0194 cedis pour 1 dollar, −0,06 % pour le dollar sur la séance, contre 12,01 relevé le 23/12) ; le cedi a perdu 1,30 % sur un mois selon le même site. Le chiffre n'est ni une clôture ni un cours officiel de la Banque du Ghana."
   },
   {
    "code": "KES",
    "nom": "shilling kényan",
    "pays": "Kenya",
    "usd": 130.1,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "var_1m": "+0,0 %",
-   "note": "Cours de marché indiqué par Trading Economics le 23/12 (130,10 shillings pour 1 dollar, −0,15 % pour le dollar sur la séance, contre 130,30 le 22/12) ; raffermissement de 0,04 % sur un mois et affaiblissement de 0,89 % sur un an selon le même site. Le 9/12, la CBK a maintenu son taux directeur à 8,75 % alors que l'inflation a atteint 7,6 % en novembre, selon Kenyans.co.ke."
+   "note": "Cours de marché indiqué par Trading Economics le 24/12 (130,10 shillings pour 1 dollar, inchangé sur la séance) ; raffermissement de 0,04 % sur un mois et affaiblissement de 0,89 % sur un an selon le même site. Le 9/12, la CBK a maintenu son taux directeur à 8,75 % alors que l'inflation a atteint 7,6 % en novembre, selon Kenyans.co.ke."
   },
   {
    "code": "EGP",
    "nom": "livre égyptienne",
    "pays": "Égypte",
-   "usd": 53.85,
-   "date": "2026-12-23",
-   "var_1m": "+0,7 %",
-   "note": "Cours indiqué par Trading Economics le 23/12 (53,85 livres pour 1 dollar, +0,06 % pour le dollar sur la séance, contre 53,94 le 22/12) ; la livre s'est raffermie de 0,68 % sur un mois et a perdu environ 13,3 % sur un an selon le même site. L'inflation urbaine annuelle est montée à 14,3 % en novembre ; la Banque centrale d'Égypte a maintenu ses taux le 17/12 (dépôt à 20 %, prêt à 21 %), selon Ahram Online."
+   "usd": 53.88,
+   "date": "2026-12-24",
+   "var_1m": "+1,4 %",
+   "note": "Cours indiqué par Trading Economics le 24/12 (53,88 livres pour 1 dollar, −0,04 % pour le dollar sur la séance) ; la livre s'est raffermie de 1,41 % sur un mois selon le même site (0,68 % affiché la veille : chiffre à prendre avec prudence). L'inflation urbaine annuelle est montée à 14,3 % en novembre ; la Banque centrale d'Égypte a maintenu ses taux le 17/12 (dépôt à 20 %, prêt à 21 %), selon Ahram Online."
   },
   {
    "code": "MAD",
    "nom": "dirham marocain",
    "pays": "Maroc",
-   "usd": 10.33,
-   "date": "2026-12-22",
+   "usd": 10.306,
+   "date": "2026-12-24",
    "var_1m": null,
-   "note": "Cours de virement moyen de Bank Al-Maghrib du mardi 22/12 (10,3300 dirhams pour 1 dollar, contre 10,3530 le 21/12). L'euro s'échangeait à 11,0572 dirhams. Le dirham est rattaché à un panier euro/dollar. Variation sur un mois non actualisée (la dernière lue, −3,78 % selon Trading Economics au 18/12, n'est plus retenue). Le 15/12, Bank Al-Maghrib a maintenu son taux directeur à 2,25 %. Aucun cours de virement du 23/12 lu lors de la consultation."
+   "note": "Cours de virement moyen de Bank Al-Maghrib du jeudi 24/12 (10,3060 dirhams pour 1 dollar, contre 10,2980 le 23/12 et 10,3300 le 22/12). L'euro s'échangeait à 11,0105 dirhams. Le dirham est rattaché à un panier euro/dollar. Variation sur un mois non retenue (Trading Economics affiche 3,05 % sans sens clair et un cours de 10,2948, sur une autre base). Le 15/12, Bank Al-Maghrib a maintenu son taux directeur à 2,25 %."
   },
   {
    "code": "XOF",
    "nom": "franc CFA (UEMOA)",
    "pays": "Bénin, Burkina Faso, Côte d'Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo",
-   "usd": 614.31,
-   "date": "2026-12-23",
-   "var_1m": "-2,4 %",
-   "note": "Calculé à partir de la parité fixe de 655,957 FCFA pour 1 euro et du cours de référence BCE du mercredi 23/12 (1,0678 dollar pour 1 euro, contre 1,0690 le 22/12). Variation calculée par rapport au cours BCE du 23/11 (1,0939, soit 599,65 FCFA). Le franc CFA suit mécaniquement l'euro face au dollar. La BCEAO a maintenu ses taux le 2/12."
+   "usd": 613.33,
+   "date": "2026-12-24",
+   "var_1m": "-2,2 %",
+   "note": "Calculé à partir de la parité fixe de 655,957 FCFA pour 1 euro et du cours de référence BCE du jeudi 24/12 (1,0695 dollar pour 1 euro, contre 1,0678 le 23/12). Variation calculée par rapport au cours BCE du 23/11 (1,0939, soit 599,65 FCFA). Le franc CFA suit mécaniquement l'euro face au dollar. La BCEAO a maintenu ses taux le 2/12."
   },
   {
    "code": "ETB",
    "nom": "birr éthiopien",
    "pays": "Éthiopie",
-   "usd": 164.48,
-   "date": "2026-12-22",
-   "var_1m": "-1,6 %",
-   "note": "Cours du 22/12 (dernier relevé disponible lors de la consultation du 24/12) selon Trading Economics (164,4758 birrs pour 1 dollar, +1,58 % pour le dollar sur la séance, contre 161,63 relevé le 21/12) ; le birr s'est affaibli de 1,62 % sur un mois et de 5,69 % sur un an selon le même site. Le relevé du 8/12 était le taux moyen pondéré de l'enchère de change n° 34 de la NBE (160,5088 birrs, selon Capital Ethiopia) ; les deux séries ne sont pas strictement comparables."
+   "usd": 161.54,
+   "date": "2026-12-24",
+   "var_1m": "+0,3 %",
+   "note": "Cours du 24/12 selon Trading Economics (161,5377 birrs pour 1 dollar), le birr s'étant raffermi de 0,26 % sur un mois selon le même site. Chiffres à prendre avec prudence : la page affiche une variation du jour de −0,01 % dans son tableau et de −0,09 % dans son commentaire, alors que le relevé du 22/12 était de 164,48 birrs. Le relevé du 8/12 était le taux moyen pondéré de l'enchère de change n° 34 de la NBE (160,5088 birrs, selon Capital Ethiopia) ; les séries ne sont pas strictement comparables."
   },
   {
    "code": "TZS",
    "nom": "shilling tanzanien",
    "pays": "Tanzanie",
-   "usd": 2814.58,
-   "date": "2026-12-23",
-   "var_1m": "-5,4 %",
-   "note": "Cours du 23/12 selon Trading Economics (2 814,58 shillings pour 1 dollar, +0,74 % pour le dollar sur la séance), le shilling ayant perdu 5,42 % face au dollar en un mois et environ 13,9 % en un an selon le même site. La variation du jour affichée (+20,58 shillings) suppose une veille vers 2 794, ce qui ne concorde pas exactement avec le relevé du 22/12 (2 790,43) : chiffres à prendre avec prudence."
+   "usd": 2815.01,
+   "date": "2026-12-24",
+   "var_1m": "-4,8 %",
+   "note": "Cours du 24/12 selon Trading Economics (2 815,01 shillings pour 1 dollar, quasi inchangé sur la séance), le shilling ayant perdu 4,84 % face au dollar en un mois selon le même site (5,42 % affiché la veille)."
   }
  ],
  "matieres": [
   {
    "nom": "Cacao",
    "unite": "USD/t",
-   "valeur": 5730,
-   "date": "2026-12-23",
-   "var_1m": "+5,9 %",
-   "enjeu": "Premier produit d'exportation de la Côte d'Ivoire et du Ghana, qui fournissent ensemble plus de 60 % du cacao mondial selon Trading Economics. Le cacao a reculé de 0,38 %, à 5 730 dollars la tonne, le mercredi 23/12, soit +5,86 % sur un mois, selon Trading Economics. Les vents secs de l'harmattan en Côte d'Ivoire et au Ghana et un possible épisode El Niño alimentent les craintes sur l'offre, tandis que les stocks certifiés ICE aux États-Unis, à des niveaux élevés, freinent les cours, selon le même site."
+   "valeur": 5700.46,
+   "date": "2026-12-25",
+   "var_1m": "+5,2 %",
+   "enjeu": "Premier produit d'exportation de la Côte d'Ivoire et du Ghana, qui fournissent ensemble plus de 60 % du cacao mondial selon Trading Economics. Le cours CFD du cacao affiché par Trading Economics le vendredi 25/12 est de 5 700,46 dollars la tonne (+0,15 % sur la veille, +5,15 % sur un mois) ; la bourse ICE de New York étant fermée pour Noël, ce chiffre reflète pour l'essentiel la séance du 24/12 (5 730 dollars le 23/12). Les vents secs de l'harmattan en Côte d'Ivoire et au Ghana et un possible épisode El Niño alimentent les craintes sur l'offre, tandis que les stocks certifiés ICE aux États-Unis, à des niveaux élevés, freinent les cours, selon le même site."
   },
   {
    "nom": "Or",
    "unite": "USD/once",
-   "valeur": 3634.11,
+   "valeur": 3638.64,
    "date": "2026-12-24",
-   "var_1m": "+1,3 %",
-   "enjeu": "Ressource clé du Ghana, du Mali, du Burkina Faso, de l'Afrique du Sud et du Soudan. L'once d'or cotait 3 634,11 dollars le jeudi 24/12 au matin (+0,27 % sur la séance, +1,26 % sur un mois), selon Trading Economics, dont le commentaire du jour évoque toutefois un passage sous 3 610 dollars et un plus bas d'un mois, les marchés restant convaincus d'une hausse de taux de la Fed malgré une inflation globale moins forte. En Afrique, l'or a permis à la Centrafrique de renouer avec un excédent commercial, selon l'Agence Ecofin (23/12)."
+   "var_1m": "+1,4 %",
+   "enjeu": "Ressource clé du Ghana, du Mali, du Burkina Faso, de l'Afrique du Sud et du Soudan. L'once d'or a terminé à 3 638,64 dollars le jeudi 24/12 (+0,39 % sur la séance, +1,39 % sur un mois), selon Trading Economics. En Afrique, l'or a permis à la Centrafrique de renouer avec un excédent commercial, selon l'Agence Ecofin (23/12)."
   },
   {
    "nom": "Pétrole Brent",
    "unite": "USD/baril",
-   "valeur": 89.98,
+   "valeur": 90.8,
    "date": "2026-12-24",
-   "var_1m": "-0,7 %",
-   "enjeu": "Concerne directement le Nigeria, l'Angola, l'Algérie et la Libye. Le Brent cotait 89,98 dollars le baril le jeudi 24/12 au matin (−0,7 % sur la séance et sur un mois), selon Trading Economics, dont les prix proviennent de contrats CFD et ne sont pas un règlement. Il avait chuté de 3,46 %, à 90,65 dollars, le mercredi 23/12, selon AWP/AFP (via Zonebourse), après que Donald Trump eut écarté une action militaire immédiate contre l'Iran et sur fond de hausse des stocks de brut américains, selon Trading Economics. L'OPEP+ a reporté le 29/11 sa décision sur la production de 2027 à sa réunion du 6 juin 2027."
+   "var_1m": "+0,2 %",
+   "enjeu": "Concerne directement le Nigeria, l'Angola, l'Algérie et la Libye. Le Brent a fini à 90,80 dollars le baril le jeudi 24/12 (+0,17 % sur la séance, +0,18 % sur un mois), selon Trading Economics, dont les prix proviennent de contrats CFD et ne sont pas un règlement. Il avait chuté de 3,46 %, à 90,65 dollars, le mercredi 23/12, selon AWP/AFP (via Zonebourse), après que Donald Trump eut écarté une action militaire immédiate contre l'Iran. L'OPEP+ a reporté le 29/11 sa décision sur la production de 2027 à sa réunion du 6 juin 2027."
   },
   {
    "nom": "Cuivre (COMEX)",
    "unite": "USD/livre",
-   "valeur": 5.45,
+   "valeur": 5.46,
    "date": "2026-12-24",
-   "var_1m": "+2,1 %",
-   "enjeu": "Premier produit d'exportation de la Zambie et de la RD Congo. Le cuivre cotait 5,45 dollars la livre le jeudi 24/12 au matin (+0,66 % sur la séance, +2,07 % sur un mois), selon Trading Economics, après un repli vers 5,38 dollars le 23/12 lié aux inquiétudes sur la demande des centres de données, en partie compensé par la suspension pour dix jours, ordonnée par le Chili, de la mine Los Bronces d'Anglo American, selon le même site."
+   "var_1m": "+2,2 %",
+   "enjeu": "Premier produit d'exportation de la Zambie et de la RD Congo. Le cuivre cotait 5,455 dollars la livre le jeudi 24/12 (+0,81 % sur la séance, +2,22 % sur un mois, −5,61 % sur un an), selon Trading Economics, qui précise que ses prix proviennent de CFD. Le Chili avait ordonné la suspension pour dix jours de la mine Los Bronces d'Anglo American, selon le même site (23/12)."
   },
   {
    "nom": "Cobalt",
    "unite": "USD/t",
    "valeur": 49585,
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "var_1m": "+47,9 %",
-   "enjeu": "La RD Congo assure environ trois quarts de l'offre mondiale. Le cours CFD du cobalt a bondi de 6,46 %, à 49 585 dollars la tonne, le 3/12 et n'a plus bougé depuis : Trading Economics affichait toujours 49 585 dollars (variation nulle) pour la cotation du 22/12, soit +47,90 % sur un mois et −6,07 % sur un an. La suspension de toutes les exportations congolaises de cobalt, annoncée le 24/11 par le ministre des Mines Louis Watum, est en vigueur depuis le lundi 30 novembre, sans date de fin ; l'Arecoms la réévaluera après quatre mois."
+   "enjeu": "La RD Congo assure environ trois quarts de l'offre mondiale. Le cours CFD du cobalt a bondi de 6,46 %, à 49 585 dollars la tonne, le 3/12 et n'a plus bougé depuis : Trading Economics affichait toujours 49 585 dollars (variation nulle) pour la cotation du 23/12, soit +47,90 % sur un mois et −6,07 % sur un an. La suspension de toutes les exportations congolaises de cobalt, annoncée le 24/11 par le ministre des Mines Louis Watum, est en vigueur depuis le lundi 30 novembre, sans date de fin ; l'Arecoms la réévaluera après quatre mois."
   },
   {
    "nom": "Café arabica",
    "unite": "cents US/livre",
-   "valeur": 295.45,
-   "date": "2026-12-23",
-   "var_1m": "+12,5 %",
-   "enjeu": "Exportation majeure de l'Éthiopie, de l'Ouganda (surtout du robusta, non coté ici), du Kenya et de la Tanzanie. Le café (contrat CFD de Trading Economics, référence arabica) a bondi de 5,37 %, à 295,45 cents la livre, le mercredi 23/12 (+12,51 % sur un mois), selon Trading Economics, qui cite des craintes sur la prochaine récolte brésilienne (pluies excessives ; Sucafina prévoit une production brésilienne 2027-2028 de 66,95 millions de sacs, en baisse de 11,2 %)."
+   "valeur": 293.41,
+   "date": "2026-12-25",
+   "var_1m": "+9,3 %",
+   "enjeu": "Exportation majeure de l'Éthiopie, de l'Ouganda (surtout du robusta, non coté ici), du Kenya et de la Tanzanie. Le contrat CFD de Trading Economics (référence arabica) affiche 293,41 cents la livre le vendredi 25/12 (+0,09 % sur la veille, +9,26 % sur un mois), la bourse ICE étant fermée pour Noël ; il avait bondi de 5,37 %, à 295,45 cents, le 23/12, sur des craintes concernant la prochaine récolte brésilienne (pluies excessives), selon le même site."
   }
  ],
  "taux": [
@@ -485,10 +485,6 @@
    "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
   },
   {
-   "nom": "Trading Economics – rand sud-africain (27/11/2026)",
-   "url": "https://tradingeconomics.com/south-africa/currency"
-  },
-  {
    "nom": "Trading Economics – cedi ghanéen (23/11/2026)",
    "url": "https://tradingeconomics.com/ghana/currency"
   },
@@ -507,14 +503,6 @@
   {
    "nom": "Trading Economics – Brent (23/11/2026)",
    "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
-  },
-  {
-   "nom": "Trading Economics – cacao (27/11/2026)",
-   "url": "https://tradingeconomics.com/commodity/cocoa"
-  },
-  {
-   "nom": "Trading Economics – cuivre (27/11/2026)",
-   "url": "https://tradingeconomics.com/commodity/copper"
   },
   {
    "nom": "Trading Economics – café arabica (23/11/2026)",
@@ -549,10 +537,6 @@
    "url": "https://euro-rates.info/en/home/USD/2026-11-24"
   },
   {
-   "nom": "Trading Economics – rand sud-africain (27/11/2026)",
-   "url": "https://tradingeconomics.com/south-africa/currency"
-  },
-  {
    "nom": "Trading Economics – cedi ghanéen (25/11/2026)",
    "url": "https://tradingeconomics.com/ghana/currency"
   },
@@ -567,14 +551,6 @@
   {
    "nom": "Trading Economics – Brent (25/11/2026)",
    "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
-  },
-  {
-   "nom": "Trading Economics – cacao (27/11/2026)",
-   "url": "https://tradingeconomics.com/commodity/cocoa"
-  },
-  {
-   "nom": "Trading Economics – cuivre (27/11/2026)",
-   "url": "https://tradingeconomics.com/commodity/copper"
   },
   {
    "nom": "Trading Economics – café arabica (24/11/2026)",
@@ -593,20 +569,12 @@
    "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
   },
   {
-   "nom": "Trading Economics – rand sud-africain (27/11/2026)",
-   "url": "https://tradingeconomics.com/south-africa/currency"
-  },
-  {
    "nom": "Trading Economics – shilling kényan (25/11/2026)",
    "url": "https://tradingeconomics.com/kenya/currency"
   },
   {
    "nom": "Bank Al-Maghrib – cours de virement du 24/11/2026",
    "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate"
-  },
-  {
-   "nom": "Trading Economics – cacao (27/11/2026)",
-   "url": "https://tradingeconomics.com/commodity/cocoa"
   },
   {
    "nom": "Trading Economics – café arabica (25/11/2026)",
@@ -629,10 +597,6 @@
    "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate"
   },
   {
-   "nom": "Trading Economics – rand sud-africain (27/11/2026)",
-   "url": "https://tradingeconomics.com/south-africa/currency"
-  },
-  {
    "nom": "Trading Economics – cedi ghanéen (26/11/2026)",
    "url": "https://tradingeconomics.com/ghana/currency"
   },
@@ -647,14 +611,6 @@
   {
    "nom": "Trading Economics – Brent (26-27/11/2026)",
    "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
-  },
-  {
-   "nom": "Trading Economics – cacao (27/11/2026)",
-   "url": "https://tradingeconomics.com/commodity/cocoa"
-  },
-  {
-   "nom": "Trading Economics – cuivre (27/11/2026)",
-   "url": "https://tradingeconomics.com/commodity/copper"
   },
   {
    "nom": "Trading Economics – café arabica (26/11/2026)",
@@ -1101,10 +1057,6 @@
    "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
   },
   {
-   "nom": "Trading Economics – rand sud-africain (9/12/2026)",
-   "url": "https://tradingeconomics.com/south-africa/currency"
-  },
-  {
    "nom": "BCE – cours de référence du 9/12/2026",
    "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
   },
@@ -1239,10 +1191,6 @@
   {
    "nom": "Trading Economics – or, « Gold Heads for Weekly Loss » (11/12/2026)",
    "url": "https://tradingeconomics.com/commodity/gold"
-  },
-  {
-   "nom": "Trading Economics – cuivre (11/12/2026)",
-   "url": "https://tradingeconomics.com/commodity/copper"
   },
   {
    "nom": "Trading Economics – cacao (11/12/2026)",
@@ -1627,6 +1575,50 @@
   {
    "nom": "Agence Ecofin – L'or permet à la Centrafrique de renouer avec un excédent commercial (23/12/2026)",
    "url": "https://www.agenceecofin.com/actualites/2312-144651-l-or-permet-a-la-centrafrique-de-renouer-avec-un-excedent-commercial"
+  },
+  {
+   "nom": "BCE – cours de référence du 24/12/2026 (USD 1,0695, ZAR 18,9841)",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+  },
+  {
+   "nom": "Bank Al-Maghrib – cours de virement du 24/12/2026",
+   "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate"
+  },
+  {
+   "nom": "Trading Economics – naira (24/12/2026)",
+   "url": "https://tradingeconomics.com/nigeria/currency"
+  },
+  {
+   "nom": "Trading Economics – cedi (24/12/2026)",
+   "url": "https://tradingeconomics.com/ghana/currency"
+  },
+  {
+   "nom": "Trading Economics – shilling kényan (24/12/2026)",
+   "url": "https://tradingeconomics.com/kenya/currency"
+  },
+  {
+   "nom": "Trading Economics – livre égyptienne (24/12/2026)",
+   "url": "https://tradingeconomics.com/egypt/currency"
+  },
+  {
+   "nom": "Trading Economics – birr (24/12/2026)",
+   "url": "https://tradingeconomics.com/ethiopia/currency"
+  },
+  {
+   "nom": "Trading Economics – shilling tanzanien (24/12/2026)",
+   "url": "https://tradingeconomics.com/tanzania/currency"
+  },
+  {
+   "nom": "Trading Economics – cacao (25/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/cocoa"
+  },
+  {
+   "nom": "Trading Economics – café (25/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/coffee"
+  },
+  {
+   "nom": "Trading Economics – cobalt (23/12/2026)",
+   "url": "https://tradingeconomics.com/commodity/cobalt"
   }
  ]
 }

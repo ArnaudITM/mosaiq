@@ -1,7 +1,7 @@
 {
- "maj": "24 décembre 2026, 6h – Intersaison : classements gelés. ATP : le classement du 21 décembre 2026 reste le plus récent publié sur atptour.com (top 20 revérifié, points inchangés). WTA : classement de décembre 2026 sur wtatennis.com (jour précis non affiché), top 20 et 34e place de Diane Parry revérifiés. Français du top 100 : nationalités non affichées sur atptour.com, liste ATP reprise du relevé précédent (Van Assche, Mannarino, Jacquet, Bonzi non revérifiés) ; Jeanjean et Ferro (89e, 98e) non revérifiés. Nouveautés : plateau définitif du Six Kings Slam (Ruud et Musetti remplacent Fritz et De Minaur, selon Netflix), exhibition The Six à Incheon du 25 au 27 décembre, forfait de João Fonseca à Brisbane, retraite annoncée de John Peers.",
+ "maj": "25 décembre 2026, 6h – Intersaison : classements gelés. ATP : le classement du 21 décembre 2026 reste le plus récent publié sur atptour.com (top 20 revérifié le 25 décembre, points inchangés). WTA : wtatennis.com sert ce matin une page périmée (août 2026) ; top 20 de décembre conservé tel que vérifié les 23-24 décembre (intersaison). Français du top 100 : nationalités non affichées sur les sites officiels, liste reprise du relevé précédent (non revérifiée). Nouveautés : Jack Draper renonce à l'Open d'Australie, Zhang Zhizhen privé du tournoi faute d'inscription, message de Noël de Jannik Sinner ; quarts de finale de The Six à Incheon ce vendredi.",
  "atp": {
-  "date": "21 décembre 2026 (classement le plus récent publié par l'ATP, sélecteur d'atptour.com consulté le 23-24 décembre ; intersaison, classement gelé, points du top 20 inchangés depuis le 14 décembre)",
+  "date": "21 décembre 2026 (classement le plus récent publié par l'ATP, sélecteur d'atptour.com consulté le 25 décembre ; intersaison, classement gelé, points du top 20 inchangés depuis le 14 décembre)",
   "top": [
    {
     "rang": 1,
@@ -126,7 +126,7 @@
   ]
  },
  "wta": {
-  "date": "classement de décembre 2026 en vigueur sur wtatennis.com (jour précis non affiché), consulté le 23-24 décembre 2026 ; intersaison, top 20 inchangé",
+  "date": "classement de décembre 2026 (jour précis non affiché), relevé sur wtatennis.com les 23-24 décembre 2026 ; page non revérifiable le 25 décembre (version périmée servie) ; intersaison, top 20 inchangé",
   "top": [
    {
     "rang": 1,
@@ -458,6 +458,30 @@
  ],
  "infos": [
   {
+   "titre": "Jack Draper renonce à l'Open d'Australie",
+   "texte": "Le Britannique Jack Draper, 25 ans, a annoncé jeudi 24 décembre sur Instagram qu'il ne disputerait pas l'Open d'Australie (17-31 janvier), où il figurait sur la liste des qualifications, selon Tennis Uptodate. Gêné depuis la saison 2026 par une blessure au bras gauche et absent de la compétition depuis le Masters de Cincinnati en août, il prévoit de reprendre en Europe mi-fin janvier. Tombé au 159e rang mondial, il manquera un cinquième Grand Chelem consécutif. « Ma préparation se passe très bien », a-t-il assuré ; selon le journaliste James Gray, cité par le site, il ne s'agit pas d'une rechute.",
+   "source": {
+    "nom": "Tennis Uptodate – Jack Draper renonce à l'Open d'Australie (24 déc. 2026)",
+    "url": "https://tennisuptodate.com/atp/christmas-eve-blow-for-british-tennis-as-jack-draper-confirms-withdrawal-from-fifth-consecutive-grand-slam"
+   }
+  },
+  {
+   "titre": "Zhang Zhizhen privé d'Open d'Australie, son agent a oublié de l'inscrire",
+   "texte": "Le Chinois Zhang Zhizhen ne disputera pas l'Open d'Australie : son agent a oublié de l'inscrire avant la date limite, selon le journaliste chinois Zhang Bendou, cité par Tennis Uptodate, qui parle d'« une grosse faute directe ». Selon la même source, le joueur, en bonne santé, jouera des exhibitions à Shenzhen puis des tournois Challenger pour remonter au classement. Bu Yunchaokete est le seul Chinois directement admis dans le tableau masculin.",
+   "source": {
+    "nom": "Tennis Uptodate – Zhang Zhizhen manquera l'Open d'Australie (25 déc. 2026)",
+    "url": "https://tennisuptodate.com/atp/this-is-a-major-unforced-error-zhang-zhizhen-to-miss-australian-open-after-agent-forgets-to-enter-him"
+   }
+  },
+  {
+   "titre": "Sinner promet un retour « très bientôt en 2027 »",
+   "texte": "Jannik Sinner, opéré du genou en Finlande, a adressé jeudi un message de Noël à ses supporters dans une vidéo publiée sur Instagram, promettant de les retrouver « très bientôt en 2027, de retour sur le court », selon Tennis Uptodate. Aucune date de reprise n'a été annoncée ; l'Italien manquera l'Open d'Australie et vise, selon le site, Monte-Carlo ou Rome.",
+   "source": {
+    "nom": "Tennis Uptodate – Le message de Noël de Jannik Sinner (24 déc. 2026)",
+    "url": "https://tennisuptodate.com/atp/i-will-see-you-very-soon-in-2027-jannik-sinner-sends-touching-christmas-message-amid-injury-recovery"
+   }
+  },
+  {
    "titre": "Six Kings Slam : Ruud et Musetti complètent le plateau à Riyad",
    "texte": "Casper Ruud et Lorenzo Musetti, qui font leurs débuts dans l'épreuve, disputeront le Six Kings Slam à Riyad à la place de Taylor Fritz et d'Alex de Minaur, selon la page de Netflix, diffuseur de l'exhibition. Dimanche 27 décembre, Daniil Medvedev affrontera Musetti (17h30, heure de Paris), puis Alexander Zverev jouera Ruud (pas avant 19h). Carlos Alcaraz et Novak Djokovic entreront en lice le lundi 28 en demi-finale ; le match pour la 3e place et la finale auront lieu le mercredi 30.",
    "source": {
@@ -779,6 +803,26 @@
   }
  ],
  "sources": [
+  {
+   "nom": "Tennis Uptodate – Jack Draper renonce à l'Open d'Australie (24 déc. 2026)",
+   "url": "https://tennisuptodate.com/atp/christmas-eve-blow-for-british-tennis-as-jack-draper-confirms-withdrawal-from-fifth-consecutive-grand-slam"
+  },
+  {
+   "nom": "Tennis Uptodate – Zhang Zhizhen manquera l'Open d'Australie (25 déc. 2026)",
+   "url": "https://tennisuptodate.com/atp/this-is-a-major-unforced-error-zhang-zhizhen-to-miss-australian-open-after-agent-forgets-to-enter-him"
+  },
+  {
+   "nom": "Tennis Uptodate – Le message de Noël de Jannik Sinner (24 déc. 2026)",
+   "url": "https://tennisuptodate.com/atp/i-will-see-you-very-soon-in-2027-jannik-sinner-sends-touching-christmas-message-amid-injury-recovery"
+  },
+  {
+   "nom": "Tennis Uptodate – The Six : résultats et programme (25 déc. 2026)",
+   "url": "https://tennisuptodate.com/wta/the-six-exhibition-results-schedule-field-prize-money-and-format"
+  },
+  {
+   "nom": "ATP Tour – classement en simple (consulté le 25 déc. 2026)",
+   "url": "https://www.atptour.com/en/rankings/singles"
+  },
   {
    "nom": "Netflix Tudum – Six Kings Slam 2026 : joueurs, programme, diffusion (consulté le 23 déc. 2026)",
    "url": "https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-season-2026"

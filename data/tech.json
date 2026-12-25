@@ -1,106 +1,98 @@
 {
- "maj": "24 décembre 2026",
+ "maj": "25 décembre 2026",
  "bourse": {
-  "date": "2026-12-23",
-  "note": "Clôtures du mercredi 23 décembre : rebond de Nvidia (+4,36 % à 140,81 dollars) après sa chute de la veille, TSMC (+0,80 %) remonte aussi, tandis qu'Apple, Microsoft et Amazon progressent légèrement et qu'Alphabet et Meta reculent légèrement. Clôtures de Nvidia et d'Apple confirmées par Yahoo Finance (« At close: December 23, 4:00 PM EST », clôtures précédentes 134,93 et 341,54) ; Microsoft, Alphabet, Amazon et Meta relevés sur MarketAlleys (flux Finnhub, données du 23/12 à 21 h UTC, soit la clôture de 16 h à New York), variations cohérentes avec les clôtures du 22 décembre. TSMC (ADR coté à New York) : clôture officielle du 23 décembre (16 h 10) relevée sur la page de cotations FinancialContent hébergée par le Chronicle Journal, clôture précédente 347,09. Aucun commentaire de marché expliquant le rebond de Nvidia n'a été consulté.",
+  "date": "2026-12-24",
+  "note": "Clôtures du jeudi 24 décembre, veille de Noël (marchés américains fermés le 25) : hausse générale des grandes valeurs technologiques, menée par Microsoft (+1,40 %) et Alphabet (+1,21 %), devant Apple (+0,95 %), Meta (+0,91 %), Nvidia (+0,72 % à 141,83 dollars) et Amazon (+0,35 %) ; TSMC (ADR) recule de 0,50 %. Nvidia, Apple, Microsoft, Alphabet, Amazon et Meta relevés sur MarketAlleys (flux horodaté 24/12 à 21 h UTC) ; variations cohérentes avec les clôtures du 23 décembre publiées la veille (Nvidia 140,81, Apple 342,43, Microsoft 460,21, Alphabet 289,42, Amazon 273,24, Meta 730,22). TSMC : clôture officielle du 24 décembre relevée sur la page FinancialContent du Chronicle Journal (clôture précédente 349,85). Les pages Yahoo Finance consultées n'étaient pas à jour ; l'heure de fermeture anticipée de la séance du 24 décembre n'est pas confirmée par les sources consultées. Aucun commentaire de marché n'a été consulté.",
   "titres": [
    {
     "nom": "Nvidia",
     "ticker": "NVDA",
-    "cours": 140.81,
+    "cours": 141.83,
     "devise": "USD",
-    "var": 4.36,
+    "var": 0.72,
     "capi": null
    },
    {
     "nom": "Apple",
     "ticker": "AAPL",
-    "cours": 342.43,
+    "cours": 345.67,
     "devise": "USD",
-    "var": 0.26,
+    "var": 0.95,
     "capi": null
    },
    {
     "nom": "Microsoft",
     "ticker": "MSFT",
-    "cours": 460.21,
+    "cours": 466.63,
     "devise": "USD",
-    "var": 0.28,
+    "var": 1.4,
     "capi": null
    },
    {
     "nom": "Alphabet",
     "ticker": "GOOGL",
-    "cours": 289.42,
+    "cours": 292.91,
     "devise": "USD",
-    "var": -0.17,
+    "var": 1.21,
     "capi": null
    },
    {
     "nom": "Amazon",
     "ticker": "AMZN",
-    "cours": 273.24,
+    "cours": 274.21,
     "devise": "USD",
-    "var": 0.15,
+    "var": 0.35,
     "capi": null
    },
    {
     "nom": "Meta",
     "ticker": "META",
-    "cours": 730.22,
+    "cours": 736.89,
     "devise": "USD",
-    "var": -0.25,
+    "var": 0.91,
     "capi": null
    },
    {
     "nom": "TSMC",
     "ticker": "TSM",
-    "cours": 349.85,
+    "cours": 348.11,
     "devise": "USD",
-    "var": 0.8,
+    "var": -0.5,
     "capi": null
    }
   ],
   "sources": [
    {
-    "nom": "Yahoo Finance – NVDA, clôture du 23/12/2026",
-    "url": "https://finance.yahoo.com/quote/NVDA/"
-   },
-   {
-    "nom": "Yahoo Finance – AAPL, clôture du 23/12/2026",
-    "url": "https://finance.yahoo.com/quote/AAPL/"
-   },
-   {
-    "nom": "MarketAlleys – Stocks, cours du 23/12/2026 (21 h UTC)",
+    "nom": "MarketAlleys – Stocks, cours du 24/12/2026 (21 h UTC)",
     "url": "https://www.marketalleys.com/markets/stocks"
    },
    {
-    "nom": "Chronicle Journal / FinancialContent – TSM, clôture du 23/12/2026",
+    "nom": "Chronicle Journal / FinancialContent – TSM, clôture du 24/12/2026",
     "url": "https://markets.chroniclejournal.com/thepilotnews/quote?Symbol=NY%3ATSM"
    }
   ]
  },
  "agenda": [
   {
-   "date": "2026-12-24",
-   "titre": "NORAD suit le Père Noël pour la 71e année",
-   "lieu": "Colorado, États-Unis",
-   "theme": "grandpublic",
-   "texte": "Le commandement nord-américain de défense aérospatiale ouvre sa ligne téléphonique (1-877-HI-NORAD) le 24 décembre de 4 h à minuit (heure des Rocheuses), en complément du site noradsanta.org et de l'application NORAD Tracks Santa, selon Stars and Stripes.",
+   "date": "2026-12-26",
+   "titre": "ISS : deuxième sortie pour remplacer la pompe de refroidissement",
+   "lieu": "Station spatiale internationale",
+   "theme": "espace",
+   "texte": "Deux astronautes doivent retirer la pompe d'ammoniac défaillante de la boucle B, la stocker provisoirement et installer la pièce de rechange, selon la NASA ; un raccord bloqué n'a pas pu être libéré lors de la sortie du 24 décembre, rapporte Spaceflight Now.",
    "source": {
-    "nom": "Stars and Stripes – NORAD Tracks Santa journey website (01/12/2026)",
-    "url": "https://www.stripes.com/branches/air_force/2026-12-01/norad-tracks-santa-journey-website-23632046.html"
+    "nom": "NASA – NASA to cover US spacewalks to fix thermal issue, replace pump module (22/12/2026)",
+    "url": "https://nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module"
    }
   },
   {
-   "date": "2026-12-24",
-   "titre": "eIDAS 2 : échéance pour les portefeuilles d'identité numérique",
-   "lieu": "Union européenne (dont France)",
-   "theme": "regulation",
-   "texte": "Date limite fixée par le règlement eIDAS 2 aux États membres pour proposer au moins un portefeuille européen d'identité numérique (EUDI Wallet), sans ouverture immédiate à tous les citoyens ; en France, la DINUM évoque une disponibilité « courant 2027 » via France Identité, selon Le Monde Informatique.",
+   "date": "2026-12-26",
+   "titre": "Éthiopie : GDG Addis DevFest consacré à l'IA agentique",
+   "lieu": "Addis-Abeba, Éthiopie",
+   "theme": "ia",
+   "texte": "Conférence gratuite du Google Developer Group d'Addis-Abeba au musée commémoratif de la victoire d'Adwa, sur la conception, la sécurisation et le passage à l'échelle de solutions à l'ère de l'IA agentique (cloud, cybersécurité, automatisation), selon We Are Tech Africa.",
    "source": {
-    "nom": "Le Monde Informatique – Identité numérique européenne : le portefeuille EUDI attendu en France courant 2027 (23/12/2026)",
-    "url": "https://www.lemondeinformatique.fr/donnees-ia/identite-numerique-europeenne-le-portefeuille-eudi-attendu-en-france-courant-2027"
+    "nom": "We Are Tech Africa – Éthiopie : Addis-Abeba accueillera le GDG Addis DevFest consacré à l'IA agentique (23/12/2026)",
+    "url": "https://www.wearetech.africa/fr/fils/breves/breves-une/ethiopie-addis-abeba-accueillera-le-gdg-addis-devfest-consacre-a-lia-agentique"
    }
   },
   {
@@ -115,14 +107,14 @@
    }
   },
   {
-   "date": "2026-12-28",
-   "titre": "40C3 : journée des jeunes hackers",
-   "lieu": "Hambourg, Allemagne",
-   "theme": "grandpublic",
-   "texte": "Une journée destinée aux jeunes participants (Junghacker:innentag) est organisée de 10 h à 17 h environ pendant le congrès du Chaos Computer Club, dont les quelque 200 conférences sont aussi retransmises dans des lieux partenaires (Bâle, Bielefeld, Erfurt…), selon les organisateurs.",
+   "date": "2026-12-29",
+   "titre": "ISS : troisième sortie possible pour achever le remplacement",
+   "lieu": "Station spatiale internationale",
+   "theme": "espace",
+   "texte": "Une sortie éventuelle doit terminer le rangement de la pompe défaillante et les derniers travaux, selon le calendrier publié par la NASA le 22 décembre, susceptible d'évoluer après les difficultés de la sortie du 24 décembre.",
    "source": {
-    "nom": "Chaos Computer Club – events.ccc.de",
-    "url": "https://events.ccc.de/"
+    "nom": "NASA – NASA to cover US spacewalks to fix thermal issue, replace pump module (22/12/2026)",
+    "url": "https://nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module"
    }
   },
   {
@@ -134,17 +126,6 @@
    "source": {
     "nom": "Chaos Computer Club – events.ccc.de",
     "url": "https://events.ccc.de/"
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "titre": "Égypte : clôture des candidatures develoPPP Ventures",
-   "lieu": "Le Caire, Égypte",
-   "theme": "startups",
-   "texte": "Le programme financé par le ministère allemand de la Coopération (BMZ) et opéré par la GIZ avec Flat6Labs offre aux jeunes pousses égyptiennes à impact une subvention non dilutive de 107 000 dollars, plus jusqu'à 215 000 dollars liés aux résultats ; candidatures jusqu'au 31 décembre, selon Disrupt Africa.",
-   "source": {
-    "nom": "Disrupt Africa – develoPPP Ventures launches in Egypt with Flat6Labs (17/12/2026)",
-    "url": "https://disruptafrica.com/2026/12/17/develoPPP-ventures-launches-in-egypt-with-flat6labs-offering-107k-in-non-dilutive-funding/"
    }
   },
   {
@@ -245,9 +226,44 @@
     "nom": "CTA – CTA announces expanded official CES 2027 Media Days schedule (17/11/2026)",
     "url": "https://www.ces.tech/press-releases/cta-announces-expanded-official-ces-2027-media-days-schedule"
    }
+  },
+  {
+   "date": "2027-01-07",
+   "titre": "CES 2027 : conférence du patron de Take-Two Interactive",
+   "lieu": "Las Vegas, Nevada, États-Unis",
+   "theme": "grandpublic",
+   "texte": "Strauss Zelnick, président-directeur général de l'éditeur de jeux vidéo Take-Two Interactive, s'exprime avec Geoff Keighley de 10 h à 10 h 40 (heure du Pacifique) à l'ARIA, selon le programme officiel du CES.",
+   "source": {
+    "nom": "CES – Keynotes",
+    "url": "https://www.ces.tech/keynote"
+   }
+  },
+  {
+   "date": "2027-01-08",
+   "titre": "Maroc : clôture du congrès Digital Now et remise des Impact Awards",
+   "lieu": "Casablanca, Maroc",
+   "theme": "startups",
+   "texte": "La 6e édition du congrès du Club des Dirigeants Maroc, reportée de décembre aux 6-8 janvier à la Foire internationale de Casablanca, sur le thème « Humain × IA × Business », s'achève par les Digital Now Impact Awards, selon We Are Tech Africa.",
+   "source": {
+    "nom": "We Are Tech Africa – Le congrès Digital Now reporté du 6 au 8 janvier 2027 à Casablanca (24/12/2026)",
+    "url": "https://www.wearetech.africa/fr/fils/breves/breves-simple/le-congres-digital-now-reporte-du-6-au-8-janvier-2027-a-casablanca"
+   }
   }
  ],
  "modeles": [
+  {
+   "date": "2026-12-22",
+   "nom": "Kimi K3.2 Flash",
+   "editeur": "Moonshot AI",
+   "pays": "Chine",
+   "type": "fermé",
+   "usage": "modèle rapide et économique, entrées texte, image et vidéo",
+   "note": "Premier modèle « Flash » de Kimi : contexte d'un million de jetons, optimisé pour les puces Huawei Ascend 950DT et T-Head Zhenwu M890 ; 0,30 dollar par million de jetons en entrée et 1,20 dollar en sortie sur l'API, annoncée « dans les semaines à venir » ; disponible dans Kimi Work, Kimi Code, Kimi.ai et l'application ; Moonshot reconnaît un écart avec d'autres modèles de pointe et promet d'ouvrir les poids prochainement ; nombre de paramètres non communiqué.",
+   "source": {
+    "nom": "Kimi – Kimi K3.2 Flash (22/12/2026)",
+    "url": "https://kimi.ai/blog/kimi-k3-2-flash"
+   }
+  },
   {
    "date": "2026-12-21",
    "nom": "GPT-6.2 Cyber",
@@ -338,22 +354,22 @@
     "nom": "Nvidia Research – Nemotron-Cascade-3 (18/12/2026)",
     "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/"
    }
-  },
-  {
-   "date": "2026-12-18",
-   "nom": "GPT-Live-1.2",
-   "editeur": "OpenAI",
-   "pays": "États-Unis",
-   "type": "fermé",
-   "usage": "voix et vidéo en temps réel",
-   "note": "Modèle vocal capable d'écouter, de parler et de voir simultanément (caméra ou partage d'écran du téléphone) ; modèle vocal par défaut de ChatGPT pour les abonnés Plus, Pro, Business et Enterprise, variante « Quip » pour les offres gratuite et Go, disponible dans l'API ; OpenAI revendique la première place ou l'égalité sur 4 de 5 tests vidéo, d'après ses propres évaluations, et reconnaît qu'il peut mal lire les petits textes ; prix non précisé.",
-   "source": {
-    "nom": "OpenAI – Introducing GPT-Live-1.2 (18/12/2026)",
-    "url": "https://openai.com/index/introducing-gpt-live-1-2/"
-   }
   }
  ],
  "afrique": [
+  {
+   "date": "2026-12-23",
+   "nom": "Ledig Technologies",
+   "pays": "Nigeria",
+   "secteur": "crypto / couverture du risque de change",
+   "montant": null,
+   "type": "levée",
+   "texte": "La start-up dirigée par Chiagozie Iwu a bouclé un tour de table de pré-amorçage d'un montant et auprès d'investisseurs non dévoilés pour développer un protocole de couverture du risque de change sur le réseau Base, en commençant par la paire cNGN-USDT ; elle revendique plus de 55 millions de dollars d'activité hors chaîne, selon We Are Tech Africa.",
+   "source": {
+    "nom": "We Are Tech Africa",
+    "url": "https://www.wearetech.africa/fr/fils/breves/breves-simple/nigeria-la-start-up-de-cryptomonnaies-ledig-obtient-un-financement-pour-son-offre"
+   }
+  },
   {
    "date": "2026-12-22",
    "nom": "Pesapal",
@@ -368,29 +384,16 @@
    }
   },
   {
-   "date": "2026-12-21",
-   "nom": "Reepeet",
+   "date": "2026-12-22",
+   "nom": "Blaaiz",
    "pays": "Nigeria",
-   "secteur": "edtech / musique et IA",
+   "secteur": "fintech / paiements transfrontaliers et stablecoins",
    "montant": null,
-   "type": "lancement",
-   "texte": "La plateforme fondée par Emmanuel Edili, lancée le 17 décembre à Abuja, propose aux musiciens de reproduire des « appels » musicaux notés par une IA (hauteur, rythme, timbre, expression) ; gratuite pour quatre à six mois avant un système de crédits, elle vise 30 000 à 50 000 utilisateurs en douze mois, sans financement mentionné, selon Techpoint Africa.",
+   "type": "rachat",
+   "texte": "La fintech d'origine nigériane a annoncé le 22 décembre le rachat, conclu en juillet, du canadien Knit, fournisseur d'infrastructures de stablecoins basé à Toronto et enregistré auprès de l'agence canadienne FINTRAC, qui revendique plus de 100 millions de dollars de flux traités ; Blaaiz internalise ainsi portefeuilles, conservation et règlement multiréseaux ; prix non communiqué, selon We Are Tech Africa.",
    "source": {
-    "nom": "Techpoint Africa",
-    "url": "https://techpoint.africa/coverage/nigerian-startup-reepeet-launches/"
-   }
-  },
-  {
-   "date": "2026-12-21",
-   "nom": "Grey (Paycheck)",
-   "pays": "Nigeria",
-   "secteur": "fintech / comptes multidevises et salaires",
-   "montant": null,
-   "type": "lancement",
-   "texte": "La fintech nigériane de paiements transfrontaliers indique que Paycheck, son compte salaire lancé le 28 octobre pour les professionnels payés en dollars, livres ou euros, a traité un million de dollars de paiements lors de son premier mois ; l'offre comprend répartition automatique du salaire et épargne mieux rémunérée, et un tirage mensuel « Double Salary » versant un salaire supplémentaire à cinq utilisateurs, selon Disrupt Africa.",
-   "source": {
-    "nom": "Disrupt Africa",
-    "url": "https://disruptafrica.com/2026/12/21/nigerian-startup-greys-salary-account-paycheck-processes-1m-in-first-month/"
+    "nom": "We Are Tech Africa",
+    "url": "https://www.wearetech.africa/fr/fils/breves/breves-simple/blaaiz-rachete-le-canadien-knit-pour-internaliser-ses-paiements-en-stablecoins"
    }
   },
   {
@@ -554,6 +557,17 @@
  ],
  "afrique_agenda": [
   {
+   "date": "2026-12-26",
+   "date_fin": null,
+   "titre": "GDG Addis DevFest : l'IA agentique au programme",
+   "lieu": "Addis-Abeba, Éthiopie",
+   "texte": "Conférence gratuite du Google Developer Group d'Addis-Abeba, au musée commémoratif de la victoire d'Adwa, consacrée à la conception, à la sécurisation et au passage à l'échelle de solutions d'IA agentique, avec le cloud, la cybersécurité et l'automatisation, selon We Are Tech Africa.",
+   "source": {
+    "nom": "We Are Tech Africa",
+    "url": "https://www.wearetech.africa/fr/fils/breves/breves-une/ethiopie-addis-abeba-accueillera-le-gdg-addis-devfest-consacre-a-lia-agentique"
+   }
+  },
+  {
    "date": "2026-12-31",
    "date_fin": null,
    "titre": "develoPPP Ventures Égypte : clôture des candidatures",
@@ -562,17 +576,6 @@
    "source": {
     "nom": "Disrupt Africa",
     "url": "https://disruptafrica.com/2026/12/17/develoPPP-ventures-launches-in-egypt-with-flat6labs-offering-107k-in-non-dilutive-funding/"
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "date_fin": null,
-   "titre": "develoPPP Ventures Nigeria : clôture des candidatures",
-   "lieu": "Lagos, Nigeria",
-   "texte": "Les start-up nigérianes déjà rentables en chiffre d'affaires, ayant levé au plus 2 millions d'euros, peuvent candidater jusqu'au 31 décembre à un financement non dilutif allant jusqu'à 100 000 euros, accordé en contrepartie d'au moins autant de fonds externes ; programme financé par le ministère allemand de la Coopération (BMZ), mis en œuvre par la GIZ avec GreenTec Capital Partners et Mesh Venture Partners, selon un communiqué publié par Techpoint Africa.",
-   "source": {
-    "nom": "Techpoint Africa (Brand Press)",
-    "url": "https://techpoint.africa/brandpress/developpp-ventures-opens-e100000-funding-window/"
    }
   },
   {
@@ -587,14 +590,14 @@
    }
   },
   {
-   "date": "2027-01-21",
-   "date_fin": null,
-   "titre": "Valternative dévoile ses offres pour flottes d'entreprise",
-   "lieu": "Johannesburg, Afrique du Sud",
-   "texte": "Présentation de quatre nouveaux produits pour les flottes d'entreprise et les véhicules utilitaires légers électriques au nouveau siège de la société, selon Disrupt Africa.",
+   "date": "2027-01-06",
+   "date_fin": "2027-01-08",
+   "titre": "Digital Now : congrès « Humain × IA × Business » à Casablanca",
+   "lieu": "Casablanca, Maroc",
+   "texte": "La 6e édition du congrès organisé par le Club des Dirigeants Maroc, reportée de décembre, se tient à la Foire internationale de Casablanca : conférences, démonstrations d'agents d'IA, ateliers pour les TPME et rencontres d'affaires, puis remise des Digital Now Impact Awards ; raison du report non précisée, selon We Are Tech Africa.",
    "source": {
-    "nom": "Disrupt Africa",
-    "url": "https://disruptafrica.com/2026/12/10/sa-ev-startup-valternative-raises-44m-growth-round/"
+    "nom": "We Are Tech Africa",
+    "url": "https://www.wearetech.africa/fr/fils/breves/breves-simple/le-congres-digital-now-reporte-du-6-au-8-janvier-2027-a-casablanca"
    }
   },
   {

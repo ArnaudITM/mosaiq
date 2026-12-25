@@ -1,5 +1,5 @@
 {
- "maj": "24 décembre 2026, 6h – Hors saison. Classements finaux 2026 conservés (définitifs depuis le rejet, le 12 décembre, du droit de révision de McLaren, selon Autosport). Calendrier 2027 (24 GP) inchangé : essais à Bahreïn du 24 au 27 février, ouverture à Bahreïn du 12 au 14 mars, clôture à Abu Dhabi du 10 au 12 décembre. Correction : selon Formula1.com et Autosport, c'est Alpine qui présentera sa livrée le 17 février à Milan, la veille de la présentation collective de la saison (F1 Live) à l'Unipol Dome. Aucune autre annonce notable les 23 et 24 décembre (Formula1.com, Autosport, RaceFans consultés).",
+ "maj": "25 décembre 2026, 6h – Hors saison. Classements finaux 2026 conservés (définitifs depuis le rejet, le 12 décembre, du droit de révision de McLaren, selon Autosport). Calendrier 2027 (24 GP) revérifié le 25 décembre sur Formula1.com, inchangé : essais à Bahreïn du 24 au 27 février, ouverture à Bahreïn du 12 au 14 mars, clôture à Abu Dhabi du 10 au 12 décembre. Alpine présentera sa livrée le 17 février à Milan, la veille de la présentation collective (F1 Live). Aucune annonce notable les 24 et 25 décembre (Formula1.com, Autosport, RaceFans consultés) ; bilans de fin d'année seulement.",
  "pilotes": [
   {
    "pos": 1,
@@ -389,7 +389,7 @@
    "fait": false
   }
  ],
- "titre": "Alpine présentera sa livrée Gucci le 17 février à Milan, Ferrari toujours sans directeur d'équipe : Alpine dévoilera sa monoplace 2027, l'A527, le 17 février à Milan, la veille de la présentation collective des onze écuries et 22 pilotes, a confirmé mardi Formula1.com ; la soirée F1 Live aura lieu à l'Unipol Dome, selon Autosport. L'écurie, rebaptisée Gucci Racing Alpine Formula One Team, conserve Pierre Gasly et Franco Colapinto ; Flavio Briatore en est le conseiller exécutif et Steve Nielsen le directeur général, selon Formula1.com. Chez Ferrari, le PDG Benedetto Vigna assure l'intérim depuis la démission de Fred Vasseur et a promis un successeur avant la saison 2027, selon Racer. Chez Aston Martin, Andy Cowell quittera l'écurie fin décembre, selon Formula1.com. Les essais d'avant-saison auront lieu à Bahreïn du 24 au 27 février, avant le premier Grand Prix, à Bahreïn, le 14 mars.",
+ "titre": "Antonelli, Red Bull-Ford, Hirakawa : la saison 2026 en chiffres : Kimi Antonelli est devenu le plus jeune champion du monde de l'histoire, titré à quatre Grands Prix de la fin, et a remporté 10 courses, record pour un pilote qui n'avait jamais gagné auparavant (l'ancien était de quatre), selon le bilan statistique publié jeudi par RaceFans. Sa victoire à Monza, partie de la 19e place, est la première d'un Italien à domicile depuis 36 ans. Mercedes a gagné 13 courses et dépasse Ferrari au nombre de victoires comme motoriste (255 contre 251). Red Bull-Ford, vainqueur en Malaisie, est le premier motoriste à gagner dès sa première saison depuis BMW avec Brabham en 1982 ; Racing Bulls signe son meilleur classement (5e). Ryo Hirakawa est le premier pilote depuis 1962 à marquer un point en un seul départ. Prochaine échéance : la livrée Alpine le 17 février à Milan, avant les essais de Bahreïn du 24 au 27 février et le premier Grand Prix, à Bahreïn, le 14 mars.",
  "francais": "Isack Hadjar (Red Bull) a terminé la saison 2026 au 8e rang du championnat avec 130 points, après avoir signé la première pole position de sa carrière au Grand Prix d'Abu Dhabi le 6 décembre, selon Formula1.com et RaceFans. Pierre Gasly (Alpine) achève la saison 10e avec 54 points ; sous contrat jusqu'en 2028, il pilotera l'A527 aux couleurs de Gucci, dont la livrée sera dévoilée à Milan le 17 février, selon Autosport. Esteban Ocon (Haas), qui ne sera pas reconduit en 2027 selon RaceFans, termine 17e avec 7 points.",
  "evolution": {
   "gps": [
@@ -523,6 +523,14 @@
  },
  "sources": [
   {
+   "nom": "RaceFans – La saison 2026 en chiffres (24 déc. 2026)",
+   "url": "https://www.racefans.net/2026/12/24/2026-in-stats-antonellis-achievement-red-bull-fords-triumph-hirakawas-surprise-and-more/"
+  },
+  {
+   "nom": "Formula1.com – calendrier 2027 (consulté le 25 déc. 2026)",
+   "url": "https://www.formula1.com/en/racing/2027"
+  },
+  {
    "nom": "Formula1.com – Alpine annonce la date de son lancement 2027 avec Gucci comme partenaire titre (23 déc. 2026)",
    "url": "https://www.formula1.com/en/latest/article/alpine-announce-2027-season-launch-date-as-they-welcome-gucci-as-title-partner.4L2GWWhQCgY6lv0jqrvBZB"
   },
@@ -533,10 +541,6 @@
   {
    "nom": "RaceFans – Ocon a-t-il été une nouvelle fois lésé par Haas ? (21 déc. 2026)",
    "url": "https://www.racefans.net/2026/12/21/was-ocon-hard-done-by-again-when-haas-moved-early-to-drop-him-for-2027/"
-  },
-  {
-   "nom": "Formula1.com – calendrier 2027 (consulté le 23 déc. 2026)",
-   "url": "https://www.formula1.com/en/racing/2027"
   },
   {
    "nom": "Formula1.com – Andy Cowell quitte Aston Martin, l'équipe annonce une nouvelle recrue (21 déc. 2026)",

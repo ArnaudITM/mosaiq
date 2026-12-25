@@ -1,5 +1,5 @@
 {
- "maj": "24 décembre 2026, vers 5h30 (heure de Paris) – aucun match depuis la fin de la semaine 15 (Chiefs-Patriots, 20-23, lundi 21) ; la semaine 16 s'ouvre jeudi 24 au soir (vendredi 2h15, heure de Paris). Bilans et ordre des équipes selon le classement Sportradar, recoupés avec ESPN et Pro-Football-Reference (Bears devant Lions à 11-3 dans la NFC Nord). Bills (AFC Est), Jaguars (AFC Sud), Panthers (NFC Sud) et 49ers (NFC Ouest) champions de division ; Dolphins, Jets, Ravens, Texans, Colts, Titans, Raiders, Chargers, Cowboys, Eagles, Buccaneers, Falcons, Saints et Cardinals éliminés de la course aux play-offs, selon ESPN et Sportradar. Leaders statistiques selon Pro-Football-Reference (page révisée le 23 décembre au matin). Programme de la semaine 16 et probabilités selon Sportradar ; diffuseurs américains selon FBSchedules (14 déc.). Heure de Paris = heure de l'Est + 6 h.",
+ "maj": "25 décembre 2026, vers 5h30 (heure de Paris) – semaine 16 ouverte jeudi 24 au soir : Eagles-Texans (13-17) intégré. Bilans et ordre des équipes selon le classement Sportradar (Bears devant Lions à 11-3 dans la NFC Nord), recoupés avec Pro-Football-Reference (page du 24 décembre, avant ce match). Bills (AFC Est), Jaguars (AFC Sud), Panthers (NFC Sud) et 49ers (NFC Ouest) champions de division ; Dolphins, Jets, Ravens, Texans, Colts, Titans, Raiders, Chargers, Cowboys, Eagles, Buccaneers, Falcons, Saints et Cardinals éliminés de la course aux play-offs, selon Sportradar. Leaders statistiques selon Pro-Football-Reference (page révisée le 24 décembre à 9h03, heure de l'Est). Programme de la semaine 16 et probabilités selon Sportradar ; diffuseurs américains selon FBSchedules. Heure de Paris = heure de l'Est + 6 h.",
  "divisions": [
   {
    "nom": "AFC Est",
@@ -70,7 +70,7 @@
     },
     {
      "equipe": "Texans",
-     "v": 5,
+     "v": 6,
      "d": 9,
      "n": 0
     },
@@ -141,7 +141,7 @@
     {
      "equipe": "Eagles",
      "v": 4,
-     "d": 10,
+     "d": 11,
      "n": 0
     }
    ]
@@ -328,14 +328,14 @@
     "valeur": 12.5
    },
    {
+    "joueur": "Will Anderson Jr.",
+    "equipe": "Texans",
+    "valeur": 12.5
+   },
+   {
     "joueur": "Greg Rousseau",
     "equipe": "Bills",
     "valeur": 12.0
-   },
-   {
-    "joueur": "Will Anderson Jr.",
-    "equipe": "Texans",
-    "valeur": 11.5
    },
    {
     "joueur": "Carl Granderson",
@@ -345,6 +345,27 @@
   ]
  },
  "derniers": [
+  {
+   "date": "2026-12-24",
+   "dom": "Eagles",
+   "ext": "Texans",
+   "score_dom": 13,
+   "score_ext": 17
+  },
+  {
+   "date": "2026-12-24",
+   "dom": "Eagles",
+   "ext": "Texans",
+   "score_dom": 13,
+   "score_ext": 17
+  },
+  {
+   "date": "2026-12-24",
+   "dom": "Eagles",
+   "ext": "Texans",
+   "score_dom": 13,
+   "score_ext": 17
+  },
   {
    "date": "2026-12-21",
    "dom": "Chiefs",
@@ -428,39 +449,11 @@
    "ext": "Ravens",
    "score_dom": 13,
    "score_ext": 13
-  },
-  {
-   "date": "2026-12-20",
-   "dom": "Texans",
-   "ext": "Jaguars",
-   "score_dom": 10,
-   "score_ext": 16
-  },
-  {
-   "date": "2026-12-19",
-   "dom": "Bills",
-   "ext": "Bears",
-   "score_dom": 34,
-   "score_ext": 28
-  },
-  {
-   "date": "2026-12-19",
-   "dom": "Eagles",
-   "ext": "Seahawks",
-   "score_dom": 17,
-   "score_ext": 25
   }
  ],
  "a_venir": {
-  "semaine": "Semaine 16 (jeudi 24 au lundi 28 décembre, heure de l'Est) – dates et heures de Paris",
+  "semaine": "Semaine 16 (suite, vendredi 25 au lundi 28 décembre, heure de l'Est) – dates et heures de Paris",
   "matchs": [
-   {
-    "date": "2026-12-25",
-    "heure_paris": "02:15",
-    "dom": "Eagles",
-    "ext": "Texans",
-    "tv_us": "Prime Video (TNF)"
-   },
    {
     "date": "2026-12-25",
     "heure_paris": "19:00",
@@ -571,18 +564,18 @@
  },
  "infos": [
   {
-   "titre": "Houston favori à Philadelphie en ouverture de la semaine 16",
-   "texte": "La semaine 16 débute jeudi 24 décembre au soir (vendredi 2h15, heure de Paris) avec Eagles-Texans, diffusé par Prime Video aux États-Unis selon FBSchedules ; Houston est donné vainqueur à 76,2 % par les probabilités Sportradar. Les deux équipes, à 4-10 et 5-9, sont éliminées de la course aux play-offs, selon ESPN. La semaine s'achève lundi 28 avec Lions-Giants (mardi 2h15, heure de Paris) sur ESPN et ABC.",
+   "titre": "Houston gagne à Philadelphie dans la dernière minute",
+   "texte": "Les Texans ont battu les Eagles 17-13 jeudi soir en ouverture de la semaine 16, grâce à une passe de touchdown de 29 yards de C.J. Stroud vers Marvin Harrison Jr. à 55 secondes de la fin, selon la feuille de match Sportradar. Philadelphie menait 13-10 après deux field goals de Jake Elliott. Stroud a complété 16 passes sur 28 pour 114 yards et 2 touchdowns ; Tanner McKee (14 sur 26, 119 yards) a été sacké trois fois, dont une par Will Anderson Jr. Les deux équipes, désormais à 6-9 et 4-11, sont éliminées de la course aux play-offs.",
    "source": {
-    "nom": "Sportradar – fil de données NFL (classements, scores, programme et probabilités, consultés le 24 déc. 2026 vers 5h30)",
+    "nom": "Sportradar – fil de données NFL (classements, scores, feuille de match, programme et probabilités, consultés le 25 déc. 2026 vers 5h20)",
     "url": "https://www.nfl.com/standings/league/2026/reg"
    }
   },
   {
    "titre": "Trois matchs le jour de Noël, dont deux sur Netflix",
-   "texte": "Le 25 décembre, Chicago reçoit Green Bay (19h, heure de Paris) et Denver reçoit Buffalo (22h30), deux matchs diffusés par Netflix aux États-Unis, puis Seattle accueille les Rams (samedi 2h15) sur Fox, selon FBSchedules. Les Bears sont favoris à 62,3 %, les Bills à 61,8 % et les Seahawks à 64,8 %, selon Sportradar. Chicago et Detroit (11-3) se partagent la tête de la NFC Nord devant Minnesota (10-4) ; Denver (11-3) devance Kansas City (9-5) dans l'AFC Ouest.",
+   "texte": "Le 25 décembre, Chicago reçoit Green Bay (19h, heure de Paris) et Denver reçoit Buffalo (22h30), deux matchs diffusés par Netflix aux États-Unis, puis Seattle accueille les Rams (samedi 2h15) sur Fox, selon FBSchedules. Les Bears sont favoris à 62,3 %, les Bills à 61,4 % et les Seahawks à 64,6 %, selon Sportradar. Chicago et Detroit (11-3) se partagent la tête de la NFC Nord devant Minnesota (10-4) ; Denver (11-3) devance Kansas City (9-5) dans l'AFC Ouest.",
    "source": {
-    "nom": "FBSchedules – NFL Schedule 2026: Week 16 TV slate finalized (14 déc. 2026)",
+    "nom": "FBSchedules – NFL Schedule 2026: Week 16 TV slate finalized (consulté le 25 déc. 2026)",
     "url": "https://fbschedules.com/nfl-schedule-2026-week-16-tv-slate-finalized/"
    }
   },
@@ -596,24 +589,20 @@
   },
   {
    "titre": "Quatorze équipes déjà éliminées",
-   "texte": "Selon le classement d'ESPN, quatorze équipes ne peuvent plus se qualifier pour les play-offs à trois journées de la fin de la saison régulière, dont Miami (1-13), les Chargers (2-12) et Tennessee (3-11). Buffalo (12-2), Jacksonville (10-4), Carolina (8-6) et San Francisco (13-1) ont déjà remporté leur division. Dans l'AFC, Cincinnati (9-5), Pittsburgh (8-5-1), Cleveland (8-6), New England (8-6) et Kansas City (9-5) restent en lice.",
+   "texte": "Selon le classement d'ESPN, quatorze équipes ne peuvent plus se qualifier pour les play-offs à moins de trois journées de la fin de la saison régulière, dont Miami (1-13), les Chargers (2-12) et Tennessee (3-11). Buffalo (12-2), Jacksonville (10-4), Carolina (8-6) et San Francisco (13-1) ont déjà remporté leur division. Dans l'AFC, Cincinnati (9-5), Pittsburgh (8-5-1), Cleveland (8-6), New England (8-6) et Kansas City (9-5) restent en lice.",
    "source": {
-    "nom": "ESPN – NFL standings 2026 (consulté le 24 déc. 2026)",
-    "url": "https://www.espn.com/nfl/standings"
+    "nom": "Sportradar – classement NFL (consulté le 25 déc. 2026)",
+    "url": "https://www.nfl.com/standings/league/2026/reg"
    }
   }
  ],
  "sources": [
   {
-   "nom": "Sportradar – fil de données NFL (classements, scores, programme et probabilités, consultés le 24 déc. 2026 vers 5h30)",
+   "nom": "Sportradar – fil de données NFL (classements, scores, feuille de match, programme et probabilités, consultés le 25 déc. 2026 vers 5h20)",
    "url": "https://www.nfl.com/standings/league/2026/reg"
   },
   {
-   "nom": "ESPN – NFL standings 2026 (consulté le 24 déc. 2026)",
-   "url": "https://www.espn.com/nfl/standings"
-  },
-  {
-   "nom": "FBSchedules – NFL Schedule 2026: Week 16 TV slate finalized (14 déc. 2026)",
+   "nom": "FBSchedules – NFL Schedule 2026: Week 16 TV slate finalized (consulté le 25 déc. 2026)",
    "url": "https://fbschedules.com/nfl-schedule-2026-week-16-tv-slate-finalized/"
   },
   {
@@ -621,18 +610,18 @@
    "url": "https://www.rotoballer.com/?p=2027896"
   },
   {
-   "nom": "Pro-Football-Reference – saison 2026 (page révisée le 23 déc. 2026)",
+   "nom": "Pro-Football-Reference – saison 2026 (page révisée le 24 déc. 2026)",
    "url": "https://www.pro-football-reference.com/years/2026/"
   },
   {
-   "nom": "Pro-Football-Reference – passes 2026 (page révisée le 21 déc. 2026)",
-   "url": "https://www.pro-football-reference.com/years/2026/passing.htm"
+   "nom": "ESPN – NFL standings 2026 (consulté le 24 déc. 2026)",
+   "url": "https://www.espn.com/nfl/standings"
   }
  ],
  "a_verifier": [
-  "Leaders : seuls les n°1 (Burrow 4 016, Gibbs 1 470, Smith-Njigba 1 613) ont été relus sur la page du 23 décembre ; les autres valeurs et les sacks reprennent les éditions précédentes (aucun match joué depuis).",
-  "Titularisation de Will Howard : information de presse (RotoBaller d'après Tom Pelissero, 21 déc.), non confirmée officiellement par les Steelers.",
-  "Diffuseurs selon FBSchedules (14 déc.) ; probabilités Sportradar susceptibles d'évoluer.",
-  "Numérotation : week-end des 19-21 décembre = semaine 15, Noël = semaine 16, selon Sportradar et FBSchedules (la consigne mentionnait semaine 17)."
+  "Leaders : seuls les n°1 (Burrow 4 016, Gibbs 1 470, Smith-Njigba 1 613) ont été relus sur la page Pro-Football-Reference du 24 décembre ; autres valeurs reprises des éditions précédentes. Sack de Will Anderson Jr. contre les Eagles ajouté d'après la feuille de match Sportradar (12,5 au total, calcul Mosaiq).",
+  "Eagles-Texans : résultat selon le seul fil Sportradar ; aucun compte rendu de presse consulté (pages NFL.com et Fox Sports encore en version d'avant-match).",
+  "Titularisation de Will Howard à Pittsburgh : information de presse (RotoBaller d'après Tom Pelissero, 21 déc.), non confirmée officiellement.",
+  "Numérotation : Noël = semaine 16 selon Sportradar et FBSchedules (la consigne mentionnait semaine 17)."
  ]
 }

@@ -1,5 +1,5 @@
 {
- "maj": "24 décembre 2026",
+ "maj": "25 décembre 2026",
  "competitions": [
   {
    "id": "ligue-1",
@@ -205,7 +205,7 @@
      "ext": "Chelsea"
     }
    ],
-   "note": "Aucun match de Premier League depuis lundi 21 décembre (Chelsea 0-2 Aston Villa, doublé d'Alysson, selon Foot Mercato). Arsenal (37 points) compte six points d'avance sur Man City (31) et sept sur Brighton (30) ; Man United est dernier (11). Programme du Boxing Day et de la 18e journée complète (29-30 décembre, heure de Paris) selon Maxifoot et Football Web Pages. Liverpool se déplace à Hull sans Hugo Ekitike, toujours en rééducation après sa rupture du tendon d'Achille et attendu vers la mi-février, selon Maxifoot (conférence de presse d'Andoni Iraola, 23 décembre). Coupe de la Ligue : demi-finales Everton-Man City et Liverpool-Crystal Palace, aller le 11 janvier et retour le 1er février, finale le 21 mars à Wembley, selon Sports Illustrated."
+   "note": "Aucun match de Premier League depuis lundi 21 décembre (Chelsea 0-2 Aston Villa, doublé d'Alysson, selon Foot Mercato). Arsenal (37 points) compte six points d'avance sur Man City (31) et sept sur Brighton (30) ; Man United est dernier (11). Aucun match des grands championnats européens n'est programmé le 25 décembre, selon Foot Mercato. Programme du Boxing Day et de la 18e journée complète (29-30 décembre, heure de Paris) selon Maxifoot et Football Web Pages. Liverpool se déplace à Hull sans Hugo Ekitike, toujours en rééducation après sa rupture du tendon d'Achille et attendu vers la mi-février, selon Maxifoot (conférence de presse d'Andoni Iraola, 23 décembre). Coupe de la Ligue : demi-finales Everton-Man City et Liverpool-Crystal Palace, aller le 11 janvier et retour le 1er février, finale le 21 mars à Wembley, selon Sports Illustrated."
   },
   {
    "id": "liga",
@@ -544,6 +544,14 @@
   }
  ],
  "sources": [
+  {
+   "nom": "Foot Mercato – programme du samedi 26 décembre 2026 (Premier League, Boxing Day)",
+   "url": "https://www.footmercato.net/live/2026-12-26"
+  },
+  {
+   "nom": "Foot Mercato – matchs du vendredi 25 décembre 2026 (aucun match des grands championnats)",
+   "url": "https://www.footmercato.net/live/2026-12-25"
+  },
   {
    "nom": "Foot Mercato – résultats du mardi 22 décembre 2026 (Inter 1-2 Lazio, Supercoupe d'Italie)",
    "url": "https://www.footmercato.net/live/2026-12-22"

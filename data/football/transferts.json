@@ -1,5 +1,5 @@
 {
- "maj": "24 décembre 2026",
+ "maj": "25 décembre 2026",
  "fenetre": "Mercato d'hiver : ouverture le 1er janvier 2027 (dates selon les pays)",
  "dates_fenetre": [
   {
@@ -32,6 +32,76 @@
   }
  ],
  "items": [
+  {
+   "joueur": "Piero Hincapié",
+   "de": "Arsenal",
+   "vers": "Arsenal",
+   "championnat": "premier-league",
+   "type": "prolongation",
+   "statut": "officiel",
+   "texte": "Arsenal a annoncé mercredi 23 décembre, par une courte vidéo publiée sur ses réseaux sociaux, la prolongation d'un an du défenseur équatorien de 24 ans, selon Maxifoot. Son contrat initial courait sur cinq ans ; la nouvelle échéance n'est pas précisée. Les médias britanniques évoquent une nette revalorisation salariale, selon la même source.",
+   "source": {
+    "nom": "Maxifoot (d'après Arsenal)",
+    "url": "https://news.maxifoot.fr/arsenal/hincapie-deja-prolonge-off-foot-470149.htm"
+   },
+   "date": "2026-12-23"
+  },
+  {
+   "joueur": "Marc Bernal",
+   "de": "Barça",
+   "vers": "Barça",
+   "championnat": "liga",
+   "type": "prolongation",
+   "statut": "officiel",
+   "texte": "Le FC Barcelone a annoncé mercredi 23 décembre sur X la prolongation du milieu de 19 ans (12 matchs de Liga cette saison) jusqu'en 2031, au lieu de 2029, selon Maxifoot. Sa clause libératoire serait portée à 500 millions d'euros, selon les médias catalans cités par Maxifoot.",
+   "source": {
+    "nom": "Maxifoot (d'après le FC Barcelone)",
+    "url": "https://news.maxifoot.fr/barca/bernal-a-prolonge-off-foot-470146.htm"
+   },
+   "date": "2026-12-23"
+  },
+  {
+   "joueur": "Anthony Barry",
+   "de": "Angleterre (adjoint de Thomas Tuchel)",
+   "vers": "Ipswich",
+   "championnat": "premier-league",
+   "type": "entraîneur",
+   "statut": "avancé",
+   "texte": "L'adjoint de Thomas Tuchel en sélection anglaise, 40 ans, sans expérience d'entraîneur principal, est le seul candidat avec lequel Ipswich discute pour succéder à Gary O'Neil, limogé le 20 décembre, et les négociations avancent, selon The Athletic cité par Maxifoot (23 décembre). Il est sous contrat avec la Fédération anglaise jusqu'en 2028, selon TEAMtalk ; aucune annonce officielle constatée. Ipswich (19e) reçoit Brentford samedi.",
+   "source": {
+    "nom": "Maxifoot (d'après The Athletic)",
+    "url": "https://news.maxifoot.fr/ipswich/un-adjoint-de-tuchel-attendu-foot-470125.htm"
+   },
+   "date": "2026-12-23"
+  },
+  {
+   "joueur": "Lamine Camara",
+   "de": "Monaco",
+   "vers": "Liverpool",
+   "championnat": "ligue-1",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Liverpool serait le club le plus avancé pour le milieu sénégalais de 22 ans (21 matchs, 2 buts cette saison) et a contacté son entourage, sans avoir tranché entre un transfert en janvier ou l'été prochain, selon Fabrizio Romano cité par Maxifoot (23 décembre). Monaco souhaite le garder jusqu'en juin sans exclure une vente cet hiver ; son prix est estimé à 70 millions d'euros.",
+   "source": {
+    "nom": "Maxifoot (d'après Fabrizio Romano)",
+    "url": "https://news.maxifoot.fr/monaco/liverpool-veut-recuperer-camara-foot-470124.htm"
+   },
+   "date": "2026-12-23"
+  },
+  {
+   "joueur": "Arnau Ortiz",
+   "de": "Atlético",
+   "vers": "OL",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "L'OL s'est renseigné sur un prêt cet hiver de l'ailier espagnol de 25 ans, également suivi par le Celta, Valence et la Lazio, selon Matteo Moretto cité par Maxifoot (23 décembre). La tendance serait toutefois à un maintien à l'Atlético de Madrid, selon la même source.",
+   "source": {
+    "nom": "Maxifoot (d'après Matteo Moretto)",
+    "url": "https://news.maxifoot.fr/lyon/une-approche-pour-arnau-ortiz-foot-470127.htm"
+   },
+   "date": "2026-12-23"
+  },
   {
    "joueur": "Gianluca Prestianni",
    "de": "Benfica",
@@ -117,20 +187,6 @@
    "date": "2026-12-23"
   },
   {
-   "joueur": "Rayan Aït-Nouri",
-   "de": "Man City",
-   "vers": "",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "L'Atlético de Madrid et l'AS Roma suivent le joueur, qui n'a pas joué une minute de Premier League cette saison, selon Sky Sports cité par Foot Mercato (23 décembre). Manchester City étudierait une offre jugée satisfaisante ; la Juventus et l'AC Milan s'intéressent aussi au joueur, selon la même source.",
-   "source": {
-    "nom": "Foot Mercato (d'après Sky Sports)",
-    "url": "https://www.footmercato.net/a2849990689063358088-manchester-city-deux-nouveaux-pretendants-pour-rayan-ait-nouri"
-   },
-   "date": "2026-12-23"
-  },
-  {
    "joueur": "Gianluigi Donnarumma",
    "de": "Man City",
    "vers": "",
@@ -141,20 +197,6 @@
    "source": {
     "nom": "Foot Mercato (d'après Sky Sport)",
     "url": "https://www.footmercato.net/a6845597558256011482-le-bayern-munich-a-pris-une-decision-radicale-concernant-gianluigi-donnarumma"
-   },
-   "date": "2026-12-23"
-  },
-  {
-   "joueur": "Gustavo Varela",
-   "de": "Monza",
-   "vers": "Tottenham",
-   "championnat": "serie-a",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Tottenham s'intéresse à l'attaquant de 21 ans, recruté l'été dernier par Monza auprès de Benfica pour environ 2,5 millions d'euros et désormais évalué à 35 millions, selon le Corriere dello Sport cité par Foot Mercato (23 décembre). Aucune offre n'est mentionnée.",
-   "source": {
-    "nom": "Foot Mercato (d'après le Corriere dello Sport)",
-    "url": "https://www.footmercato.net/a1381225743413334216-tottenham-prepare-un-joli-cadeau-a-35-meur-pour-roberto-de-zerbi"
    },
    "date": "2026-12-23"
   },
@@ -173,20 +215,6 @@
    "date": "2026-12-22"
   },
   {
-   "joueur": "Roberto Martínez",
-   "de": "",
-   "vers": "États-Unis (sélection)",
-   "championnat": "",
-   "type": "entraîneur",
-   "statut": "officiel",
-   "texte": "La Fédération américaine (US Soccer) a annoncé lundi 21 décembre la nomination de l'entraîneur espagnol de 53 ans à la tête de la sélection masculine, jusqu'à la Coupe du monde 2030, selon Foot Mercato. Il succède à Mauricio Pochettino, parti en novembre à Manchester United ; ses débuts sont prévus le 25 mars à Los Angeles contre le Mexique, en demi-finale de la Ligue des nations de la Concacaf.",
-   "source": {
-    "nom": "Foot Mercato (d'après US Soccer)",
-    "url": "https://www.footmercato.net/a7395938458309328089-roberto-martinez-est-le-nouveau-selectionneur-des-etats-unis"
-   },
-   "date": "2026-12-21"
-  },
-  {
    "joueur": "Nico O'Reilly",
    "de": "Man City",
    "vers": "Man City",
@@ -199,34 +227,6 @@
     "url": "https://www.footmercato.net/a7494525884735383855-manchester-city-blinde-sa-pepite-nico-oreilly"
    },
    "date": "2026-12-22"
-  },
-  {
-   "joueur": "Ousmane Dembélé et Khvicha Kvaratskhelia",
-   "de": "PSG",
-   "vers": "PSG",
-   "championnat": "ligue-1",
-   "type": "prolongation",
-   "statut": "avancé",
-   "texte": "Le PSG aurait trouvé un accord de principe pour prolonger Ousmane Dembélé jusqu'en 2029 (plus une année en option) et Khvicha Kvaratskhelia jusqu'en 2032, selon RMC Sport cité par Foot Mercato (17 décembre, mis à jour le 18). Les annonces sont attendues avant les fêtes, selon la même source ; aucune officialisation constatée.",
-   "source": {
-    "nom": "Foot Mercato (d'après RMC Sport)",
-    "url": "https://www.footmercato.net/a6557652186015922071-le-psg-prepare-un-enorme-cadeau-de-noel-avec-les-prolongations-de-dembele-et-kvaratskhelia"
-   },
-   "date": "2026-12-18"
-  },
-  {
-   "joueur": "Gary O'Neil",
-   "de": "Ipswich",
-   "vers": "",
-   "championnat": "premier-league",
-   "type": "entraîneur",
-   "statut": "officiel",
-   "texte": "Ipswich Town a annoncé dimanche soir mettre fin « avec effet immédiat » au contrat de son entraîneur, ancien du RC Strasbourg, quelques heures après la défaite 4-0 à Brighton, la dixième du promu en Premier League, selon Foot Mercato. Ipswich est 19e ; aucun successeur ni intérim annoncé dans l'article.",
-   "source": {
-    "nom": "Foot Mercato (d'après Ipswich Town)",
-    "url": "https://www.footmercato.net/a7666768110952946322-lancien-entraineur-de-strasbourg-gary-oneil-vire-dipswich-town"
-   },
-   "date": "2026-12-20"
   }
  ]
 }

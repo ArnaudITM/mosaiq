@@ -1,6 +1,6 @@
 {
  "top14": {
-  "maj": "24 décembre 2026, 6h – classement après la 12e journée (19-20 décembre, saison 2026-2027), dernière journée jouée ; aucune rencontre depuis. La page classement de la LNR confirme « J12 » mais son tableau n'est pas lisible : chiffres repris de RugbyPass (relevé du 23 décembre). La 13e journée se joue intégralement le dimanche 27 décembre (programme revérifié sur top14.lnr.fr le 24 décembre). 14e journée le week-end du 2 janvier, selon RugbyPass.",
+  "maj": "25 décembre 2026, 6h – classement après la 12e journée (19-20 décembre, saison 2026-2027), dernière journée jouée ; aucune rencontre depuis. La page classement de la LNR confirme « J12 » (consultée le 25 décembre) mais son tableau n'est pas lisible : chiffres repris de RugbyPass (relevé du 23 décembre). La 13e journée, dernière de la phase aller, se joue intégralement le dimanche 27 décembre (programme LNR) ; 14e journée le week-end du 2 janvier, selon RugbyPass.",
   "classement": [
    {
     "pos": 1,
@@ -178,7 +178,7 @@
   }
  },
  "tests": {
-  "nom": "Championnat des nations 2026 (Nations Championship)",
+  "nom": "Championnat des nations 2026 (bilan) · Tournoi des Six Nations 2027 à venir",
   "resultats": [
    {
     "date": "4 juillet 2026",
@@ -223,10 +223,77 @@
     "score": "40-34"
    }
   ],
-  "a_venir": [],
-  "texte": "Le XV de France a remporté le premier Championnat des nations en battant l'Afrique du Sud 40-34 dimanche 29 novembre à Twickenham, selon Sky Sports et ABC News : menés après un retour sud-africain en seconde période, les Bleus l'ont emporté sur un essai de Théo Attissogbe dans le temps additionnel. Thomas Ramos a réussi quatre transformations et quatre pénalités, selon Sky Sports. Bilan des Bleus dans la compétition : six victoires et une défaite (34-32 en Nouvelle-Zélande en juillet)."
+  "a_venir": [
+   {
+    "date": "samedi 6 février 2027",
+    "heure_paris": "17h40",
+    "dom": "France",
+    "ext": "Pays de Galles",
+    "lieu": "Stade de France"
+   },
+   {
+    "date": "dimanche 14 février 2027",
+    "heure_paris": "16h10",
+    "dom": "Angleterre",
+    "ext": "France",
+    "lieu": "Twickenham"
+   },
+   {
+    "date": "dimanche 21 février 2027",
+    "heure_paris": "16h10",
+    "dom": "France",
+    "ext": "Écosse",
+    "lieu": "Stade de France"
+   },
+   {
+    "date": "samedi 6 mars 2027",
+    "heure_paris": "15h10",
+    "dom": "Italie",
+    "ext": "France"
+   },
+   {
+    "date": "samedi 13 mars 2027",
+    "heure_paris": "21h10",
+    "dom": "Irlande",
+    "ext": "France",
+    "lieu": "Dublin"
+   }
+  ],
+  "texte": "Le XV de France a remporté le premier Championnat des nations en battant l'Afrique du Sud 40-34 dimanche 29 novembre à Twickenham, selon Sky Sports et ABC News : menés après un retour sud-africain en seconde période, les Bleus l'ont emporté sur un essai de Théo Attissogbe dans le temps additionnel. Thomas Ramos a réussi quatre transformations et quatre pénalités, selon Sky Sports. Bilan des Bleus dans la compétition : six victoires et une défaite (34-32 en Nouvelle-Zélande en juillet). Prochaine échéance : le Tournoi des Six Nations 2027, que les Bleus, double tenants du titre, ouvriront le 6 février au Stade de France contre le pays de Galles, avant le Crunch à Twickenham le 14 février et une dernière journée à Dublin le 13 mars, selon le calendrier publié par Planet Rugby (heures de Paris converties depuis l'heure de Londres)."
  },
  "infos": [
+  {
+   "titre": "Toulouse sans Barassi face à Toulon, retour de François Cros",
+   "texte": "Le centre Pierre-Louis Barassi, victime samedi 19 décembre de la quatrième commotion de sa carrière lors de la défaite au Stade de France face au Stade Français (32-28), sera absent « assez longtemps », a indiqué un membre du staff à La Dépêche du Midi, cité par RugbyPass ; il doit consulter un neurologue. Rodrigue Neti et Paul Graou (mollet) manqueront aussi la réception de Toulon dimanche (21h05), mais François Cros, 32 ans, ménagé la semaine passée, fait son retour dans le groupe.",
+   "source": {
+    "nom": "RugbyPass – Toulouse sans Barassi, mais avec François Cros (24 déc. 2026)",
+    "url": "https://www.rugbypass.com/fr/news/barassi-retour-franois-cros-toulouse/"
+   }
+  },
+  {
+   "titre": "Bordeaux-Bègles : Jalibert devrait jouer à Castres",
+   "texte": "Ménagé lors de la défaite contre Pau (7-30) en raison d'une gêne aux ischio-jambiers, l'ouvreur Matthieu Jalibert s'est entraîné normalement mercredi et devrait être aligné dimanche à Castres, associé à Maxime Lucu, selon RugbyPass. Tom Willis et Jefferson Poirot seront au repos ; Nicolas Depoortere (fracture du plancher orbital) et Yoram Moefana (genou) sont forfait, tandis que l'arrière Romain Buros, absent depuis une commotion le 8 novembre, pourrait faire son retour.",
+   "source": {
+    "nom": "RugbyPass – Castres-UBB : Jalibert devrait être là (24 déc. 2026)",
+    "url": "https://www.rugbypass.com/fr/news/jalibert-retour-bordeaux-castres/"
+   }
+  },
+  {
+   "titre": "La Rochelle veut réagir à Vannes après sa défaite contre Castres",
+   "texte": "Battu à domicile par Castres (12-25) lors de la 12e journée, le Stade Rochelais se déplace à Vannes dimanche pour la dernière journée de la phase aller. Le capitaine Grégory Alldritt promet « une belle image » et assure qu'« il n'y a pas de joueurs qui viennent juste pour prendre leur salaire », selon RugbyPass. Paul Boudehent, Alexandre Kaddouri et Levani Botia font leur retour ; Jack Nowell est incertain (« 50-50 », selon Ronan O'Gara) et Will Skelton pourrait ne pas revenir avant fin janvier.",
+   "source": {
+    "nom": "RugbyPass – Alldritt promet une belle image à Vannes (24 déc. 2026)",
+    "url": "https://www.rugbypass.com/fr/news/alldritt-crever-abces-la-rochelle-vannes/"
+   }
+  },
+  {
+   "titre": "XV de France : la FFR officialise la séparation avec William Servat",
+   "texte": "La Fédération française de rugby et William Servat, entraîneur des avants du XV de France depuis sept ans, ont conclu un accord à l'amiable pour mettre fin à sa mission, selon un communiqué de la FFR publié mercredi 23 décembre, rapporte RugbyPass. Il ne sera pas remplacé à moins d'un an de la Coupe du monde ; Laurent Sempéré, qui partageait le secteur avec lui, devrait voir son rôle élargi. Le communiqué ne détaille pas les raisons du départ, attribué au souhait de Fabien Galthié de « faire évoluer son organisation » ; le sélectionneur doit s'exprimer début 2027.",
+   "source": {
+    "nom": "RugbyPass – La FFR entérine la séparation avec William Servat (23 déc. 2026)",
+    "url": "https://www.rugbypass.com/fr/news/la-ffr-enterine-la-separation-avec-william-servat-et-esquisse-des-regrets-sur-la-maniere/"
+   }
+  },
   {
    "titre": "Racing 92 : Hassane Kolingar met fin à sa carrière à 28 ans",
    "texte": "Le pilier gauche du Racing 92 Hassane Kolingar, 28 ans, a annoncé mercredi la fin de sa carrière dans une vidéo publiée sur ses réseaux sociaux, après un deuxième accident cardiaque survenu à l'issue du match contre Perpignan le 3 octobre, selon RugbyPass. Trois fois international (2020-2021), il avait déjà été éloigné des terrains six mois après un premier accident en juillet 2024. « Je ne voulais pas que ma fille grandisse sans père », a-t-il déclaré à Midi Olympique, cité par RugbyPass. Le club doit lui rendre hommage dimanche avant le derby contre le Stade Français.",
@@ -502,7 +569,27 @@
  ],
  "sources": [
   {
-   "nom": "LNR – Top 14 2026-2027 : classement, J12 (consulté le 24 déc. 2026)",
+   "nom": "RugbyPass – Toulouse sans Barassi, mais avec François Cros (24 déc. 2026)",
+   "url": "https://www.rugbypass.com/fr/news/barassi-retour-franois-cros-toulouse/"
+  },
+  {
+   "nom": "RugbyPass – Castres-UBB : Jalibert devrait être là (24 déc. 2026)",
+   "url": "https://www.rugbypass.com/fr/news/jalibert-retour-bordeaux-castres/"
+  },
+  {
+   "nom": "RugbyPass – Alldritt promet une belle image à Vannes (24 déc. 2026)",
+   "url": "https://www.rugbypass.com/fr/news/alldritt-crever-abces-la-rochelle-vannes/"
+  },
+  {
+   "nom": "RugbyPass – La FFR entérine la séparation avec William Servat (23 déc. 2026)",
+   "url": "https://www.rugbypass.com/fr/news/la-ffr-enterine-la-separation-avec-william-servat-et-esquisse-des-regrets-sur-la-maniere/"
+  },
+  {
+   "nom": "Planet Rugby – Calendrier du Tournoi des Six Nations 2027",
+   "url": "https://www.planetrugby.com/news/six-nations-fixtures-confirmed-for-2027-with-ireland-opening-and-closing-the-tournament-and-le-crunch-pencilled-in-for-a-valentines-day-sunday-roast"
+  },
+  {
+   "nom": "LNR – Top 14 2026-2027 : classement, J12 (consulté le 25 déc. 2026)",
    "url": "https://top14.lnr.fr/classement"
   },
   {
@@ -810,5 +897,5 @@
    "url": "https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures"
   }
  ],
- "maj": "24 décembre 2026"
+ "maj": "25 décembre 2026"
 }
