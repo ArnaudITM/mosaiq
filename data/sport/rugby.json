@@ -1,6 +1,6 @@
 {
  "top14": {
-  "maj": "25 décembre 2026, 6h – classement après la 12e journée (19-20 décembre, saison 2026-2027), dernière journée jouée ; aucune rencontre depuis. La page classement de la LNR confirme « J12 » (consultée le 25 décembre) mais son tableau n'est pas lisible : chiffres repris de RugbyPass (relevé du 23 décembre). La 13e journée, dernière de la phase aller, se joue intégralement le dimanche 27 décembre (programme LNR) ; 14e journée le week-end du 2 janvier, selon RugbyPass.",
+  "maj": "26 décembre 2026, 6h – classement après la 12e journée (19-20 décembre, saison 2026-2027), dernière journée jouée ; aucune rencontre depuis (classement inchangé). Le calendrier de la LNR, consulté le 26 décembre, confirme que la 13e journée, dernière de la phase aller, se joue intégralement le dimanche 27 décembre (aucun match les 26 et 28) ; 14e journée le week-end du 2 janvier, selon RugbyPass.",
   "classement": [
    {
     "pos": 1,
@@ -262,6 +262,30 @@
   "texte": "Le XV de France a remporté le premier Championnat des nations en battant l'Afrique du Sud 40-34 dimanche 29 novembre à Twickenham, selon Sky Sports et ABC News : menés après un retour sud-africain en seconde période, les Bleus l'ont emporté sur un essai de Théo Attissogbe dans le temps additionnel. Thomas Ramos a réussi quatre transformations et quatre pénalités, selon Sky Sports. Bilan des Bleus dans la compétition : six victoires et une défaite (34-32 en Nouvelle-Zélande en juillet). Prochaine échéance : le Tournoi des Six Nations 2027, que les Bleus, double tenants du titre, ouvriront le 6 février au Stade de France contre le pays de Galles, avant le Crunch à Twickenham le 14 février et une dernière journée à Dublin le 13 mars, selon le calendrier publié par Planet Rugby (heures de Paris converties depuis l'heure de Londres)."
  },
  "infos": [
+  {
+   "titre": "Racing 92 : dernier match à l'Arena face au Stade Français",
+   "texte": "Le derby Racing 92-Stade Français de dimanche 27 décembre (18h05, selon la LNR) sera le dernier match du Racing à Paris La Défense Arena, vendue par Jacky Lorenzetti à l'organisateur de concerts Live Nation, rapporte RugbyPass. Le club retournera au stade Yves-du-Manoir de Colombes, dont la rénovation doit s'achever en fin de saison, et jouera d'ici là à Créteil, Lille et Strasbourg. Le Racing a gagné environ 75 % de ses matchs à l'Arena, selon le site.",
+   "source": {
+    "nom": "RugbyPass – Le Racing 92 et l'Arena : bilan d'une aventure mitigée (25 déc. 2026)",
+    "url": "https://www.rugbypass.com/fr/news/racing-92-depart-arena-nanterre/"
+   }
+  },
+  {
+   "titre": "Kyle Sinckler quittera Toulon pour les Saracens",
+   "texte": "Le pilier international anglais Kyle Sinckler, 33 ans, rejoindra les Saracens pour la saison 2027-2028, ont annoncé les Londoniens jeudi 24 décembre, selon RugbyPass. Il avait refusé une prolongation à Toulon jusqu'en 2029 ; son retour en Angleterre le rend de nouveau sélectionnable avec le XV de la Rose avant la Coupe du monde 2027 en Australie. Sinckler compte 68 sélections et a disputé dix matchs avec le RCT cette saison.",
+   "source": {
+    "nom": "RugbyPass – « Toulon m'a rendu plus fort » : Kyle Sinckler signe aux Saracens (25 déc. 2026)",
+    "url": "https://www.rugbypass.com/fr/news/kyle-sinckler-toulon-saracens-2/"
+   }
+  },
+  {
+   "titre": "La Rochelle : Alldritt promet « une belle image » à Vannes",
+   "texte": "Battu 25-12 à domicile par Castres lors de la 12e journée, La Rochelle se déplace à Vannes dimanche 27 décembre (16h). Le capitaine Grégory Alldritt a évoqué une réunion à 7 heures du matin le lendemain de la défaite pour « crever l'abcès » et promis « une belle image », rapporte RugbyPass. Paul Boudehent, Alexandre Kaddouri et Levani Botia font leur retour, Jack Nowell est incertain (« du 50-50 », selon Ronan O'Gara).",
+   "source": {
+    "nom": "RugbyPass – Alldritt promet une belle image à Vannes (25 déc. 2026)",
+    "url": "https://www.rugbypass.com/fr/news/alldritt-crever-abces-la-rochelle-vannes/"
+   }
+  },
   {
    "titre": "Toulouse sans Barassi face à Toulon, retour de François Cros",
    "texte": "Le centre Pierre-Louis Barassi, victime samedi 19 décembre de la quatrième commotion de sa carrière lors de la défaite au Stade de France face au Stade Français (32-28), sera absent « assez longtemps », a indiqué un membre du staff à La Dépêche du Midi, cité par RugbyPass ; il doit consulter un neurologue. Rodrigue Neti et Paul Graou (mollet) manqueront aussi la réception de Toulon dimanche (21h05), mais François Cros, 32 ans, ménagé la semaine passée, fait son retour dans le groupe.",
@@ -568,6 +592,22 @@
   }
  ],
  "sources": [
+  {
+   "nom": "RugbyPass – Le Racing 92 et l'Arena : bilan d'une aventure mitigée (25 déc. 2026)",
+   "url": "https://www.rugbypass.com/fr/news/racing-92-depart-arena-nanterre/"
+  },
+  {
+   "nom": "RugbyPass – « Toulon m'a rendu plus fort » : Kyle Sinckler signe aux Saracens (25 déc. 2026)",
+   "url": "https://www.rugbypass.com/fr/news/kyle-sinckler-toulon-saracens-2/"
+  },
+  {
+   "nom": "RugbyPass – Alldritt promet une belle image à Vannes (25 déc. 2026)",
+   "url": "https://www.rugbypass.com/fr/news/alldritt-crever-abces-la-rochelle-vannes/"
+  },
+  {
+   "nom": "LNR – Top 14, calendrier et résultats (consulté le 26 déc. 2026)",
+   "url": "https://top14.lnr.fr/calendrier-et-resultats"
+  },
   {
    "nom": "RugbyPass – Toulouse sans Barassi, mais avec François Cros (24 déc. 2026)",
    "url": "https://www.rugbypass.com/fr/news/barassi-retour-franois-cros-toulouse/"
@@ -897,5 +937,5 @@
    "url": "https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures"
   }
  ],
- "maj": "25 décembre 2026"
+ "maj": "26 décembre 2026"
 }

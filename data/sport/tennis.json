@@ -1,7 +1,7 @@
 {
- "maj": "25 décembre 2026, 6h – Intersaison : classements gelés. ATP : le classement du 21 décembre 2026 reste le plus récent publié sur atptour.com (top 20 revérifié le 25 décembre, points inchangés). WTA : wtatennis.com sert ce matin une page périmée (août 2026) ; top 20 de décembre conservé tel que vérifié les 23-24 décembre (intersaison). Français du top 100 : nationalités non affichées sur les sites officiels, liste reprise du relevé précédent (non revérifiée). Nouveautés : Jack Draper renonce à l'Open d'Australie, Zhang Zhizhen privé du tournoi faute d'inscription, message de Noël de Jannik Sinner ; quarts de finale de The Six à Incheon ce vendredi.",
+ "maj": "26 décembre 2026, 6h – Intersaison : classements gelés. ATP : le classement du 21 décembre 2026 reste le plus récent publié sur atptour.com (sélecteur et top 20 revérifiés le 26 décembre, points inchangés). WTA : wtatennis.com sert toujours une page périmée (août 2026) ; top 20 de décembre conservé tel que vérifié les 23-24 décembre (intersaison). Français du top 100 : liste reprise du relevé précédent (non revérifiée). Nouveautés : Sabalenka et Swiatek qualifiées pour les demi-finales de The Six à Incheon (ce samedi), la Chine mène 2-0 à la Continental Cup de Shenzhen. À venir : Six Kings Slam à Riyad à partir du 27 décembre, United Cup dès le 1er janvier, Brisbane le 3 janvier.",
  "atp": {
-  "date": "21 décembre 2026 (classement le plus récent publié par l'ATP, sélecteur d'atptour.com consulté le 25 décembre ; intersaison, classement gelé, points du top 20 inchangés depuis le 14 décembre)",
+  "date": "21 décembre 2026 (classement le plus récent publié par l'ATP, sélecteur d'atptour.com consulté le 26 décembre ; intersaison, classement gelé, points du top 20 inchangés depuis le 14 décembre)",
   "top": [
    {
     "rang": 1,
@@ -421,13 +421,19 @@
  "calendrier": [
   {
    "dates": "25-27 décembre 2026",
-   "nom": "The Six (Sabalenka, Swiatek, Rybakina, Osaka, Andreeva, Paolini)",
+   "nom": "The Six (Sabalenka, Swiatek, Rybakina, Osaka, Andreeva, Paolini) – demi-finales Rybakina-Sabalenka et Andreeva-Swiatek le 26, finale le 27",
    "lieu": "Incheon (Corée du Sud)",
    "type": "Exhibition"
   },
   {
+   "dates": "25-27 décembre 2026",
+   "nom": "World Tennis Continental Cup (Chine contre reste du monde ; Rublev, Bublik, Zhang Zhizhen)",
+   "lieu": "Shenzhen (Chine)",
+   "type": "Exhibition"
+  },
+  {
    "dates": "27, 28 et 30 décembre 2026",
-   "nom": "Six Kings Slam (Alcaraz, Djokovic, Zverev, Medvedev, Ruud, Musetti ; Sinner et Fritz forfait)",
+   "nom": "Six Kings Slam (quarts le 27 : Ruud-Zverev, Medvedev-Musetti ; Alcaraz et Djokovic en demi-finales le 28 ; finale le 30 ; Sinner et Fritz forfait)",
    "lieu": "Riyad (Arabie saoudite)",
    "type": "Exhibition"
   },
@@ -457,6 +463,30 @@
   }
  ],
  "infos": [
+  {
+   "titre": "The Six : Sabalenka et Swiatek en demi-finales à Incheon",
+   "texte": "Aryna Sabalenka a battu Naomi Osaka 6-3, 6-1 en un peu plus d'une heure et Iga Swiatek a dominé Jasmine Paolini 6-4, 7-5 en 101 minutes, après avoir sauvé trois balles de set dans la deuxième manche, en quarts de finale de l'exhibition The Six, vendredi 25 décembre à Incheon (Corée du Sud), selon Tennis Uptodate. Les demi-finales de ce samedi opposent Elena Rybakina à Sabalenka et Mirra Andreeva à Swiatek ; la gagnante, dimanche, empochera 500 000 dollars, selon la même source.",
+   "source": {
+    "nom": "Tennis Uptodate – The Six : résultats, programme et format (25 déc. 2026)",
+    "url": "https://tennisuptodate.com/wta/the-six-exhibition-results-schedule-field-prize-money-and-format"
+   }
+  },
+  {
+   "titre": "Six Kings Slam : Zverev-Ruud et Medvedev-Musetti dimanche à Riyad",
+   "texte": "Le Six Kings Slam débute dimanche 27 décembre à Riyad avec deux quarts de finale, Casper Ruud-Alexander Zverev et Daniil Medvedev-Lorenzo Musetti, selon Tennis Uptodate. Carlos Alcaraz et Novak Djokovic, exemptés, entrent en demi-finales le 28 ; la finale est prévue le 30, aucun match n'étant joué le 29 en raison d'une règle de l'ATP interdisant trois jours consécutifs de compétition. Chaque joueur touche 1,5 million de dollars de participation et le vainqueur un bonus de 4,5 millions, selon la même source. Jannik Sinner, blessé, est absent.",
+   "source": {
+    "nom": "Tennis Uptodate – Six Kings Slam 2026 : programme, plateau et dotation (25 déc. 2026)",
+    "url": "https://tennisuptodate.com/atp/six-kings-slam-2026-results-schedule-field-prize-money-history-and-format"
+   }
+  },
+  {
+   "titre": "Continental Cup à Shenzhen : la Chine mène 2-0",
+   "texte": "La World Tennis Continental Cup, exhibition opposant la Chine au « reste du monde », a débuté le 25 décembre à Shenzhen, selon Tennis Uptodate. Wang Xiyu a battu Maja Chwalinska 4-2, 4-1, 4-1 puis Eva Lys 4-3, 4-0, 3-4, 4-0 (sets en quatre jeux), donnant deux points d'avance à la Chine. Andrey Rublev, Alexander Bublik, Zhang Zhizhen et Bu Yunchaokete sont attendus dans les matchs masculins, selon la même source.",
+   "source": {
+    "nom": "Tennis Uptodate – Chwalinska battue pour son retour à Shenzhen (25 déc. 2026)",
+    "url": "https://tennisuptodate.com/wta/maja-chwalinska-easily-beaten-on-return-to-action-as-world-tennis-continental-cup-begins-in-shenzhen"
+   }
+  },
   {
    "titre": "Jack Draper renonce à l'Open d'Australie",
    "texte": "Le Britannique Jack Draper, 25 ans, a annoncé jeudi 24 décembre sur Instagram qu'il ne disputerait pas l'Open d'Australie (17-31 janvier), où il figurait sur la liste des qualifications, selon Tennis Uptodate. Gêné depuis la saison 2026 par une blessure au bras gauche et absent de la compétition depuis le Masters de Cincinnati en août, il prévoit de reprendre en Europe mi-fin janvier. Tombé au 159e rang mondial, il manquera un cinquième Grand Chelem consécutif. « Ma préparation se passe très bien », a-t-il assuré ; selon le journaliste James Gray, cité par le site, il ne s'agit pas d'une rechute.",
@@ -803,6 +833,22 @@
   }
  ],
  "sources": [
+  {
+   "nom": "Tennis Uptodate – The Six : résultats, programme et format (25 déc. 2026)",
+   "url": "https://tennisuptodate.com/wta/the-six-exhibition-results-schedule-field-prize-money-and-format"
+  },
+  {
+   "nom": "Tennis Uptodate – Six Kings Slam 2026 : programme, plateau et dotation (25 déc. 2026)",
+   "url": "https://tennisuptodate.com/atp/six-kings-slam-2026-results-schedule-field-prize-money-history-and-format"
+  },
+  {
+   "nom": "Tennis Uptodate – Chwalinska battue pour son retour à Shenzhen (25 déc. 2026)",
+   "url": "https://tennisuptodate.com/wta/maja-chwalinska-easily-beaten-on-return-to-action-as-world-tennis-continental-cup-begins-in-shenzhen"
+  },
+  {
+   "nom": "ATP Tour – classement en simple (consulté le 26 déc. 2026)",
+   "url": "https://www.atptour.com/en/rankings/singles"
+  },
   {
    "nom": "Tennis Uptodate – Jack Draper renonce à l'Open d'Australie (24 déc. 2026)",
    "url": "https://tennisuptodate.com/atp/christmas-eve-blow-for-british-tennis-as-jack-draper-confirms-withdrawal-from-fifth-consecutive-grand-slam"

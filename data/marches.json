@@ -1,5 +1,5 @@
 {
- "maj": "clôture du jeudi 24 décembre 2026 (séance écourtée de la veille de Noël ; marchés européens et américains fermés le vendredi 25) : CAC 40 à 8 382,20 (+0,32 %, sixième séance de hausse consécutive, selon Trading Economics), S&P 500 à 7 430,93 (+0,7 %) et Nasdaq Composite à 25 187,15 (+0,6 %), selon AP (via La Nación), Wall Street ayant fini en hausse lors d'une séance raccourcie, selon Trading Economics ; EUR/USD : cours de référence BCE du 24 décembre (1,0695, lu sur le site de la BCE). Mis à jour le vendredi 25 décembre 2026 au matin (Paris) ; fenêtre depuis le 25 novembre (22 séances à Paris).",
+ "maj": "Mise à jour du samedi 26 décembre 2026 au matin (Paris) : aucune nouvelle séance depuis la clôture du jeudi 24 décembre (séance écourtée de la veille de Noël ; marchés fermés le vendredi 25 pour Noël, puis week-end). Dernière séance, jeudi 24 : CAC 40 à 8 382,20 (+0,32 %, sixième séance de hausse consécutive, selon Trading Economics), S&P 500 à 7 430,93 (+0,7 %) et Nasdaq Composite à 25 187,15 (+0,6 %), selon AP (via La Nación) ; EUR/USD : cours de référence BCE du 24 décembre (1,0695, lu sur le site de la BCE ; pas de fixing le 25 ni le 26). Prochaine séance : lundi 28 décembre. Fenêtre depuis le 26 novembre (21 séances à Paris).",
  "frequence": "quotidienne",
  "series": [
   {
@@ -7,10 +7,6 @@
    "nom": "CAC 40",
    "unite": "pts",
    "points": [
-    [
-     "2026-11-25",
-     7980.57
-    ],
     [
      "2026-11-26",
      8108.74
@@ -103,10 +99,6 @@
    "unite": "pts",
    "points": [
     [
-     "2026-11-25",
-     7182.78
-    ],
-    [
      "2026-11-27",
      7297.49
     ],
@@ -193,10 +185,6 @@
    "nom": "Nasdaq Composite",
    "unite": "pts",
    "points": [
-    [
-     "2026-11-25",
-     23585.8
-    ],
     [
      "2026-11-27",
      24129.5
@@ -285,10 +273,6 @@
    "unite": "USD pour 1 EUR",
    "note": "Cours de référence quotidien de la BCE (fixing vers 14h15 CET), et non cours de clôture de marché.",
    "points": [
-    [
-     "2026-11-25",
-     1.0935
-    ],
     [
      "2026-11-26",
      1.0975

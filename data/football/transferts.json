@@ -1,5 +1,5 @@
 {
- "maj": "25 décembre 2026",
+ "maj": "26 décembre 2026",
  "fenetre": "Mercato d'hiver : ouverture le 1er janvier 2027 (dates selon les pays)",
  "dates_fenetre": [
   {
@@ -33,6 +33,160 @@
  ],
  "items": [
   {
+   "joueur": "Richarlison",
+   "de": "Tottenham",
+   "vers": "Trabzonspor",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "officiel",
+   "texte": "Tottenham a officialisé jeudi 24 décembre le transfert de l'attaquant brésilien de 29 ans à Trabzonspor, effectif au 1er janvier, selon Maxifoot et Foot Mercato. Le montant atteint 12 millions d'euros bonus compris, avec 20 % sur une éventuelle revente pour Tottenham, selon Maxifoot ; il lui restait environ six mois de contrat.",
+   "source": {
+    "nom": "Maxifoot (d'après Tottenham)",
+    "url": "https://news.maxifoot.fr/tottenham/richarlison-a-trabzonspor-off-foot-470197.htm"
+   },
+   "date": "2026-12-24"
+  },
+  {
+   "joueur": "Mike Penders",
+   "de": "Chelsea",
+   "vers": "Chelsea",
+   "championnat": "premier-league",
+   "type": "prolongation",
+   "statut": "officiel",
+   "texte": "Chelsea a annoncé jeudi 24 décembre sur X la prolongation d'un an, jusqu'en 2033, du gardien belge de 21 ans, doublure d'Emiliano Martinez (4 matchs de Premier League cette saison), selon Maxifoot. Il avait été prêté à Strasbourg la saison dernière.",
+   "source": {
+    "nom": "Maxifoot (d'après Chelsea)",
+    "url": "https://news.maxifoot.fr/chelsea/penders-jusqu-en-2033-off-foot-470195.htm"
+   },
+   "date": "2026-12-24"
+  },
+  {
+   "joueur": "Anthony Barry",
+   "de": "Angleterre (adjoint de Thomas Tuchel)",
+   "vers": "Ipswich",
+   "championnat": "premier-league",
+   "type": "entraîneur",
+   "statut": "rumeur",
+   "texte": "L'adjoint de Thomas Tuchel a finalement refusé de devenir l'entraîneur d'Ipswich, alors qu'un accord était annoncé proche, et reste avec la sélection anglaise, selon The Athletic cité par Maxifoot (24 décembre). Le club, 19e, qui a limogé Gary O'Neil le 20 décembre, étudierait les pistes Carlos Corberán et Vítor Pereira, selon la même source.",
+   "source": {
+    "nom": "Maxifoot (d'après The Athletic)",
+    "url": "https://news.maxifoot.fr/ipswich/barry-a-finalement-dit-non-foot-470203.htm"
+   },
+   "date": "2026-12-24"
+  },
+  {
+   "joueur": "Leonardo Bonucci",
+   "de": "Italie (adjoint de Roberto Mancini)",
+   "vers": "Lecce",
+   "championnat": "serie-a",
+   "type": "entraîneur",
+   "statut": "rumeur",
+   "texte": "L'ancien défenseur est le favori pour succéder à Eusebio Di Francesco, limogé par Lecce après la défaite 5-1 contre l'Inter le 18 décembre, selon La Gazzetta dello Sport citée par Maxifoot (24 décembre). Il n'a pas encore donné son accord, devant quitter son poste d'adjoint de Roberto Mancini en sélection italienne, selon la même source ; Foot Mercato rapporte aussi l'intérêt de Lecce.",
+   "source": {
+    "nom": "Maxifoot (d'après La Gazzetta dello Sport)",
+    "url": "https://news.maxifoot.fr/lecce/bonucci-tient-la-corde-foot-470205.htm"
+   },
+   "date": "2026-12-24"
+  },
+  {
+   "joueur": "Manu Fajardo",
+   "de": "Betis",
+   "vers": "Liverpool",
+   "championnat": "premier-league",
+   "type": "dirigeant",
+   "statut": "rumeur",
+   "texte": "Liverpool travaille à la nomination du directeur sportif du Betis, Espagnol de 41 ans, au poste de directeur technique, sous l'autorité du directeur sportif Julian Ward, selon The Athletic cité par Foot Mercato (24 décembre). Sous contrat avec le Betis jusqu'en 2030, il n'arriverait pas avant la fin du mercato d'hiver.",
+   "source": {
+    "nom": "Foot Mercato (d'après The Athletic)",
+    "url": "https://www.footmercato.net/a8684243181407108572-liverpool-a-trouve-son-nouveau-directeur-technique"
+   },
+   "date": "2026-12-24"
+  },
+  {
+   "joueur": "Jean-Baptiste Bosey",
+   "de": "Strasbourg",
+   "vers": "Le Havre",
+   "championnat": "ligue-1",
+   "type": "transfert",
+   "statut": "avancé",
+   "texte": "L'attaquant de 18 ans va être prêté au Havre jusqu'à la fin de la saison, selon L'Équipe citée par Maxifoot (24 décembre). Sanctionné par la DNCG, Le Havre ne peut recruter cet hiver que des joueurs prêtés ou libres, selon la même source ; aucune annonce officielle constatée.",
+   "source": {
+    "nom": "Maxifoot (d'après L'Équipe)",
+    "url": "https://news.maxifoot.fr/strasbourg/bosey-va-etre-prete-au-havre-foot-470192.htm"
+   },
+   "date": "2026-12-24"
+  },
+  {
+   "joueur": "Kenan Yildiz",
+   "de": "Juventus",
+   "vers": "PSG",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le PSG, privé de Khvicha Kvaratskhelia et Désiré Doué, a sondé la Juventus pour l'attaquant turc de 21 ans, en convalescence après une fracture du cinquième métatarse fin août, selon Tuttosport cité par Maxifoot (24 décembre). La Juventus, qui a déjà repoussé Arsenal et Chelsea, veut le conserver ; aucun montant n'est avancé.",
+   "source": {
+    "nom": "Maxifoot (d'après Tuttosport)",
+    "url": "https://news.maxifoot.fr/psg/la-juventus-sondee-pour-yildiz-foot-470204.htm"
+   },
+   "date": "2026-12-24"
+  },
+  {
+   "joueur": "Éder Militão",
+   "de": "Real Madrid",
+   "vers": "",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le Real Madrid ne vendra pas le défenseur brésilien cet hiver malgré l'intérêt de Manchester United, selon Fabrizio Romano cité par Maxifoot (24 décembre). Diminué par une blessure musculaire en début de saison (5 matchs joués), il reste dans les plans de José Mourinho, selon la même source.",
+   "source": {
+    "nom": "Maxifoot (d'après Fabrizio Romano)",
+    "url": "https://news.maxifoot.fr/real/militao-ne-bougera-pas-cet-hiver-foot-470191.htm"
+   },
+   "date": "2026-12-24"
+  },
+  {
+   "joueur": "Robin Le Normand",
+   "de": "Atlético",
+   "vers": "Inter",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "L'Inter s'intéresse au défenseur de 30 ans, devenu remplaçant à l'Atlético de Madrid, mais doit d'abord vendre, à commencer par Luis Henrique, selon le Corriere dello Sport cité par Maxifoot (24 décembre).",
+   "source": {
+    "nom": "Maxifoot (d'après le Corriere dello Sport)",
+    "url": "https://news.maxifoot.fr/atletico/le-normand-suivi-par-l-inter-foot-470199.htm"
+   },
+   "date": "2026-12-24"
+  },
+  {
+   "joueur": "Ilyes Hamache",
+   "de": "Cambuur",
+   "vers": "Villarreal",
+   "championnat": "",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Villarreal, 7e de Liga, fait partie des favoris pour recruter l'ailier gauche de 23 ans, ancien de Valenciennes (7 buts et 4 passes décisives en 16 matchs d'Eredivisie), également suivi par le PSV, selon les informations de Foot Mercato (24 décembre). Aucune offre n'est mentionnée ; il est sous contrat jusqu'en 2029.",
+   "source": {
+    "nom": "Foot Mercato",
+    "url": "https://www.footmercato.net/a8429569061930143417-lancien-valenciennois-ilyes-hamache-vers-villarreal"
+   },
+   "date": "2026-12-24"
+  },
+  {
+   "joueur": "Gianluca Prestianni",
+   "de": "Benfica",
+   "vers": "Benfica",
+   "championnat": "",
+   "type": "prolongation",
+   "statut": "officiel",
+   "texte": "Benfica a annoncé mercredi 23 décembre sur son compte X la prolongation de l'ailier argentin de 20 ans jusqu'en juin 2031, selon Maxifoot et Foot Mercato. Annoncé dans le viseur du PSG, il compte 15 buts en 27 matchs cette saison ; la presse portugaise évoque une clause libératoire de 110 millions d'euros, selon Maxifoot.",
+   "source": {
+    "nom": "Maxifoot (d'après Benfica)",
+    "url": "https://news.maxifoot.fr/benfica/prestianni-a-prolonge-officiel-foot-470164.htm"
+   },
+   "date": "2026-12-23"
+  },
+  {
    "joueur": "Piero Hincapié",
    "de": "Arsenal",
    "vers": "Arsenal",
@@ -61,20 +215,6 @@
    "date": "2026-12-23"
   },
   {
-   "joueur": "Anthony Barry",
-   "de": "Angleterre (adjoint de Thomas Tuchel)",
-   "vers": "Ipswich",
-   "championnat": "premier-league",
-   "type": "entraîneur",
-   "statut": "avancé",
-   "texte": "L'adjoint de Thomas Tuchel en sélection anglaise, 40 ans, sans expérience d'entraîneur principal, est le seul candidat avec lequel Ipswich discute pour succéder à Gary O'Neil, limogé le 20 décembre, et les négociations avancent, selon The Athletic cité par Maxifoot (23 décembre). Il est sous contrat avec la Fédération anglaise jusqu'en 2028, selon TEAMtalk ; aucune annonce officielle constatée. Ipswich (19e) reçoit Brentford samedi.",
-   "source": {
-    "nom": "Maxifoot (d'après The Athletic)",
-    "url": "https://news.maxifoot.fr/ipswich/un-adjoint-de-tuchel-attendu-foot-470125.htm"
-   },
-   "date": "2026-12-23"
-  },
-  {
    "joueur": "Lamine Camara",
    "de": "Monaco",
    "vers": "Liverpool",
@@ -87,146 +227,6 @@
     "url": "https://news.maxifoot.fr/monaco/liverpool-veut-recuperer-camara-foot-470124.htm"
    },
    "date": "2026-12-23"
-  },
-  {
-   "joueur": "Arnau Ortiz",
-   "de": "Atlético",
-   "vers": "OL",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "L'OL s'est renseigné sur un prêt cet hiver de l'ailier espagnol de 25 ans, également suivi par le Celta, Valence et la Lazio, selon Matteo Moretto cité par Maxifoot (23 décembre). La tendance serait toutefois à un maintien à l'Atlético de Madrid, selon la même source.",
-   "source": {
-    "nom": "Maxifoot (d'après Matteo Moretto)",
-    "url": "https://news.maxifoot.fr/lyon/une-approche-pour-arnau-ortiz-foot-470127.htm"
-   },
-   "date": "2026-12-23"
-  },
-  {
-   "joueur": "Gianluca Prestianni",
-   "de": "Benfica",
-   "vers": "Benfica",
-   "championnat": "",
-   "type": "prolongation",
-   "statut": "officiel",
-   "texte": "Benfica a annoncé mercredi 23 décembre sur son compte X la prolongation de l'ailier argentin de 20 ans jusqu'en juin 2031, selon Maxifoot et Foot Mercato. Annoncé dans le viseur du PSG, il compte 15 buts en 27 matchs cette saison ; la presse portugaise évoque une clause libératoire de 110 millions d'euros, selon Maxifoot.",
-   "source": {
-    "nom": "Maxifoot (d'après Benfica)",
-    "url": "https://news.maxifoot.fr/benfica/prestianni-a-prolonge-officiel-foot-470164.htm"
-   },
-   "date": "2026-12-23"
-  },
-  {
-   "joueur": "Antonio Nusa",
-   "de": "RB Leipzig",
-   "vers": "",
-   "championnat": "bundesliga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le RB Leipzig réclamerait 120 millions d'euros pour l'ailier norvégien de 21 ans (5 buts et 8 passes décisives en 14 matchs de Bundesliga), suivi par le PSG et Arsenal, selon Kicker cité par Maxifoot (23 décembre). Le directeur général Marcel Schäfer a exclu un départ cet hiver, selon la même source.",
-   "source": {
-    "nom": "Maxifoot (d'après Kicker)",
-    "url": "https://www.maxifoot.fr/football/article-66952.htm"
-   },
-   "date": "2026-12-23"
-  },
-  {
-   "joueur": "Adrián Niño",
-   "de": "Malaga",
-   "vers": "OL",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "L'OL s'intéresse à l'attaquant de 22 ans formé à l'Atlético de Madrid, auteur de 9 buts en 13 matchs de Liga avec Malaga, dernier du championnat, selon Marca et Matteo Moretto cités par Foot Mercato (23 décembre). L'Atlético dispose d'une option de rachat de 2 millions d'euros ; aucune offre n'est mentionnée.",
-   "source": {
-    "nom": "Foot Mercato (d'après Marca et Matteo Moretto)",
-    "url": "https://www.footmercato.net/a2709756880401863908-lol-fonce-sur-lun-des-meilleurs-buteurs-de-liga"
-   },
-   "date": "2026-12-23"
-  },
-  {
-   "joueur": "Mohamed Bamba",
-   "de": "Lorient",
-   "vers": "Paphos",
-   "championnat": "ligue-1",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le club chypriote de Paphos a formulé une offre de prêt avec option d'achat estimée à 1,5 million d'euros pour l'attaquant ivoirien de 25 ans, qui n'a pas joué depuis le début de la saison, selon L'Équipe citée par Maxifoot (23 décembre). Lorient serait ouvert à un départ ; l'intérêt du joueur n'est pas connu.",
-   "source": {
-    "nom": "Maxifoot (d'après L'Équipe)",
-    "url": "https://news.maxifoot.fr/lorient/une-offre-recue-pour-bamba-foot-470165.htm"
-   },
-   "date": "2026-12-23"
-  },
-  {
-   "joueur": "Quentin Ndjantou",
-   "de": "PSG",
-   "vers": "AS Roma",
-   "championnat": "ligue-1",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "L'AS Roma, qui cherche un ailier pour l'hiver, a inscrit le jeune attaquant parisien sur sa liste aux côtés de Jamie Gittens et Callum Hudson-Odoi, selon le Corriere dello Sport cité par Foot Mercato (23 décembre). La piste est décrite comme la plus difficile des trois ; aucun montant n'est avancé.",
-   "source": {
-    "nom": "Foot Mercato (d'après le Corriere dello Sport)",
-    "url": "https://www.footmercato.net/a8694376295772640055-psg-un-premier-club-se-lance-a-lassaut-de-quentin-ndjantou"
-   },
-   "date": "2026-12-23"
-  },
-  {
-   "joueur": "Ethan Nwaneri",
-   "de": "Dortmund (prêt d'Arsenal)",
-   "vers": "Arsenal",
-   "championnat": "bundesliga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Arsenal s'apprêterait à mettre fin au prêt du milieu offensif à Dortmund (17 apparitions, 534 minutes, une passe décisive), afin de lui trouver un nouveau club pour la seconde partie de saison, selon The Times cité par Foot Mercato (23 décembre). West Ham, qui le prêterait ensuite en Championship, est évoqué.",
-   "source": {
-    "nom": "Foot Mercato (d'après The Times)",
-    "url": "https://www.footmercato.net/a5421331145047407641-arsenal-va-rappeler-ethan-nwaneri"
-   },
-   "date": "2026-12-23"
-  },
-  {
-   "joueur": "Gianluigi Donnarumma",
-   "de": "Man City",
-   "vers": "",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le Bayern Munich a choisi Jonas Urbig (23 ans) pour succéder à Manuel Neuer et ne poursuivra pas la piste du gardien italien, selon Sky Sport cité par Foot Mercato (23 décembre). L'Inter et la Juventus le surveillent et un retour en Serie A fait partie des options étudiées par son entourage, selon la même source.",
-   "source": {
-    "nom": "Foot Mercato (d'après Sky Sport)",
-    "url": "https://www.footmercato.net/a6845597558256011482-le-bayern-munich-a-pris-une-decision-radicale-concernant-gianluigi-donnarumma"
-   },
-   "date": "2026-12-23"
-  },
-  {
-   "joueur": "Richarlison",
-   "de": "Tottenham",
-   "vers": "Trabzonspor",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "avancé",
-   "texte": "L'attaquant brésilien a passé la première partie de sa visite médicale à Londres, selon Foot Mercato (22 décembre), qui cite Sky Sports pour l'accord du joueur. Tottenham a accepté une offre estimée à 12 millions d'euros ; à six mois de la fin de son contrat, il doit encore signer avant une annonce officielle, selon la même source.",
-   "source": {
-    "nom": "Foot Mercato (d'après Sky Sports)",
-    "url": "https://www.footmercato.net/a2503439341071121180-tottenham-richarlison-passe-sa-visite-medicale-avec-trabzonspor"
-   },
-   "date": "2026-12-22"
-  },
-  {
-   "joueur": "Nico O'Reilly",
-   "de": "Man City",
-   "vers": "Man City",
-   "championnat": "premier-league",
-   "type": "prolongation",
-   "statut": "avancé",
-   "texte": "Manchester City et le jeune joueur formé au club se seraient entendus sur un contrat plus long et un salaire revu à la hausse, selon les informations de Foot Mercato (22 décembre), accord également relayé par Fabrizio Romano. La durée du nouveau bail n'est pas précisée ; aucune annonce du club constatée.",
-   "source": {
-    "nom": "Foot Mercato (et Fabrizio Romano)",
-    "url": "https://www.footmercato.net/a7494525884735383855-manchester-city-blinde-sa-pepite-nico-oreilly"
-   },
-   "date": "2026-12-22"
   }
  ]
 }

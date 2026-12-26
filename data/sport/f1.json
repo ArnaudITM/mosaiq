@@ -1,5 +1,5 @@
 {
- "maj": "25 décembre 2026, 6h – Hors saison. Classements finaux 2026 conservés (définitifs depuis le rejet, le 12 décembre, du droit de révision de McLaren, selon Autosport). Calendrier 2027 (24 GP) revérifié le 25 décembre sur Formula1.com, inchangé : essais à Bahreïn du 24 au 27 février, ouverture à Bahreïn du 12 au 14 mars, clôture à Abu Dhabi du 10 au 12 décembre. Alpine présentera sa livrée le 17 février à Milan, la veille de la présentation collective (F1 Live). Aucune annonce notable les 24 et 25 décembre (Formula1.com, Autosport, RaceFans consultés) ; bilans de fin d'année seulement.",
+ "maj": "26 décembre 2026, 6h – Hors saison. Classements finaux 2026 conservés (définitifs depuis le rejet, le 12 décembre, du droit de révision de McLaren, selon Autosport). Calendrier 2027 (24 GP) inchangé : essais à Bahreïn du 24 au 27 février, ouverture à Bahreïn du 12 au 14 mars, clôture à Abu Dhabi du 10 au 12 décembre. Formula1.com consulté le 26 décembre : bilans de fin d'année par écurie (Haas, Audi, Williams…), aucune annonce sportive nouvelle ; Antonelli élu pilote de l'année par les lecteurs de RaceFans (25 décembre).",
  "pilotes": [
   {
    "pos": 1,
@@ -389,7 +389,7 @@
    "fait": false
   }
  ],
- "titre": "Antonelli, Red Bull-Ford, Hirakawa : la saison 2026 en chiffres : Kimi Antonelli est devenu le plus jeune champion du monde de l'histoire, titré à quatre Grands Prix de la fin, et a remporté 10 courses, record pour un pilote qui n'avait jamais gagné auparavant (l'ancien était de quatre), selon le bilan statistique publié jeudi par RaceFans. Sa victoire à Monza, partie de la 19e place, est la première d'un Italien à domicile depuis 36 ans. Mercedes a gagné 13 courses et dépasse Ferrari au nombre de victoires comme motoriste (255 contre 251). Red Bull-Ford, vainqueur en Malaisie, est le premier motoriste à gagner dès sa première saison depuis BMW avec Brabham en 1982 ; Racing Bulls signe son meilleur classement (5e). Ryo Hirakawa est le premier pilote depuis 1962 à marquer un point en un seul départ. Prochaine échéance : la livrée Alpine le 17 février à Milan, avant les essais de Bahreïn du 24 au 27 février et le premier Grand Prix, à Bahreïn, le 14 mars.",
+ "titre": "Antonelli élu pilote de l'année par les lecteurs de RaceFans : Kimi Antonelli, champion du monde 2026, a été désigné pilote de l'année par les lecteurs de RaceFans, devant Max Verstappen et, loin derrière, Liam Lawson, selon le site, qui précise que les deux premiers ont recueilli « la grande majorité » des voix. Verstappen avait remporté ce vote de 2021 à 2025 ; Antonelli est le premier autre lauréat depuis Lewis Hamilton en 2020. Le bilan statistique publié la veille par RaceFans rappelle qu'Antonelli, plus jeune champion de l'histoire, a remporté 10 courses en 2026.",
  "francais": "Isack Hadjar (Red Bull) a terminé la saison 2026 au 8e rang du championnat avec 130 points, après avoir signé la première pole position de sa carrière au Grand Prix d'Abu Dhabi le 6 décembre, selon Formula1.com et RaceFans. Pierre Gasly (Alpine) achève la saison 10e avec 54 points ; sous contrat jusqu'en 2028, il pilotera l'A527 aux couleurs de Gucci, dont la livrée sera dévoilée à Milan le 17 février, selon Autosport. Esteban Ocon (Haas), qui ne sera pas reconduit en 2027 selon RaceFans, termine 17e avec 7 points.",
  "evolution": {
   "gps": [
@@ -522,6 +522,14 @@
   "note": "Cumul calculé à partir des résultats course et sprint du tableau Wikipedia (barème 25-18-15-12-10-8-6-4-2-1, sprint 8 à 1) jusqu'à Las Vegas, puis des résultats du GP du Qatar (Formula1.com) et du GP d'Abu Dhabi (RaceFans, corrigé de la pénalité de Norris annoncée par Formula1.com) ; les totaux concordent avec le classement officiel avant le Qatar."
  },
  "sources": [
+  {
+   "nom": "RaceFans – Antonelli élu pilote de l'année 2026 par les lecteurs (25 déc. 2026)",
+   "url": "https://www.racefans.net/2026/12/25/antonelli-voted-2026-formula-1-driver-of-the-year-by-racefans-readers/"
+  },
+  {
+   "nom": "Formula1.com – dernières actualités (consulté le 26 déc. 2026)",
+   "url": "https://www.formula1.com/en/latest"
+  },
   {
    "nom": "RaceFans – La saison 2026 en chiffres (24 déc. 2026)",
    "url": "https://www.racefans.net/2026/12/24/2026-in-stats-antonellis-achievement-red-bull-fords-triumph-hirakawas-surprise-and-more/"

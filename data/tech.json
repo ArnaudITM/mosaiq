@@ -1,8 +1,8 @@
 {
- "maj": "25 décembre 2026",
+ "maj": "26 décembre 2026",
  "bourse": {
   "date": "2026-12-24",
-  "note": "Clôtures du jeudi 24 décembre, veille de Noël (marchés américains fermés le 25) : hausse générale des grandes valeurs technologiques, menée par Microsoft (+1,40 %) et Alphabet (+1,21 %), devant Apple (+0,95 %), Meta (+0,91 %), Nvidia (+0,72 % à 141,83 dollars) et Amazon (+0,35 %) ; TSMC (ADR) recule de 0,50 %. Nvidia, Apple, Microsoft, Alphabet, Amazon et Meta relevés sur MarketAlleys (flux horodaté 24/12 à 21 h UTC) ; variations cohérentes avec les clôtures du 23 décembre publiées la veille (Nvidia 140,81, Apple 342,43, Microsoft 460,21, Alphabet 289,42, Amazon 273,24, Meta 730,22). TSMC : clôture officielle du 24 décembre relevée sur la page FinancialContent du Chronicle Journal (clôture précédente 349,85). Les pages Yahoo Finance consultées n'étaient pas à jour ; l'heure de fermeture anticipée de la séance du 24 décembre n'est pas confirmée par les sources consultées. Aucun commentaire de marché n'a été consulté.",
+  "note": "Clôtures du jeudi 24 décembre, veille de Noël, séance écourtée (marchés américains fermés le 25) : hausse générale des grandes valeurs technologiques, menée par Microsoft (+1,40 %) et Alphabet (+1,21 %), devant Apple (+0,95 %), Meta (+0,91 %), Nvidia (+0,72 % à 141,83 dollars) et Amazon (+0,35 %) ; TSMC (ADR) recule de 0,50 %. Nvidia, Apple, Microsoft, Alphabet, Amazon et Meta revérifiés le 26 décembre sur MarketAlleys (flux horodaté 24/12 à 21 h UTC). TSMC : clôture du 24 décembre relevée sur la page FinancialContent du Chronicle Journal ; non revérifiée le 26 (les pages Yahoo Finance et StockAnalysis consultées n'étaient pas à jour). Aucune séance depuis le 24 décembre.",
   "titres": [
    {
     "nom": "Nvidia",
@@ -130,17 +130,6 @@
   },
   {
    "date": "2026-12-31",
-   "titre": "Tesla : premières livraisons du Cybercab à des particuliers attendues",
-   "lieu": "Austin, Texas, États-Unis",
-   "theme": "auto",
-   "texte": "Tesla annonçait une livraison estimée en décembre pour les commandes sur invitation du Cybercab (29 990 dollars hors taxes, plus 299 dollars par mois), alors que l'autorité américaine de sécurité routière (NHTSA) l'a interrogé sur la conformité du véhicule sans pédale de frein, selon Electrek ; échéance non confirmée.",
-   "source": {
-    "nom": "Electrek – Tesla Cybercab personal-use orders (13/11/2026)",
-    "url": "https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/"
-   }
-  },
-  {
-   "date": "2026-12-31",
    "titre": "Zoox : service commercial de robotaxis attendu à Los Angeles",
    "lieu": "Los Angeles, Californie, États-Unis",
    "theme": "robotique",
@@ -252,6 +241,19 @@
  ],
  "modeles": [
   {
+   "date": "2026-12-24",
+   "nom": "Hy4.1 flash",
+   "editeur": "Tencent",
+   "pays": "Chine",
+   "type": "ouvert",
+   "usage": "modèle rapide pour la bureautique, le développement web (front-end) et l'utilisation d'ordinateur",
+   "note": "Évolution de Hy4 flash (famille Hunyuan) avec un post-entraînement supplémentaire ; 74,9 % de réussite sur OSWorld 2.1, soit 6,8 points de plus que Hy4 flash, selon les chiffres de Tencent repris par le suivi de NoCode MBA ; poids ouverts ; nombre de paramètres, licence et prix non communiqués par la source consultée (la page officielle de Tencent n'a pas pu être lue).",
+   "source": {
+    "nom": "NoCode MBA – AI release tracker, décembre 2026",
+    "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
+   }
+  },
+  {
    "date": "2026-12-22",
    "nom": "Kimi K3.2 Flash",
    "editeur": "Moonshot AI",
@@ -340,19 +342,6 @@
    "source": {
     "nom": "The Neuron – Everything that happened in AI today, December 18, 2026",
     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "nom": "Nemotron-Labs Cascade-3",
-   "editeur": "Nvidia",
-   "pays": "États-Unis",
-   "type": "ouvert",
-   "usage": "programmation par agents",
-   "note": "Modèle à « mélange d'experts » de 30 milliards de paramètres, dont 3 milliards actifs, entraîné sur des environnements de génie logiciel, de terminal, de développement web, de cybersécurité et de création 3D ; scores détaillés renvoyés à la fiche Hugging Face et rapport technique à venir, selon Nvidia Research ; licence non précisée sur la page.",
-   "source": {
-    "nom": "Nvidia Research – Nemotron-Cascade-3 (18/12/2026)",
-    "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/"
    }
   }
  ],
@@ -474,19 +463,6 @@
    "source": {
     "nom": "TechCrunch",
     "url": "https://techcrunch.com/2026/11/16/zoox-robotaxis-are-now-on-the-uber-app-in-las-vegas/"
-   }
-  },
-  {
-   "quand": "d'ici fin décembre",
-   "date_tri": "2026-12-31",
-   "titre": "Premières livraisons du Cybercab de Tesla à des particuliers",
-   "acteur": "Tesla",
-   "theme": "auto",
-   "statut": "officiel",
-   "texte": "Tesla a ouvert des commandes sur invitation à 29 990 dollars avant taxes, plus un abonnement de 299 dollars par mois, avec une livraison estimée en décembre à Austin ; le NHTSA a interrogé Tesla sur la conformité du véhicule sans pédale de frein et n'a pas statué.",
-   "source": {
-    "nom": "Electrek",
-    "url": "https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/"
    }
   },
   {

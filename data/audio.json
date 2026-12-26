@@ -1,5 +1,49 @@
 {
  "editions": {
+  "2026-12-26": {
+   "fichier": "2026-12-26.mp3",
+   "duree": "4 min 16",
+   "secondes": 256,
+   "voix": "Romain (ElevenLabs)",
+   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le samedi 26 décembre 2026. Au sommaire ce matin… Ormuz : deux nouveaux pétroliers en feu, frappe sur le port yéménite de Ras Isa. Finlande : l'objet abattu était « très probablement » un missile russe Kh-101. Et puces : Trump va signer la loi sur les exportations, Pékin promet des représailles.\n\nPrès du détroit d'Ormuz, selon la marine iranienne, deux nouveaux pétroliers sont en feu après avoir heurté des mines. Aucune confirmation indépendante n'est citée. Le même jour, une frappe aérienne a touché un navire dans le port yéménite de Ras Isa, tenu par les Houthis. Et les lectures divergent. À Téhéran, les médias officiels parlent de pétroliers « contrevenants ». À Washington, le Commandement central américain affirme qu'« aucun navire n'a jamais heurté de mine » dans les couloirs reconnus. Et pour des experts navals interrogés par Middle East Eye, les dégâts orientent plutôt vers des drones et des missiles… Ailleurs dans le monde… En Finlande, l'objet abattu le 23 décembre était « très probablement » un missile russe Kh-101, selon le président Alexander Stubb. Ce serait une première dans la région nordique et balte depuis 2022. Et Donald Trump va signer la loi sur les exportations de puces. Pékin promet des « contre-mesures résolues ».\n\nEn France, le Conseil constitutionnel doit trancher sur le budget 2027 avant le 31 décembre. Les Sages sont saisis de 6 recours contre le budget de l'État, et de 2 contre celui de la Sécurité sociale. Autre sujet… le déficit. Les candidats à la présidentielle avancent leurs chiffres. De Marine Le Pen à Jean-Luc Mélenchon, ils annoncent des économies de 80 à 280 milliards d'euros.\n\nEn République démocratique du Congo, au moins 115 morts après 4 jours d'inondations à Kinshasa. 12 personnes sont toujours portées disparues. En Libye, l'aéroport international de Tripoli rouvre après 12 ans. En Ouganda, l'opposant et ex-chef de l'armée Mugisha Muntu a été libéré. Au Nigeria, la raffinerie Dangote doit élargir son flottant en Bourse : 9,89 %, sous le nouveau seuil de 10 %.\n\nDans les Outre-mer… À La Réunion, 13 citernes ont été installées au Tampon face à la pénurie d'eau. Dans le Pacifique, l'Institut d'émission d'outre-mer relève encore ses taux directeurs, de 25 points de base. Sa troisième hausse de l'année.\n\nCôté économie, Plesio, ex-Casino, se prépare à quitter la Bourse, dans le cadre de sa restructuration financière. Et les diamants de synthèse chinois, vendus jusqu'à 95 % moins cher que les naturels, bousculent le marché mondial. En tech et sciences, la justice néerlandaise interdit la vente des lunettes connectées de Meta aux Pays-Bas. Meta annonce faire appel. Et Cloudflare signale un bond de 3 000 % des appels à son équipe d'urgence depuis le 1er décembre.\n\nEn culture, les carnets intimes de Naguib Mahfouz sont révélés en Égypte. La fille aînée du prix Nobel les dévoile dans un documentaire en 5 épisodes. Et à Combourg, en Ille-et-Vilaine, des babas au rhum pour le château de Chateaubriand. Une collecte des commerçants a rapporté 1 243 euros pour restaurer la tour où l'écrivain a passé son enfance.\n\nPour finir, le sport. En basket, San Antonio s'est imposé à New York à Noël, 93 à 91, avec 41 points de Victor Wembanyama. En football américain, Buffalo a gagné à Denver 24 à 20. Au tennis, en exhibition à Incheon, Aryna Sabalenka a battu Naomi Osaka 6-3, 6-1.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
+   "chapitres": [
+    {
+     "id": "monde",
+     "debut": 30.33,
+     "fin": 86.93
+    },
+    {
+     "id": "france",
+     "debut": 87.03,
+     "fin": 115.39
+    },
+    {
+     "id": "afrique",
+     "debut": 115.49,
+     "fin": 144.97
+    },
+    {
+     "id": "outremer",
+     "debut": 145.07,
+     "fin": 162.79
+    },
+    {
+     "id": "eco",
+     "debut": 162.89,
+     "fin": 192.85
+    },
+    {
+     "id": "culture",
+     "debut": 192.95,
+     "fin": 215.55
+    },
+    {
+     "id": "sport",
+     "debut": 215.65,
+     "fin": 239.53
+    }
+   ]
+  },
   "2026-12-25": {
    "fichier": "2026-12-25.mp3",
    "duree": "4 min 45",
@@ -263,51 +307,7 @@
      "fin": 259.93
     }
    ]
-  },
-  "2026-12-19": {
-   "fichier": "2026-12-19.mp3",
-   "duree": "4 min 31",
-   "secondes": 271,
-   "voix": "Romain (ElevenLabs)",
-   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le samedi 19 décembre 2026. Au sommaire ce matin… Ormuz : huit pétroliers frappés. Le budget 2027 adopté. Et l'ONU acte le départ de la Finul, la force des Nations unies au Liban.\n\nDans le Golfe, au moins 8 pétroliers ont été frappés en 24 heures, mercredi et jeudi. Un record depuis le début de la guerre en février, selon des sources de sécurité maritime citées par Reuters. Les Gardiens de la révolution affirment que 4 navires ont explosé sur des mines, et annoncent « une nouvelle phase » de contrôle du trafic. Le commandement militaire américain conteste la présence de mines dans les couloirs principaux. Et les lectures divergent. Côté américain, on juge « creuses » les menaces de Téhéran. Pour les Gardiens de la révolution, les navires touchés empruntaient des routes non autorisées. Chez les analystes du transport maritime, l'Iran frapperait pour pousser les monarchies du Golfe à convaincre Washington de lever le blocus. Ailleurs dans le monde… Le Conseil de sécurité de l'ONU a adopté la résolution qui encadre le retrait de la Finul du Liban d'ici à la fin de 2027. 13 voix pour… la Russie et la Chine se sont abstenues. Et en Ukraine, Volodymyr Zelensky indique que la trêve des fêtes s'appliquera à la mer Noire.\n\nEn France, les budgets 2027 de l'État et de la Sécurité sociale sont définitivement adoptés. Vendredi soir, l'Assemblée a rejeté les 4 dernières motions de censure. Le Premier ministre, Sébastien Lecornu, annonce qu'il saisira lui-même le Conseil constitutionnel. … À Paris, la justice confirme l'interdiction du cortège prévu ce samedi entre République et Nation. Gilets jaunes, lycéens, étudiants et CGT-Paris appellent à manifester contre la vie chère.\n\nEn Côte d'Ivoire, la justice a annulé la réélection de Tidjane Thiam à la tête du PDCI, le principal parti d'opposition. Le parti fait appel. En République démocratique du Congo, Ebola progresse au Nord-Kivu : 33 nouveaux cas confirmés en 24 heures. En Somalie, Mogadiscio dénonce une « violation flagrante » de sa souveraineté, après la nomination par les Émirats arabes unis d'un représentant au Somaliland. En Zambie, le choléra a fait 111 morts.\n\nDans les Outre-mer… À Mayotte, le Smic horaire passera à 10,03 euros au 1er janvier, une hausse de 3,3 %. Et en Martinique, la population a perdu 5 100 habitants en 6 ans, selon l'Institut national de la statistique.\n\nCôté économie, le CAC 40 a gagné 0,99 % vendredi… mais il recule de 0,92 % sur la semaine. À Wall Street, le Nasdaq a pris 1,92 %. La Banque du Japon relève son taux directeur à 1,5 %, son plus haut niveau depuis environ 31 ans. En tech et sciences, un pirate se faisant passer pour un recruteur a piégé un développeur de 1Password… et poussé du code malveillant jusqu'en production. Selon l'entreprise, le contenu des coffres-forts n'a pas été exposé. Et à Kourou, Ariane 6 reporte le lancement du satellite météo Metop-SG-B1.\n\nEn culture, le chanteur et compositeur William Sheller est mort jeudi, à 80 ans. L'auteur d'« Un homme heureux » est mort « subitement dans son sommeil », a indiqué sa fille. Et le prix de la littérature arabe 2026 récompense l'Algérienne Inam Bioud, pour « Houaria ».\n\nPour finir, le sport. En handball, les Bleues sont en finale de l'Euro. Elles ont battu la Norvège, tenante du titre, 33 à 32 après prolongation. Elles affronteront l'Allemagne dimanche. En Coupe de France de football, Nantes a été éliminé par Versailles, 3 à 0. Et en basket, les Spurs de Victor Wembanyama ont perdu 107 à 111 contre Chicago, malgré ses 28 points et 13 rebonds.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
-   "chapitres": [
-    {
-     "id": "monde",
-     "debut": 23.53,
-     "fin": 85.89
-    },
-    {
-     "id": "france",
-     "debut": 85.99,
-     "fin": 116.83
-    },
-    {
-     "id": "afrique",
-     "debut": 116.93,
-     "fin": 148.17
-    },
-    {
-     "id": "outremer",
-     "debut": 148.27,
-     "fin": 166.39
-    },
-    {
-     "id": "eco",
-     "debut": 166.49,
-     "fin": 207.25
-    },
-    {
-     "id": "culture",
-     "debut": 207.35,
-     "fin": 226.83
-    },
-    {
-     "id": "sport",
-     "debut": 226.93,
-     "fin": 254.97
-    }
-   ]
   }
  },
- "maj": "2026-12-25"
+ "maj": "2026-12-26"
 }
