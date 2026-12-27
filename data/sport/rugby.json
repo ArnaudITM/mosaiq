@@ -1,6 +1,6 @@
 {
  "top14": {
-  "maj": "26 décembre 2026, 6h – classement après la 12e journée (19-20 décembre, saison 2026-2027), dernière journée jouée ; aucune rencontre depuis (classement inchangé). Le calendrier de la LNR, consulté le 26 décembre, confirme que la 13e journée, dernière de la phase aller, se joue intégralement le dimanche 27 décembre (aucun match les 26 et 28) ; 14e journée le week-end du 2 janvier, selon RugbyPass.",
+  "maj": "27 décembre 2026, 6h – classement après la 12e journée (19-20 décembre, saison 2026-2027), dernière journée jouée ; aucune rencontre depuis (classement inchangé). Le calendrier de la LNR, consulté le 27 décembre, confirme que la 13e journée, dernière de la phase aller, se joue intégralement ce dimanche 27 décembre, de 14h à 21h05 (aucun score encore affiché) ; 14e journée le week-end du 2 janvier, selon RugbyPass.",
   "classement": [
    {
     "pos": 1,
@@ -262,6 +262,30 @@
   "texte": "Le XV de France a remporté le premier Championnat des nations en battant l'Afrique du Sud 40-34 dimanche 29 novembre à Twickenham, selon Sky Sports et ABC News : menés après un retour sud-africain en seconde période, les Bleus l'ont emporté sur un essai de Théo Attissogbe dans le temps additionnel. Thomas Ramos a réussi quatre transformations et quatre pénalités, selon Sky Sports. Bilan des Bleus dans la compétition : six victoires et une défaite (34-32 en Nouvelle-Zélande en juillet). Prochaine échéance : le Tournoi des Six Nations 2027, que les Bleus, double tenants du titre, ouvriront le 6 février au Stade de France contre le pays de Galles, avant le Crunch à Twickenham le 14 février et une dernière journée à Dublin le 13 mars, selon le calendrier publié par Planet Rugby (heures de Paris converties depuis l'heure de Londres)."
  },
  "infos": [
+  {
+   "titre": "Montpellier privé de Billy Vunipola environ six semaines",
+   "texte": "Le troisième-ligne anglais de Montpellier Billy Vunipola, 34 ans, souffre d'une entorse partielle du genou contractée lors de la défaite à Clermont (20-16) le 19 décembre et devrait être absent environ six semaines, avec un retour possible début février, selon RugbyPass. Yacouba Camara (biceps) est arrêté pour trois mois environ. Quatrième du Top 14, le MHR a perdu trois de ses quatre derniers matchs et reçoit Bayonne ce dimanche (16h).",
+   "source": {
+    "nom": "RugbyPass – Billy Vunipola blessé, Montpellier en alerte (26 déc. 2026)",
+    "url": "https://www.rugbypass.com/fr/news/billy-vunipola-blessure-montpellier-mhr-alerte/"
+   }
+  },
+  {
+   "titre": "Boxing Day : la 13e journée au profit du Secours populaire",
+   "texte": "Les sept matchs de la 13e journée de Top 14 se jouent ce dimanche 27 décembre, de 14h à 21h05, avec en clôture Toulouse-Toulon, cinquième affiche de ce type lors du Boxing Day, rappelle RugbyPass. La LNR s'est associée pour trois saisons au Secours populaire français ; l'édition 2025 avait permis de récolter 141 000 euros pour APF France handicap, selon le site.",
+   "source": {
+    "nom": "RugbyPass – Le Boxing Day, une tradition du rugby français (26 déc. 2026)",
+    "url": "https://www.rugbypass.com/fr/news/tradition-boxing-day-top-14/"
+   }
+  },
+  {
+   "titre": "Racing 92 : Collazo salue l'Arena avant le dernier match",
+   "texte": "À la veille du dernier match du Racing 92 à Paris La Défense Arena, face au Stade Français ce dimanche (18h05), l'entraîneur Patrice Collazo a décrit à l'AFP, cité par RugbyPass, « une enceinte fabuleuse, qui nous met dans un confort de performance incroyable » et « un stade fait pour l'attaque ». Il relativise l'enjeu : un match de championnat de décembre, avec des points au classement à prendre.",
+   "source": {
+    "nom": "RugbyPass (AFP) – Collazo salue le « confort de performance » de l'Arena (26 déc. 2026)",
+    "url": "https://www.rugbypass.com/fr/news/hommage-racing-92-patrice-collazo-arena/"
+   }
+  },
   {
    "titre": "Racing 92 : dernier match à l'Arena face au Stade Français",
    "texte": "Le derby Racing 92-Stade Français de dimanche 27 décembre (18h05, selon la LNR) sera le dernier match du Racing à Paris La Défense Arena, vendue par Jacky Lorenzetti à l'organisateur de concerts Live Nation, rapporte RugbyPass. Le club retournera au stade Yves-du-Manoir de Colombes, dont la rénovation doit s'achever en fin de saison, et jouera d'ici là à Créteil, Lille et Strasbourg. Le Racing a gagné environ 75 % de ses matchs à l'Arena, selon le site.",
@@ -592,6 +616,18 @@
   }
  ],
  "sources": [
+  {
+   "nom": "RugbyPass – Billy Vunipola blessé, Montpellier en alerte (26 déc. 2026)",
+   "url": "https://www.rugbypass.com/fr/news/billy-vunipola-blessure-montpellier-mhr-alerte/"
+  },
+  {
+   "nom": "RugbyPass – Le Boxing Day, une tradition du rugby français (26 déc. 2026)",
+   "url": "https://www.rugbypass.com/fr/news/tradition-boxing-day-top-14/"
+  },
+  {
+   "nom": "RugbyPass (AFP) – Collazo salue le « confort de performance » de l'Arena (26 déc. 2026)",
+   "url": "https://www.rugbypass.com/fr/news/hommage-racing-92-patrice-collazo-arena/"
+  },
   {
    "nom": "RugbyPass – Le Racing 92 et l'Arena : bilan d'une aventure mitigée (25 déc. 2026)",
    "url": "https://www.rugbypass.com/fr/news/racing-92-depart-arena-nanterre/"
@@ -937,5 +973,5 @@
    "url": "https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures"
   }
  ],
- "maj": "26 décembre 2026"
+ "maj": "27 décembre 2026"
 }

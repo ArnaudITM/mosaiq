@@ -1,7 +1,7 @@
 {
- "maj": "26 décembre 2026, 6h – Intersaison : classements gelés. ATP : le classement du 21 décembre 2026 reste le plus récent publié sur atptour.com (sélecteur et top 20 revérifiés le 26 décembre, points inchangés). WTA : wtatennis.com sert toujours une page périmée (août 2026) ; top 20 de décembre conservé tel que vérifié les 23-24 décembre (intersaison). Français du top 100 : liste reprise du relevé précédent (non revérifiée). Nouveautés : Sabalenka et Swiatek qualifiées pour les demi-finales de The Six à Incheon (ce samedi), la Chine mène 2-0 à la Continental Cup de Shenzhen. À venir : Six Kings Slam à Riyad à partir du 27 décembre, United Cup dès le 1er janvier, Brisbane le 3 janvier.",
+ "maj": "27 décembre 2026, 6h – Intersaison : classements gelés. ATP : le classement du 21 décembre 2026 reste le plus récent publié sur atptour.com (sélecteur et top 20 revérifiés le 27 décembre, points inchangés). WTA : wtatennis.com affiche un classement « December 2026 » sans jour précis (filtre France revérifié le 27 décembre : Diane Parry 34e, 1 521 points, inchangé) ; top 20 conservé tel que vérifié les 23-24 décembre (intersaison). Français du top 100 ATP : liste reprise du relevé précédent (non revérifiable, filtre pays non lisible). Nouveautés : finale Sabalenka-Andreeva de The Six à Incheon ce dimanche ; le reste du monde mène 6-4 devant la Chine à la Continental Cup de Shenzhen ; Cobolli s'adjoint Marco Gulisano. À venir : Six Kings Slam à Riyad dès ce dimanche, United Cup dès le 1er janvier, Brisbane le 3 janvier.",
  "atp": {
-  "date": "21 décembre 2026 (classement le plus récent publié par l'ATP, sélecteur d'atptour.com consulté le 26 décembre ; intersaison, classement gelé, points du top 20 inchangés depuis le 14 décembre)",
+  "date": "21 décembre 2026 (classement le plus récent publié par l'ATP, sélecteur d'atptour.com consulté le 27 décembre ; intersaison, classement gelé, points du top 20 inchangés depuis le 14 décembre)",
   "top": [
    {
     "rang": 1,
@@ -126,7 +126,7 @@
   ]
  },
  "wta": {
-  "date": "classement de décembre 2026 (jour précis non affiché), relevé sur wtatennis.com les 23-24 décembre 2026 ; page non revérifiable le 25 décembre (version périmée servie) ; intersaison, top 20 inchangé",
+  "date": "classement de décembre 2026 (jour précis non affiché sur wtatennis.com, revérifié le 27 décembre via le filtre France), top 20 relevé sur wtatennis.com les 23-24 décembre 2026 ; intersaison, top 20 inchangé",
   "top": [
    {
     "rang": 1,
@@ -421,13 +421,13 @@
  "calendrier": [
   {
    "dates": "25-27 décembre 2026",
-   "nom": "The Six (Sabalenka, Swiatek, Rybakina, Osaka, Andreeva, Paolini) – demi-finales Rybakina-Sabalenka et Andreeva-Swiatek le 26, finale le 27",
+   "nom": "The Six (Sabalenka, Swiatek, Rybakina, Osaka, Andreeva, Paolini) – demi-finales le 26 : Sabalenka bat Rybakina 5-7, 6-3, 6-4, Andreeva bat Swiatek 6-4, 6-3 ; finale Sabalenka-Andreeva le 27",
    "lieu": "Incheon (Corée du Sud)",
    "type": "Exhibition"
   },
   {
    "dates": "25-27 décembre 2026",
-   "nom": "World Tennis Continental Cup (Chine contre reste du monde ; Rublev, Bublik, Zhang Zhizhen)",
+   "nom": "World Tennis Continental Cup (Chine contre reste du monde ; Rublev, Bublik, Zhang Zhizhen) – reste du monde 6-4 après deux jours, dernière journée le 27",
    "lieu": "Shenzhen (Chine)",
    "type": "Exhibition"
   },
@@ -464,11 +464,27 @@
  ],
  "infos": [
   {
-   "titre": "The Six : Sabalenka et Swiatek en demi-finales à Incheon",
-   "texte": "Aryna Sabalenka a battu Naomi Osaka 6-3, 6-1 en un peu plus d'une heure et Iga Swiatek a dominé Jasmine Paolini 6-4, 7-5 en 101 minutes, après avoir sauvé trois balles de set dans la deuxième manche, en quarts de finale de l'exhibition The Six, vendredi 25 décembre à Incheon (Corée du Sud), selon Tennis Uptodate. Les demi-finales de ce samedi opposent Elena Rybakina à Sabalenka et Mirra Andreeva à Swiatek ; la gagnante, dimanche, empochera 500 000 dollars, selon la même source.",
+   "titre": "The Six : finale Sabalenka-Andreeva à Incheon",
+   "texte": "Aryna Sabalenka a battu Elena Rybakina 5-7, 6-3, 6-4 et Mirra Andreeva a dominé Iga Swiatek 6-4, 6-3 samedi 26 décembre en demi-finales de l'exhibition The Six à Incheon (Corée du Sud), selon Tennis Uptodate. Sabalenka et Andreeva se retrouvent ce dimanche en finale ; la gagnante empochera 500 000 dollars, selon la même source.",
    "source": {
-    "nom": "Tennis Uptodate – The Six : résultats, programme et format (25 déc. 2026)",
+    "nom": "Tennis Uptodate – The Six : résultats, programme et format (mis à jour le 26 déc. 2026)",
     "url": "https://tennisuptodate.com/wta/the-six-exhibition-results-schedule-field-prize-money-and-format"
+   }
+  },
+  {
+   "titre": "Continental Cup : le reste du monde mène 6-4 face à la Chine",
+   "texte": "Après deux journées à Shenzhen, l'équipe du reste du monde mène 6-4 face à la Chine à la World Tennis Continental Cup, selon Tennis Uptodate. Samedi, Andrey Rublev a battu Zhang Zhizhen et Alexander Bublik a dominé Bu Yunchaokete, avant la victoire en double de Rublev et Maja Chwalinska ; Wang Xiyu a de nouveau battu Eva Lys. Quatre matchs à trois points chacun restent au programme ce dimanche.",
+   "source": {
+    "nom": "Tennis Uptodate – Continental Cup : Chwalinska et Rublev relancent le reste du monde (26 déc. 2026)",
+    "url": "https://tennisuptodate.com/tennis-news/from-christmas-day-misery-to-boxing-day-redemption-for-maja-chwalinska-alongside-rublev-at-world-tennis-continental-cup"
+   }
+  },
+  {
+   "titre": "Cobolli s'adjoint Marco Gulisano après sept défaites de suite",
+   "texte": "Flavio Cobolli (7e mondial), qui a perdu ses sept derniers matchs en simple de 2026, dont ses trois rencontres de poule au Masters et ses trois simples en phase finale de Coupe Davis, s'adjoint Marco Gulisano, ancien entraîneur de Matteo Berrettini, selon La Gazzetta dello Sport citée par Tennis Uptodate. Son père Stefano reste son entraîneur principal.",
+   "source": {
+    "nom": "Tennis Uptodate – Cobolli fait appel à l'ancien entraîneur de Berrettini (26 déc. 2026)",
+    "url": "https://tennisuptodate.com/atp/seven-defeats-in-a-row-flavio-cobolli-turns-to-matteo-berrettinis-former-coach-after-dramatic-slump"
    }
   },
   {
@@ -477,14 +493,6 @@
    "source": {
     "nom": "Tennis Uptodate – Six Kings Slam 2026 : programme, plateau et dotation (25 déc. 2026)",
     "url": "https://tennisuptodate.com/atp/six-kings-slam-2026-results-schedule-field-prize-money-history-and-format"
-   }
-  },
-  {
-   "titre": "Continental Cup à Shenzhen : la Chine mène 2-0",
-   "texte": "La World Tennis Continental Cup, exhibition opposant la Chine au « reste du monde », a débuté le 25 décembre à Shenzhen, selon Tennis Uptodate. Wang Xiyu a battu Maja Chwalinska 4-2, 4-1, 4-1 puis Eva Lys 4-3, 4-0, 3-4, 4-0 (sets en quatre jeux), donnant deux points d'avance à la Chine. Andrey Rublev, Alexander Bublik, Zhang Zhizhen et Bu Yunchaokete sont attendus dans les matchs masculins, selon la même source.",
-   "source": {
-    "nom": "Tennis Uptodate – Chwalinska battue pour son retour à Shenzhen (25 déc. 2026)",
-    "url": "https://tennisuptodate.com/wta/maja-chwalinska-easily-beaten-on-return-to-action-as-world-tennis-continental-cup-begins-in-shenzhen"
    }
   },
   {
@@ -834,8 +842,16 @@
  ],
  "sources": [
   {
-   "nom": "Tennis Uptodate – The Six : résultats, programme et format (25 déc. 2026)",
+   "nom": "Tennis Uptodate – The Six : résultats, programme et format (mis à jour le 26 déc. 2026)",
    "url": "https://tennisuptodate.com/wta/the-six-exhibition-results-schedule-field-prize-money-and-format"
+  },
+  {
+   "nom": "Tennis Uptodate – Continental Cup : Chwalinska et Rublev relancent le reste du monde (26 déc. 2026)",
+   "url": "https://tennisuptodate.com/tennis-news/from-christmas-day-misery-to-boxing-day-redemption-for-maja-chwalinska-alongside-rublev-at-world-tennis-continental-cup"
+  },
+  {
+   "nom": "Tennis Uptodate – Cobolli fait appel à l'ancien entraîneur de Berrettini (26 déc. 2026)",
+   "url": "https://tennisuptodate.com/atp/seven-defeats-in-a-row-flavio-cobolli-turns-to-matteo-berrettinis-former-coach-after-dramatic-slump"
   },
   {
    "nom": "Tennis Uptodate – Six Kings Slam 2026 : programme, plateau et dotation (25 déc. 2026)",
@@ -860,10 +876,6 @@
   {
    "nom": "Tennis Uptodate – Le message de Noël de Jannik Sinner (24 déc. 2026)",
    "url": "https://tennisuptodate.com/atp/i-will-see-you-very-soon-in-2027-jannik-sinner-sends-touching-christmas-message-amid-injury-recovery"
-  },
-  {
-   "nom": "Tennis Uptodate – The Six : résultats et programme (25 déc. 2026)",
-   "url": "https://tennisuptodate.com/wta/the-six-exhibition-results-schedule-field-prize-money-and-format"
   },
   {
    "nom": "ATP Tour – classement en simple (consulté le 25 déc. 2026)",

@@ -1,6 +1,6 @@
 {
- "maj": "26 décembre 2026",
- "fenetre": "Mercato d'hiver : ouverture le 1er janvier 2027 (dates selon les pays)",
+ "maj": "27 décembre 2026",
+ "fenetre": "Mercato d'hiver : ouverture le 28 décembre en Italie, le 1er janvier 2027 en France et en Angleterre",
  "dates_fenetre": [
   {
    "pays": "France (Ligue 1)",
@@ -22,16 +22,72 @@
   },
   {
    "pays": "Italie (Serie A)",
-   "ouverture": "2027-01-02",
+   "ouverture": "2026-12-28",
    "fermeture": "2027-02-01 20:00",
-   "note": "Les clubs ont demandé une ouverture anticipée au 28 décembre 2026, en attente du feu vert de la FIFA (Fantacalcio/Sky Sport, 25 sept. 2026) ; Tuttosport (15 nov. 2026) évoque désormais une ouverture le 28 décembre, sans confirmation officielle consultée.",
+   "note": "Ouverture anticipée au 28 décembre 2026, demandée par la Lega Serie A (rejointe par la Serie B et la Lega Pro) et approuvée par la FIGC, afin que les opérations puissent compter dans les comptes 2026 des clubs, selon le Corriere dello Sport (22 déc. 2026).",
    "source": {
-    "nom": "DAZN Italia",
-    "url": "https://www.dazn.com/it-IT/news/calcio/calciomercato-quando-apre-e-quando-chiude/1g6qfys8ph4xu19ekvjwsh9edr"
+    "nom": "Corriere dello Sport",
+    "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/2026/12/22-153478051/il_calciomercato_invernale_apre_prima_del_1_gennaio_quando_inizia_la_sessione_e_perch"
    }
   }
  ],
  "items": [
+  {
+   "joueur": "Antonio Calabro",
+   "de": "Padoue",
+   "vers": "Lecce",
+   "championnat": "serie-a",
+   "type": "entraîneur",
+   "statut": "officiel",
+   "texte": "Lecce, 16e de Serie A, a annoncé samedi 26 décembre sur X la nomination de l'entraîneur italien jusqu'en juin 2028, selon Maxifoot. Il succède à Eusebio Di Francesco, limogé après la défaite 5-1 contre l'Inter, et a résilié le même jour son contrat avec Padoue ; la piste Leonardo Bonucci n'a pas abouti, selon la même source.",
+   "source": {
+    "nom": "Maxifoot (d'après Lecce)",
+    "url": "https://news.maxifoot.fr/lecce/calabro-a-ete-nomme-officiel-foot-470287.htm"
+   },
+   "date": "2026-12-26"
+  },
+  {
+   "joueur": "Jon Dahl Tomasson",
+   "de": "",
+   "vers": "Norwich",
+   "championnat": "",
+   "type": "entraîneur",
+   "statut": "officiel",
+   "texte": "Norwich (Championship) a nommé l'ancien sélectionneur de la Suède entraîneur principal jusqu'au 30 juin 2027, Philippe Clement se retirant pour soigner un cancer du pancréas en Belgique, selon un communiqué du club cité par Foot Mercato. Tomasson, 50 ans, ancien entraîneur de Blackburn, prendra ses fonctions le 29 décembre contre Charlton.",
+   "source": {
+    "nom": "Foot Mercato (d'après Norwich)",
+    "url": "https://www.footmercato.net/a1209238349019054451-atteint-dun-cancer-du-pancreas-philippe-clement-cede-sa-place-sur-le-banc-de-norwich"
+   },
+   "date": "2026-12-25"
+  },
+  {
+   "joueur": "Pascal Jansen",
+   "de": "New York City",
+   "vers": "Feyenoord",
+   "championnat": "",
+   "type": "entraîneur",
+   "statut": "officiel",
+   "texte": "Feyenoord a annoncé le jour de Noël l'arrivée du Néerlandais de 53 ans, ancien entraîneur de New York City (MLS) et de Ferencváros, pour 18 mois, jusqu'à mi-2028, selon Foot Mercato. Il remplace Giovanni van Bronckhorst, démissionnaire onze jours plus tôt après un différend avec son capitaine, selon la même source.",
+   "source": {
+    "nom": "Foot Mercato (d'après Feyenoord)",
+    "url": "https://www.footmercato.net/a7640422800028681072-feyenoord-annonce-larrivee-de-son-nouvel-entraineur"
+   },
+   "date": "2026-12-25"
+  },
+  {
+   "joueur": "Emiliano Buendía",
+   "de": "Aston Villa",
+   "vers": "Aston Villa",
+   "championnat": "premier-league",
+   "type": "prolongation",
+   "statut": "officiel",
+   "texte": "Aston Villa a annoncé vendredi 25 décembre sur X la prolongation du milieu offensif argentin de 30 ans jusqu'en juin 2029, selon Foot Mercato. Arrivé de Norwich à l'été 2021, il compte un but en 14 matchs de Premier League cette saison.",
+   "source": {
+    "nom": "Foot Mercato (d'après Aston Villa)",
+    "url": "https://www.footmercato.net/a412724239128132835-emiliano-buendia-prolonge-a-aston-villa"
+   },
+   "date": "2026-12-25"
+  },
   {
    "joueur": "Richarlison",
    "de": "Tottenham",
@@ -47,60 +103,18 @@
    "date": "2026-12-24"
   },
   {
-   "joueur": "Mike Penders",
-   "de": "Chelsea",
-   "vers": "Chelsea",
-   "championnat": "premier-league",
-   "type": "prolongation",
-   "statut": "officiel",
-   "texte": "Chelsea a annoncé jeudi 24 décembre sur X la prolongation d'un an, jusqu'en 2033, du gardien belge de 21 ans, doublure d'Emiliano Martinez (4 matchs de Premier League cette saison), selon Maxifoot. Il avait été prêté à Strasbourg la saison dernière.",
+   "joueur": "Emerson",
+   "de": "OM",
+   "vers": "Santos",
+   "championnat": "ligue-1",
+   "type": "transfert",
+   "statut": "avancé",
+   "texte": "Les discussions sont avancées entre l'OM et Santos, qui propose au défenseur un contrat de plus de deux ans, selon L'Équipe citée par Maxifoot (26 décembre). Aucune annonce officielle n'a été constatée.",
    "source": {
-    "nom": "Maxifoot (d'après Chelsea)",
-    "url": "https://news.maxifoot.fr/chelsea/penders-jusqu-en-2033-off-foot-470195.htm"
+    "nom": "Maxifoot (d'après L'Équipe)",
+    "url": "https://www.maxifoot.fr/football/article-66977.htm"
    },
-   "date": "2026-12-24"
-  },
-  {
-   "joueur": "Anthony Barry",
-   "de": "Angleterre (adjoint de Thomas Tuchel)",
-   "vers": "Ipswich",
-   "championnat": "premier-league",
-   "type": "entraîneur",
-   "statut": "rumeur",
-   "texte": "L'adjoint de Thomas Tuchel a finalement refusé de devenir l'entraîneur d'Ipswich, alors qu'un accord était annoncé proche, et reste avec la sélection anglaise, selon The Athletic cité par Maxifoot (24 décembre). Le club, 19e, qui a limogé Gary O'Neil le 20 décembre, étudierait les pistes Carlos Corberán et Vítor Pereira, selon la même source.",
-   "source": {
-    "nom": "Maxifoot (d'après The Athletic)",
-    "url": "https://news.maxifoot.fr/ipswich/barry-a-finalement-dit-non-foot-470203.htm"
-   },
-   "date": "2026-12-24"
-  },
-  {
-   "joueur": "Leonardo Bonucci",
-   "de": "Italie (adjoint de Roberto Mancini)",
-   "vers": "Lecce",
-   "championnat": "serie-a",
-   "type": "entraîneur",
-   "statut": "rumeur",
-   "texte": "L'ancien défenseur est le favori pour succéder à Eusebio Di Francesco, limogé par Lecce après la défaite 5-1 contre l'Inter le 18 décembre, selon La Gazzetta dello Sport citée par Maxifoot (24 décembre). Il n'a pas encore donné son accord, devant quitter son poste d'adjoint de Roberto Mancini en sélection italienne, selon la même source ; Foot Mercato rapporte aussi l'intérêt de Lecce.",
-   "source": {
-    "nom": "Maxifoot (d'après La Gazzetta dello Sport)",
-    "url": "https://news.maxifoot.fr/lecce/bonucci-tient-la-corde-foot-470205.htm"
-   },
-   "date": "2026-12-24"
-  },
-  {
-   "joueur": "Manu Fajardo",
-   "de": "Betis",
-   "vers": "Liverpool",
-   "championnat": "premier-league",
-   "type": "dirigeant",
-   "statut": "rumeur",
-   "texte": "Liverpool travaille à la nomination du directeur sportif du Betis, Espagnol de 41 ans, au poste de directeur technique, sous l'autorité du directeur sportif Julian Ward, selon The Athletic cité par Foot Mercato (24 décembre). Sous contrat avec le Betis jusqu'en 2030, il n'arriverait pas avant la fin du mercato d'hiver.",
-   "source": {
-    "nom": "Foot Mercato (d'après The Athletic)",
-    "url": "https://www.footmercato.net/a8684243181407108572-liverpool-a-trouve-son-nouveau-directeur-technique"
-   },
-   "date": "2026-12-24"
+   "date": "2026-12-26"
   },
   {
    "joueur": "Jean-Baptiste Bosey",
@@ -117,6 +131,48 @@
    "date": "2026-12-24"
   },
   {
+   "joueur": "Endrick",
+   "de": "Real Madrid",
+   "vers": "Milan",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "L'attaquant brésilien de 20 ans (11 matchs, dont 2 titularisations, toutes compétitions) veut quitter le Real Madrid cet hiver malgré le refus de José Mourinho, selon Maxifoot (26 décembre). Le Milan aurait trouvé un accord avec le joueur pour un contrat de cinq ans et veut négocier un transfert définitif avec le Real, selon le journaliste Nicolò Schira cité par Maxifoot ; aucun montant n'est avancé.",
+   "source": {
+    "nom": "Maxifoot (d'après Nicolò Schira et AS)",
+    "url": "https://www.maxifoot.fr/football/article-66975.htm"
+   },
+   "date": "2026-12-26"
+  },
+  {
+   "joueur": "Sergio Camello",
+   "de": "Rayo Vallecano",
+   "vers": "OL",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "L'OL, privé de Loïs Openda et Pavel Sulc, envisage de recruter cet hiver l'attaquant de 25 ans (7 buts et 2 passes en 16 matchs de Liga), en fin de contrat en juin, selon Marca cité par Maxifoot (26 décembre). L'OM aurait fait une offre verbale pour l'attirer libre l'été prochain ; Lyon suit aussi Adrián Niño (Málaga), selon la même source.",
+   "source": {
+    "nom": "Maxifoot (d'après Marca)",
+    "url": "https://www.maxifoot.fr/football/article-66978.htm"
+   },
+   "date": "2026-12-26"
+  },
+  {
+   "joueur": "Leonardo Jardim",
+   "de": "",
+   "vers": "Algérie",
+   "championnat": "",
+   "type": "entraîneur",
+   "statut": "rumeur",
+   "texte": "La Fédération algérienne envisagerait de remplacer le sélectionneur Brahim Hemdani, nommé le 5 septembre, par l'ancien entraîneur de Monaco, libre depuis son départ de Flamengo, avec un contrat jusqu'en 2030, selon AL24News (média d'État algérien) cité par Maxifoot (25 décembre). L'Algérie a perdu 3-0 contre le Togo en novembre en qualifications de la CAN ; Rudi Garcia, Eric Chelle et Jorge Sampaoli sont aussi cités.",
+   "source": {
+    "nom": "Maxifoot (d'après AL24News, média d'État)",
+    "url": "https://www.maxifoot.fr/football/article-66970.htm"
+   },
+   "date": "2026-12-25"
+  },
+  {
    "joueur": "Kenan Yildiz",
    "de": "Juventus",
    "vers": "PSG",
@@ -131,88 +187,18 @@
    "date": "2026-12-24"
   },
   {
-   "joueur": "Éder Militão",
-   "de": "Real Madrid",
-   "vers": "",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le Real Madrid ne vendra pas le défenseur brésilien cet hiver malgré l'intérêt de Manchester United, selon Fabrizio Romano cité par Maxifoot (24 décembre). Diminué par une blessure musculaire en début de saison (5 matchs joués), il reste dans les plans de José Mourinho, selon la même source.",
-   "source": {
-    "nom": "Maxifoot (d'après Fabrizio Romano)",
-    "url": "https://news.maxifoot.fr/real/militao-ne-bougera-pas-cet-hiver-foot-470191.htm"
-   },
-   "date": "2026-12-24"
-  },
-  {
-   "joueur": "Robin Le Normand",
-   "de": "Atlético",
-   "vers": "Inter",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "L'Inter s'intéresse au défenseur de 30 ans, devenu remplaçant à l'Atlético de Madrid, mais doit d'abord vendre, à commencer par Luis Henrique, selon le Corriere dello Sport cité par Maxifoot (24 décembre).",
-   "source": {
-    "nom": "Maxifoot (d'après le Corriere dello Sport)",
-    "url": "https://news.maxifoot.fr/atletico/le-normand-suivi-par-l-inter-foot-470199.htm"
-   },
-   "date": "2026-12-24"
-  },
-  {
-   "joueur": "Ilyes Hamache",
-   "de": "Cambuur",
-   "vers": "Villarreal",
-   "championnat": "",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Villarreal, 7e de Liga, fait partie des favoris pour recruter l'ailier gauche de 23 ans, ancien de Valenciennes (7 buts et 4 passes décisives en 16 matchs d'Eredivisie), également suivi par le PSV, selon les informations de Foot Mercato (24 décembre). Aucune offre n'est mentionnée ; il est sous contrat jusqu'en 2029.",
-   "source": {
-    "nom": "Foot Mercato",
-    "url": "https://www.footmercato.net/a8429569061930143417-lancien-valenciennois-ilyes-hamache-vers-villarreal"
-   },
-   "date": "2026-12-24"
-  },
-  {
-   "joueur": "Gianluca Prestianni",
-   "de": "Benfica",
-   "vers": "Benfica",
-   "championnat": "",
-   "type": "prolongation",
-   "statut": "officiel",
-   "texte": "Benfica a annoncé mercredi 23 décembre sur son compte X la prolongation de l'ailier argentin de 20 ans jusqu'en juin 2031, selon Maxifoot et Foot Mercato. Annoncé dans le viseur du PSG, il compte 15 buts en 27 matchs cette saison ; la presse portugaise évoque une clause libératoire de 110 millions d'euros, selon Maxifoot.",
-   "source": {
-    "nom": "Maxifoot (d'après Benfica)",
-    "url": "https://news.maxifoot.fr/benfica/prestianni-a-prolonge-officiel-foot-470164.htm"
-   },
-   "date": "2026-12-23"
-  },
-  {
-   "joueur": "Piero Hincapié",
-   "de": "Arsenal",
-   "vers": "Arsenal",
+   "joueur": "Manu Fajardo",
+   "de": "Betis",
+   "vers": "Liverpool",
    "championnat": "premier-league",
-   "type": "prolongation",
-   "statut": "officiel",
-   "texte": "Arsenal a annoncé mercredi 23 décembre, par une courte vidéo publiée sur ses réseaux sociaux, la prolongation d'un an du défenseur équatorien de 24 ans, selon Maxifoot. Son contrat initial courait sur cinq ans ; la nouvelle échéance n'est pas précisée. Les médias britanniques évoquent une nette revalorisation salariale, selon la même source.",
+   "type": "dirigeant",
+   "statut": "rumeur",
+   "texte": "Liverpool travaille à la nomination du directeur sportif du Betis, Espagnol de 41 ans, au poste de directeur technique, sous l'autorité du directeur sportif Julian Ward, selon The Athletic cité par Foot Mercato (24 décembre). Sous contrat avec le Betis jusqu'en 2030, il n'arriverait pas avant la fin du mercato d'hiver.",
    "source": {
-    "nom": "Maxifoot (d'après Arsenal)",
-    "url": "https://news.maxifoot.fr/arsenal/hincapie-deja-prolonge-off-foot-470149.htm"
+    "nom": "Foot Mercato (d'après The Athletic)",
+    "url": "https://www.footmercato.net/a8684243181407108572-liverpool-a-trouve-son-nouveau-directeur-technique"
    },
-   "date": "2026-12-23"
-  },
-  {
-   "joueur": "Marc Bernal",
-   "de": "Barça",
-   "vers": "Barça",
-   "championnat": "liga",
-   "type": "prolongation",
-   "statut": "officiel",
-   "texte": "Le FC Barcelone a annoncé mercredi 23 décembre sur X la prolongation du milieu de 19 ans (12 matchs de Liga cette saison) jusqu'en 2031, au lieu de 2029, selon Maxifoot. Sa clause libératoire serait portée à 500 millions d'euros, selon les médias catalans cités par Maxifoot.",
-   "source": {
-    "nom": "Maxifoot (d'après le FC Barcelone)",
-    "url": "https://news.maxifoot.fr/barca/bernal-a-prolonge-off-foot-470146.htm"
-   },
-   "date": "2026-12-23"
+   "date": "2026-12-24"
   },
   {
    "joueur": "Lamine Camara",

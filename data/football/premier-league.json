@@ -3,7 +3,7 @@
  "nom": "Premier League",
  "pays": "Angleterre",
  "saison": "2026-27",
- "maj": "Classement au 22 décembre 2026, 16e journée terminée : Aston Villa s'est imposé 2-0 à Chelsea lundi 21 décembre (doublé d'Alysson, 9e et 37e minutes), selon Foot Mercato ; les 20 clubs comptent 16 matchs. Les neuf autres matchs (19 et 20 décembre) selon Maxifoot et Foot Mercato. Classement recalculé à partir de ces résultats (page Maxifoot pas encore mise à jour après Chelsea-Aston Villa lors du relevé) ; à points égaux, classement à la différence de buts. Évolution prolongée à la 16e journée. Buteurs : relevé Foot Mercato du 21 décembre (5 h 15), auquel sont ajoutés les deux buts d'Alysson lundi (8 buts) ; à 5 buts, Lewis-Potter (Brentford) et Mbeumo (Man United) sont aussi ex aequo. Passeurs : relevé Foot Mercato du 21 décembre (4 h 34), passes décisives de Chelsea-Aston Villa non intégrées (non indiquées par la source)",
+ "maj": "Classement au 27 décembre 2026, 17e journée (Boxing Day) incomplète : sept matchs joués le samedi 26 décembre selon Maxifoot (mise à jour du 26 décembre à 22 h 58) ; Coventry-Chelsea (15 h), Man United-Nottingham Forest (17 h 30) et Crystal Palace-Arsenal (20 h) se jouent ce dimanche 27, ces six clubs comptent donc 16 matchs, les autres 17. Classement repris de Maxifoot et recoupé avec les résultats du samedi ; à points égaux, classement à la différence de buts puis aux buts marqués. Évolution prolongée à la 17e journée (points cumulés au 27 décembre au matin : Arsenal et Chelsea n'ont pas encore joué leur 17e match). Buteurs : relevé Foot Mercato « mis à jour à 4 h 49 », sans date affichée, qui intègre les buts du 26 décembre (Haaland 16, Jackson 10, doublé d'Hinshelwood) ; à 5 buts, d'autres joueurs peuvent être ex aequo. Passeurs : relevé Foot Mercato « mis à jour à 5 h 21 », sans date affichée, qui semble intégrer les passes du 26 décembre (Manzambi 8, Gvardiol 7)",
  "classement": [
   {
    "pos": 1,
@@ -20,98 +20,98 @@
   {
    "pos": 2,
    "club": "Man City",
-   "j": 16,
-   "g": 9,
+   "j": 17,
+   "g": 10,
    "n": 4,
    "p": 3,
-   "bp": 32,
-   "bc": 21,
-   "pts": 31,
-   "forme": "NVNNV"
+   "bp": 34,
+   "bc": 22,
+   "pts": 34,
+   "forme": "VNNVV"
   },
   {
    "pos": 3,
    "club": "Brighton",
-   "j": 16,
-   "g": 9,
+   "j": 17,
+   "g": 10,
    "n": 3,
    "p": 4,
-   "bp": 32,
+   "bp": 36,
    "bc": 11,
-   "pts": 30,
-   "forme": "DNNVV"
+   "pts": 33,
+   "forme": "NNVVV"
   },
   {
    "pos": 4,
    "club": "Liverpool",
-   "j": 16,
+   "j": 17,
    "g": 8,
-   "n": 5,
+   "n": 6,
    "p": 3,
-   "bp": 23,
-   "bc": 16,
-   "pts": 29,
-   "forme": "NVDNV"
+   "bp": 24,
+   "bc": 17,
+   "pts": 30,
+   "forme": "VDNVN"
   },
   {
    "pos": 5,
-   "club": "Leeds",
-   "j": 16,
+   "club": "Aston Villa",
+   "j": 17,
    "g": 7,
-   "n": 6,
+   "n": 7,
    "p": 3,
-   "bp": 22,
-   "bc": 12,
-   "pts": 27,
-   "forme": "VDVNV"
+   "bp": 31,
+   "bc": 23,
+   "pts": 28,
+   "forme": "VNVVV"
   },
   {
    "pos": 6,
-   "club": "Brentford",
-   "j": 16,
-   "g": 6,
-   "n": 7,
-   "p": 3,
-   "bp": 29,
-   "bc": 17,
-   "pts": 25,
-   "forme": "VNNVD"
-  },
-  {
-   "pos": 7,
-   "club": "Aston Villa",
-   "j": 16,
-   "g": 6,
-   "n": 7,
-   "p": 3,
-   "bp": 29,
-   "bc": 23,
-   "pts": 25,
-   "forme": "NVNVV"
-  },
-  {
-   "pos": 8,
-   "club": "Newcastle",
-   "j": 16,
+   "club": "Leeds",
+   "j": 17,
    "g": 7,
-   "n": 4,
-   "p": 5,
-   "bp": 25,
-   "bc": 21,
-   "pts": 25,
-   "forme": "VVDVV"
-  },
-  {
-   "pos": 9,
-   "club": "Hull",
-   "j": 16,
-   "g": 6,
    "n": 6,
    "p": 4,
    "bp": 22,
-   "bc": 16,
-   "pts": 24,
-   "forme": "VNVVD"
+   "bc": 14,
+   "pts": 27,
+   "forme": "DVNVD"
+  },
+  {
+   "pos": 7,
+   "club": "Brentford",
+   "j": 17,
+   "g": 6,
+   "n": 8,
+   "p": 3,
+   "bp": 29,
+   "bc": 17,
+   "pts": 26,
+   "forme": "NNVDN"
+  },
+  {
+   "pos": 8,
+   "club": "Hull",
+   "j": 17,
+   "g": 6,
+   "n": 7,
+   "p": 4,
+   "bp": 23,
+   "bc": 17,
+   "pts": 25,
+   "forme": "NVVDN"
+  },
+  {
+   "pos": 9,
+   "club": "Newcastle",
+   "j": 17,
+   "g": 7,
+   "n": 4,
+   "p": 6,
+   "bp": 26,
+   "bc": 23,
+   "pts": 25,
+   "forme": "VDVVD"
   },
   {
    "pos": 10,
@@ -127,27 +127,27 @@
   },
   {
    "pos": 11,
-   "club": "Bournemouth",
-   "j": 16,
+   "club": "Tottenham",
+   "j": 17,
    "g": 6,
    "n": 5,
-   "p": 5,
-   "bp": 22,
-   "bc": 22,
+   "p": 6,
+   "bp": 18,
+   "bc": 17,
    "pts": 23,
-   "forme": "VNDDN"
+   "forme": "NNDDV"
   },
   {
    "pos": 12,
-   "club": "Tottenham",
-   "j": 16,
-   "g": 5,
+   "club": "Bournemouth",
+   "j": 17,
+   "g": 6,
    "n": 5,
    "p": 6,
-   "bp": 17,
-   "bc": 17,
-   "pts": 20,
-   "forme": "VNNDD"
+   "bp": 22,
+   "bc": 23,
+   "pts": 23,
+   "forme": "NDDND"
   },
   {
    "pos": 13,
@@ -164,17 +164,29 @@
   {
    "pos": 14,
    "club": "Everton",
-   "j": 16,
+   "j": 17,
    "g": 4,
    "n": 6,
-   "p": 6,
+   "p": 7,
    "bp": 18,
-   "bc": 23,
+   "bc": 25,
    "pts": 18,
-   "forme": "NDNDD"
+   "forme": "DNDDD"
   },
   {
    "pos": 15,
+   "club": "Sunderland",
+   "j": 17,
+   "g": 4,
+   "n": 5,
+   "p": 8,
+   "bp": 16,
+   "bc": 25,
+   "pts": 17,
+   "forme": "DVNNV"
+  },
+  {
+   "pos": 16,
    "club": "Coventry",
    "j": 16,
    "g": 5,
@@ -186,31 +198,31 @@
    "forme": "DVDDN"
   },
   {
-   "pos": 16,
-   "club": "Sunderland",
-   "j": 16,
-   "g": 3,
-   "n": 5,
-   "p": 8,
-   "bp": 14,
-   "bc": 25,
-   "pts": 14,
-   "forme": "DDVNN"
-  },
-  {
    "pos": 17,
    "club": "Fulham",
-   "j": 16,
+   "j": 17,
    "g": 2,
    "n": 7,
-   "p": 7,
+   "p": 8,
    "bp": 15,
-   "bc": 23,
+   "bc": 27,
    "pts": 13,
-   "forme": "DNNDD"
+   "forme": "NNDDD"
   },
   {
    "pos": 18,
+   "club": "Ipswich",
+   "j": 17,
+   "g": 3,
+   "n": 4,
+   "p": 10,
+   "bp": 18,
+   "bc": 35,
+   "pts": 13,
+   "forme": "DDDDN"
+  },
+  {
+   "pos": 19,
    "club": "Crystal Palace",
    "j": 16,
    "g": 3,
@@ -220,18 +232,6 @@
    "bc": 38,
    "pts": 12,
    "forme": "DDNVN"
-  },
-  {
-   "pos": 19,
-   "club": "Ipswich",
-   "j": 16,
-   "g": 3,
-   "n": 3,
-   "p": 10,
-   "bp": 18,
-   "bc": 35,
-   "pts": 12,
-   "forme": "NDDDD"
   },
   {
    "pos": 20,
@@ -250,7 +250,12 @@
   {
    "joueur": "Erling Haaland",
    "club": "Man City",
-   "buts": 15
+   "buts": 16
+  },
+  {
+   "joueur": "Nicolas Jackson",
+   "club": "Aston Villa",
+   "buts": 10
   },
   {
    "joueur": "Dominic Calvert-Lewin",
@@ -258,24 +263,14 @@
    "buts": 10
   },
   {
-   "joueur": "Nicolas Jackson",
-   "club": "Aston Villa",
-   "buts": 9
-  },
-  {
-   "joueur": "Harvey Barnes",
-   "club": "Newcastle",
-   "buts": 8
-  },
-  {
    "joueur": "Alysson",
    "club": "Aston Villa",
    "buts": 8
   },
   {
-   "joueur": "Oli McBurnie",
-   "club": "Hull",
-   "buts": 7
+   "joueur": "Harvey Barnes",
+   "club": "Newcastle",
+   "buts": 8
   },
   {
    "joueur": "Alexander Isak",
@@ -288,13 +283,18 @@
    "buts": 7
   },
   {
+   "joueur": "Oli McBurnie",
+   "club": "Hull",
+   "buts": 7
+  },
+  {
    "joueur": "Bruno Fernandes",
    "club": "Man United",
    "buts": 7
   },
   {
-   "joueur": "Kai Havertz",
-   "club": "Arsenal",
+   "joueur": "Evanilson",
+   "club": "Bournemouth",
    "buts": 6
   },
   {
@@ -303,13 +303,13 @@
    "buts": 6
   },
   {
-   "joueur": "Evanilson",
-   "club": "Bournemouth",
+   "joueur": "Morgan Rogers",
+   "club": "Chelsea",
    "buts": 6
   },
   {
-   "joueur": "Morgan Rogers",
-   "club": "Chelsea",
+   "joueur": "Kai Havertz",
+   "club": "Arsenal",
    "buts": 6
   },
   {
@@ -323,8 +323,18 @@
    "buts": 5
   },
   {
+   "joueur": "Jack Hinshelwood",
+   "club": "Brighton",
+   "buts": 5
+  },
+  {
    "joueur": "João Pedro",
    "club": "Chelsea",
+   "buts": 5
+  },
+  {
+   "joueur": "James Maddison",
+   "club": "Tottenham",
    "buts": 5
   },
   {
@@ -342,6 +352,11 @@
   {
    "joueur": "Johan Manzambi",
    "club": "Aston Villa",
+   "passes": 8
+  },
+  {
+   "joueur": "Joško Gvardiol",
+   "club": "Man City",
    "passes": 7
   },
   {
@@ -355,6 +370,11 @@
    "passes": 6
   },
   {
+   "joueur": "Maxim De Cuyper",
+   "club": "Brighton",
+   "passes": 6
+  },
+  {
    "joueur": "Ben White",
    "club": "Arsenal",
    "passes": 5
@@ -362,11 +382,6 @@
   {
    "joueur": "Bradley Barcola",
    "club": "Liverpool",
-   "passes": 5
-  },
-  {
-   "joueur": "Joško Gvardiol",
-   "club": "Man City",
    "passes": 5
   },
   {
@@ -380,11 +395,6 @@
    "passes": 5
   },
   {
-   "joueur": "Maxim De Cuyper",
-   "club": "Brighton",
-   "passes": 5
-  },
-  {
    "joueur": "Evanilson",
    "club": "Bournemouth",
    "passes": 5
@@ -395,13 +405,13 @@
    "passes": 4
   },
   {
-   "joueur": "Jaidon Anthony",
-   "club": "Brentford",
+   "joueur": "Andrew Robertson",
+   "club": "Tottenham",
    "passes": 4
   },
   {
-   "joueur": "Andrew Robertson",
-   "club": "Tottenham",
+   "joueur": "Jaidon Anthony",
+   "club": "Brentford",
    "passes": 4
   },
   {
@@ -441,57 +451,57 @@
   }
  ],
  "derniere_journee": {
-  "label": "16e journée (19, 20 et 21 décembre 2026)",
+  "label": "17e journée (en cours : 7 matchs joués le samedi 26 décembre 2026, 3 à jouer le dimanche 27)",
   "matchs": [
    {
-    "dom": "Brentford",
-    "ext": "Newcastle",
-    "score": "1-4"
+    "dom": "Aston Villa",
+    "ext": "Leeds",
+    "score": "2-0"
    },
    {
-    "dom": "Bournemouth",
-    "ext": "Coventry",
+    "dom": "Everton",
+    "ext": "Sunderland",
+    "score": "0-2"
+   },
+   {
+    "dom": "Fulham",
+    "ext": "Brighton",
+    "score": "0-4"
+   },
+   {
+    "dom": "Ipswich",
+    "ext": "Brentford",
+    "score": "0-0"
+   },
+   {
+    "dom": "Tottenham",
+    "ext": "Bournemouth",
+    "score": "1-0"
+   },
+   {
+    "dom": "Hull",
+    "ext": "Liverpool",
     "score": "1-1"
    },
    {
-    "dom": "Man City",
-    "ext": "Hull",
-    "score": "2-1"
+    "dom": "Newcastle",
+    "ext": "Man City",
+    "score": "1-2"
    },
    {
-    "dom": "Leeds",
-    "ext": "Fulham",
-    "score": "3-0"
+    "dom": "Coventry",
+    "ext": "Chelsea",
+    "score": "à jouer (dim. 27, 15 h)"
    },
    {
-    "dom": "Liverpool",
-    "ext": "Tottenham",
-    "score": "2-1"
+    "dom": "Man United",
+    "ext": "Nottingham Forest",
+    "score": "à jouer (dim. 27, 17 h 30)"
    },
    {
-    "dom": "Sunderland",
-    "ext": "Crystal Palace",
-    "score": "2-2"
-   },
-   {
-    "dom": "Brighton",
-    "ext": "Ipswich",
-    "score": "4-0"
-   },
-   {
-    "dom": "Nottingham Forest",
-    "ext": "Everton",
-    "score": "2-1"
-   },
-   {
-    "dom": "Arsenal",
-    "ext": "Man United",
-    "score": "3-2"
-   },
-   {
-    "dom": "Chelsea",
-    "ext": "Aston Villa",
-    "score": "0-2"
+    "dom": "Crystal Palace",
+    "ext": "Arsenal",
+    "score": "à jouer (dim. 27, 20 h)"
    }
   ]
  },
@@ -512,7 +522,8 @@
    13,
    14,
    15,
-   16
+   16,
+   17
   ],
   "clubs": {
    "Arsenal": [
@@ -530,6 +541,7 @@
     30,
     31,
     34,
+    37,
     37
    ],
    "Brighton": [
@@ -547,7 +559,8 @@
     23,
     24,
     27,
-    30
+    30,
+    33
    ],
    "Man City": [
     6,
@@ -564,7 +577,8 @@
     26,
     27,
     28,
-    31
+    31,
+    34
    ],
    "Liverpool": [
     2,
@@ -581,7 +595,8 @@
     25,
     25,
     26,
-    29
+    29,
+    30
    ],
    "Chelsea": [
     6,
@@ -597,6 +612,7 @@
     16,
     19,
     22,
+    23,
     23,
     23
    ],
@@ -615,29 +631,42 @@
     17,
     18,
     18,
+    18,
     18
    ]
   }
  },
  "sources": [
   {
-   "nom": "Foot Mercato – résultats du lundi 21 décembre 2026 avec buteurs (Chelsea 0-2 Aston Villa, Athletic Bilbao 2-1 Betis)",
-   "url": "https://www.footmercato.net/live/2026-12-21"
-  },
-  {
-   "nom": "Foot Mercato – résultats du dimanche 20 décembre 2026 (Premier League, Liga, Serie A, Bundesliga, Coupe de France) avec buteurs",
-   "url": "https://www.footmercato.net/live/2026-12-20"
-  },
-  {
-   "nom": "Maxifoot – Premier League 2026-2027 : 16e journée et classement (mis à jour le 20 déc. 2026 à 19 h 24)",
+   "nom": "Maxifoot – Premier League 2026-2027 : 17e journée et classement (mis à jour le 26 déc. 2026 à 22 h 58)",
    "url": "https://www.maxifoot.fr/resultat-premier-league-angleterre.htm"
   },
   {
-   "nom": "Foot Mercato – buteurs Premier League 2026/2027 (relevé du 21 déc. 2026, 5 h 15)",
+   "nom": "Maxifoot – Newcastle 1-2 Man City : Haaland buteur, City met la pression (26 déc. 2026)",
+   "url": "https://news.maxifoot.fr/angleterre/haland-buteur-city-met-la-pression-foot-470281.htm"
+  },
+  {
+   "nom": "Maxifoot – Hull 1-1 Liverpool (26 déc. 2026)",
+   "url": "https://news.maxifoot.fr/angleterre/liverpool-accroche-par-hull-foot-470280.htm"
+  },
+  {
+   "nom": "Maxifoot – Fulham 0-4 Brighton, Tottenham 1-0 Bournemouth (26 déc. 2026)",
+   "url": "https://news.maxifoot.fr/angleterre/brighton-deroule-tottenham-se-relance-foot-470277.htm"
+  },
+  {
+   "nom": "theScore – Aston Villa 2-0 Leeds (26 déc. 2026)",
+   "url": "https://www.thescore.com/epl/event/98433"
+  },
+  {
+   "nom": "Foot Mercato – programme du dimanche 27 décembre 2026",
+   "url": "https://www.footmercato.net/live/2026-12-27"
+  },
+  {
+   "nom": "Foot Mercato – buteurs Premier League 2026/2027 (relevé « mis à jour à 4 h 49 »)",
    "url": "https://www.footmercato.net/angleterre/premier-league/buteur"
   },
   {
-   "nom": "Foot Mercato – passeurs Premier League 2026/2027 (relevé du 21 déc. 2026, 4 h 34)",
+   "nom": "Foot Mercato – passeurs Premier League 2026/2027 (relevé « mis à jour à 5 h 21 »)",
    "url": "https://www.footmercato.net/angleterre/premier-league/passeur"
   }
  ]

@@ -1,8 +1,8 @@
 {
- "maj": "26 décembre 2026",
+ "maj": "27 décembre 2026",
  "bourse": {
   "date": "2026-12-24",
-  "note": "Clôtures du jeudi 24 décembre, veille de Noël, séance écourtée (marchés américains fermés le 25) : hausse générale des grandes valeurs technologiques, menée par Microsoft (+1,40 %) et Alphabet (+1,21 %), devant Apple (+0,95 %), Meta (+0,91 %), Nvidia (+0,72 % à 141,83 dollars) et Amazon (+0,35 %) ; TSMC (ADR) recule de 0,50 %. Nvidia, Apple, Microsoft, Alphabet, Amazon et Meta revérifiés le 26 décembre sur MarketAlleys (flux horodaté 24/12 à 21 h UTC). TSMC : clôture du 24 décembre relevée sur la page FinancialContent du Chronicle Journal ; non revérifiée le 26 (les pages Yahoo Finance et StockAnalysis consultées n'étaient pas à jour). Aucune séance depuis le 24 décembre.",
+  "note": "Clôtures du jeudi 24 décembre, veille de Noël, séance écourtée (marchés américains fermés le 25, pas de séance depuis) : hausse générale des grandes valeurs technologiques, menée par Microsoft (+1,40 %) et Alphabet (+1,21 %), devant Apple (+0,95 %), Meta (+0,91 %), Nvidia (+0,72 % à 141,83 dollars) et Amazon (+0,35 %) ; TSMC (ADR) recule de 0,50 %. Nvidia, Apple, Microsoft, Alphabet, Amazon et Meta revérifiés le 27 décembre sur MarketAlleys (flux horodaté 24/12 à 21 h UTC) ; la clôture de Nvidia est cohérente avec celle du 23 décembre affichée par Yahoo Finance (140,81 dollars). TSMC : clôture officielle du 24 décembre (16 h, heure de New York) revérifiée le 27 décembre sur la page FinancialContent du Chronicle Journal.",
   "titres": [
    {
     "nom": "Nvidia",
@@ -74,50 +74,6 @@
  },
  "agenda": [
   {
-   "date": "2026-12-26",
-   "titre": "ISS : deuxième sortie pour remplacer la pompe de refroidissement",
-   "lieu": "Station spatiale internationale",
-   "theme": "espace",
-   "texte": "Deux astronautes doivent retirer la pompe d'ammoniac défaillante de la boucle B, la stocker provisoirement et installer la pièce de rechange, selon la NASA ; un raccord bloqué n'a pas pu être libéré lors de la sortie du 24 décembre, rapporte Spaceflight Now.",
-   "source": {
-    "nom": "NASA – NASA to cover US spacewalks to fix thermal issue, replace pump module (22/12/2026)",
-    "url": "https://nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module"
-   }
-  },
-  {
-   "date": "2026-12-26",
-   "titre": "Éthiopie : GDG Addis DevFest consacré à l'IA agentique",
-   "lieu": "Addis-Abeba, Éthiopie",
-   "theme": "ia",
-   "texte": "Conférence gratuite du Google Developer Group d'Addis-Abeba au musée commémoratif de la victoire d'Adwa, sur la conception, la sécurisation et le passage à l'échelle de solutions à l'ère de l'IA agentique (cloud, cybersécurité, automatisation), selon We Are Tech Africa.",
-   "source": {
-    "nom": "We Are Tech Africa – Éthiopie : Addis-Abeba accueillera le GDG Addis DevFest consacré à l'IA agentique (23/12/2026)",
-    "url": "https://www.wearetech.africa/fr/fils/breves/breves-une/ethiopie-addis-abeba-accueillera-le-gdg-addis-devfest-consacre-a-lia-agentique"
-   }
-  },
-  {
-   "date": "2026-12-27",
-   "titre": "Ouverture du 40e Chaos Communication Congress (40C3)",
-   "lieu": "Hambourg, Allemagne",
-   "theme": "cyber",
-   "texte": "Le congrès annuel du Chaos Computer Club, consacré à la sécurité informatique, aux libertés numériques et à la culture hacker, se tient du 27 au 30 décembre, pour la première fois au parc des expositions Hamburg Messe, selon les organisateurs.",
-   "source": {
-    "nom": "Chaos Computer Club – events.ccc.de",
-    "url": "https://events.ccc.de/"
-   }
-  },
-  {
-   "date": "2026-12-29",
-   "titre": "ISS : troisième sortie possible pour achever le remplacement",
-   "lieu": "Station spatiale internationale",
-   "theme": "espace",
-   "texte": "Une sortie éventuelle doit terminer le rangement de la pompe défaillante et les derniers travaux, selon le calendrier publié par la NASA le 22 décembre, susceptible d'évoluer après les difficultés de la sortie du 24 décembre.",
-   "source": {
-    "nom": "NASA – NASA to cover US spacewalks to fix thermal issue, replace pump module (22/12/2026)",
-    "url": "https://nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module"
-   }
-  },
-  {
    "date": "2026-12-30",
    "titre": "Dernier jour du Chaos Communication Congress (40C3)",
    "lieu": "Hambourg, Allemagne",
@@ -137,6 +93,17 @@
    "source": {
     "nom": "TechCrunch – Zoox robotaxis are now on the Uber app in Las Vegas (16/11/2026)",
     "url": "https://techcrunch.com/2026/11/16/zoox-robotaxis-are-now-on-the-uber-app-in-las-vegas/"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "titre": "Nigeria : clôture de l'appel develoPPP Ventures",
+   "lieu": "Lagos, Nigeria",
+   "theme": "startups",
+   "texte": "Les jeunes pousses nigérianes générant du chiffre d'affaires et ayant levé au plus 2 millions d'euros peuvent candidater jusqu'au 31 décembre à 100 000 euros non dilutifs du programme allemand (BMZ, GIZ), à condition d'apporter au moins autant de fonds extérieurs, selon un contenu partenaire publié par Techpoint Africa.",
+   "source": {
+    "nom": "Techpoint Africa (contenu partenaire) – develoPPP Ventures opens €100,000 funding window (16/12/2026)",
+    "url": "https://techpoint.africa/brandpress/developpp-ventures-opens-e100000-funding-window/"
    }
   },
   {
@@ -217,6 +184,17 @@
    }
   },
   {
+   "date": "2027-01-06",
+   "titre": "CES 2027 : Qualcomm ouvre le cycle CES Foundry (IA et quantique)",
+   "lieu": "Las Vegas, Nevada, États-Unis",
+   "theme": "ia",
+   "texte": "Cristiano Amon, PDG de Qualcomm, donne de 10 h 40 à 11 h 05 (heure du Pacifique) la conférence « What Happens When Everything Becomes Intelligent? », première du cycle CES Foundry ; Lenovo tient sa Tech World à 17 h, selon le programme officiel du CES.",
+   "source": {
+    "nom": "CES – Keynotes",
+    "url": "https://www.ces.tech/attend/keynotes/"
+   }
+  },
+  {
    "date": "2027-01-07",
    "titre": "CES 2027 : conférence du patron de Take-Two Interactive",
    "lieu": "Las Vegas, Nevada, États-Unis",
@@ -237,9 +215,33 @@
     "nom": "We Are Tech Africa – Le congrès Digital Now reporté du 6 au 8 janvier 2027 à Casablanca (24/12/2026)",
     "url": "https://www.wearetech.africa/fr/fils/breves/breves-simple/le-congres-digital-now-reporte-du-6-au-8-janvier-2027-a-casablanca"
    }
+  },
+  {
+   "date": "2027-01-09",
+   "titre": "CES 2027 : dernier jour du salon",
+   "lieu": "Las Vegas, Nevada, États-Unis",
+   "theme": "grandpublic",
+   "texte": "Le salon de l'électronique grand public, ouvert le 6 janvier, s'achève le 9 janvier ; Samsung a annoncé y présenter son premier robot humanoïde, sans date précise, selon FourWeekMBA.",
+   "source": {
+    "nom": "FourWeekMBA – CES 2027 runs Jan. 6-9",
+    "url": "https://fourweekmba.com/ai-ces-2027-runs-jan-6-9-3-keynotes-on-day-one-with-times/"
+   }
   }
  ],
  "modeles": [
+  {
+   "date": "2026-12-26",
+   "nom": "Ling-3.3-flash",
+   "editeur": "Ant Group",
+   "pays": "Chine",
+   "type": "ouvert",
+   "usage": "modèle multimodal (texte, image, vidéo) pour les tâches agentiques",
+   "note": "Poids ouverts sous licence MIT, selon le suivi de NoCode MBA ; nombre de paramètres, résultats de tests et prix non communiqués par la source consultée.",
+   "source": {
+    "nom": "NoCode MBA – AI release tracker, décembre 2026",
+    "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
+   }
+  },
   {
    "date": "2026-12-24",
    "nom": "Hy4.1 flash",
@@ -293,19 +295,6 @@
    }
   },
   {
-   "date": "2026-12-21",
-   "nom": "GPT-Ada",
-   "editeur": "OpenAI",
-   "pays": "États-Unis",
-   "type": "fermé",
-   "usage": "programmation et création de mondes 3D (jeu vidéo)",
-   "note": "Modèle expérimental de programmation réservé aux entreprises et institutions sélectionnées du programme d'accès anticipé « Voyager », utilisable dans Codex ; selon OpenAI, il génère des mondes 3D modifiables, et deux jeux ont été construits en deux semaines sous Unreal Engine 5.9 avec environ 600 objets destructibles supplémentaires, rapporte The Decoder ; pas d'ouverture au grand public annoncée.",
-   "source": {
-    "nom": "The Decoder – OpenAI unveils GPT-Ada (21/12/2026)",
-    "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/"
-   }
-  },
-  {
    "date": "2026-12-18",
    "nom": "Gemini Helium",
    "editeur": "Google DeepMind",
@@ -320,19 +309,6 @@
   },
   {
    "date": "2026-12-18",
-   "nom": "Muse Glimmer 1.5",
-   "editeur": "Meta",
-   "pays": "États-Unis",
-   "type": "ouvert",
-   "usage": "modèle de langage multimodal (texte, image, vidéo) pour agents",
-   "note": "Modèle dense de 30 milliards de paramètres sous licence Apache 2.0, contexte d'un million de jetons (32 Go de mémoire suffiraient avec un cache 4 bits, selon Meta) ; il obtient 74,1 sur DeepSWE v1.1 contre 49,1 pour Qwen 3.8-27B, d'après les résultats de Meta non vérifiés de façon indépendante, rapporte AI/TLDR ; disponible sur Hugging Face.",
-   "source": {
-    "nom": "AI/TLDR – Muse Glimmer 1.5 (18/12/2026)",
-    "url": "https://ai-tldr.dev/releases/meta-muse-glimmer-1-5/"
-   }
-  },
-  {
-   "date": "2026-12-18",
    "nom": "Matilda Quokka 1",
    "editeur": "Maincode",
    "pays": "Australie",
@@ -342,6 +318,19 @@
    "source": {
     "nom": "The Neuron – Everything that happened in AI today, December 18, 2026",
     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "nom": "Mistral 5 Nano et Mistral 5 Flash (préversion)",
+   "editeur": "Mistral AI",
+   "pays": "France",
+   "type": "ouvert",
+   "usage": "Nano pour l'efficacité, Flash pour les usages généraux",
+   "note": "Préversion à poids ouverts, selon le suivi de NoCode MBA ; licence à vérifier, tailles, résultats de tests et prix non communiqués par la source consultée.",
+   "source": {
+    "nom": "NoCode MBA – AI release tracker, décembre 2026",
+    "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
    }
   }
  ],
@@ -412,19 +401,6 @@
    }
   },
   {
-   "date": "2026-12-17",
-   "nom": "80eight",
-   "pays": "Afrique du Sud",
-   "secteur": "fintech / paiements et courtage",
-   "montant": null,
-   "type": "lancement",
-   "texte": "Issue d'une société de gestion d'actifs créée en 2018, la fintech dirigée par Faadil Moti, autofinancée, réunit portefeuilles, paiements, trading et courtage ; son application de paiement 88Pay revendique plus de 50 000 utilisateurs et plus de 300 entreprises clientes en Afrique du Sud et aux Émirats arabes unis, et un programme de cartes avec Mastercard et Paymentology est en préparation, selon Disrupt Africa.",
-   "source": {
-    "nom": "Disrupt Africa",
-    "url": "https://disruptafrica.com/2026/12/17/sa-fintech-startup-80eight-building-everything-money-platform/"
-   }
-  },
-  {
    "date": "2026-12-16",
    "nom": "Bokra",
    "pays": "Égypte",
@@ -449,6 +425,19 @@
     "nom": "Disrupt Africa",
     "url": "https://disruptafrica.com/2026/12/16/senegals-nixacom-launches-free-budgeting-app-through-new-foundation/"
    }
+  },
+  {
+   "date": "2026-12-17",
+   "nom": "Golivri",
+   "pays": "Algérie",
+   "secteur": "e-commerce / logistique",
+   "montant": null,
+   "type": "service",
+   "texte": "La jeune pousse algéroise fondée en 2020 par Chakib Yennoune prend en charge toute la chaîne logistique des e-commerçants (stockage, préparation, expédition, retours) avec paiement à la livraison crédité sur un portefeuille marchand, et revendique une couverture des 58 wilayas ; volumes et financement non communiqués, selon We Are Tech Africa.",
+   "source": {
+    "nom": "We Are Tech Africa",
+    "url": "https://www.wearetech.africa/fr/fils/solutions/algerie-golivri-prend-en-charge-toute-la-chaine-logistique-des-e-commercants"
+   }
   }
  ],
  "attendus": [
@@ -466,19 +455,6 @@
    }
   },
   {
-   "quand": "1er janvier",
-   "date_tri": "2027-01-01",
-   "titre": "Nigeria : localisation des données de paiement",
-   "acteur": "Banque centrale du Nigeria",
-   "theme": "regulation",
-   "statut": "officiel",
-   "texte": "La circulaire du 15 juin 2026 impose de traiter et conserver au Nigeria les données de paiement générées dans le pays à partir du 1er janvier ; pas de report général, examen au cas par cas des établissements, selon Techpoint Africa.",
-   "source": {
-    "nom": "Techpoint Africa",
-    "url": "https://techpoint.africa/news/cbn-data-localisation-deadline/"
-   }
-  },
-  {
    "quand": "6-9 janvier",
    "date_tri": "2027-01-06",
    "titre": "CES 2027 : ouverture du salon à Las Vegas",
@@ -489,6 +465,19 @@
    "source": {
     "nom": "CTA – CES 2027 Media Days schedule (17/11/2026)",
     "url": "https://www.ces.tech/press-releases/cta-announces-expanded-official-ces-2027-media-days-schedule"
+   }
+  },
+  {
+   "quand": "début janvier",
+   "date_tri": "2027-01-10",
+   "titre": "Lancement du satellite météo européen Metop-SGB1",
+   "acteur": "Arianespace / EUMETSAT",
+   "theme": "espace",
+   "statut": "officiel",
+   "texte": "Le lancement de ce satellite météorologique et climatique en orbite polaire, prévu en décembre, a été reporté au plus tôt début janvier après un problème de système au sol, selon Spaceflight Now ; aucune date précise.",
+   "source": {
+    "nom": "Spaceflight Now – Arianespace launch of Metop-SGB1 delayed to January (20/12/2026)",
+    "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/"
    }
   },
   {
@@ -518,6 +507,19 @@
    }
   },
   {
+   "quand": "2027 (70 % de la population d'ici mars)",
+   "date_tri": "2027-03-31",
+   "titre": "Ghana : lancement commercial de la 5G",
+   "acteur": "MTN Ghana, Telecel, NCA",
+   "theme": "telecoms",
+   "statut": "officiel",
+   "texte": "Un test 5G d'un mois a débuté mi-décembre avant le lancement commercial prévu en 2027 ; les titulaires de licences doivent couvrir 70 % de la population d'ici mars 2027, selon Developing Telecoms.",
+   "source": {
+    "nom": "Developing Telecoms – Ghana kicks off one-month 5G test ahead of 2027 commercial launch (22/12/2026)",
+    "url": "https://developingtelecoms.com/telecom-technology/wireless-networks/21319-ghana-kicks-off-one-month-5g-test-ahead-of-2027-commercial-launch.html"
+   }
+  },
+  {
    "quand": "26 mai 2027",
    "date_tri": "2027-05-26",
    "titre": "Royaume-Uni : interdiction des réseaux sociaux aux moins de 16 ans",
@@ -532,17 +534,6 @@
   }
  ],
  "afrique_agenda": [
-  {
-   "date": "2026-12-26",
-   "date_fin": null,
-   "titre": "GDG Addis DevFest : l'IA agentique au programme",
-   "lieu": "Addis-Abeba, Éthiopie",
-   "texte": "Conférence gratuite du Google Developer Group d'Addis-Abeba, au musée commémoratif de la victoire d'Adwa, consacrée à la conception, à la sécurisation et au passage à l'échelle de solutions d'IA agentique, avec le cloud, la cybersécurité et l'automatisation, selon We Are Tech Africa.",
-   "source": {
-    "nom": "We Are Tech Africa",
-    "url": "https://www.wearetech.africa/fr/fils/breves/breves-une/ethiopie-addis-abeba-accueillera-le-gdg-addis-devfest-consacre-a-lia-agentique"
-   }
-  },
   {
    "date": "2026-12-31",
    "date_fin": null,
@@ -563,6 +554,17 @@
    "source": {
     "nom": "Techpoint Africa",
     "url": "https://techpoint.africa/news/cbn-data-localisation-deadline/"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "date_fin": null,
+   "titre": "Botswana : nouvelles règles de partage des infrastructures télécoms",
+   "lieu": "Gaborone, Botswana",
+   "texte": "Les lignes directrices révisées du régulateur BOCRA, qui remplacent celles de 2011, s'appliquent début janvier à tous les titulaires de licences : tarifs fondés sur les coûts et approuvés, exclusivités interdites sauf autorisation ; les accords existants restent valables jusqu'au 30 juin 2027, selon Developing Telecoms.",
+   "source": {
+    "nom": "Developing Telecoms",
+    "url": "https://developingtelecoms.com/telecom-business/telecom-regulation/21331-botswana-updates-telecoms-infrastructure-sharing-guidelines-for-2027.html"
    }
   },
   {

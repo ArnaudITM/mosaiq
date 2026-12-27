@@ -1,5 +1,49 @@
 {
  "editions": {
+  "2026-12-27": {
+   "fichier": "2026-12-27.mp3",
+   "duree": "4 min 37",
+   "secondes": 277,
+   "voix": "Romain (ElevenLabs)",
+   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le dimanche 27 décembre. Au sommaire ce matin… Cuba : un navire de guerre américain filmé au large de l'île, Trump temporise. Riyad : deux mortes après l'interception d'un missile houthi, frappe sur une école à Taïz. Et l'Ukraine : frappes sur Kyiv après la trêve de Noël, un drone russe en Pologne.\n\nUn navire de guerre américain a été filmé à environ 12 kilomètres des côtes cubaines, selon une vidéo vérifiée par Reuters. Donald Trump dit vouloir décider « dans les deux prochaines semaines » d'une éventuelle opération militaire contre Cuba. Et les lectures divergent. À Washington, Donald Trump qualifie Cuba de « nation en faillite » et refuse d'exclure un changement de régime. À La Havane, le président Miguel Díaz-Canel affirme que « Cuba ne représente une menace pour personne ». À Pékin, la diplomatie chinoise promet de continuer à soutenir l'île. Ailleurs dans le monde… À Riyad, les débris d'un missile houthi intercepté ont tué deux femmes et blessé 24 personnes, selon la défense civile saoudienne. À Taïz, au Yémen, une frappe de drone attribuée aux Houthis a tué 7 civils dans une école abritant des déplacés. En Ukraine, la Russie a frappé Kyiv dès la fin de la trêve de Noël : 1 mort et 13 blessés. Et un drone probablement russe s'est écrasé dans l'est de la Pologne.\n\nEn France, Emmanuel Macron a demandé au président iranien Massoud Pezeshkian de faire cesser les « actions hostiles » contre la France. Paris attribue à une unité liée aux Gardiens de la Révolution la cyberattaque d'octobre contre environ 700 sites de la grande distribution. Téhéran dément. Présidentielle : François Hollande publie une vidéo de vœux aux airs de campagne, réalisée par intelligence artificielle. L'ancien président n'est pas candidat déclaré… et évoque des « décisions » fin janvier.\n\nEn République démocratique du Congo, l'épidémie d'Ebola dépasse 7 000 morts : 7 021 décès pour 13 946 cas confirmés, selon le ministère de la Santé. Au Soudan, des frappes de drones ont tué 3 personnes à Gedaref. L'armée accuse les Forces de soutien rapide d'avoir attaqué depuis l'Éthiopie. En Côte d'Ivoire, la justice suspend temporairement les activités du PDCI-RDA, principal parti d'opposition. À Maurice, la croissance ralentit à 3 % en 2026, contre 3,8 % en 2025.\n\nDans les Outre-mer… En Guyane, l'État débloque 3 millions d'euros pour les agriculteurs frappés par une « sécheresse extrême ». À Mayotte, la justice valide l'usine de dessalement d'Ironi Bé, à Dembéni, en rejetant la requête de 3 associations environnementales.\n\nCôté économie, le BHV Marais ferme définitivement ses portes ce dimanche soir, à 19 heures, faute d'offre de reprise viable. Renault demande l'immobilisation de 1 152 Alpine A390, pour un risque d'incendie lié à un défaut de l'onduleur. En tech et sciences, la NASA prévoit ce dimanche, au plus tôt, une nouvelle sortie dans l'espace pour changer la pompe de refroidissement de la Station spatiale internationale. Et la start-up française Alice & Bob abaisse à 1 388 qubits logiques le coût théorique pour casser une clé de chiffrement RSA-2048… sans menace immédiate.\n\nAu Bénin, le festival WeLovEya réunit les musiques urbaines à Cotonou, avec Rick Ross, Aya Nakamura ou Tiakola à l'affiche. Et en Islande, des chercheurs ont identifié dans un manuscrit médiéval un colorant tiré d'un insecte originaire d'Inde, la cochenille laque.\n\nPour finir, le sport. En Premier League, Manchester City a gagné 2 à 1 à Newcastle et revient provisoirement à 3 points d'Arsenal. En NBA, Cooper Flagg a marqué 41 points dans la victoire de Dallas contre Phoenix, 117 à 109. Et en NFL, Cincinnati a battu Indianapolis 41 à 23, avec 4 passes de touchdown de Joe Burrow.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
+   "chapitres": [
+    {
+     "id": "monde",
+     "debut": 29.53,
+     "fin": 88.05
+    },
+    {
+     "id": "france",
+     "debut": 88.15,
+     "fin": 122.19
+    },
+    {
+     "id": "afrique",
+     "debut": 122.29,
+     "fin": 159.37
+    },
+    {
+     "id": "outremer",
+     "debut": 159.47,
+     "fin": 178.07
+    },
+    {
+     "id": "eco",
+     "debut": 178.17,
+     "fin": 216.37
+    },
+    {
+     "id": "culture",
+     "debut": 216.47,
+     "fin": 235.15
+    },
+    {
+     "id": "sport",
+     "debut": 235.25,
+     "fin": 260.33
+    }
+   ]
+  },
   "2026-12-26": {
    "fichier": "2026-12-26.mp3",
    "duree": "4 min 16",
@@ -263,51 +307,7 @@
      "fin": 280.33
     }
    ]
-  },
-  "2026-12-20": {
-   "fichier": "2026-12-20.mp3",
-   "duree": "4 min 36",
-   "secondes": 276,
-   "voix": "Romain (ElevenLabs)",
-   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le dimanche 20 décembre. Au sommaire ce matin… À l'ONU, faute d'accord sur un successeur à António Guterres, un intérim se dessine. En Corée du Sud, Donald Trump menace de retirer ses troupes, le président Lee promet l'autonomie. Et Washington notifie 7 milliards de dollars d'armes à Israël… les démocrates protestent.\n\nÀ l'ONU, le Conseil de sécurité ne parvient pas à désigner un successeur à António Guterres. Après 11 votes indicatifs depuis juillet, aucun des 7 candidats n'a obtenu l'aval des 5 membres permanents. Le Conseil s'oriente donc vers un secrétaire général par intérim… une première depuis 1961. Et les lectures divergent. Pour Al Jazeera, c'est une paralysie inédite, alors que l'ONU est tenue à l'écart des efforts de paix sur l'Iran et l'Ukraine. À Abou Dhabi, The National relaie des experts qui parlent d'un « moment constitutionnel ». Pour EUobserver, Donald Trump est « le principal gagnant » de l'impasse. Ailleurs dans le monde… Donald Trump a menacé de retirer les quelque 28 500 soldats américains de Corée du Sud, faute d'accord commercial. « Nous défendrons nous-mêmes la République de Corée », a répondu le président Lee Jae Myung. Et Washington a notifié au Congrès près de 7 milliards de dollars de ventes d'armes à Israël. Les chefs démocrates dénoncent un contournement de l'examen parlementaire.\n\nEn France, les budgets 2027 de l'État et de la Sécurité sociale, définitivement adoptés vendredi, vont être examinés par le Conseil constitutionnel. Sénateurs, députés de gauche, macronistes et le Premier ministre préparent leurs recours. Le délai expire lundi 21 décembre. Présidentielle… l'ancien Premier ministre Bernard Cazeneuve apporte son soutien à Raphaël Glucksmann. Il l'encourage à un « large rassemblement » au-delà de la gauche, en précisant qu'il ne s'agit pas d'un « ralliement ».\n\nAu Nigeria, le président Bola Tinubu a promulgué un budget 2026 révisé à la baisse, ramené à environ 48 milliards de dollars. En République démocratique du Congo, le régulateur de l'audiovisuel a suspendu TV5 Monde pour 78 jours. En Tanzanie, le premier pétrole brut ougandais transporté par l'oléoduc d'Afrique de l'Est est attendu ce dimanche au terminal de Tanga. En Zambie, le chef de l'opposition Brian Mundubile a obtenu une liberté sous caution dans son procès pour trahison… mais il reste détenu dans un dossier distinct.\n\nDans les Outre-mer… en Nouvelle-Calédonie, 6 des 7 syndicats de la Société Le Nickel ont déclenché un droit d'alerte économique. Ils veulent connaître le projet du groupe indien Jindal avant toute signature. En Polynésie, 56 jours de grève ont pris fin à la Somstat, société de manutention pour l'aviation, avec un protocole d'accord.\n\nCôté économie, le CAC 40 a gagné 0,99 % vendredi, mais il cède 0,92 % sur la semaine. Et pour la vente de SFR, acheteurs, vendeur et syndicats ont conclu 2 accords sociaux sur l'avenir d'environ 8 000 salariés. En tech et sciences, Google lance Gemini Helium, un modèle d'intelligence artificielle plus rapide et moins cher. Et selon un banc d'essai indépendant, les meilleurs modèles d'IA commettent au moins une erreur majeure dans plus de 80 % des comptes rendus de scanner.\n\nEn culture, la sortie simultanée d'« Avengers : Doomsday » et de « Dune : Troisième partie », mercredi 16 décembre, a attiré plus de 860 000 spectateurs en France. Et à Marseille, derniers jours pour les expositions de l'artiste Louisa Babari, dont « AFRICA » au musée d'art contemporain, jusqu'au 3 janvier.\n\nPour finir, le sport. En Coupe de France, le PSG s'est qualifié pour les seizièmes de finale en s'imposant 6 à 0 à Saint-Pierre Milizac. En Top 14, le Stade Français a battu Toulouse 32 à 28, mais les Toulousains passent seuls en tête. Et en NBA, Cooper Flagg a marqué 48 points dans la victoire de Dallas contre Chicago.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
-   "chapitres": [
-    {
-     "id": "monde",
-     "debut": 29.61,
-     "fin": 90.21
-    },
-    {
-     "id": "france",
-     "debut": 90.31,
-     "fin": 122.51
-    },
-    {
-     "id": "afrique",
-     "debut": 122.61,
-     "fin": 159.13
-    },
-    {
-     "id": "outremer",
-     "debut": 159.23,
-     "fin": 182.15
-    },
-    {
-     "id": "eco",
-     "debut": 182.25,
-     "fin": 216.45
-    },
-    {
-     "id": "culture",
-     "debut": 216.55,
-     "fin": 236.99
-    },
-    {
-     "id": "sport",
-     "debut": 237.09,
-     "fin": 259.93
-    }
-   ]
   }
  },
- "maj": "2026-12-26"
+ "maj": "2026-12-27"
 }

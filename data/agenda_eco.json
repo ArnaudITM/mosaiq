@@ -1,6 +1,6 @@
 {
- "maj": "26 décembre 2026",
- "semaine": "26 décembre 2026 – 8 janvier 2027",
+ "maj": "27 décembre 2026",
+ "semaine": "28 décembre 2026 – 10 janvier 2027",
  "fuseau": "Heures de Paris (UTC+1). null = heure non confirmée par les sources consultées.",
  "evenements": [
   {
@@ -93,10 +93,10 @@
    "pays": "Chine",
    "type": "indicateur",
    "titre": "Indices PMI officiels chinois de décembre (manufacturier et non manufacturier)",
-   "enjeu": "Premier baromètre de l'activité chinoise en fin d'année, après un PMI manufacturier à 49,4 en novembre (sous le seuil de 50) et un indice non manufacturier à 49,7, selon le Bureau national des statistiques. Date et heure (9 h 30 à Pékin) indiquées comme estimées par FinanceCalendar.",
+   "enjeu": "Premier baromètre de l'activité chinoise en fin d'année, après un PMI manufacturier à 49,4 en novembre (sous le seuil de 50) et un indice non manufacturier à 49,7, selon le Bureau national des statistiques. Publication à 9 h 30, heure de Pékin, selon le calendrier 2026 du Bureau national des statistiques (dates indiquées comme provisoires).",
    "source": {
-    "nom": "FinanceCalendar – China Official PMI December 2026",
-    "url": "https://www.financecalendar.com/event/china-official-pmi-december-2026/"
+    "nom": "Bureau national des statistiques de Chine – calendrier des publications 2026",
+    "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
    }
   },
   {
@@ -157,6 +157,18 @@
    "source": {
     "nom": "Finviz – calendrier économique (semaine du 4 janvier 2027)",
     "url": "https://finviz.com/calendar/economic?dateFrom=2027-01-04"
+   }
+  },
+  {
+   "date": "2027-01-05",
+   "heure": "08:45",
+   "pays": "France",
+   "type": "indicateur",
+   "titre": "Inflation française de décembre (estimation provisoire de l'Insee)",
+   "enjeu": "Premier chiffre de l'inflation de fin d'année en France, après une hausse des prix estimée à 2,9 % sur un an en novembre (contre 3,4 % en octobre), selon l'estimation provisoire de l'Insee du 27 novembre.",
+   "source": {
+    "nom": "Insee – Informations rapides n° 295 (IPC provisoire de novembre 2026, prochaine parution le 5 janvier 2027 à 8 h 45)",
+    "url": "https://www.insee.fr/en/statistiques/9162928"
    }
   },
   {
@@ -266,6 +278,18 @@
     "nom": "Finviz – calendrier économique (semaine du 4 janvier 2027)",
     "url": "https://finviz.com/calendar/economic?dateFrom=2027-01-04"
    }
+  },
+  {
+   "date": "2027-01-09",
+   "heure": "02:30",
+   "pays": "Chine",
+   "type": "indicateur",
+   "titre": "Prix à la consommation et à la production chinois (décembre)",
+   "enjeu": "Inflation chinoise de fin d'année, après une hausse des prix à la consommation de 0,6 % sur un an en novembre, selon FinanceCalendar. Date (samedi, 9 h 30 à Pékin) estimée par FinanceCalendar d'après le calendrier habituel du Bureau national des statistiques, non encore confirmée : le calendrier 2027 du Bureau n'était pas publié le 27 décembre.",
+   "source": {
+    "nom": "FinanceCalendar – China CPI (données de décembre 2026, date attendue)",
+    "url": "https://www.financecalendar.com/event/china-cpi-january-2027/"
+   }
   }
  ],
  "hors_fenetre": [
@@ -286,5 +310,5 @@
    }
   }
  ],
- "non_trouve": "Aucun rendez-vous économique notable sourcé pour les samedi 26 et dimanche 27 décembre, ni pour le week-end des 2 et 3 janvier 2027. L'Insee n'annonçait aucune publication du 21 décembre au 1er janvier (prochaines publications du 5 au 8 janvier 2027, selon son calendrier). Date des PMI officiels chinois (31/12) estimée par FinanceCalendar, non confirmée par le Bureau national des statistiques. L'ISM manufacturier américain est placé au 4/1 par Finviz et au 5/1 par FinanceCalendar ; l'ISM des services au 6/1 par Finviz et au 7/1 par FinanceCalendar. Non trouvés ou non vérifiés : inflation flash espagnole et française de décembre, éventuelle réunion de l'OPEP+, PMI manufacturier américain de S&P Global du 4/1, heure de l'inflation allemande provisoire du 5/1, PMI des services de la zone euro du 6/1, production industrielle allemande. Aucune réunion de politique monétaire de la Fed ni de la BCE dans la fenêtre (minutes de la Fed le 30/12). Afrique : aucun rendez-vous sourcé dans la fenêtre (prochaine décision de la SARB le 28/01/2027). Les heures Finviz, données sans fuseau, sont supposées à l'heure de New York (+6 h à Paris). Rendez-vous écartés pour respecter la limite de trois par jour ou jugés secondaires : production industrielle indienne de novembre (28/12) et déficit budgétaire indien d'avril à novembre (31/12), selon Matasec ; adjudication de titres du Trésor américain à 7 ans (29/12) ; indice LMI (5/1), prix à la consommation australiens et stocks pétroliers EIA (6/1), suppressions d'emplois Challenger (7/1), crédit à la consommation américain (8/1), prix à l'importation allemands et confiance des consommateurs italiens (30/12). Le calendrier d'ICE Futures Europe indique une fermeture complète le 1er janvier 2027 et des horaires réduits le 31/12."
+ "non_trouve": "Aucun rendez-vous économique notable sourcé pour les samedi 26 et dimanche 27 décembre, ni pour le week-end des 2 et 3 janvier 2027. L'Insee n'annonçait aucune publication du 21 décembre au 1er janvier (prochaines publications du 5 au 8 janvier 2027, selon son calendrier). Date des PMI officiels chinois (31/12) confirmée par le calendrier 2026 du Bureau national des statistiques ; date des prix chinois de décembre (9/1) seulement estimée par FinanceCalendar. L'ISM manufacturier américain est placé au 4/1 par Finviz et au 5/1 par FinanceCalendar ; l'ISM des services au 6/1 par Finviz et au 7/1 par FinanceCalendar. Non trouvés ou non vérifiés : inflation flash espagnole de décembre, éventuelle réunion de l'OPEP+, PMI manufacturier américain de S&P Global du 4/1, heure de l'inflation allemande provisoire du 5/1, PMI des services de la zone euro du 6/1, production industrielle allemande. Aucune réunion de politique monétaire de la Fed ni de la BCE dans la fenêtre (minutes de la Fed le 30/12). Afrique : aucun rendez-vous sourcé dans la fenêtre (prochaine décision de la SARB le 28/01/2027). Les heures Finviz, données sans fuseau, sont supposées à l'heure de New York (+6 h à Paris). Rendez-vous écartés pour respecter la limite de trois par jour ou jugés secondaires : production industrielle indienne de novembre (28/12) et déficit budgétaire indien d'avril à novembre (31/12), selon Matasec ; adjudication de titres du Trésor américain à 7 ans (29/12) ; indice LMI (5/1), prix à la consommation australiens et stocks pétroliers EIA (6/1), suppressions d'emplois Challenger (7/1), crédit à la consommation américain (8/1), prix à l'importation allemands et confiance des consommateurs italiens (30/12). Le calendrier d'ICE Futures Europe indique une fermeture complète le 1er janvier 2027 et des horaires réduits le 31/12. Aucun rendez-vous sourcé le dimanche 10 janvier 2027. Le calendrier des PMI de S&P Global (Afrique du Sud, Nigeria, Égypte, Kenya, Ghana) consulté le 27/12 ne couvrait pas la fenêtre. Pas de compte rendu de la BCE dans la fenêtre (aucune date trouvée)."
 }

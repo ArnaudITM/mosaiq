@@ -1,5 +1,5 @@
 {
- "maj": "26 décembre 2026",
+ "maj": "27 décembre 2026",
  "competitions": [
   {
    "id": "ligue-1",
@@ -75,57 +75,22 @@
   {
    "id": "coupe-de-france",
    "nom": "Coupe de France",
-   "journee": "32es de finale terminés ; 16es de finale en janvier 2027 (dates non vérifiées)",
-   "matchs": [],
-   "note": "Dimanche 20 décembre, selon Foot Mercato : Paris FC 2-3 Sochaux, Sablé 0-6 Rennes (triplé d'Esteban Lepaul), Castanet 0-5 OM (doublé d'Amine Gouiri), Valenciennes 1-3 Lille (doublé d'Olivier Giroud), OL 2-2 Nancy, Marseille Endoume Catalans 1-0 Bourg-Péronnas, Saint-Omer 1-3 Racing Besançon, Bressuire 2-3 Anglet, Riviera 0-6 Monaco, Fleury 1-2 Concarneau, Lens 2-0 Reipertswiller ; issue de la séance de tirs au but d'OL-Nancy non vérifiée. Le Paris FC (3e de Ligue 1) est éliminé par Sochaux. Vendredi 18 et samedi 19 décembre, selon Maxifoot et Sport1 : Nice 3-1 Toulouse, Nîmes 1-1 Cannes (8-7 t.a.b.), Reims 2-2 Rouen (5-3 t.a.b.), Bayonne 3-0 Angers, Clermont 6-1 Red Star, Oberlauterbach 0-8 Strasbourg, Stade Bordelais 1-5 Lorient, Versailles 3-0 Nantes, Pontarlier 1-2 Saint-Étienne, Les Ulis 1-0 Saint-Ouen-l'Aumône, Chambly 4-0 Épinal, Limonest 1-1 Annecy (Annecy qualifié aux t.a.b.), Saint-Pryvé Saint-Hilaire 1-1 Orléans (Saint-Pryvé qualifié aux t.a.b.), Montpellier 4-2 La Tamponnaise, Thaon 2-1 Quevilly-Rouen, Châteaubriant 0-1 Brest, Union Cosnoise 0-0 Auxerre (Auxerre qualifié aux t.a.b.), Lannion 0-2 Le Mans, Racing Colombes 92 1-2 Le Havre, Saint-Paul-en-Jarez 0-7 Troyes, Saint-Pierre Milizac 0-6 PSG. Tirage et dates des 16es de finale non vérifiés."
+   "journee": "16es de finale (week-end des 9 et 10 janvier 2027)",
+   "matchs": [
+    {
+     "date": "2027-01-09",
+     "heure": "21:00",
+     "dom": "Concarneau",
+     "ext": "PSG"
+    }
+   ],
+   "note": "Tirage effectué le 20 décembre, selon Foot01 : Thaon-OM, Strasbourg-Le Havre, Brest-Rennes, Chambly-Monaco, Nîmes-Montpellier, Saint-Pryvé Saint-Hilaire-Sochaux, Anglet-Annecy, Lens-Auxerre, Les Ulis-Lorient, Bayonne-Nice, Concarneau-PSG, Endoume-OL, Clermont-Le Mans, Reims-Versailles, Besançon-Saint-Étienne, Lille-Troyes (ordre domicile/extérieur non confirmé, sauf Thaon-OM). Concarneau-PSG se jouera le samedi 9 janvier à 21h au stade du Roudourou à Guingamp, selon le PSG et Foot Mercato ; dates et horaires des autres matchs non vérifiés."
   },
   {
    "id": "premier-league",
    "nom": "Premier League",
-   "journee": "17e journée (Boxing Day, 26-27 décembre) et 18e journée (29-30 décembre)",
+   "journee": "Fin de la 17e journée (dimanche 27 décembre) et 18e journée (29-30 décembre)",
    "matchs": [
-    {
-     "date": "2026-12-26",
-     "heure": "13:30",
-     "dom": "Aston Villa",
-     "ext": "Leeds"
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "16:00",
-     "dom": "Everton",
-     "ext": "Sunderland"
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "16:00",
-     "dom": "Fulham",
-     "ext": "Brighton"
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "16:00",
-     "dom": "Ipswich",
-     "ext": "Brentford"
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "16:00",
-     "dom": "Tottenham",
-     "ext": "Bournemouth"
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "18:30",
-     "dom": "Hull City",
-     "ext": "Liverpool"
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "21:00",
-     "dom": "Newcastle",
-     "ext": "Man City"
-    },
     {
      "date": "2026-12-27",
      "heure": "15:00",
@@ -205,7 +170,7 @@
      "ext": "Chelsea"
     }
    ],
-   "note": "Boxing Day ce samedi 26 décembre : sept matchs de la 17e journée, d'Aston Villa-Leeds (13h30) à Newcastle-Manchester City (21h), selon Foot Mercato et Maxifoot ; la journée se termine dimanche 27 avec Crystal Palace-Arsenal (20h). Aucun match de Premier League depuis lundi 21 décembre (Chelsea 0-2 Aston Villa). Arsenal (37 points) compte six points d'avance sur Man City (31) et sept sur Brighton (30) ; Man United est dernier (11). Ipswich (19e) reçoit Brentford sans entraîneur principal : Anthony Barry, adjoint de Thomas Tuchel, a décliné l'offre du club, selon The Athletic cité par Maxifoot (24 décembre). Liverpool se déplace à Hull sans Hugo Ekitike, attendu vers la mi-février, selon Maxifoot. 18e journée les 29 et 30 décembre (heure de Paris) selon Maxifoot. Coupe de la Ligue : demi-finales Everton-Man City et Liverpool-Crystal Palace, aller le 11 janvier, retour le 1er février, selon Sports Illustrated."
+   "note": "Samedi 26 décembre (Boxing Day), selon Maxifoot : Aston Villa 2-0 Leeds, Everton 0-2 Sunderland, Fulham 0-4 Brighton, Ipswich 0-0 Brentford, Tottenham 1-0 Bournemouth, Hull 1-1 Liverpool, Newcastle 1-2 Man City. Man City (34 points) revient provisoirement à trois points d'Arsenal (37), qui joue ce dimanche à Crystal Palace (20h) ; Brighton est 3e (33). Man United, dernier (11), reçoit Nottingham Forest (17h30). 18e journée les 29 et 30 décembre (heure de Paris) selon Maxifoot. Coupe de la Ligue : demi-finales Everton-Man City et Liverpool-Crystal Palace, aller le 11 janvier, retour le 1er février, selon Sports Illustrated."
   },
   {
    "id": "liga",
@@ -545,16 +510,24 @@
  ],
  "sources": [
   {
-   "nom": "Foot Mercato – programme du samedi 26 décembre 2026 (Premier League, Boxing Day)",
-   "url": "https://www.footmercato.net/live/2026-12-26"
+   "nom": "Maxifoot – Premier League 2026-2027 : 17e journée et classement (26 déc. 2026, 22 h 58)",
+   "url": "https://www.maxifoot.fr/resultat-premier-league-angleterre.htm"
   },
   {
-   "nom": "Foot Mercato – matchs du vendredi 25 décembre 2026 (aucun match des grands championnats)",
-   "url": "https://www.footmercato.net/live/2026-12-25"
+   "nom": "Foot Mercato – programme du dimanche 27 décembre 2026",
+   "url": "https://www.footmercato.net/live/2026-12-27"
   },
   {
-   "nom": "Maxifoot – Ipswich : Barry a finalement dit non (24 déc. 2026)",
-   "url": "https://news.maxifoot.fr/ipswich/barry-a-finalement-dit-non-foot-470203.htm"
+   "nom": "Foot01 – Coupe de France : le tirage au sort des 16es de finale (20 déc. 2026)",
+   "url": "https://www.foot01.com/coupe-de-france/cdf-lol-a-marseille-concarneau-pour-le-psg-le-tirage-au-sort-des-16es-de-finale"
+  },
+  {
+   "nom": "PSG – Concarneau-Paris le 09/01 à 21h",
+   "url": "https://www.psg.fr/content/us-concarneau-paris-saint-germain-le-0901-a-21h-coupe-de-france-20262027/"
+  },
+  {
+   "nom": "Foot Mercato – la délocalisation de Concarneau-PSG crée la polémique (24 déc. 2026)",
+   "url": "https://www.footmercato.net/a7457172916543597386-coupe-de-france-la-delocalisation-du-match-du-psg-contre-concarneau-cree-une-grosse-polemique"
   },
   {
    "nom": "Foot Mercato – La Lazio bat l'Inter et remporte la Supercoupe d'Italie (22 déc. 2026)",
@@ -563,14 +536,6 @@
   {
    "nom": "Inter – Supercoppa Italiana : Inter-Lazio le 22 décembre 2026 à San Siro (1er oct. 2026)",
    "url": "https://www.inter.it/it/notizie/supercoppa-italiana-inter-lazio-22-dicembre-2026-san-siro"
-  },
-  {
-   "nom": "Maxifoot – page d'accueil (23 déc. 2026) : aucun résultat des grands championnats les 22 et 23 décembre",
-   "url": "https://www.maxifoot.fr"
-  },
-  {
-   "nom": "Maxifoot – Liverpool : Ekitike pas avant la mi-février (23 déc. 2026)",
-   "url": "https://www.maxifoot.fr/football/article-66955.htm"
   },
   {
    "nom": "Maxifoot – prochains matchs (Premier League 26-30 déc. 2026, championnats le 2 janv. 2027)",
@@ -583,14 +548,6 @@
   {
    "nom": "Maxifoot – Liga 2026-2027, 17e journée et programme de la 18e (21 déc. 2026, 23 h 02)",
    "url": "https://www.maxifoot.fr/resultat-liga-espagne.htm"
-  },
-  {
-   "nom": "Football Web Pages – Premier League, programme du 26 décembre 2026",
-   "url": "https://www.footballwebpages.co.uk/premier-league/20261226"
-  },
-  {
-   "nom": "Football Web Pages – Premier League, programme du 27 décembre 2026",
-   "url": "https://www.footballwebpages.co.uk/premier-league/20261227"
   },
   {
    "nom": "Maxifoot – Serie A 2026-2027, 16e journée (19 déc. 2026, 22 h 38)",

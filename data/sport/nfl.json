@@ -1,5 +1,5 @@
 {
- "maj": "26 décembre 2026, vers 5h30 (heure de Paris) – semaine 16 : les trois matchs du 25 décembre sont intégrés (Bears-Packers 21-19, Broncos-Bills 20-24, Seahawks-Rams 20-13), après Eagles-Texans (13-17) jeudi 24. Bilans et ordre des équipes selon le classement Sportradar consulté le 26 décembre vers 5h20 (Bears devant Lions dans la NFC Nord). Bills (AFC Est), Jaguars (AFC Sud), Panthers (NFC Sud) et 49ers (NFC Ouest) champions de division ; Bears et Lions qualifiés pour les play-offs ; Dolphins, Jets, Ravens, Texans, Colts, Titans, Raiders, Chargers, Cowboys, Eagles, Buccaneers, Falcons, Saints et Cardinals éliminés, selon Sportradar. Leaders statistiques selon Pro-Football-Reference (page du 24 décembre, avant les matchs de Noël, non recalculés). Programme et probabilités selon Sportradar ; diffuseurs américains selon FBSchedules. Heure de Paris = heure de l'Est + 6 h.",
+ "maj": "27 décembre 2026, vers 5h (heure de Paris) – semaine 16 : Colts-Bengals (23-41, samedi 26) et Vikings-Commanders (10-17, nuit du samedi au dimanche, heure de Paris) intégrés, après les matchs des 24 et 25 décembre. Bilans et ordre des équipes selon le classement Sportradar consulté le 27 décembre vers 5h. Bills (AFC Est), Jaguars (AFC Sud), Panthers (NFC Sud) et 49ers (NFC Ouest) champions de division ; Bears et Lions qualifiés pour les play-offs ; Dolphins, Jets, Ravens, Texans, Colts, Titans, Raiders, Chargers, Cowboys, Eagles, Buccaneers, Falcons, Saints et Cardinals éliminés, selon Sportradar. Leaders statistiques selon Pro-Football-Reference (pages révisées les 25 et 26 décembre, matchs du 26 non inclus). Programme et probabilités selon Sportradar ; diffuseurs américains selon FBSchedules. Heure de Paris = heure de l'Est + 6 h.",
  "divisions": [
   {
    "nom": "AFC Est",
@@ -35,7 +35,7 @@
    "equipes": [
     {
      "equipe": "Bengals",
-     "v": 9,
+     "v": 10,
      "d": 5,
      "n": 0
     },
@@ -77,7 +77,7 @@
     {
      "equipe": "Colts",
      "v": 4,
-     "d": 10,
+     "d": 11,
      "n": 0
     },
     {
@@ -128,7 +128,7 @@
     },
     {
      "equipe": "Commanders",
-     "v": 6,
+     "v": 7,
      "d": 7,
      "n": 1
     },
@@ -164,7 +164,7 @@
     {
      "equipe": "Vikings",
      "v": 10,
-     "d": 4,
+     "d": 5,
      "n": 0
     },
     {
@@ -237,6 +237,11 @@
  "leaders": {
   "passes_yards": [
    {
+    "joueur": "Jordan Love",
+    "equipe": "Packers",
+    "valeur": 4147
+   },
+   {
     "joueur": "Joe Burrow",
     "equipe": "Bengals",
     "valeur": 4016
@@ -247,73 +252,68 @@
     "valeur": 3878
    },
    {
-    "joueur": "Jordan Love",
-    "equipe": "Packers",
-    "valeur": 3877
-   },
-   {
     "joueur": "Bryce Young",
     "equipe": "Panthers",
     "valeur": 3862
    },
    {
-    "joueur": "Jared Goff",
-    "equipe": "Lions",
-    "valeur": 3740
+    "joueur": "C.J. Stroud",
+    "equipe": "Texans",
+    "valeur": 3843
    }
   ],
   "course_yards": [
+   {
+    "joueur": "James Cook",
+    "equipe": "Bills",
+    "valeur": 1497
+   },
    {
     "joueur": "Jahmyr Gibbs",
     "equipe": "Lions",
     "valeur": 1470
    },
    {
-    "joueur": "James Cook",
-    "equipe": "Bills",
-    "valeur": 1441
-   },
-   {
     "joueur": "Chuba Hubbard",
     "equipe": "Panthers",
-    "valeur": 1254
-   },
-   {
-    "joueur": "Bucky Irving",
-    "equipe": "Buccaneers",
-    "valeur": 1170
+    "valeur": 1354
    },
    {
     "joueur": "Bijan Robinson",
     "equipe": "Falcons",
-    "valeur": 1151
+    "valeur": 1219
+   },
+   {
+    "joueur": "Blake Corum",
+    "equipe": "Rams",
+    "valeur": 1136
    }
   ],
   "reception_yards": [
    {
     "joueur": "Jaxon Smith-Njigba",
     "equipe": "Seahawks",
-    "valeur": 1613
+    "valeur": 1734
    },
    {
     "joueur": "CeeDee Lamb",
     "equipe": "Cowboys",
-    "valeur": 1341
+    "valeur": 1362
    },
    {
     "joueur": "Ja'Marr Chase",
     "equipe": "Bengals",
-    "valeur": 1176
+    "valeur": 1297
    },
    {
     "joueur": "Chris Olave",
     "equipe": "Saints",
-    "valeur": 1150
+    "valeur": 1254
    },
    {
     "joueur": "Christian Watson",
     "equipe": "Packers",
-    "valeur": 1132
+    "valeur": 1245
    }
   ],
   "sacks": [
@@ -325,7 +325,7 @@
    {
     "joueur": "David Bailey",
     "equipe": "Jets",
-    "valeur": 12.5
+    "valeur": 13.0
    },
    {
     "joueur": "Will Anderson Jr.",
@@ -338,13 +338,27 @@
     "valeur": 12.0
    },
    {
-    "joueur": "Carl Granderson",
-    "equipe": "Saints",
-    "valeur": 10.5
+    "joueur": "T.J. Watt",
+    "equipe": "Steelers",
+    "valeur": 11.5
    }
   ]
  },
  "derniers": [
+  {
+   "date": "2026-12-26",
+   "dom": "Vikings",
+   "ext": "Commanders",
+   "score_dom": 10,
+   "score_ext": 17
+  },
+  {
+   "date": "2026-12-26",
+   "dom": "Colts",
+   "ext": "Bengals",
+   "score_dom": 23,
+   "score_ext": 41
+  },
   {
    "date": "2026-12-25",
    "dom": "Seahawks",
@@ -459,22 +473,8 @@
   }
  ],
  "a_venir": {
-  "semaine": "Semaine 16 (suite, samedi 26 au lundi 28 décembre, heure de l'Est) – dates et heures de Paris",
+  "semaine": "Semaine 16 (fin, dimanche 27 au lundi 28 décembre, heure de l'Est) – dates et heures de Paris",
   "matchs": [
-   {
-    "date": "2026-12-26",
-    "heure_paris": "22:30",
-    "dom": "Colts",
-    "ext": "Bengals",
-    "tv_us": "NFL Network"
-   },
-   {
-    "date": "2026-12-27",
-    "heure_paris": "02:00",
-    "dom": "Vikings",
-    "ext": "Commanders",
-    "tv_us": "NFL Network"
-   },
    {
     "date": "2026-12-27",
     "heure_paris": "19:00",
@@ -550,37 +550,37 @@
  },
  "infos": [
   {
-   "titre": "Buffalo gagne à Denver, Chicago bat Green Bay",
-   "texte": "Les Bills ont battu les Broncos 24-20 à Denver le jour de Noël, selon Sportradar et ESPN, et portent leur bilan à 13-2, meilleur de l'AFC ; Bo Nix a lancé pour 311 yards (28 sur 46, 1 touchdown) et Pat Bryant a capté 10 passes pour 131 yards côté Denver, selon ESPN. Les Broncos (11-4) restent en tête de l'AFC Ouest devant Kansas City (9-5). Plus tôt, les Bears ont battu les Packers 21-19 grâce notamment à deux touchdowns à la course de D'Andre Swift, malgré 270 yards et 2 touchdowns à la passe de Jordan Love, selon ESPN. Chicago (12-3) reste en tête de la NFC Nord devant Detroit (11-3), les deux équipes étant qualifiées pour les play-offs selon Sportradar.",
+   "titre": "Cincinnati s'impose largement à Indianapolis",
+   "texte": "Les Bengals ont battu les Colts 41-23 samedi, selon Sportradar et ESPN. Joe Burrow a réussi 17 passes sur 23 pour 117 yards et 4 touchdowns, et Samaje Perine a couru pour 137 yards, un record personnel selon ESPN, avec deux touchdowns (un à la course, un à la réception). La défense de Cincinnati a intercepté quatre passes d'Anthony Richardson, dont deux par Jordan Battle, selon Sportradar. Les Bengals (10-5) mènent l'AFC Nord devant Pittsburgh (8-5-1), qui reçoit Carolina dimanche.",
    "source": {
-    "nom": "ESPN – NFL Scoreboard, saison 2026 (copie du 26 déc. 2026, 2h06 heure de Paris)",
+    "nom": "ESPN – NFL Scoreboard, saison 2026, semaine 16 (copie du 27 déc. 2026, 2h07 heure de Paris)",
     "url": "https://www.espn.com/nfl/scoreboard"
    }
   },
   {
-   "titre": "Seattle bat les Rams et conforte sa place",
-   "texte": "Les Seahawks ont battu les Rams 20-13 dans la nuit de vendredi à samedi (heure de Paris), selon Sportradar. Seattle (10-5) reste deuxième de la NFC Ouest derrière San Francisco (13-1) ; les Rams tombent à 8-7. Le programme de la semaine 16 se poursuit samedi avec Colts-Bengals (22h30, heure de Paris ; Bengals favoris à 78,2 % selon Sportradar) et Vikings-Commanders (dimanche 2h).",
+   "titre": "Washington gagne à Minneapolis",
+   "texte": "Les Commanders ont battu les Vikings 17-10 après avoir été menés 10-0 au deuxième quart-temps, selon la feuille de match Sportradar. Jacory Croskey-Merritt a couru pour 128 yards et un touchdown, et Jayden Daniels a trouvé Antonio Williams (5 réceptions, 103 yards) pour le touchdown décisif à 6 min 32 de la fin. Kirk Cousins a lancé pour 231 yards avec une interception. Minnesota (10-5) reste troisième de la NFC Nord derrière Chicago (12-3) et Detroit (11-3) ; Washington remonte à 7-7-1.",
    "source": {
-    "nom": "Sportradar – fil de données NFL (classements, scores et programme avec probabilités, consultés le 26 déc. 2026 vers 5h20)",
+    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 27 déc. 2026 vers 5h)",
     "url": "https://www.nfl.com/standings/league/2026/reg"
    }
   },
   {
    "titre": "Dix matchs dimanche, Chiefs-49ers en tête d'affiche",
-   "texte": "Dix matchs sont programmés dimanche 27 décembre, dont Steelers-Panthers et Jets-Patriots à 19h (heure de Paris) et Chiefs-49ers à 22h25, selon Sportradar ; San Francisco y est favori à 59,1 %. La semaine se termine avec Cowboys-Jaguars (lundi 2h20) et Lions-Giants (mardi 2h15).",
+   "texte": "Dix matchs sont programmés dimanche 27 décembre, dont Steelers-Panthers et Jets-Patriots à 19h (heure de Paris) et Chiefs-49ers à 22h25, selon Sportradar ; San Francisco (13-1) y est favori à 59,1 % et Carolina à 58,5 % à Pittsburgh. La semaine 16 se termine avec Cowboys-Jaguars (lundi 2h20 ; Jaguars favoris à 63 %) et Lions-Giants (mardi 2h15 ; Lions favoris à 69 %).",
    "source": {
-    "nom": "Sportradar – fil de données NFL (classements, scores et programme avec probabilités, consultés le 26 déc. 2026 vers 5h20)",
+    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 27 déc. 2026 vers 5h)",
     "url": "https://www.nfl.com/standings/league/2026/reg"
    }
   }
  ],
  "sources": [
   {
-   "nom": "Sportradar – fil de données NFL (classements, scores et programme avec probabilités, consultés le 26 déc. 2026 vers 5h20)",
+   "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 27 déc. 2026 vers 5h)",
    "url": "https://www.nfl.com/standings/league/2026/reg"
   },
   {
-   "nom": "ESPN – NFL Scoreboard, saison 2026 (copie du 26 déc. 2026, 2h06 heure de Paris)",
+   "nom": "ESPN – NFL Scoreboard, saison 2026, semaine 16 (copie du 27 déc. 2026, 2h07 heure de Paris)",
    "url": "https://www.espn.com/nfl/scoreboard"
   },
   {
@@ -588,17 +588,17 @@
    "url": "https://fbschedules.com/nfl-schedule-2026-week-16-tv-slate-finalized/"
   },
   {
-   "nom": "Pro-Football-Reference – saison 2026 (page révisée le 24 déc. 2026)",
+   "nom": "Pro-Football-Reference – saison 2026 et statistiques à la passe, à la course et à la réception (pages révisées le 26 déc. 2026)",
    "url": "https://www.pro-football-reference.com/years/2026/"
   },
   {
-   "nom": "ESPN – NFL standings 2026 (consulté le 24 déc. 2026)",
-   "url": "https://www.espn.com/nfl/standings"
+   "nom": "Pro-Football-Reference – leaders 2026, dont sacks (page révisée le 25 déc. 2026)",
+   "url": "https://www.pro-football-reference.com/years/2026/leaders.htm"
   }
  ],
  "a_verifier": [
-  "Leaders : valeurs de la page Pro-Football-Reference du 24 décembre (seuls les n°1 relus alors), non mises à jour après les matchs de Noël (Bills, Packers, Bears, Broncos, Seahawks et Rams concernés).",
-  "Matchs du 25 décembre : scores selon Sportradar, recoupés par ESPN pour Bears-Packers et Broncos-Bills ; Seahawks-Rams selon le seul Sportradar. Aucun compte rendu de presse consulté.",
-  "Numérotation : Noël = semaine 16 selon Sportradar et FBSchedules."
+  "Numérotation : la semaine en cours (24-28 décembre) est la semaine 16 selon Sportradar, ESPN et FBSchedules, et non la semaine 17 ; la semaine 17 débute jeudi 31 décembre (Bengals-Ravens, nuit du 31 décembre au 1er janvier, heure de Paris).",
+  "Leaders : yards à la passe, à la course et à la réception selon Pro-Football-Reference révisé le 26 décembre (matchs de Noël inclus, matchs du 26 non inclus : Burrow, Chase, Cousins concernés) ; sacks selon la page du 25 décembre (avant les matchs de Noël). Classement des réceptions reconstitué d'une page triée par nombre de réceptions : 4e et 5e rangs à relire.",
+  "Vikings-Commanders : score et feuille de match selon le seul Sportradar (ESPN n'affichait pas encore le résultat lors de sa consultation)."
  ]
 }
