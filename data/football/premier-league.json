@@ -3,19 +3,19 @@
  "nom": "Premier League",
  "pays": "Angleterre",
  "saison": "2026-27",
- "maj": "Classement au 27 décembre 2026, 17e journée (Boxing Day) incomplète : sept matchs joués le samedi 26 décembre selon Maxifoot (mise à jour du 26 décembre à 22 h 58) ; Coventry-Chelsea (15 h), Man United-Nottingham Forest (17 h 30) et Crystal Palace-Arsenal (20 h) se jouent ce dimanche 27, ces six clubs comptent donc 16 matchs, les autres 17. Classement repris de Maxifoot et recoupé avec les résultats du samedi ; à points égaux, classement à la différence de buts puis aux buts marqués. Évolution prolongée à la 17e journée (points cumulés au 27 décembre au matin : Arsenal et Chelsea n'ont pas encore joué leur 17e match). Buteurs : relevé Foot Mercato « mis à jour à 4 h 49 », sans date affichée, qui intègre les buts du 26 décembre (Haaland 16, Jackson 10, doublé d'Hinshelwood) ; à 5 buts, d'autres joueurs peuvent être ex aequo. Passeurs : relevé Foot Mercato « mis à jour à 5 h 21 », sans date affichée, qui semble intégrer les passes du 26 décembre (Manzambi 8, Gvardiol 7)",
+ "maj": "Classement au 28 décembre 2026, après la 17e journée (Boxing Day) complète : sept matchs le samedi 26 décembre selon Maxifoot, puis trois le dimanche 27 selon Foot Mercato (Coventry 1-3 Chelsea, Man United 2-0 Nottingham Forest, Crystal Palace 1-1 Arsenal) ; tous les clubs comptent 17 matchs. Classement recalculé à partir du tableau Maxifoot du 26 décembre et des scores du dimanche, cohérent avec Maxifoot (Arsenal 38 points, Chelsea 8e, Man United sorti de la zone de relégation) ; à points égaux, classement à la différence de buts puis aux buts marqués. Évolution complétée à la 17e journée. Buteurs : relevé Foot Mercato « mis à jour à 4 h 49 », sans date affichée, qui intègre le triplé de João Pedro et le but de Kai Havertz du 27 décembre ; à 5 buts, d'autres joueurs sont ex aequo. Passeurs : relevé Foot Mercato « mis à jour à 4 h 18 », sans date affichée, qui semble intégrer les passes du 27 décembre (Bruno Fernandes 5, Cole Palmer 4) ; Joško Gvardiol y est crédité de 6 passes, contre 7 dans le relevé précédent.",
  "classement": [
   {
    "pos": 1,
    "club": "Arsenal",
-   "j": 16,
+   "j": 17,
    "g": 11,
-   "n": 4,
+   "n": 5,
    "p": 1,
-   "bp": 28,
-   "bc": 14,
-   "pts": 37,
-   "forme": "NNNVV"
+   "bp": 29,
+   "bc": 15,
+   "pts": 38,
+   "forme": "NNVVN"
   },
   {
    "pos": 2,
@@ -91,6 +91,18 @@
   },
   {
    "pos": 8,
+   "club": "Chelsea",
+   "j": 17,
+   "g": 8,
+   "n": 2,
+   "p": 7,
+   "bp": 33,
+   "bc": 30,
+   "pts": 26,
+   "forme": "VVNDV"
+  },
+  {
+   "pos": 9,
    "club": "Hull",
    "j": 17,
    "g": 6,
@@ -102,7 +114,7 @@
    "forme": "NVVDN"
   },
   {
-   "pos": 9,
+   "pos": 10,
    "club": "Newcastle",
    "j": 17,
    "g": 7,
@@ -112,18 +124,6 @@
    "bc": 23,
    "pts": 25,
    "forme": "VDVVD"
-  },
-  {
-   "pos": 10,
-   "club": "Chelsea",
-   "j": 16,
-   "g": 7,
-   "n": 2,
-   "p": 7,
-   "bp": 30,
-   "bc": 29,
-   "pts": 23,
-   "forme": "DVVND"
   },
   {
    "pos": 11,
@@ -152,14 +152,14 @@
   {
    "pos": 13,
    "club": "Nottingham Forest",
-   "j": 16,
+   "j": 17,
    "g": 4,
    "n": 6,
-   "p": 6,
+   "p": 7,
    "bp": 17,
-   "bc": 21,
+   "bc": 23,
    "pts": 18,
-   "forme": "VNNNV"
+   "forme": "NNNVD"
   },
   {
    "pos": 14,
@@ -188,17 +188,29 @@
   {
    "pos": 16,
    "club": "Coventry",
-   "j": 16,
+   "j": 17,
    "g": 5,
    "n": 1,
-   "p": 10,
-   "bp": 17,
-   "bc": 34,
+   "p": 11,
+   "bp": 18,
+   "bc": 37,
    "pts": 16,
-   "forme": "DVDDN"
+   "forme": "VDDND"
   },
   {
    "pos": 17,
+   "club": "Man United",
+   "j": 17,
+   "g": 3,
+   "n": 5,
+   "p": 9,
+   "bp": 23,
+   "bc": 35,
+   "pts": 14,
+   "forme": "DVDDV"
+  },
+  {
+   "pos": 18,
    "club": "Fulham",
    "j": 17,
    "g": 2,
@@ -210,7 +222,19 @@
    "forme": "NNDDD"
   },
   {
-   "pos": 18,
+   "pos": 19,
+   "club": "Crystal Palace",
+   "j": 17,
+   "g": 3,
+   "n": 4,
+   "p": 10,
+   "bp": 23,
+   "bc": 39,
+   "pts": 13,
+   "forme": "DNVNN"
+  },
+  {
+   "pos": 20,
    "club": "Ipswich",
    "j": 17,
    "g": 3,
@@ -220,30 +244,6 @@
    "bc": 35,
    "pts": 13,
    "forme": "DDDDN"
-  },
-  {
-   "pos": 19,
-   "club": "Crystal Palace",
-   "j": 16,
-   "g": 3,
-   "n": 3,
-   "p": 10,
-   "bp": 22,
-   "bc": 38,
-   "pts": 12,
-   "forme": "DDNVN"
-  },
-  {
-   "pos": 20,
-   "club": "Man United",
-   "j": 16,
-   "g": 2,
-   "n": 5,
-   "p": 9,
-   "bp": 21,
-   "bc": 35,
-   "pts": 11,
-   "forme": "DDVDD"
   }
  ],
  "buteurs": [
@@ -263,6 +263,11 @@
    "buts": 10
   },
   {
+   "joueur": "João Pedro",
+   "club": "Chelsea",
+   "buts": 8
+  },
+  {
    "joueur": "Alysson",
    "club": "Aston Villa",
    "buts": 8
@@ -273,6 +278,16 @@
    "buts": 8
   },
   {
+   "joueur": "Oli McBurnie",
+   "club": "Hull",
+   "buts": 7
+  },
+  {
+   "joueur": "Kai Havertz",
+   "club": "Arsenal",
+   "buts": 7
+  },
+  {
    "joueur": "Alexander Isak",
    "club": "Liverpool",
    "buts": 7
@@ -280,11 +295,6 @@
   {
    "joueur": "Thierno Barry",
    "club": "Everton",
-   "buts": 7
-  },
-  {
-   "joueur": "Oli McBurnie",
-   "club": "Hull",
    "buts": 7
   },
   {
@@ -303,18 +313,13 @@
    "buts": 6
   },
   {
-   "joueur": "Morgan Rogers",
-   "club": "Chelsea",
-   "buts": 6
-  },
-  {
-   "joueur": "Kai Havertz",
-   "club": "Arsenal",
-   "buts": 6
-  },
-  {
    "joueur": "Pascal Groß",
    "club": "Brighton",
+   "buts": 6
+  },
+  {
+   "joueur": "Morgan Rogers",
+   "club": "Chelsea",
    "buts": 6
   },
   {
@@ -328,11 +333,6 @@
    "buts": 5
   },
   {
-   "joueur": "João Pedro",
-   "club": "Chelsea",
-   "buts": 5
-  },
-  {
    "joueur": "James Maddison",
    "club": "Tottenham",
    "buts": 5
@@ -343,8 +343,8 @@
    "buts": 5
   },
   {
-   "joueur": "Liam Delap",
-   "club": "Nottingham Forest",
+   "joueur": "Charalampos Kostoulas",
+   "club": "Brighton",
    "buts": 5
   }
  ],
@@ -357,7 +357,7 @@
   {
    "joueur": "Joško Gvardiol",
    "club": "Man City",
-   "passes": 7
+   "passes": 6
   },
   {
    "joueur": "Declan Rice",
@@ -400,6 +400,11 @@
    "passes": 5
   },
   {
+   "joueur": "Bruno Fernandes",
+   "club": "Man United",
+   "passes": 5
+  },
+  {
    "joueur": "Jacob Murphy",
    "club": "Newcastle",
    "passes": 4
@@ -430,8 +435,8 @@
    "passes": 4
   },
   {
-   "joueur": "Bruno Fernandes",
-   "club": "Man United",
+   "joueur": "Diego Gómez",
+   "club": "Brighton",
    "passes": 4
   },
   {
@@ -440,18 +445,13 @@
    "passes": 4
   },
   {
-   "joueur": "Diego Gómez",
-   "club": "Brighton",
-   "passes": 4
-  },
-  {
-   "joueur": "Pascal Groß",
-   "club": "Brighton",
+   "joueur": "Cole Palmer",
+   "club": "Chelsea",
    "passes": 4
   }
  ],
  "derniere_journee": {
-  "label": "17e journée (en cours : 7 matchs joués le samedi 26 décembre 2026, 3 à jouer le dimanche 27)",
+  "label": "17e journée (26 et 27 décembre 2026)",
   "matchs": [
    {
     "dom": "Aston Villa",
@@ -491,17 +491,17 @@
    {
     "dom": "Coventry",
     "ext": "Chelsea",
-    "score": "à jouer (dim. 27, 15 h)"
+    "score": "1-3"
    },
    {
     "dom": "Man United",
     "ext": "Nottingham Forest",
-    "score": "à jouer (dim. 27, 17 h 30)"
+    "score": "2-0"
    },
    {
     "dom": "Crystal Palace",
     "ext": "Arsenal",
-    "score": "à jouer (dim. 27, 20 h)"
+    "score": "1-1"
    }
   ]
  },
@@ -542,7 +542,7 @@
     31,
     34,
     37,
-    37
+    38
    ],
    "Brighton": [
     3,
@@ -614,7 +614,7 @@
     22,
     23,
     23,
-    23
+    26
    ],
    "Everton": [
     4,
@@ -638,7 +638,7 @@
  },
  "sources": [
   {
-   "nom": "Maxifoot – Premier League 2026-2027 : 17e journée et classement (mis à jour le 26 déc. 2026 à 22 h 58)",
+   "nom": "Maxifoot – Premier League 2026-2027 : 17e journée (samedi) et classement (mis à jour le 26 déc. 2026 à 22 h 58)",
    "url": "https://www.maxifoot.fr/resultat-premier-league-angleterre.htm"
   },
   {
@@ -658,15 +658,23 @@
    "url": "https://www.thescore.com/epl/event/98433"
   },
   {
-   "nom": "Foot Mercato – programme du dimanche 27 décembre 2026",
+   "nom": "Foot Mercato – résultats du dimanche 27 décembre 2026 (Coventry-Chelsea, Man United-Nottingham Forest, Crystal Palace-Arsenal)",
    "url": "https://www.footmercato.net/live/2026-12-27"
+  },
+  {
+   "nom": "Maxifoot – Coventry 1-3 Chelsea : un triplé de João Pedro relance Chelsea (27 déc. 2026)",
+   "url": "https://news.maxifoot.fr/angleterre/un-triple-de-pedro-relance-chelsea-foot-470322.htm"
+  },
+  {
+   "nom": "Maxifoot – Man United 2-0 Nottingham Forest : Rashford buteur, Pochettino veut le garder (27 déc. 2026)",
+   "url": "https://www.maxifoot.fr/football/article-66990.htm"
   },
   {
    "nom": "Foot Mercato – buteurs Premier League 2026/2027 (relevé « mis à jour à 4 h 49 »)",
    "url": "https://www.footmercato.net/angleterre/premier-league/buteur"
   },
   {
-   "nom": "Foot Mercato – passeurs Premier League 2026/2027 (relevé « mis à jour à 5 h 21 »)",
+   "nom": "Foot Mercato – passeurs Premier League 2026/2027 (relevé « mis à jour à 4 h 18 »)",
    "url": "https://www.footmercato.net/angleterre/premier-league/passeur"
   }
  ]

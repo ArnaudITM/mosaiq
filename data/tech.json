@@ -1,8 +1,8 @@
 {
- "maj": "27 décembre 2026",
+ "maj": "28 décembre 2026",
  "bourse": {
   "date": "2026-12-24",
-  "note": "Clôtures du jeudi 24 décembre, veille de Noël, séance écourtée (marchés américains fermés le 25, pas de séance depuis) : hausse générale des grandes valeurs technologiques, menée par Microsoft (+1,40 %) et Alphabet (+1,21 %), devant Apple (+0,95 %), Meta (+0,91 %), Nvidia (+0,72 % à 141,83 dollars) et Amazon (+0,35 %) ; TSMC (ADR) recule de 0,50 %. Nvidia, Apple, Microsoft, Alphabet, Amazon et Meta revérifiés le 27 décembre sur MarketAlleys (flux horodaté 24/12 à 21 h UTC) ; la clôture de Nvidia est cohérente avec celle du 23 décembre affichée par Yahoo Finance (140,81 dollars). TSMC : clôture officielle du 24 décembre (16 h, heure de New York) revérifiée le 27 décembre sur la page FinancialContent du Chronicle Journal.",
+  "note": "Clôtures du jeudi 24 décembre, veille de Noël, séance écourtée (marchés américains fermés le 25, pas de séance depuis ; réouverture lundi 28) : hausse générale des grandes valeurs technologiques, menée par Microsoft (+1,40 %) et Alphabet (+1,21 %), devant Apple (+0,95 %), Meta (+0,91 %), Nvidia (+0,72 % à 141,83 dollars) et Amazon (+0,35 %) ; TSMC (ADR) recule de 0,50 %. Nvidia, Apple, Microsoft, Alphabet, Amazon et Meta revérifiés le 28 décembre sur MarketAlleys (flux horodaté 24/12 à 21 h UTC) ; clôtures de Nvidia (141,83 dollars, contre 140,81 le 23) et d'Apple (345,67 dollars, contre 342,43 le 23) confirmées par l'historique de Yahoo Finance. TSMC : clôture du 24 décembre (16 h, heure de New York) revérifiée le 28 décembre sur la page FinancialContent du Chronicle Journal ; variation reprise de la vérification du 27 décembre.",
   "titres": [
    {
     "nom": "Nvidia",
@@ -67,12 +67,31 @@
     "url": "https://www.marketalleys.com/markets/stocks"
    },
    {
+    "nom": "Yahoo Finance – Historique NVDA (séance du 24/12/2026)",
+    "url": "https://finance.yahoo.com/quote/NVDA/history/"
+   },
+   {
+    "nom": "Yahoo Finance – Historique AAPL (séance du 24/12/2026)",
+    "url": "https://finance.yahoo.com/quote/AAPL/history/"
+   },
+   {
     "nom": "Chronicle Journal / FinancialContent – TSM, clôture du 24/12/2026",
     "url": "https://markets.chroniclejournal.com/thepilotnews/quote?Symbol=NY%3ATSM"
    }
   ]
  },
  "agenda": [
+  {
+   "date": "2026-12-29",
+   "titre": "ISS : troisième sortie dans l'espace pour achever la réparation du refroidissement",
+   "lieu": "Station spatiale internationale",
+   "theme": "espace",
+   "texte": "Après avoir installé la pompe de rechange le 27 décembre, Anil Menon (NASA) et Joshua Kutryk (Agence spatiale canadienne) doivent sortir mardi 29 décembre pour rebrancher les quatre conduites d'ammoniac et rétablir la circulation dans la boucle de refroidissement B, selon Spaceflight Now.",
+   "source": {
+    "nom": "Spaceflight Now – Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair (27/12/2026)",
+    "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/"
+   }
+  },
   {
    "date": "2026-12-30",
    "titre": "Dernier jour du Chaos Communication Congress (40C3)",
@@ -82,17 +101,6 @@
    "source": {
     "nom": "Chaos Computer Club – events.ccc.de",
     "url": "https://events.ccc.de/"
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "titre": "Zoox : service commercial de robotaxis attendu à Los Angeles",
-   "lieu": "Los Angeles, Californie, États-Unis",
-   "theme": "robotique",
-   "texte": "La filiale d'Amazon, déjà disponible sur l'application Uber à Las Vegas depuis le 16 novembre, prévoit de lancer un service commercial à Los Angeles cette année, selon TechCrunch ; aucune date précise communiquée.",
-   "source": {
-    "nom": "TechCrunch – Zoox robotaxis are now on the Uber app in Las Vegas (16/11/2026)",
-    "url": "https://techcrunch.com/2026/11/16/zoox-robotaxis-are-now-on-the-uber-app-in-las-vegas/"
    }
   },
   {
@@ -162,14 +170,36 @@
    }
   },
   {
+   "date": "2027-01-04",
+   "titre": "Samsung : événement « The First Look » en ouverture du CES",
+   "lieu": "Las Vegas, Nevada, États-Unis",
+   "theme": "grandpublic",
+   "texte": "Samsung présente le 4 janvier à 19 h (heure du Pacifique), au Wynn Las Vegas, une nouvelle vision pour sa division d'appareils grand public et de nouveaux produits, sur le thème « The Next Era of TV Begins », selon le groupe.",
+   "source": {
+    "nom": "Samsung Newsroom – The First Look 2027",
+    "url": "https://news.samsung.com/global/the-first-look-2027"
+   }
+  },
+  {
    "date": "2027-01-05",
    "titre": "CES 2027 : conférence de la codirigeante de Waymo",
    "lieu": "Las Vegas, Nevada, États-Unis",
-   "theme": "auto",
+   "theme": "robotique",
    "texte": "Au deuxième jour des journées presse, Tekedra Mawakana, codirigeante de Waymo (robotaxis, groupe Alphabet), donne une conférence le 5 janvier au soir, à la veille de l'ouverture du salon au public professionnel (6-9 janvier), selon la CTA.",
    "source": {
     "nom": "CTA – CTA announces expanded official CES 2027 Media Days schedule (17/11/2026)",
     "url": "https://www.ces.tech/press-releases/cta-announces-expanded-official-ces-2027-media-days-schedule"
+   }
+  },
+  {
+   "date": "2027-01-05",
+   "titre": "CES 2027 : conférences de presse de Volkswagen et Bosch",
+   "lieu": "Las Vegas, Nevada, États-Unis",
+   "theme": "auto",
+   "texte": "Volkswagen tient sa conférence de presse à 8 h (heure du Pacifique) et Bosch à 9 h puis 16 h au Las Vegas Convention Center, le même jour que LG, AMD et Hisense, selon le programme compilé par SSBCrack News.",
+   "source": {
+    "nom": "SSBCrack News – CES 2027 schedule",
+    "url": "https://news.ssbcrack.com/ces-2027-schedule/"
    }
   },
   {
@@ -218,9 +248,9 @@
   },
   {
    "date": "2027-01-09",
-   "titre": "CES 2027 : dernier jour du salon",
+   "titre": "CES 2027 : dernier jour du salon, robot humanoïde de Samsung attendu",
    "lieu": "Las Vegas, Nevada, États-Unis",
-   "theme": "grandpublic",
+   "theme": "robotique",
    "texte": "Le salon de l'électronique grand public, ouvert le 6 janvier, s'achève le 9 janvier ; Samsung a annoncé y présenter son premier robot humanoïde, sans date précise, selon FourWeekMBA.",
    "source": {
     "nom": "FourWeekMBA – CES 2027 runs Jan. 6-9",
@@ -253,6 +283,19 @@
    "source": {
     "nom": "NoCode MBA – AI release tracker, décembre 2026",
     "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "nom": "GLM-5.4 (poids ouverts)",
+   "editeur": "Z.ai",
+   "pays": "Chine",
+   "type": "ouvert",
+   "usage": "modèle de langage généraliste",
+   "note": "Modèle annoncé en novembre dont les poids ont été publiés le 23 décembre, selon le suivi des sorties de ThursdAI ; licence, nombre de paramètres, résultats de tests et prix non communiqués par la source consultée.",
+   "source": {
+    "nom": "ThursdAI – Everything AI released in December 2026",
+    "url": "https://thursdai.news/releases/2026-12"
    }
   },
   {
@@ -308,19 +351,6 @@
    }
   },
   {
-   "date": "2026-12-18",
-   "nom": "Matilda Quokka 1",
-   "editeur": "Maincode",
-   "pays": "Australie",
-   "type": "ouvert",
-   "usage": "modèle de raisonnement",
-   "note": "Modèle ouvert de 40 milliards de paramètres construit à partir de deux modèles Qwen (Alibaba) pré-entraînés ; il obtiendrait le meilleur score moyen parmi 13 modèles ouverts sur 24 tests, et son modèle de base aurait demandé 240 à 580 fois moins de calcul qu'un entraînement à partir de zéro, selon The Neuron ; licence non précisée, chiffres non vérifiés de façon indépendante.",
-   "source": {
-    "nom": "The Neuron – Everything that happened in AI today, December 18, 2026",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
-   }
-  },
-  {
    "date": "2026-12-17",
    "nom": "Mistral 5 Nano et Mistral 5 Flash (préversion)",
    "editeur": "Mistral AI",
@@ -349,29 +379,55 @@
    }
   },
   {
-   "date": "2026-12-22",
-   "nom": "Pesapal",
+   "date": "2026-12-23",
+   "nom": "Greenwheels Africa",
    "pays": "Kenya",
-   "secteur": "fintech / paiements pour commerçants",
-   "montant": null,
-   "type": "rachat",
-   "texte": "La banque kényane KCB Group a finalisé, plus d'un an après son annonce en novembre 2025, sa prise de participation dans Pesapal, société de paiements numériques agréée par la Banque centrale du Kenya et présente au Kenya, en Ouganda, en Tanzanie, au Rwanda et en Zambie ; taille de la participation et prix non communiqués (22,23 % selon un document réglementaire tanzanien cité par TechTrends), selon Techpoint Africa.",
+   "secteur": "mobilité électrique",
+   "montant": "12 M$",
+   "type": "levée",
+   "texte": "La société de mobilité électrique, active au Kenya et au Ghana, obtient une ligne de dette senior garantie de 12 millions de dollars auprès de l'Africa Go Green Fund, géré par Cygnum Capital, selon le suivi des opérations publié le 23 décembre par Launch Base Africa.",
    "source": {
-    "nom": "Techpoint Africa",
-    "url": "https://techpoint.africa/news/kcb-completes-pesapal-acquisition"
+    "nom": "Launch Base Africa – African startup deal tracker (23/12/2026)",
+    "url": "https://launchbaseafrica.com/2026/12/23/african-startup-deal-tracker-newest-deals-26/"
    }
   },
   {
-   "date": "2026-12-22",
-   "nom": "Blaaiz",
-   "pays": "Nigeria",
-   "secteur": "fintech / paiements transfrontaliers et stablecoins",
-   "montant": null,
-   "type": "rachat",
-   "texte": "La fintech d'origine nigériane a annoncé le 22 décembre le rachat, conclu en juillet, du canadien Knit, fournisseur d'infrastructures de stablecoins basé à Toronto et enregistré auprès de l'agence canadienne FINTRAC, qui revendique plus de 100 millions de dollars de flux traités ; Blaaiz internalise ainsi portefeuilles, conservation et règlement multiréseaux ; prix non communiqué, selon We Are Tech Africa.",
+   "date": "2026-12-23",
+   "nom": "Agrails",
+   "pays": "Kenya",
+   "secteur": "assurtech / fintech",
+   "montant": "3,2 M$",
+   "type": "levée",
+   "texte": "La start-up nairobienne lève 3,2 millions de dollars en amorçage (capital) auprès de Catalyst Fund, Enza Capital, Novastar Ventures, Mercy Corps Ventures, TLCom Capital et Axian Investment, selon Launch Base Africa.",
    "source": {
-    "nom": "We Are Tech Africa",
-    "url": "https://www.wearetech.africa/fr/fils/breves/breves-simple/blaaiz-rachete-le-canadien-knit-pour-internaliser-ses-paiements-en-stablecoins"
+    "nom": "Launch Base Africa – African startup deal tracker (23/12/2026)",
+    "url": "https://launchbaseafrica.com/2026/12/23/african-startup-deal-tracker-newest-deals-26/"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "nom": "Wamly",
+   "pays": "Afrique du Sud",
+   "secteur": "RH / logiciel de recrutement (SaaS)",
+   "montant": "50 M ZAR",
+   "type": "levée",
+   "texte": "L'éditeur sud-africain lève 50 millions de rands (environ 3,12 millions de dollars) en série A, menée par Hlayisani Capital avec la participation de son investisseur historique Knife Capital, selon Launch Base Africa.",
+   "source": {
+    "nom": "Launch Base Africa – African startup deal tracker (23/12/2026)",
+    "url": "https://launchbaseafrica.com/2026/12/23/african-startup-deal-tracker-newest-deals-26/"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "nom": "Renewvia Energy Corporation",
+   "pays": "Nigeria",
+   "secteur": "énergie solaire / mini-réseaux",
+   "montant": "3 M$",
+   "type": "levée",
+   "texte": "L'entreprise réunit 3 millions de dollars (dette locale, obligation vendue via Energise Africa, subventions liées aux résultats du programme DARES) pour des mini-réseaux solaires desservant 16 communautés de l'État d'Akwa Ibom et du delta du Niger ; construction prévue début 2027, selon Launch Base Africa.",
+   "source": {
+    "nom": "Launch Base Africa – African startup deal tracker (23/12/2026)",
+    "url": "https://launchbaseafrica.com/2026/12/23/african-startup-deal-tracker-newest-deals-26/"
    }
   },
   {
@@ -398,32 +454,6 @@
    "source": {
     "nom": "Disrupt Africa",
     "url": "https://disruptafrica.com/2026/12/17/egyptian-fintech-axis-raises-34-5m-series-a-funding-to-drive-growth/"
-   }
-  },
-  {
-   "date": "2026-12-16",
-   "nom": "Bokra",
-   "pays": "Égypte",
-   "secteur": "fintech / épargne islamique",
-   "montant": "7,4 M$",
-   "type": "levée",
-   "texte": "La start-up fondée en 2023 par Ayman El-Sawy, qui propose sur téléphone des produits d'épargne conformes à la charia (sukuk, fonds or, fonds immobilier), lève 7,4 millions de dollars auprès de Sawari Ventures et Ventures Platform, co-chefs de file, d'Ingressive Capital, de M-Empire et de DisrupTech Ventures ; elle compte 300 000 inscrits et vise le Nigeria au premier semestre 2027, sous réserve d'autorisations, selon Disrupt Africa.",
-   "source": {
-    "nom": "Disrupt Africa",
-    "url": "https://disruptafrica.com/2026/12/16/egyptian-islamic-fintech-bokra-raises-7-4m-pre-series-a-round-ahead-of-nigeria-launch/"
-   }
-  },
-  {
-   "date": "2026-12-16",
-   "nom": "Nixacom",
-   "pays": "Sénégal",
-   "secteur": "application / finances personnelles",
-   "montant": null,
-   "type": "lancement",
-   "texte": "L'entreprise sénégalaise lance une application gratuite de gestion de budget par l'intermédiaire d'une nouvelle fondation, selon Disrupt Africa.",
-   "source": {
-    "nom": "Disrupt Africa",
-    "url": "https://disruptafrica.com/2026/12/16/senegals-nixacom-launches-free-budgeting-app-through-new-foundation/"
    }
   },
   {

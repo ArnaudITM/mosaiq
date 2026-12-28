@@ -1,6 +1,6 @@
 {
- "maj": "27 décembre 2026",
- "fenetre": "Mercato d'hiver : ouverture le 28 décembre en Italie, le 1er janvier 2027 en France et en Angleterre",
+ "maj": "28 décembre 2026",
+ "fenetre": "Mercato d'hiver : ouvert depuis ce lundi 28 décembre en Italie ; ouverture le 1er janvier 2027 en France et en Angleterre",
  "dates_fenetre": [
   {
    "pays": "France (Ligue 1)",
@@ -33,6 +33,104 @@
  ],
  "items": [
   {
+   "joueur": "Leonardo Jardim",
+   "de": "",
+   "vers": "Algérie",
+   "championnat": "",
+   "type": "entraîneur",
+   "statut": "avancé",
+   "texte": "L'entraîneur portugais, ancien coach de Monaco, aurait accepté de devenir sélectionneur de l'Algérie après l'approche de la Fédération algérienne ces derniers jours, selon le journaliste Khaled Mazouzi cité par Maxifoot (27 décembre). Il succéderait à Brahim Hemdani, fragilisé par la défaite 3-0 contre le Togo en novembre, et devrait signer jusqu'à la Coupe du monde 2030 avec le salaire le plus élevé de l'histoire de la sélection, selon la même source ; aucune annonce de la FAF n'a été constatée.",
+   "source": {
+    "nom": "Maxifoot (d'après Khaled Mazouzi)",
+    "url": "https://news.maxifoot.fr/algerie/jardim-en-approche-foot-470341.htm"
+   },
+   "date": "2026-12-27"
+  },
+  {
+   "joueur": "Kenan Yildiz",
+   "de": "Juventus",
+   "vers": "PSG",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le PSG serait prêt à proposer environ 80 millions d'euros pour l'attaquant turc de 21 ans, après une première approche de son conseiller sportif Luis Campos, selon La Gazzetta dello Sport citée par Maxifoot (27 décembre). La Juventus, ouverte à une vente cet hiver pour des raisons financières, réclamerait au moins 100 millions d'euros, selon la même source ; aucun accord n'est rapporté.",
+   "source": {
+    "nom": "Maxifoot (d'après La Gazzetta dello Sport)",
+    "url": "https://www.maxifoot.fr/football/article-66983.htm"
+   },
+   "date": "2026-12-27"
+  },
+  {
+   "joueur": "Rayan Aït-Nouri",
+   "de": "Man City",
+   "vers": "Juventus",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "La Juventus envisage un prêt du latéral gauche algérien, peu utilisé à Manchester City, mais le club anglais préfère d'abord étudier une vente définitive et les contacts n'ont pas commencé, selon Sky Sport Italia (27 décembre). Une rumeur l'envoyant à l'OM provenait d'une erreur de traduction d'un message évoquant la Juventus, selon Maxifoot.",
+   "source": {
+    "nom": "Sky Sport Italia",
+    "url": "https://sport.sky.it/calciomercato/2026/12/27/calciomercato-news-trattative-oggi-27-dicembre"
+   },
+   "date": "2026-12-27"
+  },
+  {
+   "joueur": "Jayden Danns",
+   "de": "Liverpool",
+   "vers": "OM ou Monaco",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "L'OM et Monaco, ainsi que plusieurs clubs de Bundesliga, s'intéressent à l'attaquant anglais de 20 ans, sérieux candidat à un prêt en janvier, selon le Daily Mail cité par Maxifoot (27 décembre). Il n'a pas encore joué avec l'équipe première de Liverpool cette saison.",
+   "source": {
+    "nom": "Maxifoot (d'après le Daily Mail)",
+    "url": "https://www.maxifoot.fr/football/article-66988.htm"
+   },
+   "date": "2026-12-27"
+  },
+  {
+   "joueur": "Mahamadou Nagida",
+   "de": "Rennes",
+   "vers": "Man United",
+   "championnat": "ligue-1",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Manchester United a supervisé à plusieurs reprises le latéral gauche camerounais de Rennes et se renseigne à son sujet, sans approche à ce stade, selon Fabrizio Romano cité par Maxifoot (27 décembre) ; le Milan est aussi cité. Sous contrat jusqu'en juin 2029, il pourrait partir pour plus de 40 millions d'euros, selon Maxifoot.",
+   "source": {
+    "nom": "Maxifoot (d'après Fabrizio Romano)",
+    "url": "https://www.maxifoot.fr/football/article-66986.htm"
+   },
+   "date": "2026-12-27"
+  },
+  {
+   "joueur": "Morten Frendrup",
+   "de": "Genoa",
+   "vers": "Paris FC",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le Paris FC, 3e de Ligue 1, veut faire vite pour le milieu défensif danois de 25 ans, évalué à environ 15 millions d'euros, devant Bologne et la Fiorentina, selon Tuttomercatoweb cité par Maxifoot (27 décembre). Le club parisien prévoit une à trois recrues cet hiver et étudie aussi le défenseur Abdoul Koné (Leipzig), selon la même source.",
+   "source": {
+    "nom": "Maxifoot (d'après Tuttomercatoweb)",
+    "url": "https://www.maxifoot.fr/football/article-66989.htm"
+   },
+   "date": "2026-12-27"
+  },
+  {
+   "joueur": "Eliesse Ben Seghir",
+   "de": "Leverkusen",
+   "vers": "prêt (club non désigné)",
+   "championnat": "bundesliga",
+   "type": "transfert",
+   "statut": "avancé",
+   "texte": "Le directeur sportif de Leverkusen, Simon Rolfes, a confirmé au Kölner Stadt-Anzeiger des discussions en vue d'un prêt du milieu offensif marocain de 21 ans, qui n'a joué qu'une dizaine de minutes cette saison après des blessures, selon Foot Mercato (26-27 décembre). Monaco, Rennes, Lens, le Paris FC et Strasbourg sont cités, sans destination confirmée.",
+   "source": {
+    "nom": "Foot Mercato (d'après le Kölner Stadt-Anzeiger)",
+    "url": "https://www.footmercato.net/a3236330495987125159-le-bayer-leverkusen-annonce-queliesse-ben-seghir-va-etre-prete"
+   },
+   "date": "2026-12-27"
+  },
+  {
    "joueur": "Antonio Calabro",
    "de": "Padoue",
    "vers": "Lecce",
@@ -47,6 +145,34 @@
    "date": "2026-12-26"
   },
   {
+   "joueur": "Lorenzo Insigne",
+   "de": "Sampdoria",
+   "vers": "Sampdoria",
+   "championnat": "",
+   "type": "prolongation",
+   "statut": "officiel",
+   "texte": "L'attaquant italien a prolongé son contrat avec la Sampdoria (Serie B) jusqu'au 30 juin 2028, selon Sky Sport Italia (24-25 décembre). Aucun détail financier n'a été communiqué.",
+   "source": {
+    "nom": "Sky Sport Italia",
+    "url": "https://sport.sky.it/calciomercato/2026/12/25/calciomercato-news-trattative-oggi-25-dicembre"
+   },
+   "date": "2026-12-25"
+  },
+  {
+   "joueur": "Walter Mazzarri",
+   "de": "Iraklis",
+   "vers": "",
+   "championnat": "",
+   "type": "entraîneur",
+   "statut": "officiel",
+   "texte": "Le club grec de l'Iraklis a annoncé le limogeage de l'entraîneur italien, selon Sky Sport Italia (26 décembre) ; l'Iraklis est 10e du championnat avec 13 points en 15 journées, selon la même source.",
+   "source": {
+    "nom": "Sky Sport Italia (d'après l'Iraklis)",
+    "url": "https://sport.sky.it/calciomercato/2026/12/26/calciomercato-news-trattative-oggi-26-dicembre"
+   },
+   "date": "2026-12-26"
+  },
+  {
    "joueur": "Jon Dahl Tomasson",
    "de": "",
    "vers": "Norwich",
@@ -57,34 +183,6 @@
    "source": {
     "nom": "Foot Mercato (d'après Norwich)",
     "url": "https://www.footmercato.net/a1209238349019054451-atteint-dun-cancer-du-pancreas-philippe-clement-cede-sa-place-sur-le-banc-de-norwich"
-   },
-   "date": "2026-12-25"
-  },
-  {
-   "joueur": "Pascal Jansen",
-   "de": "New York City",
-   "vers": "Feyenoord",
-   "championnat": "",
-   "type": "entraîneur",
-   "statut": "officiel",
-   "texte": "Feyenoord a annoncé le jour de Noël l'arrivée du Néerlandais de 53 ans, ancien entraîneur de New York City (MLS) et de Ferencváros, pour 18 mois, jusqu'à mi-2028, selon Foot Mercato. Il remplace Giovanni van Bronckhorst, démissionnaire onze jours plus tôt après un différend avec son capitaine, selon la même source.",
-   "source": {
-    "nom": "Foot Mercato (d'après Feyenoord)",
-    "url": "https://www.footmercato.net/a7640422800028681072-feyenoord-annonce-larrivee-de-son-nouvel-entraineur"
-   },
-   "date": "2026-12-25"
-  },
-  {
-   "joueur": "Emiliano Buendía",
-   "de": "Aston Villa",
-   "vers": "Aston Villa",
-   "championnat": "premier-league",
-   "type": "prolongation",
-   "statut": "officiel",
-   "texte": "Aston Villa a annoncé vendredi 25 décembre sur X la prolongation du milieu offensif argentin de 30 ans jusqu'en juin 2029, selon Foot Mercato. Arrivé de Norwich à l'été 2021, il compte un but en 14 matchs de Premier League cette saison.",
-   "source": {
-    "nom": "Foot Mercato (d'après Aston Villa)",
-    "url": "https://www.footmercato.net/a412724239128132835-emiliano-buendia-prolonge-a-aston-villa"
    },
    "date": "2026-12-25"
   },
@@ -117,20 +215,6 @@
    "date": "2026-12-26"
   },
   {
-   "joueur": "Jean-Baptiste Bosey",
-   "de": "Strasbourg",
-   "vers": "Le Havre",
-   "championnat": "ligue-1",
-   "type": "transfert",
-   "statut": "avancé",
-   "texte": "L'attaquant de 18 ans va être prêté au Havre jusqu'à la fin de la saison, selon L'Équipe citée par Maxifoot (24 décembre). Sanctionné par la DNCG, Le Havre ne peut recruter cet hiver que des joueurs prêtés ou libres, selon la même source ; aucune annonce officielle constatée.",
-   "source": {
-    "nom": "Maxifoot (d'après L'Équipe)",
-    "url": "https://news.maxifoot.fr/strasbourg/bosey-va-etre-prete-au-havre-foot-470192.htm"
-   },
-   "date": "2026-12-24"
-  },
-  {
    "joueur": "Endrick",
    "de": "Real Madrid",
    "vers": "Milan",
@@ -143,76 +227,6 @@
     "url": "https://www.maxifoot.fr/football/article-66975.htm"
    },
    "date": "2026-12-26"
-  },
-  {
-   "joueur": "Sergio Camello",
-   "de": "Rayo Vallecano",
-   "vers": "OL",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "L'OL, privé de Loïs Openda et Pavel Sulc, envisage de recruter cet hiver l'attaquant de 25 ans (7 buts et 2 passes en 16 matchs de Liga), en fin de contrat en juin, selon Marca cité par Maxifoot (26 décembre). L'OM aurait fait une offre verbale pour l'attirer libre l'été prochain ; Lyon suit aussi Adrián Niño (Málaga), selon la même source.",
-   "source": {
-    "nom": "Maxifoot (d'après Marca)",
-    "url": "https://www.maxifoot.fr/football/article-66978.htm"
-   },
-   "date": "2026-12-26"
-  },
-  {
-   "joueur": "Leonardo Jardim",
-   "de": "",
-   "vers": "Algérie",
-   "championnat": "",
-   "type": "entraîneur",
-   "statut": "rumeur",
-   "texte": "La Fédération algérienne envisagerait de remplacer le sélectionneur Brahim Hemdani, nommé le 5 septembre, par l'ancien entraîneur de Monaco, libre depuis son départ de Flamengo, avec un contrat jusqu'en 2030, selon AL24News (média d'État algérien) cité par Maxifoot (25 décembre). L'Algérie a perdu 3-0 contre le Togo en novembre en qualifications de la CAN ; Rudi Garcia, Eric Chelle et Jorge Sampaoli sont aussi cités.",
-   "source": {
-    "nom": "Maxifoot (d'après AL24News, média d'État)",
-    "url": "https://www.maxifoot.fr/football/article-66970.htm"
-   },
-   "date": "2026-12-25"
-  },
-  {
-   "joueur": "Kenan Yildiz",
-   "de": "Juventus",
-   "vers": "PSG",
-   "championnat": "serie-a",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le PSG, privé de Khvicha Kvaratskhelia et Désiré Doué, a sondé la Juventus pour l'attaquant turc de 21 ans, en convalescence après une fracture du cinquième métatarse fin août, selon Tuttosport cité par Maxifoot (24 décembre). La Juventus, qui a déjà repoussé Arsenal et Chelsea, veut le conserver ; aucun montant n'est avancé.",
-   "source": {
-    "nom": "Maxifoot (d'après Tuttosport)",
-    "url": "https://news.maxifoot.fr/psg/la-juventus-sondee-pour-yildiz-foot-470204.htm"
-   },
-   "date": "2026-12-24"
-  },
-  {
-   "joueur": "Manu Fajardo",
-   "de": "Betis",
-   "vers": "Liverpool",
-   "championnat": "premier-league",
-   "type": "dirigeant",
-   "statut": "rumeur",
-   "texte": "Liverpool travaille à la nomination du directeur sportif du Betis, Espagnol de 41 ans, au poste de directeur technique, sous l'autorité du directeur sportif Julian Ward, selon The Athletic cité par Foot Mercato (24 décembre). Sous contrat avec le Betis jusqu'en 2030, il n'arriverait pas avant la fin du mercato d'hiver.",
-   "source": {
-    "nom": "Foot Mercato (d'après The Athletic)",
-    "url": "https://www.footmercato.net/a8684243181407108572-liverpool-a-trouve-son-nouveau-directeur-technique"
-   },
-   "date": "2026-12-24"
-  },
-  {
-   "joueur": "Lamine Camara",
-   "de": "Monaco",
-   "vers": "Liverpool",
-   "championnat": "ligue-1",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Liverpool serait le club le plus avancé pour le milieu sénégalais de 22 ans (21 matchs, 2 buts cette saison) et a contacté son entourage, sans avoir tranché entre un transfert en janvier ou l'été prochain, selon Fabrizio Romano cité par Maxifoot (23 décembre). Monaco souhaite le garder jusqu'en juin sans exclure une vente cet hiver ; son prix est estimé à 70 millions d'euros.",
-   "source": {
-    "nom": "Maxifoot (d'après Fabrizio Romano)",
-    "url": "https://news.maxifoot.fr/monaco/liverpool-veut-recuperer-camara-foot-470124.htm"
-   },
-   "date": "2026-12-23"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "maj": "27 décembre 2026",
+ "maj": "28 décembre 2026",
  "competitions": [
   {
    "id": "ligue-1",
@@ -89,26 +89,8 @@
   {
    "id": "premier-league",
    "nom": "Premier League",
-   "journee": "Fin de la 17e journée (dimanche 27 décembre) et 18e journée (29-30 décembre)",
+   "journee": "18e journée (29-30 décembre 2026)",
    "matchs": [
-    {
-     "date": "2026-12-27",
-     "heure": "15:00",
-     "dom": "Coventry",
-     "ext": "Chelsea"
-    },
-    {
-     "date": "2026-12-27",
-     "heure": "17:30",
-     "dom": "Man United",
-     "ext": "Nottingham Forest"
-    },
-    {
-     "date": "2026-12-27",
-     "heure": "20:00",
-     "dom": "Crystal Palace",
-     "ext": "Arsenal"
-    },
     {
      "date": "2026-12-29",
      "heure": "20:30",
@@ -170,7 +152,7 @@
      "ext": "Chelsea"
     }
    ],
-   "note": "Samedi 26 décembre (Boxing Day), selon Maxifoot : Aston Villa 2-0 Leeds, Everton 0-2 Sunderland, Fulham 0-4 Brighton, Ipswich 0-0 Brentford, Tottenham 1-0 Bournemouth, Hull 1-1 Liverpool, Newcastle 1-2 Man City. Man City (34 points) revient provisoirement à trois points d'Arsenal (37), qui joue ce dimanche à Crystal Palace (20h) ; Brighton est 3e (33). Man United, dernier (11), reçoit Nottingham Forest (17h30). 18e journée les 29 et 30 décembre (heure de Paris) selon Maxifoot. Coupe de la Ligue : demi-finales Everton-Man City et Liverpool-Crystal Palace, aller le 11 janvier, retour le 1er février, selon Sports Illustrated."
+   "note": "17e journée terminée dimanche 27 décembre, selon Foot Mercato : Coventry 1-3 Chelsea (triplé de João Pedro), Man United 2-0 Nottingham Forest (Tielemans, Rashford), Crystal Palace 1-1 Arsenal (Havertz 71e, Disasi 80e). Arsenal (38 points) compte quatre points d'avance sur Man City (34) et cinq sur Brighton (33) ; Man United (14) sort de la zone de relégation, désormais occupée par Fulham, Crystal Palace et Ipswich (13). 18e journée les 29 et 30 décembre (heure de Paris) selon Maxifoot. Coupe de la Ligue : demi-finales Everton-Man City et Liverpool-Crystal Palace, aller le 11 janvier, retour le 1er février, selon Sports Illustrated."
   },
   {
    "id": "liga",
@@ -306,7 +288,7 @@
      "ext": "Juventus"
     }
    ],
-   "note": "Mardi 22 décembre à San Siro, la Lazio a battu l'Inter 2-1 en finale de la Supercoupe d'Italie (doublé de Gustav Isaksen, 29e et 56e ; Djed Spence 76e pour l'Inter), selon Foot Mercato ; sixième trophée de la Lazio dans cette compétition. En championnat, la Lazio (42 points) devance l'Inter (37) et le Milan (35) après la 16e journée. Programme et horaires de la 17e journée (2-3 janvier 2027) selon Calcio d'Angolo ; 18e journée du 5 au 7 janvier (dont Lazio-Inter le mercredi 6 à 20 h 45)."
+   "note": "Mardi 22 décembre à San Siro, la Lazio a battu l'Inter 2-1 en finale de la Supercoupe d'Italie (doublé de Gustav Isaksen, 29e et 56e ; Djed Spence 76e pour l'Inter), selon Foot Mercato ; sixième trophée de la Lazio dans cette compétition. En championnat, la Lazio (42 points) devance l'Inter (37) et le Milan (35) après la 16e journée. Programme et horaires de la 17e journée (2-3 janvier 2027) selon Calcio d'Angolo ; 18e journée du 5 au 7 janvier (dont Lazio-Inter le mercredi 6 à 20 h 45). Aucun match de Serie A les 27 et 28 décembre, selon Foot Mercato ; le mercato d'hiver italien ouvre ce lundi 28 décembre."
   },
   {
    "id": "bundesliga",
@@ -514,7 +496,7 @@
    "url": "https://www.maxifoot.fr/resultat-premier-league-angleterre.htm"
   },
   {
-   "nom": "Foot Mercato – programme du dimanche 27 décembre 2026",
+   "nom": "Foot Mercato – résultats du dimanche 27 décembre 2026",
    "url": "https://www.footmercato.net/live/2026-12-27"
   },
   {

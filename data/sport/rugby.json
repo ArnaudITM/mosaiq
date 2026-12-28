@@ -1,143 +1,113 @@
 {
  "top14": {
-  "maj": "27 décembre 2026, 6h – classement après la 12e journée (19-20 décembre, saison 2026-2027), dernière journée jouée ; aucune rencontre depuis (classement inchangé). Le calendrier de la LNR, consulté le 27 décembre, confirme que la 13e journée, dernière de la phase aller, se joue intégralement ce dimanche 27 décembre, de 14h à 21h05 (aucun score encore affiché) ; 14e journée le week-end du 2 janvier, selon RugbyPass.",
+  "maj": "28 décembre 2026, 6h – classement après la 13e journée (dimanche 27 décembre, saison 2026-2027), dernière journée jouée et fin de la phase aller, selon le tableau de RugbyPass (13 matchs joués par chaque club ; cohérent avec le classement après la 12e journée et les scores du 27). Résultats de la 13e journée selon RugbyPass : Pau-Clermont 30-26, Perpignan-Lyon 17-15, Vannes-La Rochelle 32-30, Castres-Bordeaux-Bègles 17-45, Montpellier-Bayonne 27-13, Racing 92-Stade Français 37-39, Toulouse-Toulon 31-6. Le site de la LNR n'affichait pas encore les scores lors de la consultation. 14e journée le week-end du 2-3 janvier.",
   "classement": [
    {
     "pos": 1,
     "club": "Pau",
-    "j": 12,
-    "pts": 42,
-    "diff": 151
+    "j": 13,
+    "pts": 46,
+    "diff": 155
    },
    {
     "pos": 2,
     "club": "Toulouse",
-    "j": 12,
-    "pts": 38,
-    "diff": 68
+    "j": 13,
+    "pts": 43,
+    "diff": 93
    },
    {
     "pos": 3,
-    "club": "Lyon",
-    "j": 12,
-    "pts": 36,
-    "diff": 44
+    "club": "Montpellier",
+    "j": 13,
+    "pts": 38,
+    "diff": 105
    },
    {
     "pos": 4,
-    "club": "Montpellier",
-    "j": 12,
-    "pts": 33,
-    "diff": 91
+    "club": "Bordeaux-Bègles",
+    "j": 13,
+    "pts": 37,
+    "diff": 87
    },
    {
     "pos": 5,
-    "club": "Bordeaux-Bègles",
-    "j": 12,
-    "pts": 32,
-    "diff": 59
+    "club": "Lyon",
+    "j": 13,
+    "pts": 37,
+    "diff": 42
    },
    {
     "pos": 6,
     "club": "Toulon",
-    "j": 12,
+    "j": 13,
     "pts": 31,
-    "diff": 17
+    "diff": -8
    },
    {
     "pos": 7,
     "club": "Bayonne",
-    "j": 12,
+    "j": 13,
     "pts": 30,
-    "diff": 17
+    "diff": 3
    },
    {
     "pos": 8,
     "club": "Clermont",
-    "j": 12,
-    "pts": 28,
-    "diff": -2
+    "j": 13,
+    "pts": 29,
+    "diff": -6
    },
    {
     "pos": 9,
-    "club": "La Rochelle",
-    "j": 12,
-    "pts": 26,
-    "diff": -34
+    "club": "Stade Français",
+    "j": 13,
+    "pts": 29,
+    "diff": -50
    },
    {
     "pos": 10,
-    "club": "Stade Français",
-    "j": 12,
-    "pts": 25,
-    "diff": -52
+    "club": "La Rochelle",
+    "j": 13,
+    "pts": 27,
+    "diff": -36
    },
    {
     "pos": 11,
     "club": "Racing 92",
-    "j": 12,
-    "pts": 23,
-    "diff": -66
+    "j": 13,
+    "pts": 24,
+    "diff": -68
    },
    {
     "pos": 12,
-    "club": "Castres",
-    "j": 12,
-    "pts": 19,
-    "diff": -98
+    "club": "Perpignan",
+    "j": 13,
+    "pts": 20,
+    "diff": -127
    },
    {
     "pos": 13,
-    "club": "Perpignan",
-    "j": 12,
-    "pts": 16,
-    "diff": -129
+    "club": "Vannes",
+    "j": 13,
+    "pts": 20,
+    "diff": -64
    },
    {
     "pos": 14,
-    "club": "Vannes",
-    "j": 12,
-    "pts": 16,
-    "diff": -66
+    "club": "Castres",
+    "j": 13,
+    "pts": 19,
+    "diff": -126
    }
   ],
   "prochaine": {
-   "journee": "13e journée de Top 14, dimanche 27 décembre 2026 (programme et horaires selon la LNR) ; 14e journée le week-end du 2 janvier ; Coupes d'Europe (3e journée) les 9-10 janvier 2027",
+   "journee": "14e journée de Top 14, week-end du 2-3 janvier 2027 (programme complet non vérifié ; La Rochelle-Pau le samedi 2 janvier selon RugbyPass) ; Coupes d'Europe (3e journée) les 9-10 janvier 2027",
    "matchs": [
     {
-     "date": "dimanche 27 décembre, 14h00",
-     "dom": "Pau",
-     "ext": "Clermont"
-    },
-    {
-     "date": "dimanche 27 décembre, 16h00",
-     "dom": "Perpignan",
-     "ext": "Lyon"
-    },
-    {
-     "date": "dimanche 27 décembre, 16h00",
-     "dom": "Vannes",
-     "ext": "La Rochelle"
-    },
-    {
-     "date": "dimanche 27 décembre, 16h00",
-     "dom": "Castres",
-     "ext": "Bordeaux-Bègles"
-    },
-    {
-     "date": "dimanche 27 décembre, 16h00",
-     "dom": "Montpellier",
-     "ext": "Bayonne"
-    },
-    {
-     "date": "dimanche 27 décembre, 18h05",
-     "dom": "Racing 92",
-     "ext": "Stade Français"
-    },
-    {
-     "date": "dimanche 27 décembre, 21h05",
-     "dom": "Toulouse",
-     "ext": "Toulon"
+     "date": "samedi 2 janvier, 14h30 (horaire selon RugbyPass, à confirmer)",
+     "dom": "La Rochelle",
+     "ext": "Pau"
     },
     {
      "date": "samedi 9 janvier",
@@ -263,6 +233,30 @@
  },
  "infos": [
   {
+   "titre": "Top 14 : Pau finit la phase aller en tête, Toulouse domine Toulon",
+   "texte": "Pau a battu Clermont 30-26 dimanche 27 décembre en ouverture de la 13e journée et termine la phase aller en tête du Top 14 avec 46 points, trois de plus que Toulouse, vainqueur de Toulon 31-6 en clôture, selon les résultats et le classement de RugbyPass. Montpellier (27-13 contre Bayonne) remonte à la 3e place (38 points), devant Bordeaux-Bègles, large vainqueur à Castres (45-17), et Lyon (37 points chacun), battu 17-15 à Perpignan.",
+   "source": {
+    "nom": "RugbyPass – classement du Top 14 après la 13e journée (consulté le 28 déc. 2026)",
+    "url": "https://www.rugbypass.com/fr/live/clermont-vs-toulon/table/?g=948038"
+   }
+  },
+  {
+   "titre": "Le Stade Français gagne le dernier derby de l'Arena",
+   "texte": "Le Stade Français s'est imposé 39-37 sur le terrain du Racing 92 dimanche 27 décembre, pour le dernier match du Racing à Paris La Défense Arena, selon le score affiché par RugbyPass. Le Stade Français remonte à la 9e place (29 points), le Racing est 11e (24 points), selon le classement du site.",
+   "source": {
+    "nom": "RugbyPass – fiche Racing 92-Stade Français (consultée le 28 déc. 2026)",
+    "url": "https://www.rugbypass.com/live/racing-92-vs-stade-francais/?g=948068"
+   }
+  },
+  {
+   "titre": "Castres lanterne rouge, Vannes et Perpignan s'imposent",
+   "texte": "Lourdement battu à domicile par Bordeaux-Bègles (17-45), Castres termine la phase aller à la dernière place du Top 14 avec 19 points, derrière Perpignan et Vannes (20 points), tous deux vainqueurs dimanche, respectivement contre Lyon (17-15) et La Rochelle (32-30), selon les résultats et le classement de RugbyPass.",
+   "source": {
+    "nom": "RugbyPass – classement du Top 14 après la 13e journée (consulté le 28 déc. 2026)",
+    "url": "https://www.rugbypass.com/fr/live/clermont-vs-toulon/table/?g=948038"
+   }
+  },
+  {
    "titre": "Montpellier privé de Billy Vunipola environ six semaines",
    "texte": "Le troisième-ligne anglais de Montpellier Billy Vunipola, 34 ans, souffre d'une entorse partielle du genou contractée lors de la défaite à Clermont (20-16) le 19 décembre et devrait être absent environ six semaines, avec un retour possible début février, selon RugbyPass. Yacouba Camara (biceps) est arrêté pour trois mois environ. Quatrième du Top 14, le MHR a perdu trois de ses quatre derniers matchs et reçoit Bayonne ce dimanche (16h).",
    "source": {
@@ -271,67 +265,11 @@
    }
   },
   {
-   "titre": "Boxing Day : la 13e journée au profit du Secours populaire",
-   "texte": "Les sept matchs de la 13e journée de Top 14 se jouent ce dimanche 27 décembre, de 14h à 21h05, avec en clôture Toulouse-Toulon, cinquième affiche de ce type lors du Boxing Day, rappelle RugbyPass. La LNR s'est associée pour trois saisons au Secours populaire français ; l'édition 2025 avait permis de récolter 141 000 euros pour APF France handicap, selon le site.",
-   "source": {
-    "nom": "RugbyPass – Le Boxing Day, une tradition du rugby français (26 déc. 2026)",
-    "url": "https://www.rugbypass.com/fr/news/tradition-boxing-day-top-14/"
-   }
-  },
-  {
-   "titre": "Racing 92 : Collazo salue l'Arena avant le dernier match",
-   "texte": "À la veille du dernier match du Racing 92 à Paris La Défense Arena, face au Stade Français ce dimanche (18h05), l'entraîneur Patrice Collazo a décrit à l'AFP, cité par RugbyPass, « une enceinte fabuleuse, qui nous met dans un confort de performance incroyable » et « un stade fait pour l'attaque ». Il relativise l'enjeu : un match de championnat de décembre, avec des points au classement à prendre.",
-   "source": {
-    "nom": "RugbyPass (AFP) – Collazo salue le « confort de performance » de l'Arena (26 déc. 2026)",
-    "url": "https://www.rugbypass.com/fr/news/hommage-racing-92-patrice-collazo-arena/"
-   }
-  },
-  {
-   "titre": "Racing 92 : dernier match à l'Arena face au Stade Français",
-   "texte": "Le derby Racing 92-Stade Français de dimanche 27 décembre (18h05, selon la LNR) sera le dernier match du Racing à Paris La Défense Arena, vendue par Jacky Lorenzetti à l'organisateur de concerts Live Nation, rapporte RugbyPass. Le club retournera au stade Yves-du-Manoir de Colombes, dont la rénovation doit s'achever en fin de saison, et jouera d'ici là à Créteil, Lille et Strasbourg. Le Racing a gagné environ 75 % de ses matchs à l'Arena, selon le site.",
-   "source": {
-    "nom": "RugbyPass – Le Racing 92 et l'Arena : bilan d'une aventure mitigée (25 déc. 2026)",
-    "url": "https://www.rugbypass.com/fr/news/racing-92-depart-arena-nanterre/"
-   }
-  },
-  {
    "titre": "Kyle Sinckler quittera Toulon pour les Saracens",
    "texte": "Le pilier international anglais Kyle Sinckler, 33 ans, rejoindra les Saracens pour la saison 2027-2028, ont annoncé les Londoniens jeudi 24 décembre, selon RugbyPass. Il avait refusé une prolongation à Toulon jusqu'en 2029 ; son retour en Angleterre le rend de nouveau sélectionnable avec le XV de la Rose avant la Coupe du monde 2027 en Australie. Sinckler compte 68 sélections et a disputé dix matchs avec le RCT cette saison.",
    "source": {
     "nom": "RugbyPass – « Toulon m'a rendu plus fort » : Kyle Sinckler signe aux Saracens (25 déc. 2026)",
     "url": "https://www.rugbypass.com/fr/news/kyle-sinckler-toulon-saracens-2/"
-   }
-  },
-  {
-   "titre": "La Rochelle : Alldritt promet « une belle image » à Vannes",
-   "texte": "Battu 25-12 à domicile par Castres lors de la 12e journée, La Rochelle se déplace à Vannes dimanche 27 décembre (16h). Le capitaine Grégory Alldritt a évoqué une réunion à 7 heures du matin le lendemain de la défaite pour « crever l'abcès » et promis « une belle image », rapporte RugbyPass. Paul Boudehent, Alexandre Kaddouri et Levani Botia font leur retour, Jack Nowell est incertain (« du 50-50 », selon Ronan O'Gara).",
-   "source": {
-    "nom": "RugbyPass – Alldritt promet une belle image à Vannes (25 déc. 2026)",
-    "url": "https://www.rugbypass.com/fr/news/alldritt-crever-abces-la-rochelle-vannes/"
-   }
-  },
-  {
-   "titre": "Toulouse sans Barassi face à Toulon, retour de François Cros",
-   "texte": "Le centre Pierre-Louis Barassi, victime samedi 19 décembre de la quatrième commotion de sa carrière lors de la défaite au Stade de France face au Stade Français (32-28), sera absent « assez longtemps », a indiqué un membre du staff à La Dépêche du Midi, cité par RugbyPass ; il doit consulter un neurologue. Rodrigue Neti et Paul Graou (mollet) manqueront aussi la réception de Toulon dimanche (21h05), mais François Cros, 32 ans, ménagé la semaine passée, fait son retour dans le groupe.",
-   "source": {
-    "nom": "RugbyPass – Toulouse sans Barassi, mais avec François Cros (24 déc. 2026)",
-    "url": "https://www.rugbypass.com/fr/news/barassi-retour-franois-cros-toulouse/"
-   }
-  },
-  {
-   "titre": "Bordeaux-Bègles : Jalibert devrait jouer à Castres",
-   "texte": "Ménagé lors de la défaite contre Pau (7-30) en raison d'une gêne aux ischio-jambiers, l'ouvreur Matthieu Jalibert s'est entraîné normalement mercredi et devrait être aligné dimanche à Castres, associé à Maxime Lucu, selon RugbyPass. Tom Willis et Jefferson Poirot seront au repos ; Nicolas Depoortere (fracture du plancher orbital) et Yoram Moefana (genou) sont forfait, tandis que l'arrière Romain Buros, absent depuis une commotion le 8 novembre, pourrait faire son retour.",
-   "source": {
-    "nom": "RugbyPass – Castres-UBB : Jalibert devrait être là (24 déc. 2026)",
-    "url": "https://www.rugbypass.com/fr/news/jalibert-retour-bordeaux-castres/"
-   }
-  },
-  {
-   "titre": "La Rochelle veut réagir à Vannes après sa défaite contre Castres",
-   "texte": "Battu à domicile par Castres (12-25) lors de la 12e journée, le Stade Rochelais se déplace à Vannes dimanche pour la dernière journée de la phase aller. Le capitaine Grégory Alldritt promet « une belle image » et assure qu'« il n'y a pas de joueurs qui viennent juste pour prendre leur salaire », selon RugbyPass. Paul Boudehent, Alexandre Kaddouri et Levani Botia font leur retour ; Jack Nowell est incertain (« 50-50 », selon Ronan O'Gara) et Will Skelton pourrait ne pas revenir avant fin janvier.",
-   "source": {
-    "nom": "RugbyPass – Alldritt promet une belle image à Vannes (24 déc. 2026)",
-    "url": "https://www.rugbypass.com/fr/news/alldritt-crever-abces-la-rochelle-vannes/"
    }
   },
   {
@@ -351,22 +289,6 @@
    }
   },
   {
-   "titre": "Castres : Ross Byrne en tribune face à Bordeaux-Bègles",
-   "texte": "L'ouvreur irlandais Ross Byrne, arrivé cette semaine à Castres, ne jouera pas dimanche contre Bordeaux-Bègles, son intégration étant jugée « assez prématurée » par l'entraîneur Julien Dumora, selon RugbyPass. Le staff castrais reconduit la charnière Louis Le Brun-Louka Guilhot, victorieuse à La Rochelle (25-12) lors de la 12e journée.",
-   "source": {
-    "nom": "RugbyPass – Pourquoi Ross Byrne ne jouera pas tout de suite avec Castres (23 déc. 2026)",
-    "url": "https://www.rugbypass.com/fr/news/ross-byrne-debuts-castres/"
-   }
-  },
-  {
-   "titre": "Pau-Clermont en ouverture de la 13e journée",
-   "texte": "Pau, leader du Top 14, reçoit Clermont (8e) dimanche à 14h. Les Palois n'ont plus perdu au Hameau en saison régulière depuis la 21e journée de la saison 2024-2025, et Clermont n'y a plus gagné depuis janvier 2021, selon RugbyPass. Le manager clermontois Christophe Urios estime que son équipe s'y rend « au pire des moments », mais pas pour « faire les chapons ». Côté palois, l'ailier Clément Laporte, 28 ans, a prolongé d'une saison, jusqu'en juin 2028, selon RugbyPass.",
-   "source": {
-    "nom": "RugbyPass – Clermont va à Pau « au pire des moments » (23 déc. 2026)",
-    "url": "https://www.rugbypass.com/fr/news/clermont-va-a-pau-au-pire-des-moments-mais-pas-pour-faire-les-chapons/"
-   }
-  },
-  {
    "titre": "Toulouse prolonge Efraín Elías jusqu'en 2030",
    "texte": "Le Stade toulousain a prolongé de trois saisons, jusqu'en juin 2030, le contrat du deuxième ligne argentin Efraín Elías, 22 ans, a annoncé le club mardi, selon RugbyPass.",
    "source": {
@@ -380,14 +302,6 @@
    "source": {
     "nom": "EPCR – Champions Cup 2026-2027 : classements des poules après deux journées (consulté le 23 déc. 2026)",
     "url": "https://www.epcrugby.com/champions-cup/matches/pool-tables"
-   }
-  },
-  {
-   "titre": "Top 14 : toute la 13e journée dimanche 27 décembre",
-   "texte": "La 13e journée du Top 14 se jouera entièrement dimanche 27 décembre, selon le calendrier de la LNR : Pau, leader, reçoit Clermont à 14h, puis Perpignan-Lyon, Vannes-La Rochelle, Castres-Bordeaux-Bègles et Montpellier-Bayonne sont programmés à 16h. Le derby francilien Racing 92-Stade Français suivra à 18h05 et Toulouse, 2e, recevra Toulon à 21h05.",
-   "source": {
-    "nom": "LNR – Top 14 : calendrier et résultats, 13e journée (consulté le 23 déc. 2026)",
-    "url": "https://top14.lnr.fr/calendrier-et-resultats"
    }
   },
   {
@@ -617,6 +531,18 @@
  ],
  "sources": [
   {
+   "nom": "RugbyPass – classement du Top 14 après la 13e journée (consulté le 28 déc. 2026)",
+   "url": "https://www.rugbypass.com/fr/live/clermont-vs-toulon/table/?g=948038"
+  },
+  {
+   "nom": "RugbyPass – fiche Racing 92-Stade Français et résultats de la 13e journée (consultée le 28 déc. 2026)",
+   "url": "https://www.rugbypass.com/live/racing-92-vs-stade-francais/?g=948068"
+  },
+  {
+   "nom": "LNR – calendrier et résultats du Top 14 (consulté le 28 déc. 2026)",
+   "url": "https://top14.lnr.fr/calendrier-et-resultats"
+  },
+  {
    "nom": "RugbyPass – Billy Vunipola blessé, Montpellier en alerte (26 déc. 2026)",
    "url": "https://www.rugbypass.com/fr/news/billy-vunipola-blessure-montpellier-mhr-alerte/"
   },
@@ -639,10 +565,6 @@
   {
    "nom": "RugbyPass – Alldritt promet une belle image à Vannes (25 déc. 2026)",
    "url": "https://www.rugbypass.com/fr/news/alldritt-crever-abces-la-rochelle-vannes/"
-  },
-  {
-   "nom": "LNR – Top 14, calendrier et résultats (consulté le 26 déc. 2026)",
-   "url": "https://top14.lnr.fr/calendrier-et-resultats"
   },
   {
    "nom": "RugbyPass – Toulouse sans Barassi, mais avec François Cros (24 déc. 2026)",
@@ -693,10 +615,6 @@
    "url": "https://www.epcrugby.com/champions-cup/matches/pool-tables"
   },
   {
-   "nom": "LNR – Top 14 : calendrier et résultats, 13e journée (consulté le 23 déc. 2026)",
-   "url": "https://top14.lnr.fr/calendrier-et-resultats"
-  },
-  {
    "nom": "RugbyPass – UBB : Depoortere, six semaines d'absence possibles (22 déc. 2026)",
    "url": "https://www.rugbypass.com/fr/news/depoortere-fracture-plancher-orbital/"
   },
@@ -723,10 +641,6 @@
   {
    "nom": "RugbyPass – Pau-Clermont, Top 14, 13e journée (27 déc. 2026)",
    "url": "https://www.rugbypass.com/fr/live/clermont-vs-pau/"
-  },
-  {
-   "nom": "LNR – Top 14, calendrier et résultats : 12e journée (consulté le 22 déc. 2026)",
-   "url": "https://top14.lnr.fr/calendrier-et-resultats"
   },
   {
    "nom": "RugbyPass – classement du Top 14 après la 12e journée (consulté le 21 déc. 2026)",
@@ -973,5 +887,5 @@
    "url": "https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures"
   }
  ],
- "maj": "27 décembre 2026"
+ "maj": "28 décembre 2026"
 }

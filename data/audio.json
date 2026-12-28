@@ -1,5 +1,49 @@
 {
  "editions": {
+  "2026-12-28": {
+   "fichier": "2026-12-28.mp3",
+   "duree": "4 min 43",
+   "secondes": 283,
+   "voix": "Romain (ElevenLabs)",
+   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le lundi 28 décembre. Au sommaire ce matin… Cuba : la Caricom propose une médiation, Washington renforce son dispositif. Liban : explosions à Beyrouth après la mort du chef militaire du Hezbollah. Et l'Ukraine : au moins 13 morts sous les frappes russes, Kyiv vise des usines d'armement.\n\nLa Communauté caribéenne, la Caricom, s'est dite prête dimanche à servir d'intermédiaire entre Cuba et les États-Unis. Donald Trump doit décider « dans les deux prochaines semaines » d'une éventuelle action militaire. Au moins 22 avions ravitailleurs américains ont été déployés en Floride, selon l'Agence France-Presse. Et les lectures divergent. À Washington, Donald Trump juge Cuba « affaiblie » et répond « on verra » sur un changement de régime. À La Havane, Miguel Díaz-Canel appelle à intensifier la préparation défensive… tout en se disant disposé à un dialogue « d'égal à égal », selon l'agence d'État Prensa Latina. Ailleurs dans le monde… Au Liban, trois explosions ont frappé la banlieue sud de Beyrouth dans la nuit, deux jours après la mort du chef militaire du Hezbollah, Mohammad Ali Sharaf, dans une frappe israélienne. Des sources sécuritaires libanaises accusent Israël… dont l'armée dément. En Ukraine, les frappes russes ont tué au moins 13 personnes samedi. Kyiv dit avoir frappé pour la première fois une usine russe avec ses seuls missiles.\n\nEn France, Bruno Le Maire renonce à la présidentielle. L'ancien ministre de l'Économie ne sera pas candidat en 2027. Il partage le « diagnostic » de David Lisnard, tout en critiquant plusieurs de ses propositions, selon l'AFP. Facturation électronique : après le piratage de plusieurs plateformes agréées, 4 députés interrogent le gouvernement sur la sécurité de la réforme… et demandent un report des sanctions.\n\nAu Nigeria, deux bousculades meurtrières lors de distributions de nourriture. Au moins 20 femmes sont mortes samedi à Bauchi, au lendemain d'une bousculade qui a fait 19 morts à Calabar, selon la police. Au Gabon, la centrale hydroélectrique de Kinguélé Aval est inaugurée. 35 mégawatts, pour environ 13 % des besoins du Grand Libreville, frappé par les délestages. Au Kenya, l'opposition boycotte la réunion du 12 janvier proposée par la commission électorale. Au Rwanda, les abonnés mobiles pourront changer d'opérateur sans changer de numéro, gratuitement, à partir du 27 janvier.\n\nDans les Outre-mer… Teddy Riner lance sa tournée antillaise en Guadeloupe. Le judoka, candidat à l'élection présidentielle de 2027, a tenu samedi aux Abymes son premier meeting, devant plus de 400 personnes. Il est attendu ce lundi en Martinique, puis mardi en Guyane. En Guadeloupe et à Saint-Martin, la justice suspend de nouveau la chasse du pigeon à cou rouge, faute de données scientifiques suffisantes.\n\nCôté économie, la Bourse de Tokyo recule légèrement pour la reprise : moins 0,39 % à la mi-séance, sous les 60 000 points. À Paris, le CAC 40 rouvre ce lundi en retard sur l'Europe : plus 2,86 % depuis janvier, contre plus 8,04 % pour l'Euro Stoxx 50. En tech et sciences, l'autorité fédérale allemande de l'automobile autorise Audi à tester la conduite autonome sur autoroute, jusqu'à 130 kilomètres-heure. Et Google DeepMind déploie sur ses derniers modèles Gemini des garde-fous contre les demandes visant à casser des systèmes de chiffrement.\n\nLa funambule et artiste aérienne Chloé Moglia met en suspens sa compagnie Le Rhizome, qu'elle dirige depuis 2009… faute de pouvoir concilier gestion et création. Et « Les Cœurs affamés », le nouveau film de Nanni Moretti d'après Eshkol Nevo, avec Louis Garrel et Jasmine Trinca, sort en salles le mercredi 30 décembre.\n\nPour finir, le sport. En Premier League, Arsenal a été accroché 1 à 1 par Crystal Palace, mais garde 4 points d'avance sur Manchester City. En NBA, San Antonio a écrasé Atlanta 132 à 96, sans Victor Wembanyama. Et en Top 14, Pau a battu Clermont 30 à 26 et termine la phase aller en tête.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
+   "chapitres": [
+    {
+     "id": "monde",
+     "debut": 28.01,
+     "fin": 88.69
+    },
+    {
+     "id": "france",
+     "debut": 88.79,
+     "fin": 116.35
+    },
+    {
+     "id": "afrique",
+     "debut": 116.45,
+     "fin": 155.61
+    },
+    {
+     "id": "outremer",
+     "debut": 155.71,
+     "fin": 184.31
+    },
+    {
+     "id": "eco",
+     "debut": 184.41,
+     "fin": 222.13
+    },
+    {
+     "id": "culture",
+     "debut": 222.23,
+     "fin": 243.79
+    },
+    {
+     "id": "sport",
+     "debut": 243.89,
+     "fin": 266.89
+    }
+   ]
+  },
   "2026-12-27": {
    "fichier": "2026-12-27.mp3",
    "duree": "4 min 37",
@@ -263,51 +307,7 @@
      "fin": 257.77
     }
    ]
-  },
-  "2026-12-21": {
-   "fichier": "2026-12-21.mp3",
-   "duree": "4 min 56",
-   "secondes": 296,
-   "voix": "Romain (ElevenLabs)",
-   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le lundi 21 décembre. Au sommaire ce matin… Armes américaines pour Israël : Washington passe outre les réserves démocrates avant Mar-a-Lago. Cuba, États-Unis : Washington planifie, La Havane promet « l'enfer » en cas d'attaque. Et à l'ONU, le Conseil de sécurité doit entériner ce lundi un intérim après Guterres.\n\nLe département d'État américain a notifié vendredi au Congrès près de 7 milliards de dollars de ventes d'armes à Israël. Malgré les objections des deux principaux élus démocrates chargés de ces dossiers. La notification précède la première rencontre entre Donald Trump et le nouveau Premier ministre israélien, Gadi Eisenkot, prévue mardi à Mar-a-Lago. Et les lectures divergent. À Washington, la sénatrice démocrate Jeanne Shaheen juge le calendrier « l'antithèse de la transparence ». Le site Middle East Eye y voit une rupture avec l'usage bipartisan. En Israël, le quotidien Israel Hayom estime que Donald Trump devrait demander à Israël de « fermer des fronts ». … Ailleurs dans le monde… Selon CNN, le Pentagone planifie une possible opération militaire à Cuba, sans décision ni calendrier connus. Miguel Díaz-Canel a averti que toute attaque provoquerait « l'enfer sur terre », tout en se disant prêt au dialogue. Et à New York, le Conseil de sécurité se réunit ce lundi pour formaliser le choix d'un secrétaire général par intérim, faute d'avoir départagé les candidats à la succession d'António Guterres. Catherine Pollard, haute fonctionnaire guyanienne de l'ONU, est pressentie.\n\nEn France, le délai de saisine du Conseil constitutionnel sur le budget 2027 expire ce lundi, selon Public Sénat. Les recours annoncés doivent être déposés. … La journée de mobilisation contre la vie chère a réuni 73 000 manifestants samedi, selon le ministère de l'Intérieur, avec des tensions dans plusieurs villes. Laurent Nuñez a fait état de 662 interpellations, rapporte l'AFP.\n\nAu Soudan, des renforts militaires sont arrivés samedi à Gedaref, ville visée cette semaine par des drones attribués aux Forces de soutien rapide. … Au Cameroun, le Conseil constitutionnel a invalidé la candidature de l'opposant Maurice Kamto aux législatives, à Yaoundé. … En Afrique du Sud, les entreprises anticipent la fin de l'AGOA, les préférences commerciales américaines, au 1er janvier 2027. … En Guinée, les expéditions de fer de Simandou pourraient atteindre 31 millions de tonnes en 2026, selon Agence Ecofin.\n\nDans les Outre-mer… En Guyane, les hôpitaux de Cayenne, Kourou et Saint-Laurent-du-Maroni formeront un seul centre hospitalier universitaire au 1er janvier 2027. L'établissement affiche un déficit de 75 millions d'euros en 2025. … À La Réunion, la Chambre d'agriculture prévoit au plus 3 000 tonnes de letchis pour la campagne 2026-2027. Une récolte en chute d'au moins 64 %.\n\nCôté économie, Bouygues, Free et Orange ont signé samedi l'accord de rachat de SFR, sur la base de 20,35 milliards d'euros. L'opération doit encore être autorisée. À Paris, le CAC 40 a gagné 0,99 % vendredi, mais termine la semaine en baisse de 0,92 %. … En tech et sciences, le Sénat américain a adopté à l'unanimité de nouveaux contrôles à l'exportation des puces d'intelligence artificielle vers la Chine et l'Iran. Et l'Agence spatiale européenne abandonne un module de la station lunaire Gateway.\n\nEn culture, l'avant-première officielle en Chine de « Dune : Troisième partie » a été annulée samedi, selon l'AFP. En cause, d'après The Hollywood Reporter, une robe de Paul Atréides inspirée d'un modèle porté par le dalaï-lama. … Et le dessinateur belge François Walthéry, créateur avec Gos de l'hôtesse de l'air Natacha, est mort le 19 décembre à Liège, à 80 ans.\n\nPour finir, le sport. En Premier League, Arsenal a battu Manchester United 3 à 2 et compte désormais six points d'avance sur Manchester City. … En NBA, Victor Wembanyama a réussi 27 points, 12 rebonds et 4 contres dans la victoire 109 à 96 de San Antonio à La Nouvelle-Orléans. … Et en Top 14, Pau s'est imposé 30 à 7 à Bordeaux-Bègles et passe seul en tête.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
-   "chapitres": [
-    {
-     "id": "monde",
-     "debut": 30.09,
-     "fin": 101.89
-    },
-    {
-     "id": "france",
-     "debut": 101.99,
-     "fin": 128.91
-    },
-    {
-     "id": "afrique",
-     "debut": 129.01,
-     "fin": 163.93
-    },
-    {
-     "id": "outremer",
-     "debut": 164.03,
-     "fin": 193.59
-    },
-    {
-     "id": "eco",
-     "debut": 193.69,
-     "fin": 229.09
-    },
-    {
-     "id": "culture",
-     "debut": 229.19,
-     "fin": 253.79
-    },
-    {
-     "id": "sport",
-     "debut": 253.89,
-     "fin": 280.33
-    }
-   ]
   }
  },
- "maj": "2026-12-27"
+ "maj": "2026-12-28"
 }

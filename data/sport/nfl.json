@@ -1,5 +1,5 @@
 {
- "maj": "27 décembre 2026, vers 5h (heure de Paris) – semaine 16 : Colts-Bengals (23-41, samedi 26) et Vikings-Commanders (10-17, nuit du samedi au dimanche, heure de Paris) intégrés, après les matchs des 24 et 25 décembre. Bilans et ordre des équipes selon le classement Sportradar consulté le 27 décembre vers 5h. Bills (AFC Est), Jaguars (AFC Sud), Panthers (NFC Sud) et 49ers (NFC Ouest) champions de division ; Bears et Lions qualifiés pour les play-offs ; Dolphins, Jets, Ravens, Texans, Colts, Titans, Raiders, Chargers, Cowboys, Eagles, Buccaneers, Falcons, Saints et Cardinals éliminés, selon Sportradar. Leaders statistiques selon Pro-Football-Reference (pages révisées les 25 et 26 décembre, matchs du 26 non inclus). Programme et probabilités selon Sportradar ; diffuseurs américains selon FBSchedules. Heure de Paris = heure de l'Est + 6 h.",
+ "maj": "28 décembre 2026, vers 6h (heure de Paris) – semaine 16, matchs du dimanche 27 décembre intégrés : Steelers-Panthers 6-16, Dolphins-Chargers 20-22, Ravens-Browns 23-20, Falcons-Buccaneers 9-26, Jets-Patriots 34-0, Saints-Cardinals 41-16, Raiders-Titans 16-10, Chiefs-49ers 20-9. Cowboys-Jaguars (Sunday Night Football, nuit du dimanche au lundi) 24-30. Bilans et ordre des équipes selon le classement Sportradar consulté le 28 décembre vers 5h30. Bills (AFC Est), Jaguars (AFC Sud), Panthers (NFC Sud) et 49ers (NFC Ouest) champions de division ; Bears, Lions et désormais Broncos qualifiés pour les play-offs ; Dolphins, Jets, Ravens, Texans, Colts, Titans, Raiders, Chargers, Cowboys, Eagles, Buccaneers, Falcons, Saints et Cardinals éliminés, selon Sportradar. Leaders statistiques selon Pro-Football-Reference (page révisée le 27 décembre, matchs du samedi 26 inclus, du dimanche 27 non inclus). Programme et probabilités selon Sportradar ; diffuseurs américains selon FBSchedules. Heure de Paris = heure de l'Est + 6 h.",
  "divisions": [
   {
    "nom": "AFC Est",
@@ -13,19 +13,19 @@
     {
      "equipe": "Patriots",
      "v": 8,
-     "d": 6,
+     "d": 7,
      "n": 0
     },
     {
      "equipe": "Jets",
-     "v": 5,
+     "v": 6,
      "d": 9,
      "n": 0
     },
     {
      "equipe": "Dolphins",
      "v": 1,
-     "d": 13,
+     "d": 14,
      "n": 0
     }
    ]
@@ -42,18 +42,18 @@
     {
      "equipe": "Steelers",
      "v": 8,
-     "d": 5,
+     "d": 6,
      "n": 1
     },
     {
      "equipe": "Browns",
      "v": 8,
-     "d": 6,
+     "d": 7,
      "n": 0
     },
     {
      "equipe": "Ravens",
-     "v": 4,
+     "v": 5,
      "d": 9,
      "n": 1
     }
@@ -64,7 +64,7 @@
    "equipes": [
     {
      "equipe": "Jaguars",
-     "v": 10,
+     "v": 11,
      "d": 4,
      "n": 0
     },
@@ -83,7 +83,7 @@
     {
      "equipe": "Titans",
      "v": 3,
-     "d": 11,
+     "d": 12,
      "n": 0
     }
    ]
@@ -99,19 +99,19 @@
     },
     {
      "equipe": "Chiefs",
-     "v": 9,
+     "v": 10,
      "d": 5,
      "n": 0
     },
     {
      "equipe": "Raiders",
-     "v": 5,
+     "v": 6,
      "d": 9,
      "n": 0
     },
     {
      "equipe": "Chargers",
-     "v": 2,
+     "v": 3,
      "d": 12,
      "n": 0
     }
@@ -135,7 +135,7 @@
     {
      "equipe": "Cowboys",
      "v": 5,
-     "d": 9,
+     "d": 10,
      "n": 0
     },
     {
@@ -180,26 +180,26 @@
    "equipes": [
     {
      "equipe": "Panthers",
-     "v": 8,
+     "v": 9,
      "d": 6,
      "n": 0
     },
     {
      "equipe": "Buccaneers",
-     "v": 5,
+     "v": 6,
      "d": 9,
+     "n": 0
+    },
+    {
+     "equipe": "Saints",
+     "v": 5,
+     "d": 10,
      "n": 0
     },
     {
      "equipe": "Falcons",
      "v": 4,
-     "d": 10,
-     "n": 0
-    },
-    {
-     "equipe": "Saints",
-     "v": 4,
-     "d": 10,
+     "d": 11,
      "n": 0
     }
    ]
@@ -210,7 +210,7 @@
     {
      "equipe": "49ers",
      "v": 13,
-     "d": 1,
+     "d": 2,
      "n": 0
     },
     {
@@ -228,7 +228,7 @@
     {
      "equipe": "Cardinals",
      "v": 4,
-     "d": 10,
+     "d": 11,
      "n": 0
     }
    ]
@@ -244,12 +244,12 @@
    {
     "joueur": "Joe Burrow",
     "equipe": "Bengals",
-    "valeur": 4016
+    "valeur": 4133
    },
    {
     "joueur": "Kirk Cousins",
     "equipe": "Raiders / Vikings",
-    "valeur": 3878
+    "valeur": 4109
    },
    {
     "joueur": "Bryce Young",
@@ -284,9 +284,9 @@
     "valeur": 1219
    },
    {
-    "joueur": "Blake Corum",
-    "equipe": "Rams",
-    "valeur": 1136
+    "joueur": "Bucky Irving",
+    "equipe": "Buccaneers",
+    "valeur": 1170
    }
   ],
   "reception_yards": [
@@ -303,7 +303,7 @@
    {
     "joueur": "Ja'Marr Chase",
     "equipe": "Bengals",
-    "valeur": 1297
+    "valeur": 1327
    },
    {
     "joueur": "Chris Olave",
@@ -346,6 +346,69 @@
  },
  "derniers": [
   {
+   "date": "2026-12-27",
+   "dom": "Cowboys",
+   "ext": "Jaguars",
+   "score_dom": 24,
+   "score_ext": 30
+  },
+  {
+   "date": "2026-12-27",
+   "dom": "Chiefs",
+   "ext": "49ers",
+   "score_dom": 20,
+   "score_ext": 9
+  },
+  {
+   "date": "2026-12-27",
+   "dom": "Raiders",
+   "ext": "Titans",
+   "score_dom": 16,
+   "score_ext": 10
+  },
+  {
+   "date": "2026-12-27",
+   "dom": "Steelers",
+   "ext": "Panthers",
+   "score_dom": 6,
+   "score_ext": 16
+  },
+  {
+   "date": "2026-12-27",
+   "dom": "Dolphins",
+   "ext": "Chargers",
+   "score_dom": 20,
+   "score_ext": 22
+  },
+  {
+   "date": "2026-12-27",
+   "dom": "Ravens",
+   "ext": "Browns",
+   "score_dom": 23,
+   "score_ext": 20
+  },
+  {
+   "date": "2026-12-27",
+   "dom": "Falcons",
+   "ext": "Buccaneers",
+   "score_dom": 9,
+   "score_ext": 26
+  },
+  {
+   "date": "2026-12-27",
+   "dom": "Jets",
+   "ext": "Patriots",
+   "score_dom": 34,
+   "score_ext": 0
+  },
+  {
+   "date": "2026-12-27",
+   "dom": "Saints",
+   "ext": "Cardinals",
+   "score_dom": 41,
+   "score_ext": 16
+  },
+  {
    "date": "2026-12-26",
    "dom": "Vikings",
    "ext": "Commanders",
@@ -386,219 +449,179 @@
    "ext": "Texans",
    "score_dom": 13,
    "score_ext": 17
-  },
-  {
-   "date": "2026-12-21",
-   "dom": "Chiefs",
-   "ext": "Patriots",
-   "score_dom": 20,
-   "score_ext": 23
-  },
-  {
-   "date": "2026-12-20",
-   "dom": "Vikings",
-   "ext": "Lions",
-   "score_dom": 24,
-   "score_ext": 27
-  },
-  {
-   "date": "2026-12-20",
-   "dom": "Raiders",
-   "ext": "Broncos",
-   "score_dom": 30,
-   "score_ext": 31
-  },
-  {
-   "date": "2026-12-20",
-   "dom": "Rams",
-   "ext": "Cowboys",
-   "score_dom": 30,
-   "score_ext": 23
-  },
-  {
-   "date": "2026-12-20",
-   "dom": "Cardinals",
-   "ext": "Jets",
-   "score_dom": 14,
-   "score_ext": 35
-  },
-  {
-   "date": "2026-12-20",
-   "dom": "Packers",
-   "ext": "Dolphins",
-   "score_dom": 28,
-   "score_ext": 7
-  },
-  {
-   "date": "2026-12-20",
-   "dom": "Buccaneers",
-   "ext": "Saints",
-   "score_dom": 20,
-   "score_ext": 32
-  },
-  {
-   "date": "2026-12-20",
-   "dom": "Titans",
-   "ext": "Colts",
-   "score_dom": 20,
-   "score_ext": 14
-  },
-  {
-   "date": "2026-12-20",
-   "dom": "Commanders",
-   "ext": "Falcons",
-   "score_dom": 21,
-   "score_ext": 22
-  },
-  {
-   "date": "2026-12-20",
-   "dom": "Panthers",
-   "ext": "Bengals",
-   "score_dom": 45,
-   "score_ext": 20
-  },
-  {
-   "date": "2026-12-20",
-   "dom": "Giants",
-   "ext": "Browns",
-   "score_dom": 21,
-   "score_ext": 13
-  },
-  {
-   "date": "2026-12-20",
-   "dom": "Steelers",
-   "ext": "Ravens",
-   "score_dom": 13,
-   "score_ext": 13
   }
  ],
  "a_venir": {
-  "semaine": "Semaine 16 (fin, dimanche 27 au lundi 28 décembre, heure de l'Est) – dates et heures de Paris",
+  "semaine": "Fin de la semaine 16 (Lions-Giants, lundi soir heure de l'Est) puis semaine 17 (jeudi 31 décembre au lundi 4 janvier, heure de l'Est) – dates et heures de Paris",
   "matchs": [
-   {
-    "date": "2026-12-27",
-    "heure_paris": "19:00",
-    "dom": "Steelers",
-    "ext": "Panthers",
-    "tv_us": "Fox"
-   },
-   {
-    "date": "2026-12-27",
-    "heure_paris": "19:00",
-    "dom": "Dolphins",
-    "ext": "Chargers",
-    "tv_us": "Fox"
-   },
-   {
-    "date": "2026-12-27",
-    "heure_paris": "19:00",
-    "dom": "Ravens",
-    "ext": "Browns",
-    "tv_us": "CBS"
-   },
-   {
-    "date": "2026-12-27",
-    "heure_paris": "19:00",
-    "dom": "Falcons",
-    "ext": "Buccaneers",
-    "tv_us": "CBS"
-   },
-   {
-    "date": "2026-12-27",
-    "heure_paris": "19:00",
-    "dom": "Jets",
-    "ext": "Patriots",
-    "tv_us": "CBS"
-   },
-   {
-    "date": "2026-12-27",
-    "heure_paris": "19:00",
-    "dom": "Saints",
-    "ext": "Cardinals",
-    "tv_us": "Fox"
-   },
-   {
-    "date": "2026-12-27",
-    "heure_paris": "22:05",
-    "dom": "Raiders",
-    "ext": "Titans",
-    "tv_us": "Fox"
-   },
-   {
-    "date": "2026-12-27",
-    "heure_paris": "22:25",
-    "dom": "Chiefs",
-    "ext": "49ers",
-    "tv_us": "CBS"
-   },
-   {
-    "date": "2026-12-28",
-    "heure_paris": "02:20",
-    "dom": "Cowboys",
-    "ext": "Jaguars",
-    "tv_us": "NBC/Peacock (SNF)"
-   },
    {
     "date": "2026-12-29",
     "heure_paris": "02:15",
     "dom": "Lions",
     "ext": "Giants",
     "tv_us": "ESPN/ABC (MNF)"
+   },
+   {
+    "date": "2027-01-01",
+    "heure_paris": "02:15",
+    "dom": "Bengals",
+    "ext": "Ravens",
+    "tv_us": "Prime Video (TNF)"
+   },
+   {
+    "date": "2027-01-02",
+    "heure_paris": "22:30",
+    "dom": "Jaguars",
+    "ext": "Commanders",
+    "tv_us": "NBC/Peacock"
+   },
+   {
+    "date": "2027-01-03",
+    "heure_paris": "02:00",
+    "dom": "Chargers",
+    "ext": "Chiefs",
+    "tv_us": "Peacock"
+   },
+   {
+    "date": "2027-01-03",
+    "heure_paris": "19:00",
+    "dom": "Falcons",
+    "ext": "Saints",
+    "tv_us": "Fox"
+   },
+   {
+    "date": "2027-01-03",
+    "heure_paris": "19:00",
+    "dom": "Panthers",
+    "ext": "Seahawks",
+    "tv_us": "CBS"
+   },
+   {
+    "date": "2027-01-03",
+    "heure_paris": "19:00",
+    "dom": "Browns",
+    "ext": "Colts",
+    "tv_us": "Fox"
+   },
+   {
+    "date": "2027-01-03",
+    "heure_paris": "19:00",
+    "dom": "Cowboys",
+    "ext": "Giants",
+    "tv_us": "Fox"
+   },
+   {
+    "date": "2027-01-03",
+    "heure_paris": "19:00",
+    "dom": "Dolphins",
+    "ext": "Bills",
+    "tv_us": "CBS"
+   },
+   {
+    "date": "2027-01-03",
+    "heure_paris": "19:00",
+    "dom": "Jets",
+    "ext": "Vikings",
+    "tv_us": "CBS"
+   },
+   {
+    "date": "2027-01-03",
+    "heure_paris": "19:00",
+    "dom": "Buccaneers",
+    "ext": "Rams",
+    "tv_us": "Fox"
+   },
+   {
+    "date": "2027-01-03",
+    "heure_paris": "19:00",
+    "dom": "Titans",
+    "ext": "Steelers",
+    "tv_us": "CBS"
+   },
+   {
+    "date": "2027-01-03",
+    "heure_paris": "22:05",
+    "dom": "Cardinals",
+    "ext": "Raiders",
+    "tv_us": "CBS"
+   },
+   {
+    "date": "2027-01-03",
+    "heure_paris": "22:25",
+    "dom": "Bears",
+    "ext": "Lions",
+    "tv_us": "Fox"
+   },
+   {
+    "date": "2027-01-03",
+    "heure_paris": "22:25",
+    "dom": "49ers",
+    "ext": "Eagles",
+    "tv_us": "Fox"
+   },
+   {
+    "date": "2027-01-04",
+    "heure_paris": "02:20",
+    "dom": "Patriots",
+    "ext": "Broncos",
+    "tv_us": "NBC/Peacock (SNF)"
+   },
+   {
+    "date": "2027-01-05",
+    "heure_paris": "02:15",
+    "dom": "Packers",
+    "ext": "Texans",
+    "tv_us": "ESPN (MNF)"
    }
   ],
   "exempts": []
  },
  "infos": [
   {
-   "titre": "Cincinnati s'impose largement à Indianapolis",
-   "texte": "Les Bengals ont battu les Colts 41-23 samedi, selon Sportradar et ESPN. Joe Burrow a réussi 17 passes sur 23 pour 117 yards et 4 touchdowns, et Samaje Perine a couru pour 137 yards, un record personnel selon ESPN, avec deux touchdowns (un à la course, un à la réception). La défense de Cincinnati a intercepté quatre passes d'Anthony Richardson, dont deux par Jordan Battle, selon Sportradar. Les Bengals (10-5) mènent l'AFC Nord devant Pittsburgh (8-5-1), qui reçoit Carolina dimanche.",
+   "titre": "Kansas City bat San Francisco, Denver qualifié",
+   "texte": "Les Chiefs ont battu les 49ers 20-9, selon la feuille de match Sportradar. Patrick Mahomes a lancé deux passes de touchdown, pour Rashee Rice puis Kenneth Walker III, et la défense de Kansas City a intercepté deux passes de Brock Purdy et réussi trois sacks, dont deux d'Ashton Gillotte. San Francisco (13-2) reste en tête de la NFC ; Kansas City remonte à 10-5, derrière Denver (11-4), désormais assuré de disputer les play-offs selon Sportradar.",
    "source": {
-    "nom": "ESPN – NFL Scoreboard, saison 2026, semaine 16 (copie du 27 déc. 2026, 2h07 heure de Paris)",
-    "url": "https://www.espn.com/nfl/scoreboard"
-   }
-  },
-  {
-   "titre": "Washington gagne à Minneapolis",
-   "texte": "Les Commanders ont battu les Vikings 17-10 après avoir été menés 10-0 au deuxième quart-temps, selon la feuille de match Sportradar. Jacory Croskey-Merritt a couru pour 128 yards et un touchdown, et Jayden Daniels a trouvé Antonio Williams (5 réceptions, 103 yards) pour le touchdown décisif à 6 min 32 de la fin. Kirk Cousins a lancé pour 231 yards avec une interception. Minnesota (10-5) reste troisième de la NFC Nord derrière Chicago (12-3) et Detroit (11-3) ; Washington remonte à 7-7-1.",
-   "source": {
-    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 27 déc. 2026 vers 5h)",
+    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 28 déc. 2026 vers 5h30)",
     "url": "https://www.nfl.com/standings/league/2026/reg"
    }
   },
   {
-   "titre": "Dix matchs dimanche, Chiefs-49ers en tête d'affiche",
-   "texte": "Dix matchs sont programmés dimanche 27 décembre, dont Steelers-Panthers et Jets-Patriots à 19h (heure de Paris) et Chiefs-49ers à 22h25, selon Sportradar ; San Francisco (13-1) y est favori à 59,1 % et Carolina à 58,5 % à Pittsburgh. La semaine 16 se termine avec Cowboys-Jaguars (lundi 2h20 ; Jaguars favoris à 63 %) et Lions-Giants (mardi 2h15 ; Lions favoris à 69 %).",
+   "titre": "Les Jets écrasent New England, Carolina gagne à Pittsburgh",
+   "texte": "Les Jets ont battu les Patriots 34-0 ; Cade Klubnik a lancé pour 260 yards et deux touchdowns, Braelon Allen a couru pour 105 yards et Garrett Wilson a capté 7 ballons pour 126 yards, tandis que New England n'a gagné que 97 yards, selon Sportradar. Les Patriots (8-7) restent septièmes de l'AFC. Les Panthers, champions de la NFC Sud, ont gagné 16-6 à Pittsburgh, et Baltimore a battu Cleveland 23-20.",
    "source": {
-    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 27 déc. 2026 vers 5h)",
+    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 28 déc. 2026 vers 5h30)",
     "url": "https://www.nfl.com/standings/league/2026/reg"
+   }
+  },
+  {
+   "titre": "Lions-Giants lundi, Bengals-Ravens ouvre la semaine 17",
+   "texte": "La semaine 16 se termine avec Lions-Giants (nuit du lundi au mardi, 2h15 heure de Paris), Detroit étant favori à 72 % selon Sportradar. La semaine 17 débute avec Bengals-Ravens jeudi 31 décembre (2h15 dans la nuit, heure de Paris ; Cincinnati favori à 75,3 %), puis Jaguars-Commanders et Chargers-Chiefs samedi ; Bears-Lions est programmé dimanche à 22h25 et Patriots-Broncos en clôture du dimanche soir, selon Sportradar et FBSchedules.",
+   "source": {
+    "nom": "FBSchedules – NFL Schedule 2026: Week 17 TV slate finalized (consulté le 28 déc. 2026)",
+    "url": "https://fbschedules.com/nfl-schedule-2026-week-17-tv-slate-finalized/"
    }
   }
  ],
  "sources": [
   {
-   "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 27 déc. 2026 vers 5h)",
+   "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 28 déc. 2026 vers 5h30)",
    "url": "https://www.nfl.com/standings/league/2026/reg"
   },
   {
-   "nom": "ESPN – NFL Scoreboard, saison 2026, semaine 16 (copie du 27 déc. 2026, 2h07 heure de Paris)",
-   "url": "https://www.espn.com/nfl/scoreboard"
+   "nom": "Pro-Football-Reference – leaders 2026, yards et sacks (page révisée le 27 déc. 2026)",
+   "url": "https://www.pro-football-reference.com/years/2026/leaders.htm"
+  },
+  {
+   "nom": "FBSchedules – NFL Schedule 2026: Week 17 TV slate finalized (consulté le 28 déc. 2026)",
+   "url": "https://fbschedules.com/nfl-schedule-2026-week-17-tv-slate-finalized/"
   },
   {
    "nom": "FBSchedules – NFL Schedule 2026: Week 16 TV slate finalized (consulté le 25 déc. 2026)",
    "url": "https://fbschedules.com/nfl-schedule-2026-week-16-tv-slate-finalized/"
-  },
-  {
-   "nom": "Pro-Football-Reference – saison 2026 et statistiques à la passe, à la course et à la réception (pages révisées le 26 déc. 2026)",
-   "url": "https://www.pro-football-reference.com/years/2026/"
-  },
-  {
-   "nom": "Pro-Football-Reference – leaders 2026, dont sacks (page révisée le 25 déc. 2026)",
-   "url": "https://www.pro-football-reference.com/years/2026/leaders.htm"
   }
  ],
  "a_verifier": [
-  "Numérotation : la semaine en cours (24-28 décembre) est la semaine 16 selon Sportradar, ESPN et FBSchedules, et non la semaine 17 ; la semaine 17 débute jeudi 31 décembre (Bengals-Ravens, nuit du 31 décembre au 1er janvier, heure de Paris).",
-  "Leaders : yards à la passe, à la course et à la réception selon Pro-Football-Reference révisé le 26 décembre (matchs de Noël inclus, matchs du 26 non inclus : Burrow, Chase, Cousins concernés) ; sacks selon la page du 25 décembre (avant les matchs de Noël). Classement des réceptions reconstitué d'une page triée par nombre de réceptions : 4e et 5e rangs à relire.",
-  "Vikings-Commanders : score et feuille de match selon le seul Sportradar (ESPN n'affichait pas encore le résultat lors de sa consultation)."
+  "Numérotation : la semaine jouée du 24 au 28 décembre est la semaine 16 selon Sportradar, ESPN et FBSchedules ; la semaine à venir (31 décembre - 4 janvier) est la semaine 17, la semaine 18 (dernière de la saison régulière) étant prévue autour du 10 janvier.",
+  "Leaders : Pro-Football-Reference révisé le 27 décembre (matchs du samedi 26 inclus, du dimanche 27 non inclus)."
  ]
 }
