@@ -1,6 +1,6 @@
 {
  "top14": {
-  "maj": "28 décembre 2026, 6h – classement après la 13e journée (dimanche 27 décembre, saison 2026-2027), dernière journée jouée et fin de la phase aller, selon le tableau de RugbyPass (13 matchs joués par chaque club ; cohérent avec le classement après la 12e journée et les scores du 27). Résultats de la 13e journée selon RugbyPass : Pau-Clermont 30-26, Perpignan-Lyon 17-15, Vannes-La Rochelle 32-30, Castres-Bordeaux-Bègles 17-45, Montpellier-Bayonne 27-13, Racing 92-Stade Français 37-39, Toulouse-Toulon 31-6. Le site de la LNR n'affichait pas encore les scores lors de la consultation. 14e journée le week-end du 2-3 janvier.",
+  "maj": "29 décembre 2026, 6h – classement après la 13e journée (dimanche 27 décembre, saison 2026-2027), dernière journée jouée et fin de la phase aller ; aucun match de Top 14 le 28. Scores confirmés par le site de la LNR : Pau-Clermont 30-26, Perpignan-Lyon 17-15, Vannes-La Rochelle 32-30, Castres-Bordeaux-Bègles 17-45, Montpellier-Bayonne 27-13, Racing 92-Stade Français 37-39, Toulouse-Toulon 31-6. Classement selon le tableau de RugbyPass (13 matchs joués par chaque club). 14e journée le week-end du 2-3 janvier.",
   "classement": [
    {
     "pos": 1,
@@ -102,12 +102,17 @@
    }
   ],
   "prochaine": {
-   "journee": "14e journée de Top 14, week-end du 2-3 janvier 2027 (programme complet non vérifié ; La Rochelle-Pau le samedi 2 janvier selon RugbyPass) ; Coupes d'Europe (3e journée) les 9-10 janvier 2027",
+   "journee": "14e journée de Top 14, week-end du 2-3 janvier 2027 (programme complet non vérifié ; La Rochelle-Pau et Bordeaux-Bègles-Perpignan le samedi 2 janvier selon RugbyPass) ; Coupes d'Europe (3e journée) les 9-10 janvier 2027",
    "matchs": [
     {
      "date": "samedi 2 janvier, 14h30 (horaire selon RugbyPass, à confirmer)",
      "dom": "La Rochelle",
      "ext": "Pau"
+    },
+    {
+     "date": "samedi 2 janvier (horaire non vérifié)",
+     "dom": "Bordeaux-Bègles",
+     "ext": "Perpignan"
     },
     {
      "date": "samedi 9 janvier",
@@ -232,6 +237,38 @@
   "texte": "Le XV de France a remporté le premier Championnat des nations en battant l'Afrique du Sud 40-34 dimanche 29 novembre à Twickenham, selon Sky Sports et ABC News : menés après un retour sud-africain en seconde période, les Bleus l'ont emporté sur un essai de Théo Attissogbe dans le temps additionnel. Thomas Ramos a réussi quatre transformations et quatre pénalités, selon Sky Sports. Bilan des Bleus dans la compétition : six victoires et une défaite (34-32 en Nouvelle-Zélande en juillet). Prochaine échéance : le Tournoi des Six Nations 2027, que les Bleus, double tenants du titre, ouvriront le 6 février au Stade de France contre le pays de Galles, avant le Crunch à Twickenham le 14 février et une dernière journée à Dublin le 13 mars, selon le calendrier publié par Planet Rugby (heures de Paris converties depuis l'heure de Londres)."
  },
  "infos": [
+  {
+   "titre": "Racing 92 : 24 points à mi-saison, son plus faible total en Top 14",
+   "texte": "Battu 39-37 par le Stade Français dans le derby, sur une pénalité de West dans la dernière minute, le Racing 92 compte 24 points à la mi-saison, son plus faible total à ce stade de l'histoire du Top 14, relève RugbyPass dans son bilan de la 13e journée. Le club francilien ne devance le 13e que de quatre points. Le site note aussi que le talonneur toulousain Julien Marchand, auteur d'un doublé face à Toulon, compte 8 essais, derrière le Montpelliérain Christopher Tolofua (9).",
+   "source": {
+    "nom": "RugbyPass – ce qu'il faut retenir de la 13e journée de Top 14 (28 déc. 2026)",
+    "url": "https://www.rugbypass.com/fr/news/top-14-bilan-journee-13-2026/"
+   }
+  },
+  {
+   "titre": "Toulouse : David Mélé vers le Racing 92 dès janvier",
+   "texte": "L'entraîneur toulousain David Mélé, 41 ans, chargé notamment de l'attaque, pourrait rejoindre le Racing 92 dès janvier, un départ qualifié d'« imminent » par ICI Occitanie, cité par RugbyPass. Selon Rugbyrama, également cité, son arrivée pourrait intervenir le 4 janvier ; un accord financier entre les clubs serait trouvé, selon ICI Occitanie. Le match contre Toulon, le 27 décembre, pourrait avoir été son dernier avec Toulouse.",
+   "source": {
+    "nom": "RugbyPass – David Mélé pourrait quitter Toulouse pour le Racing 92 dès janvier (28 déc. 2026)",
+    "url": "https://www.rugbypass.com/fr/news/david-mele-stade-toulousain-racing-92/"
+   }
+  },
+  {
+   "titre": "Champions Cup : Toulouse réserve le Stadium pour un éventuel huitième",
+   "texte": "Le Stade toulousain a réservé le Stadium de Toulouse (plus de 33 000 places) pour le week-end des 3 et 4 avril, en cas de huitième de finale de Champions Cup à domicile, rapporte RugbyPass ; un éventuel quart se jouerait à Ernest-Wallon. Toulouse, invaincu après deux journées, reçoit les Saracens le dimanche 17 janvier à 16h15 pour la dernière journée de poule.",
+   "source": {
+    "nom": "RugbyPass – Le Stade toulousain a déjà réservé le Stadium pour un éventuel huitième de Champions Cup (28 déc. 2026)",
+    "url": "https://www.rugbypass.com/fr/news/stade-toulousain-toulouse-stadium-avril-champions-cup-2027/"
+   }
+  },
+  {
+   "titre": "Bordeaux-Bègles 4e à mi-saison, Bru salue la réaction",
+   "texte": "Vainqueur 45-17 à Castres avec le bonus offensif, sa troisième victoire à l'extérieur de la saison, Bordeaux-Bègles est 4e avec 37 points à mi-saison, contre 34 un an plus tôt, selon RugbyPass. « On a le droit de se tromper une fois », a déclaré Yannick Bru après la défaite 30-7 contre Pau. L'UBB reçoit Perpignan le 2 janvier, puis le Munster le 10 janvier en Champions Cup.",
+   "source": {
+    "nom": "RugbyPass – l'UBB pas encore rassurée après sa victoire à Castres (28 déc. 2026)",
+    "url": "https://www.rugbypass.com/fr/news/ubb-victoire-castres/"
+   }
+  },
   {
    "titre": "Top 14 : Pau finit la phase aller en tête, Toulouse domine Toulon",
    "texte": "Pau a battu Clermont 30-26 dimanche 27 décembre en ouverture de la 13e journée et termine la phase aller en tête du Top 14 avec 46 points, trois de plus que Toulouse, vainqueur de Toulon 31-6 en clôture, selon les résultats et le classement de RugbyPass. Montpellier (27-13 contre Bayonne) remonte à la 3e place (38 points), devant Bordeaux-Bègles, large vainqueur à Castres (45-17), et Lyon (37 points chacun), battu 17-15 à Perpignan.",
@@ -531,16 +568,32 @@
  ],
  "sources": [
   {
+   "nom": "LNR – calendrier et résultats du Top 14, 13e journée (consulté le 29 déc. 2026)",
+   "url": "https://top14.lnr.fr/calendrier-et-resultats"
+  },
+  {
+   "nom": "RugbyPass – ce qu'il faut retenir de la 13e journée de Top 14 (28 déc. 2026)",
+   "url": "https://www.rugbypass.com/fr/news/top-14-bilan-journee-13-2026/"
+  },
+  {
+   "nom": "RugbyPass – David Mélé pourrait quitter Toulouse pour le Racing 92 dès janvier (28 déc. 2026)",
+   "url": "https://www.rugbypass.com/fr/news/david-mele-stade-toulousain-racing-92/"
+  },
+  {
+   "nom": "RugbyPass – Le Stade toulousain a déjà réservé le Stadium pour un éventuel huitième de Champions Cup (28 déc. 2026)",
+   "url": "https://www.rugbypass.com/fr/news/stade-toulousain-toulouse-stadium-avril-champions-cup-2027/"
+  },
+  {
+   "nom": "RugbyPass – l'UBB pas encore rassurée après sa victoire à Castres (28 déc. 2026)",
+   "url": "https://www.rugbypass.com/fr/news/ubb-victoire-castres/"
+  },
+  {
    "nom": "RugbyPass – classement du Top 14 après la 13e journée (consulté le 28 déc. 2026)",
    "url": "https://www.rugbypass.com/fr/live/clermont-vs-toulon/table/?g=948038"
   },
   {
    "nom": "RugbyPass – fiche Racing 92-Stade Français et résultats de la 13e journée (consultée le 28 déc. 2026)",
    "url": "https://www.rugbypass.com/live/racing-92-vs-stade-francais/?g=948068"
-  },
-  {
-   "nom": "LNR – calendrier et résultats du Top 14 (consulté le 28 déc. 2026)",
-   "url": "https://top14.lnr.fr/calendrier-et-resultats"
   },
   {
    "nom": "RugbyPass – Billy Vunipola blessé, Montpellier en alerte (26 déc. 2026)",
@@ -887,5 +940,5 @@
    "url": "https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures"
   }
  ],
- "maj": "28 décembre 2026"
+ "maj": "29 décembre 2026"
 }

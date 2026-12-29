@@ -1,5 +1,5 @@
 {
- "maj": "28 décembre 2026, vers 6h (heure de Paris) – semaine 16, matchs du dimanche 27 décembre intégrés : Steelers-Panthers 6-16, Dolphins-Chargers 20-22, Ravens-Browns 23-20, Falcons-Buccaneers 9-26, Jets-Patriots 34-0, Saints-Cardinals 41-16, Raiders-Titans 16-10, Chiefs-49ers 20-9. Cowboys-Jaguars (Sunday Night Football, nuit du dimanche au lundi) 24-30. Bilans et ordre des équipes selon le classement Sportradar consulté le 28 décembre vers 5h30. Bills (AFC Est), Jaguars (AFC Sud), Panthers (NFC Sud) et 49ers (NFC Ouest) champions de division ; Bears, Lions et désormais Broncos qualifiés pour les play-offs ; Dolphins, Jets, Ravens, Texans, Colts, Titans, Raiders, Chargers, Cowboys, Eagles, Buccaneers, Falcons, Saints et Cardinals éliminés, selon Sportradar. Leaders statistiques selon Pro-Football-Reference (page révisée le 27 décembre, matchs du samedi 26 inclus, du dimanche 27 non inclus). Programme et probabilités selon Sportradar ; diffuseurs américains selon FBSchedules. Heure de Paris = heure de l'Est + 6 h.",
+ "maj": "29 décembre 2026, vers 5h30 (heure de Paris) – fin de la semaine 16 : Lions-Giants (Monday Night Football, nuit du lundi 28 au mardi 29) 17-10 intégré, après les matchs du dimanche 27 (Steelers-Panthers 6-16, Dolphins-Chargers 20-22, Ravens-Browns 23-20, Falcons-Buccaneers 9-26, Jets-Patriots 34-0, Saints-Cardinals 41-16, Raiders-Titans 16-10, Chiefs-49ers 20-9, Cowboys-Jaguars 24-30). Bilans et ordre des équipes selon le classement Sportradar consulté le 29 décembre vers 5h30 (bilans des Lions et des Giants mis à jour par Mosaiq après le Monday Night Football, le classement Sportradar n'ayant pas encore intégré ce match). Bills (AFC Est), Jaguars (AFC Sud), Panthers (NFC Sud) et 49ers (NFC Ouest) champions de division ; Bears, Lions et Broncos qualifiés pour les play-offs ; Dolphins, Jets, Ravens, Texans, Colts, Titans, Raiders, Chargers, Cowboys, Eagles, Buccaneers, Falcons, Saints et Cardinals éliminés, selon Sportradar. Leaders statistiques selon Pro-Football-Reference (page révisée le 28 décembre, matchs jusqu'au dimanche 27 inclus, Monday Night Football non inclus). Programme de la semaine 17 et probabilités selon Sportradar ; diffuseurs américains selon FBSchedules. Heure de Paris = heure de l'Est + 6 h.",
  "divisions": [
   {
    "nom": "AFC Est",
@@ -123,7 +123,7 @@
     {
      "equipe": "Giants",
      "v": 8,
-     "d": 5,
+     "d": 6,
      "n": 1
     },
     {
@@ -157,7 +157,7 @@
     },
     {
      "equipe": "Lions",
-     "v": 11,
+     "v": 12,
      "d": 3,
      "n": 0
     },
@@ -254,12 +254,12 @@
    {
     "joueur": "Bryce Young",
     "equipe": "Panthers",
-    "valeur": 3862
+    "valeur": 4034
    },
    {
-    "joueur": "C.J. Stroud",
-    "equipe": "Texans",
-    "valeur": 3843
+    "joueur": "Dak Prescott",
+    "equipe": "Cowboys",
+    "valeur": 4001
    }
   ],
   "course_yards": [
@@ -269,14 +269,14 @@
     "valeur": 1497
    },
    {
+    "joueur": "Chuba Hubbard",
+    "equipe": "Panthers",
+    "valeur": 1478
+   },
+   {
     "joueur": "Jahmyr Gibbs",
     "equipe": "Lions",
     "valeur": 1470
-   },
-   {
-    "joueur": "Chuba Hubbard",
-    "equipe": "Panthers",
-    "valeur": 1354
    },
    {
     "joueur": "Bijan Robinson",
@@ -284,9 +284,9 @@
     "valeur": 1219
    },
    {
-    "joueur": "Bucky Irving",
-    "equipe": "Buccaneers",
-    "valeur": 1170
+    "joueur": "Tony Pollard",
+    "equipe": "Titans",
+    "valeur": 1174
    }
   ],
   "reception_yards": [
@@ -298,7 +298,12 @@
    {
     "joueur": "CeeDee Lamb",
     "equipe": "Cowboys",
-    "valeur": 1362
+    "valeur": 1434
+   },
+   {
+    "joueur": "Chris Olave",
+    "equipe": "Saints",
+    "valeur": 1333
    },
    {
     "joueur": "Ja'Marr Chase",
@@ -306,20 +311,20 @@
     "valeur": 1327
    },
    {
-    "joueur": "Chris Olave",
-    "equipe": "Saints",
-    "valeur": 1254
-   },
-   {
-    "joueur": "Christian Watson",
-    "equipe": "Packers",
-    "valeur": 1245
+    "joueur": "Tetairoa McMillan",
+    "equipe": "Panthers",
+    "valeur": 1261
    }
   ],
   "sacks": [
    {
     "joueur": "Boye Mafe",
     "equipe": "Bengals",
+    "valeur": 13.5
+   },
+   {
+    "joueur": "T.J. Watt",
+    "equipe": "Steelers",
     "valeur": 13.5
    },
    {
@@ -336,15 +341,17 @@
     "joueur": "Greg Rousseau",
     "equipe": "Bills",
     "valeur": 12.0
-   },
-   {
-    "joueur": "T.J. Watt",
-    "equipe": "Steelers",
-    "valeur": 11.5
    }
   ]
  },
  "derniers": [
+  {
+   "date": "2026-12-28",
+   "dom": "Lions",
+   "ext": "Giants",
+   "score_dom": 17,
+   "score_ext": 10
+  },
   {
    "date": "2026-12-27",
    "dom": "Cowboys",
@@ -442,25 +449,11 @@
    "ext": "Packers",
    "score_dom": 21,
    "score_ext": 19
-  },
-  {
-   "date": "2026-12-24",
-   "dom": "Eagles",
-   "ext": "Texans",
-   "score_dom": 13,
-   "score_ext": 17
   }
  ],
  "a_venir": {
-  "semaine": "Fin de la semaine 16 (Lions-Giants, lundi soir heure de l'Est) puis semaine 17 (jeudi 31 décembre au lundi 4 janvier, heure de l'Est) – dates et heures de Paris",
+  "semaine": "Semaine 17 (jeudi 31 décembre au lundi 4 janvier, heure de l'Est) – dates et heures de Paris",
   "matchs": [
-   {
-    "date": "2026-12-29",
-    "heure_paris": "02:15",
-    "dom": "Lions",
-    "ext": "Giants",
-    "tv_us": "ESPN/ABC (MNF)"
-   },
    {
     "date": "2027-01-01",
     "heure_paris": "02:15",
@@ -578,24 +571,24 @@
  },
  "infos": [
   {
+   "titre": "Detroit bat les Giants et rejoint Chicago à 12-3",
+   "texte": "Les Lions ont battu les Giants 17-10 lundi soir (heure de l'Est) en clôture de la semaine 16, selon la feuille de match Sportradar. Detroit a inscrit ses deux touchdowns au deuxième quart-temps, par Jahmyr Gibbs (réception de 4 yards de Jared Goff, puis course de 20 yards) ; Gibbs a couru pour 94 yards et Goff a complété 24 passes sur 32 pour 275 yards. New York est revenu à 14-10 dans le dernier quart-temps (touchdown de 40 yards d'Isaiah Likely sur une passe de J.J. McCarthy) avant un field goal de Jake Bates. Les Lions (12-3) égalent le bilan des Bears, qu'ils affrontent dimanche ; les Giants (8-6-1) restent en tête de la NFC Est.",
+   "source": {
+    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 29 déc. 2026 vers 5h30)",
+    "url": "https://www.nfl.com/standings/league/2026/reg"
+   }
+  },
+  {
    "titre": "Kansas City bat San Francisco, Denver qualifié",
    "texte": "Les Chiefs ont battu les 49ers 20-9, selon la feuille de match Sportradar. Patrick Mahomes a lancé deux passes de touchdown, pour Rashee Rice puis Kenneth Walker III, et la défense de Kansas City a intercepté deux passes de Brock Purdy et réussi trois sacks, dont deux d'Ashton Gillotte. San Francisco (13-2) reste en tête de la NFC ; Kansas City remonte à 10-5, derrière Denver (11-4), désormais assuré de disputer les play-offs selon Sportradar.",
    "source": {
-    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 28 déc. 2026 vers 5h30)",
+    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 29 déc. 2026 vers 5h30)",
     "url": "https://www.nfl.com/standings/league/2026/reg"
    }
   },
   {
-   "titre": "Les Jets écrasent New England, Carolina gagne à Pittsburgh",
-   "texte": "Les Jets ont battu les Patriots 34-0 ; Cade Klubnik a lancé pour 260 yards et deux touchdowns, Braelon Allen a couru pour 105 yards et Garrett Wilson a capté 7 ballons pour 126 yards, tandis que New England n'a gagné que 97 yards, selon Sportradar. Les Patriots (8-7) restent septièmes de l'AFC. Les Panthers, champions de la NFC Sud, ont gagné 16-6 à Pittsburgh, et Baltimore a battu Cleveland 23-20.",
-   "source": {
-    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 28 déc. 2026 vers 5h30)",
-    "url": "https://www.nfl.com/standings/league/2026/reg"
-   }
-  },
-  {
-   "titre": "Lions-Giants lundi, Bengals-Ravens ouvre la semaine 17",
-   "texte": "La semaine 16 se termine avec Lions-Giants (nuit du lundi au mardi, 2h15 heure de Paris), Detroit étant favori à 72 % selon Sportradar. La semaine 17 débute avec Bengals-Ravens jeudi 31 décembre (2h15 dans la nuit, heure de Paris ; Cincinnati favori à 75,3 %), puis Jaguars-Commanders et Chargers-Chiefs samedi ; Bears-Lions est programmé dimanche à 22h25 et Patriots-Broncos en clôture du dimanche soir, selon Sportradar et FBSchedules.",
+   "titre": "Bengals-Ravens ouvre la semaine 17, Bears-Lions dimanche",
+   "texte": "La semaine 17 débute avec Bengals-Ravens jeudi 31 décembre (2h15 dans la nuit, heure de Paris ; Cincinnati favori à 78,2 % selon Sportradar), puis Jaguars-Commanders et Chargers-Chiefs samedi. Dimanche, Bears-Lions (22h25, heure de Paris) oppose les deux équipes à 12-3 de la NFC Nord ; Patriots-Broncos clôt le dimanche soir et Packers-Texans est programmé lundi, selon Sportradar et FBSchedules.",
    "source": {
     "nom": "FBSchedules – NFL Schedule 2026: Week 17 TV slate finalized (consulté le 28 déc. 2026)",
     "url": "https://fbschedules.com/nfl-schedule-2026-week-17-tv-slate-finalized/"
@@ -604,24 +597,22 @@
  ],
  "sources": [
   {
-   "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 28 déc. 2026 vers 5h30)",
+   "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 29 déc. 2026 vers 5h30)",
    "url": "https://www.nfl.com/standings/league/2026/reg"
   },
   {
-   "nom": "Pro-Football-Reference – leaders 2026, yards et sacks (page révisée le 27 déc. 2026)",
+   "nom": "Pro-Football-Reference – leaders 2026, yards et sacks (page révisée le 28 déc. 2026)",
    "url": "https://www.pro-football-reference.com/years/2026/leaders.htm"
   },
   {
    "nom": "FBSchedules – NFL Schedule 2026: Week 17 TV slate finalized (consulté le 28 déc. 2026)",
    "url": "https://fbschedules.com/nfl-schedule-2026-week-17-tv-slate-finalized/"
-  },
-  {
-   "nom": "FBSchedules – NFL Schedule 2026: Week 16 TV slate finalized (consulté le 25 déc. 2026)",
-   "url": "https://fbschedules.com/nfl-schedule-2026-week-16-tv-slate-finalized/"
   }
  ],
  "a_verifier": [
-  "Numérotation : la semaine jouée du 24 au 28 décembre est la semaine 16 selon Sportradar, ESPN et FBSchedules ; la semaine à venir (31 décembre - 4 janvier) est la semaine 17, la semaine 18 (dernière de la saison régulière) étant prévue autour du 10 janvier.",
-  "Leaders : Pro-Football-Reference révisé le 27 décembre (matchs du samedi 26 inclus, du dimanche 27 non inclus)."
+  "Numérotation : la semaine jouée du 24 au 28 décembre est la semaine 16 selon Sportradar ; la semaine à venir (31 décembre - 4 janvier) est la semaine 17, la semaine 18 (dernière de la saison régulière) étant prévue autour du 10 janvier.",
+  "Bilans des Lions (12-3) et des Giants (8-6-1) calculés par Mosaiq après le Monday Night Football ; le classement Sportradar consulté vers 5h30 ne l'intégrait pas encore.",
+  "Leaders : Pro-Football-Reference révisé le 28 décembre, sans le Monday Night Football. Avec ses 94 yards contre les Giants, Jahmyr Gibbs totaliserait 1 564 yards à la course (calcul Mosaiq), devant James Cook (1 497).",
+  "Statut des Lions pour le titre de division et la tête de la NFC après le Monday Night Football : non vérifié."
  ]
 }

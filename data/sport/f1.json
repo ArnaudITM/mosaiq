@@ -1,5 +1,5 @@
 {
- "maj": "28 décembre 2026, 6h – Hors saison. Classements finaux 2026 conservés (définitifs depuis le rejet, le 12 décembre, du droit de révision de McLaren, selon Autosport). Calendrier 2027 (24 GP) inchangé : essais à Bahreïn du 24 au 27 février, ouverture à Bahreïn du 12 au 14 mars, clôture à Abu Dhabi du 10 au 12 décembre. Aucune annonce sportive nouvelle depuis le 25 décembre (Formula1.com, consulté le 28 décembre : bilans de fin d'année ; RaceFans, 27 décembre : les duels entre coéquipiers qui ont surpris ses lecteurs).",
+ "maj": "29 décembre 2026, 6h – Hors saison. Classements finaux 2026 conservés (définitifs depuis le rejet, le 12 décembre, du droit de révision de McLaren, selon Autosport). Calendrier 2027 (24 GP) inchangé : essais à Bahreïn du 24 au 27 février, ouverture à Bahreïn du 12 au 14 mars, clôture à Abu Dhabi du 10 au 12 décembre. Aucune annonce sportive nouvelle depuis le 25 décembre : Formula1.com (consulté le 29 décembre) publie des bilans de fin d'année (bilans par écurie, moments clés de la saison) ; RaceFans revient le 28 décembre sur la carrière d'Esteban Ocon face à ses coéquipiers.",
  "pilotes": [
   {
    "pos": 1,
@@ -390,7 +390,7 @@
   }
  ],
  "titre": "Antonelli et Hamilton, les surprises des duels internes : selon RaceFans (27 décembre), Kimi Antonelli, champion du monde 2026, a devancé son coéquipier George Russell alors que 94 % des lecteurs du site pronostiquaient l'inverse avant la saison, et Lewis Hamilton a terminé 21 points devant Charles Leclerc chez Ferrari, quand quatre lecteurs sur cinq misaient sur le Monégasque. Antonelli avait été élu pilote de l'année par les lecteurs de RaceFans le 25 décembre, devant Max Verstappen.",
- "francais": "Isack Hadjar (Red Bull) a terminé la saison 2026 au 8e rang du championnat avec 130 points, après avoir signé la première pole position de sa carrière au Grand Prix d'Abu Dhabi le 6 décembre, selon Formula1.com et RaceFans. Pierre Gasly (Alpine) achève la saison 10e avec 54 points ; sous contrat jusqu'en 2028, il pilotera l'A527 aux couleurs de Gucci, dont la livrée sera dévoilée à Milan le 17 février, selon Autosport. Esteban Ocon (Haas), qui ne sera pas reconduit en 2027 selon RaceFans, termine 17e avec 7 points.",
+ "francais": "Isack Hadjar (Red Bull) a terminé la saison 2026 au 8e rang du championnat avec 130 points, après avoir signé la première pole position de sa carrière au Grand Prix d'Abu Dhabi le 6 décembre, selon Formula1.com et RaceFans. Pierre Gasly (Alpine) achève la saison 10e avec 54 points ; sous contrat jusqu'en 2028, il pilotera l'A527 aux couleurs de Gucci, dont la livrée sera dévoilée à Milan le 17 février, selon Autosport. Esteban Ocon (Haas) termine 17e avec 7 points ; écarté par Haas pour 2027, il voit sa carrière en F1 s'achever après une dizaine d'années et près de 200 départs, relève RaceFans le 28 décembre, qui estime qu'Oliver Bearman l'a « éclipsé » lors de leur première saison commune.",
  "evolution": {
   "gps": [
    "AUS",
@@ -523,6 +523,18 @@
  },
  "sources": [
   {
+   "nom": "RaceFans – Ocon face à ses six coéquipiers en F1, 2016-2026 (28 déc. 2026)",
+   "url": "https://www.racefans.net/2026/12/28/stats-how-ocon-measured-up-against-his-six-formula-1-team-mates-2016-26/"
+  },
+  {
+   "nom": "Formula1.com – dernières actualités (consulté le 29 déc. 2026)",
+   "url": "https://www.formula1.com/en/latest"
+  },
+  {
+   "nom": "Formula1.com – les moments clés d'une saison 2026 inoubliable (déc. 2026)",
+   "url": "https://www.formula1.com/en/latest/article/from-record-breaking-feats-to-shock-leadership-changes-the-key-moments-from-an-unforgettable-2026-season.7458ug1U483afUljfWxvDX"
+  },
+  {
    "nom": "RaceFans – les pilotes qui ont surpris en battant leur coéquipier en 2026 (27 déc. 2026)",
    "url": "https://www.racefans.net/2026/12/27/which-three-drivers-surprised-our-readers-by-beating-their-team-mates-in-2026/"
   },
@@ -533,10 +545,6 @@
   {
    "nom": "RaceFans – critique de « Drive », les mémoires de Christian Horner (26 déc. 2026)",
    "url": "https://www.racefans.net/2026/12/26/ferraris-next-team-principal-christian-horners-autobiography-drive-reviewed/"
-  },
-  {
-   "nom": "Formula1.com – dernières actualités (consulté le 28 déc. 2026)",
-   "url": "https://www.formula1.com/en/latest"
   },
   {
    "nom": "RaceFans – La saison 2026 en chiffres (24 déc. 2026)",

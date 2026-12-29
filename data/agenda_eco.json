@@ -1,44 +1,8 @@
 {
- "maj": "28 décembre 2026",
- "semaine": "28 décembre 2026 – 10 janvier 2027",
+ "maj": "29 décembre 2026",
+ "semaine": "30 décembre 2026 – 12 janvier 2027",
  "fuseau": "Heures de Paris (UTC+1). null = heure non confirmée par les sources consultées.",
  "evenements": [
-  {
-   "date": "2026-12-28",
-   "heure": "14:30",
-   "pays": "États-Unis",
-   "type": "indicateur",
-   "titre": "Balance commerciale des biens (estimation avancée de novembre) et stocks",
-   "enjeu": "Premiers chiffres du commerce extérieur et des stocks de détail et de gros pour novembre ; la Fed décale aussi à ce jour ses publications des 24 et 25 décembre, selon son calendrier. Heure convertie depuis 8 h 30 (heure de New York).",
-   "source": {
-    "nom": "Finviz – calendrier économique (semaine du 28 décembre 2026)",
-    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-28"
-   }
-  },
-  {
-   "date": "2026-12-28",
-   "heure": null,
-   "pays": "Royaume-Uni",
-   "type": "marchés",
-   "titre": "Bourse de Londres fermée (jour férié de substitution du Boxing Day)",
-   "enjeu": "Pas de cotation ni de règlement en livres à Londres ce lundi, le 26 décembre tombant un samedi, selon le calendrier du London Stock Exchange ; premier jour de reprise après Noël pour les autres grandes places.",
-   "source": {
-    "nom": "London Stock Exchange – jours ouvrés et fermetures 2026",
-    "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days"
-   }
-  },
-  {
-   "date": "2026-12-29",
-   "heure": "15:00",
-   "pays": "États-Unis",
-   "type": "indicateur",
-   "titre": "Prix immobiliers S&P/Case-Shiller et FHFA (octobre)",
-   "enjeu": "Évolution des prix des logements américains dans un contexte de taux longs proches de 5 % (4,98 % pour le 10 ans le 18 décembre, selon Reuters). Heure convertie depuis 9 h (heure de New York).",
-   "source": {
-    "nom": "Finviz – calendrier économique (semaine du 28 décembre 2026)",
-    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-28"
-   }
-  },
   {
    "date": "2026-12-30",
    "heure": "15:45",
@@ -197,18 +161,6 @@
   },
   {
    "date": "2027-01-06",
-   "heure": null,
-   "pays": "États-Unis",
-   "type": "entreprises",
-   "titre": "Ouverture du CES de Las Vegas, salon de l'électronique grand public",
-   "enjeu": "Le salon se tient du 6 au 9 janvier 2027, avec le jour d'ouverture le discours annuel de la Consumer Technology Association sur l'état du secteur et des keynotes ; l'intelligence artificielle et la mobilité connectée sont au programme, selon audioXpress.",
-   "source": {
-    "nom": "audioXpress – CES 2027 Returns January 6-9",
-    "url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
-   }
-  },
-  {
-   "date": "2027-01-06",
    "heure": "16:00",
    "pays": "États-Unis",
    "type": "indicateur",
@@ -217,6 +169,18 @@
    "source": {
     "nom": "Finviz – calendrier économique (semaine du 4 janvier 2027)",
     "url": "https://finviz.com/calendar/economic?dateFrom=2027-01-04"
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "heure": null,
+   "pays": "États-Unis",
+   "type": "entreprises",
+   "titre": "Ouverture du CES de Las Vegas, salon de l'électronique grand public",
+   "enjeu": "Le salon se tient du 6 au 9 janvier 2027, avec le jour d'ouverture le discours annuel de la Consumer Technology Association sur l'état du secteur et des keynotes ; l'intelligence artificielle et la mobilité connectée sont au programme, selon audioXpress.",
+   "source": {
+    "nom": "audioXpress – CES 2027 Returns January 6-9",
+    "url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
    }
   },
   {
@@ -278,9 +242,53 @@
     "nom": "FinanceCalendar – China CPI (données de décembre 2026, date attendue)",
     "url": "https://www.financecalendar.com/event/china-cpi-january-2027/"
    }
+  },
+  {
+   "date": "2027-01-11",
+   "heure": null,
+   "pays": "Japon",
+   "type": "marchés",
+   "titre": "Bourse de Tokyo fermée (jour de la Majorité)",
+   "enjeu": "Pas de cotation au Japan Exchange Group ce lundi férié (Coming of Age Day), selon le calendrier de JPX ; les places de Tokyo et d'Osaka rouvrent le 12.",
+   "source": {
+    "nom": "Japan Exchange Group – calendrier des jours fériés de marché",
+    "url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/index.html"
+   }
+  },
+  {
+   "date": "2027-01-12",
+   "heure": "12:00",
+   "pays": "États-Unis",
+   "type": "indicateur",
+   "titre": "Optimisme des petites entreprises NFIB (décembre)",
+   "enjeu": "Baromètre du moral des PME américaines, à 95,2 au relevé précédent, selon Finviz (6 h à New York, heure convertie). Le même jour à 16 h : ventes de logements anciens de décembre (3,49 millions en rythme annuel au relevé précédent, −6,2 % sur un mois).",
+   "source": {
+    "nom": "Finviz – calendrier économique (semaine du 11 janvier 2027)",
+    "url": "https://finviz.com/calendar/economic?dateFrom=2027-01-11"
+   }
+  },
+  {
+   "date": "2027-01-12",
+   "heure": "18:00",
+   "pays": "États-Unis",
+   "type": "indicateur",
+   "titre": "Perspectives énergétiques de court terme de l'EIA",
+   "enjeu": "Prévisions mensuelles de l'Agence américaine d'information sur l'énergie sur l'offre, la demande et les prix du pétrole, alors que le Brent évolue autour de 91 dollars le baril (selon Trading Economics, 29/12). Heure convertie depuis midi (heure de New York), selon Finviz.",
+   "source": {
+    "nom": "Finviz – calendrier économique (semaine du 11 janvier 2027)",
+    "url": "https://finviz.com/calendar/economic?dateFrom=2027-01-11"
+   }
   }
  ],
  "hors_fenetre": [
+  {
+   "date": "2027-01-13",
+   "titre": "Indice des prix à la consommation américain de décembre (BLS, 8 h 30 à New York, soit 14 h 30 à Paris), juste après la fenêtre ; prix à la production le 14/1",
+   "source": {
+    "nom": "BLS – calendrier des publications de janvier 2027",
+    "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+   }
+  },
   {
    "date": "2027-01-28",
    "titre": "Prochaine décision de la Banque de réserve sud-africaine (SARB), après le maintien du taux à 7,25 % le 19 novembre",
@@ -298,5 +306,5 @@
    }
   }
  ],
- "non_trouve": "Aucun rendez-vous économique notable sourcé pour le week-end des 2 et 3 janvier 2027. Le résumé des opinions de la Banque du Japon (28/12, 8 h 50 à Tokyo, soit 0 h 50 à Paris) est retiré, déjà publié à l'heure de cette mise à jour. L'Insee n'annonçait aucune publication du 21 décembre au 1er janvier (prochaines publications du 5 au 8 janvier 2027, selon son calendrier). Date des PMI officiels chinois (31/12) confirmée par le calendrier 2026 du Bureau national des statistiques ; date des prix chinois de décembre (9/1) seulement estimée par FinanceCalendar. L'ISM manufacturier américain est placé au 4/1 par Finviz et au 5/1 par FinanceCalendar ; l'ISM des services au 6/1 par Finviz et au 7/1 par FinanceCalendar. Non trouvés ou non vérifiés : inflation flash espagnole de décembre, éventuelle réunion de l'OPEP+, PMI manufacturier américain de S&P Global du 4/1, heure de l'inflation allemande provisoire du 5/1, PMI des services de la zone euro du 6/1, production industrielle allemande. Aucune réunion de politique monétaire de la Fed ni de la BCE dans la fenêtre (minutes de la Fed le 30/12). Afrique : aucun rendez-vous sourcé dans la fenêtre (prochaine décision de la SARB le 28/01/2027). Les heures Finviz, données sans fuseau, sont supposées à l'heure de New York (+6 h à Paris). Rendez-vous écartés pour respecter la limite de trois par jour ou jugés secondaires : production industrielle indienne de novembre (28/12) et déficit budgétaire indien d'avril à novembre (31/12), selon Matasec ; adjudication de titres du Trésor américain à 7 ans (29/12) ; indice LMI (5/1), prix à la consommation australiens et stocks pétroliers EIA (6/1), suppressions d'emplois Challenger (7/1), crédit à la consommation américain (8/1), prix à l'importation allemands et confiance des consommateurs italiens (30/12). Le calendrier d'ICE Futures Europe indique une fermeture complète le 1er janvier 2027 et des horaires réduits le 31/12. Aucun rendez-vous sourcé le dimanche 10 janvier 2027. Le calendrier des PMI de S&P Global (Afrique du Sud, Nigeria, Égypte, Kenya, Ghana) consulté le 27/12 ne couvrait pas la fenêtre. Pas de compte rendu de la BCE dans la fenêtre (aucune date trouvée). Les pages Trading Economics et Investing.com consultées le 28/12 n'affichaient pas d'événements exploitables (copies anciennes ou tableau non chargé). L'estimation rapide de l'inflation de la zone euro reste placée au 6/1 (Forex Fundamentals, calendrier BCE)."
+ "non_trouve": "Aucun rendez-vous économique notable sourcé pour le week-end des 2 et 3 janvier 2027. L'Insee n'annonçait aucune publication du 21 décembre au 1er janvier (prochaines publications du 5 au 8 janvier 2027, selon son calendrier). Date des PMI officiels chinois (31/12) confirmée par le calendrier 2026 du Bureau national des statistiques ; date des prix chinois de décembre (9/1) seulement estimée par FinanceCalendar. L'ISM manufacturier américain est placé au 4/1 par Finviz et au 5/1 par FinanceCalendar ; l'ISM des services au 6/1 par Finviz et au 7/1 par FinanceCalendar. Non trouvés ou non vérifiés : inflation flash espagnole de décembre, éventuelle réunion de l'OPEP+, PMI manufacturier américain de S&P Global du 4/1, heure de l'inflation allemande provisoire du 5/1, PMI des services de la zone euro du 6/1, production industrielle allemande. Aucune réunion de politique monétaire de la Fed ni de la BCE dans la fenêtre (minutes de la Fed le 30/12). Afrique : aucun rendez-vous sourcé dans la fenêtre (prochaine décision de la SARB le 28/01/2027). Les heures Finviz, données sans fuseau, sont supposées à l'heure de New York (+6 h à Paris). Rendez-vous écartés pour respecter la limite de trois par jour ou jugés secondaires : production industrielle indienne de novembre (28/12) et déficit budgétaire indien d'avril à novembre (31/12), selon Matasec ; adjudication de titres du Trésor américain à 7 ans (29/12) ; indice LMI (5/1), prix à la consommation australiens et stocks pétroliers EIA (6/1), suppressions d'emplois Challenger (7/1), crédit à la consommation américain (8/1), prix à l'importation allemands et confiance des consommateurs italiens (30/12). Le calendrier d'ICE Futures Europe indique une fermeture complète le 1er janvier 2027 et des horaires réduits le 31/12. Aucun rendez-vous sourcé le dimanche 10 janvier 2027 ; le lundi 11 janvier, seules des adjudications de bons du Trésor américain (3 et 6 mois, titres à 3 ans) figurent chez Finviz. Mise à jour du 29/12 : rendez-vous des 28 et 29 décembre retirés (passés ou du jour même) ; ajouts des 11 et 12 janvier ; écartés le 12/1 pour la limite de trois par jour : adjudication de titres à 10 ans, stocks trimestriels de céréales de l'USDA, stocks pétroliers API. Le calendrier des PMI de S&P Global (Afrique du Sud, Nigeria, Égypte, Kenya, Ghana) consulté le 27/12 ne couvrait pas la fenêtre. Pas de compte rendu de la BCE dans la fenêtre (aucune date trouvée). Les pages Trading Economics et Investing.com consultées le 28/12 n'affichaient pas d'événements exploitables (copies anciennes ou tableau non chargé). L'estimation rapide de l'inflation de la zone euro reste placée au 6/1 (Forex Fundamentals, calendrier BCE)."
 }

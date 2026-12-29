@@ -1,97 +1,82 @@
 {
- "maj": "28 décembre 2026",
+ "maj": "29 décembre 2026",
  "bourse": {
-  "date": "2026-12-24",
-  "note": "Clôtures du jeudi 24 décembre, veille de Noël, séance écourtée (marchés américains fermés le 25, pas de séance depuis ; réouverture lundi 28) : hausse générale des grandes valeurs technologiques, menée par Microsoft (+1,40 %) et Alphabet (+1,21 %), devant Apple (+0,95 %), Meta (+0,91 %), Nvidia (+0,72 % à 141,83 dollars) et Amazon (+0,35 %) ; TSMC (ADR) recule de 0,50 %. Nvidia, Apple, Microsoft, Alphabet, Amazon et Meta revérifiés le 28 décembre sur MarketAlleys (flux horodaté 24/12 à 21 h UTC) ; clôtures de Nvidia (141,83 dollars, contre 140,81 le 23) et d'Apple (345,67 dollars, contre 342,43 le 23) confirmées par l'historique de Yahoo Finance. TSMC : clôture du 24 décembre (16 h, heure de New York) revérifiée le 28 décembre sur la page FinancialContent du Chronicle Journal ; variation reprise de la vérification du 27 décembre.",
+  "date": "2026-12-28",
+  "note": "Clôtures du lundi 28 décembre, première séance après Noël : repli de la plupart des grandes valeurs technologiques, mené par Meta (-1,06 % à 729,11 dollars) et Alphabet (-0,94 %), devant Microsoft (-0,62 %), Apple (-0,55 %) et Amazon (-0,06 %) ; Nvidia est stable (+0,01 % à 141,85 dollars). Cours de MarketAlleys (flux Finnhub horodaté 28/12 à 21 h UTC) ; variations cohérentes avec les clôtures du 24 décembre. TSMC (ADR) : 348,03 dollars (-0,02 %) à la clôture du 28 décembre, selon la dépêche CNA reprise par Yahoo Taïwan et MoneyDJ.",
   "titres": [
    {
     "nom": "Nvidia",
     "ticker": "NVDA",
-    "cours": 141.83,
+    "cours": 141.85,
     "devise": "USD",
-    "var": 0.72,
+    "var": 0.01,
     "capi": null
    },
    {
     "nom": "Apple",
     "ticker": "AAPL",
-    "cours": 345.67,
+    "cours": 343.76,
     "devise": "USD",
-    "var": 0.95,
+    "var": -0.55,
     "capi": null
    },
    {
     "nom": "Microsoft",
     "ticker": "MSFT",
-    "cours": 466.63,
+    "cours": 463.73,
     "devise": "USD",
-    "var": 1.4,
+    "var": -0.62,
     "capi": null
    },
    {
     "nom": "Alphabet",
     "ticker": "GOOGL",
-    "cours": 292.91,
+    "cours": 290.16,
     "devise": "USD",
-    "var": 1.21,
+    "var": -0.94,
     "capi": null
    },
    {
     "nom": "Amazon",
     "ticker": "AMZN",
-    "cours": 274.21,
+    "cours": 274.04,
     "devise": "USD",
-    "var": 0.35,
+    "var": -0.06,
     "capi": null
    },
    {
     "nom": "Meta",
     "ticker": "META",
-    "cours": 736.89,
+    "cours": 729.11,
     "devise": "USD",
-    "var": 0.91,
+    "var": -1.06,
     "capi": null
    },
    {
     "nom": "TSMC",
     "ticker": "TSM",
-    "cours": 348.11,
+    "cours": 348.03,
     "devise": "USD",
-    "var": -0.5,
+    "var": -0.02,
     "capi": null
    }
   ],
   "sources": [
    {
-    "nom": "MarketAlleys – Stocks, cours du 24/12/2026 (21 h UTC)",
+    "nom": "MarketAlleys – Stocks, cours du 28/12/2026 (21 h UTC)",
     "url": "https://www.marketalleys.com/markets/stocks"
    },
    {
-    "nom": "Yahoo Finance – Historique NVDA (séance du 24/12/2026)",
-    "url": "https://finance.yahoo.com/quote/NVDA/history/"
+    "nom": "FinancialContent – TSM, cours en séance du 28/12/2026 (non retenu comme clôture)",
+    "url": "https://markets.financialcontent.com/stocks/quote?Symbol=NY%3ATSM"
    },
    {
-    "nom": "Yahoo Finance – Historique AAPL (séance du 24/12/2026)",
-    "url": "https://finance.yahoo.com/quote/AAPL/history/"
-   },
-   {
-    "nom": "Chronicle Journal / FinancialContent – TSM, clôture du 24/12/2026",
-    "url": "https://markets.chroniclejournal.com/thepilotnews/quote?Symbol=NY%3ATSM"
+    "nom": "CNA via Yahoo Taïwan – ADR de TSMC le 28 décembre (348,03 $, -0,02 %)",
+    "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr28%E6%97%A5%E4%B8%8B%E8%B7%8C0-08%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%850-02-%E6%8A%98%E5%8F%B0%E8%82%A12299-16%E5%85%83-214608538.html"
    }
   ]
  },
  "agenda": [
-  {
-   "date": "2026-12-29",
-   "titre": "ISS : troisième sortie dans l'espace pour achever la réparation du refroidissement",
-   "lieu": "Station spatiale internationale",
-   "theme": "espace",
-   "texte": "Après avoir installé la pompe de rechange le 27 décembre, Anil Menon (NASA) et Joshua Kutryk (Agence spatiale canadienne) doivent sortir mardi 29 décembre pour rebrancher les quatre conduites d'ammoniac et rétablir la circulation dans la boucle de refroidissement B, selon Spaceflight Now.",
-   "source": {
-    "nom": "Spaceflight Now – Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair (27/12/2026)",
-    "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/"
-   }
-  },
   {
    "date": "2026-12-30",
    "titre": "Dernier jour du Chaos Communication Congress (40C3)",
@@ -266,7 +251,7 @@
    "pays": "Chine",
    "type": "ouvert",
    "usage": "modèle multimodal (texte, image, vidéo) pour les tâches agentiques",
-   "note": "Poids ouverts sous licence MIT, selon le suivi de NoCode MBA ; nombre de paramètres, résultats de tests et prix non communiqués par la source consultée.",
+   "note": "Poids ouverts sous licence MIT, contexte d'un million de jetons ; Ant Group revendique de meilleures performances sur les tâches agentiques et une inférence plus efficace que Ling-3.2-flash, selon le suivi de NoCode MBA ; nombre de paramètres et prix non communiqués par la source consultée.",
    "source": {
     "nom": "NoCode MBA – AI release tracker, décembre 2026",
     "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
@@ -279,7 +264,7 @@
    "pays": "Chine",
    "type": "ouvert",
    "usage": "modèle rapide pour la bureautique, le développement web (front-end) et l'utilisation d'ordinateur",
-   "note": "Évolution de Hy4 flash (famille Hunyuan) avec un post-entraînement supplémentaire ; 74,9 % de réussite sur OSWorld 2.1, soit 6,8 points de plus que Hy4 flash, selon les chiffres de Tencent repris par le suivi de NoCode MBA ; poids ouverts ; nombre de paramètres, licence et prix non communiqués par la source consultée (la page officielle de Tencent n'a pas pu être lue).",
+   "note": "Évolution de Hy4 flash (famille Hunyuan) avec un post-entraînement supplémentaire ; 74,9 % de réussite sur OSWorld 2.1, soit 6,8 points de plus que Hy4 flash, selon les chiffres de Tencent repris par le suivi de NoCode MBA ; poids ouverts sous licence Tencent Hy ; nombre de paramètres et prix non communiqués par la source consultée (la page officielle de Tencent n'a pas pu être lue).",
    "source": {
     "nom": "NoCode MBA – AI release tracker, décembre 2026",
     "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
@@ -366,20 +351,72 @@
  ],
  "afrique": [
   {
-   "date": "2026-12-23",
-   "nom": "Ledig Technologies",
-   "pays": "Nigeria",
-   "secteur": "crypto / couverture du risque de change",
+   "date": "2026-12-28",
+   "nom": "KCB Group / Pesapal",
+   "pays": "Kenya",
+   "secteur": "fintech / paiements",
    "montant": null,
-   "type": "levée",
-   "texte": "La start-up dirigée par Chiagozie Iwu a bouclé un tour de table de pré-amorçage d'un montant et auprès d'investisseurs non dévoilés pour développer un protocole de couverture du risque de change sur le réseau Base, en commençant par la paire cNGN-USDT ; elle revendique plus de 55 millions de dollars d'activité hors chaîne, selon We Are Tech Africa.",
+   "type": "rachat",
+   "texte": "Premier groupe bancaire d'Afrique de l'Est, KCB a finalisé, après obtention des autorisations réglementaires, l'acquisition d'une participation dans la passerelle de paiement Pesapal, agréée par la Banque centrale du Kenya et active au Kenya, en Ouganda, en Tanzanie, au Rwanda et en Zambie ; taille de la participation et prix non communiqués, selon Developing Telecoms.",
    "source": {
-    "nom": "We Are Tech Africa",
-    "url": "https://www.wearetech.africa/fr/fils/breves/breves-simple/nigeria-la-start-up-de-cryptomonnaies-ledig-obtient-un-financement-pour-son-offre"
+    "nom": "Developing Telecoms – Kenya's KCB Group completes acquisition of PesaPal stake (28/12/2026)",
+    "url": "https://developingtelecoms.com/telecom-business/telecom-investment-mergers/21336-kenyas-kcb-group-completes-acquisition-of-pesapal-stake.html"
    }
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-28",
+   "nom": "Talenteo",
+   "pays": "Algérie",
+   "secteur": "RH / logiciel de paie (SaaS)",
+   "montant": null,
+   "type": "levée",
+   "texte": "L'éditeur de logiciels de paie et de gestion du personnel, présent en Algérie, en Tunisie et en Côte d'Ivoire, boucle une extension d'amorçage « à six chiffres » auprès de 216 Capital, FrontEnd Ventures, Madica et de business angels, portant son financement d'amorçage cumulé au-delà d'un million de dollars, selon Launch Base Africa.",
+   "source": {
+    "nom": "Launch Base Africa – African startup deal tracker (28/12/2026)",
+    "url": "https://launchbaseafrica.com/2026/12/28/african-startup-deal-tracker-newest-deals-26/"
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "nom": "ChatCash",
+   "pays": "Rwanda",
+   "secteur": "fintech / commerce conversationnel",
+   "montant": null,
+   "type": "levée",
+   "texte": "La fintech dirigée par John Josiah Sakala reçoit un investissement institutionnel d'Ingressive Capital, d'un montant non dévoilé, avant un tour d'amorçage ; elle revendique plus de 5 000 commerçants et participe à un pilote réglementaire de la Banque nationale du Rwanda, selon Launch Base Africa.",
+   "source": {
+    "nom": "Launch Base Africa – African startup deal tracker (28/12/2026)",
+    "url": "https://launchbaseafrica.com/2026/12/28/african-startup-deal-tracker-newest-deals-26/"
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "nom": "HealthFriend",
+   "pays": "Nigeria",
+   "secteur": "santé / IA",
+   "montant": null,
+   "type": "levée",
+   "texte": "La start-up d'orientation sur les symptômes par IA et de prévention, proposée par abonnement à 100 nairas par semaine, reçoit un investissement non dévoilé de Cornerstone Venture Capital pour sa technologie et son expansion au Nigeria et en Afrique, selon Launch Base Africa.",
+   "source": {
+    "nom": "Launch Base Africa – African startup deal tracker (28/12/2026)",
+    "url": "https://launchbaseafrica.com/2026/12/28/african-startup-deal-tracker-newest-deals-26/"
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "nom": "Winich Farms",
+   "pays": "Nigeria",
+   "secteur": "agritech",
+   "montant": "500 000 $",
+   "type": "levée",
+   "texte": "La plateforme reliant petits exploitants et acheteurs obtient une facilité de dette à long terme de 500 000 dollars, en complément d'un premier financement, de Sahel Capital via le fonds SEFAA, selon Launch Base Africa.",
+   "source": {
+    "nom": "Launch Base Africa – African startup deal tracker (28/12/2026)",
+    "url": "https://launchbaseafrica.com/2026/12/28/african-startup-deal-tracker-newest-deals-26/"
+   }
+  },
+  {
+   "date": "2026-12-28",
    "nom": "Greenwheels Africa",
    "pays": "Kenya",
    "secteur": "mobilité électrique",
@@ -387,25 +424,12 @@
    "type": "levée",
    "texte": "La société de mobilité électrique, active au Kenya et au Ghana, obtient une ligne de dette senior garantie de 12 millions de dollars auprès de l'Africa Go Green Fund, géré par Cygnum Capital, selon le suivi des opérations publié le 23 décembre par Launch Base Africa.",
    "source": {
-    "nom": "Launch Base Africa – African startup deal tracker (23/12/2026)",
-    "url": "https://launchbaseafrica.com/2026/12/23/african-startup-deal-tracker-newest-deals-26/"
+    "nom": "Launch Base Africa – African startup deal tracker (28/12/2026)",
+    "url": "https://launchbaseafrica.com/2026/12/28/african-startup-deal-tracker-newest-deals-26/"
    }
   },
   {
-   "date": "2026-12-23",
-   "nom": "Agrails",
-   "pays": "Kenya",
-   "secteur": "assurtech / fintech",
-   "montant": "3,2 M$",
-   "type": "levée",
-   "texte": "La start-up nairobienne lève 3,2 millions de dollars en amorçage (capital) auprès de Catalyst Fund, Enza Capital, Novastar Ventures, Mercy Corps Ventures, TLCom Capital et Axian Investment, selon Launch Base Africa.",
-   "source": {
-    "nom": "Launch Base Africa – African startup deal tracker (23/12/2026)",
-    "url": "https://launchbaseafrica.com/2026/12/23/african-startup-deal-tracker-newest-deals-26/"
-   }
-  },
-  {
-   "date": "2026-12-23",
+   "date": "2026-12-28",
    "nom": "Wamly",
    "pays": "Afrique du Sud",
    "secteur": "RH / logiciel de recrutement (SaaS)",
@@ -413,34 +437,8 @@
    "type": "levée",
    "texte": "L'éditeur sud-africain lève 50 millions de rands (environ 3,12 millions de dollars) en série A, menée par Hlayisani Capital avec la participation de son investisseur historique Knife Capital, selon Launch Base Africa.",
    "source": {
-    "nom": "Launch Base Africa – African startup deal tracker (23/12/2026)",
-    "url": "https://launchbaseafrica.com/2026/12/23/african-startup-deal-tracker-newest-deals-26/"
-   }
-  },
-  {
-   "date": "2026-12-23",
-   "nom": "Renewvia Energy Corporation",
-   "pays": "Nigeria",
-   "secteur": "énergie solaire / mini-réseaux",
-   "montant": "3 M$",
-   "type": "levée",
-   "texte": "L'entreprise réunit 3 millions de dollars (dette locale, obligation vendue via Energise Africa, subventions liées aux résultats du programme DARES) pour des mini-réseaux solaires desservant 16 communautés de l'État d'Akwa Ibom et du delta du Niger ; construction prévue début 2027, selon Launch Base Africa.",
-   "source": {
-    "nom": "Launch Base Africa – African startup deal tracker (23/12/2026)",
-    "url": "https://launchbaseafrica.com/2026/12/23/african-startup-deal-tracker-newest-deals-26/"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "nom": "ForbiddenBoX",
-   "pays": "Afrique du Sud",
-   "secteur": "jeux vidéo / jeu social sur mobile",
-   "montant": null,
-   "type": "lancement",
-   "texte": "Le studio indépendant sud-africain fondé par Lerato Arigato pousse son jeu social Rogun Army, disponible sur Google Play après environ un an de développement, conçu pour faire jouer ensemble des personnes réunies au même endroit ; il prévoit des objets cosmétiques optionnels, sans publicité, et dit constater une forte hausse des installations, sans chiffre publié, selon Disrupt Africa.",
-   "source": {
-    "nom": "Disrupt Africa",
-    "url": "https://disruptafrica.com/2026/12/18/sa-indie-studio-forbiddenbox-bets-on-face-to-face-play-with-rogun-army/"
+    "nom": "Launch Base Africa – African startup deal tracker (28/12/2026)",
+    "url": "https://launchbaseafrica.com/2026/12/28/african-startup-deal-tracker-newest-deals-26/"
    }
   },
   {
@@ -454,19 +452,6 @@
    "source": {
     "nom": "Disrupt Africa",
     "url": "https://disruptafrica.com/2026/12/17/egyptian-fintech-axis-raises-34-5m-series-a-funding-to-drive-growth/"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "nom": "Golivri",
-   "pays": "Algérie",
-   "secteur": "e-commerce / logistique",
-   "montant": null,
-   "type": "service",
-   "texte": "La jeune pousse algéroise fondée en 2020 par Chakib Yennoune prend en charge toute la chaîne logistique des e-commerçants (stockage, préparation, expédition, retours) avec paiement à la livraison crédité sur un portefeuille marchand, et revendique une couverture des 58 wilayas ; volumes et financement non communiqués, selon We Are Tech Africa.",
-   "source": {
-    "nom": "We Are Tech Africa",
-    "url": "https://www.wearetech.africa/fr/fils/solutions/algerie-golivri-prend-en-charge-toute-la-chaine-logistique-des-e-commercants"
    }
   }
  ],
@@ -485,19 +470,6 @@
    }
   },
   {
-   "quand": "6-9 janvier",
-   "date_tri": "2027-01-06",
-   "titre": "CES 2027 : ouverture du salon à Las Vegas",
-   "acteur": "Consumer Technology Association",
-   "theme": "grandpublic",
-   "statut": "officiel",
-   "texte": "Le salon ouvre le 6 janvier à 10 h (heure du Pacifique), après deux journées presse les 4 et 5 janvier marquées notamment par une conférence de la codirigeante de Waymo, Tekedra Mawakana, le 5 au soir, selon la CTA.",
-   "source": {
-    "nom": "CTA – CES 2027 Media Days schedule (17/11/2026)",
-    "url": "https://www.ces.tech/press-releases/cta-announces-expanded-official-ces-2027-media-days-schedule"
-   }
-  },
-  {
    "quand": "début janvier",
    "date_tri": "2027-01-10",
    "titre": "Lancement du satellite météo européen Metop-SGB1",
@@ -508,6 +480,19 @@
    "source": {
     "nom": "Spaceflight Now – Arianespace launch of Metop-SGB1 delayed to January (20/12/2026)",
     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/"
+   }
+  },
+  {
+   "quand": "27 janvier",
+   "date_tri": "2027-01-27",
+   "titre": "Rwanda : lancement de la portabilité des numéros mobiles",
+   "acteur": "RURA, MTN Rwanda, Airtel Rwanda, KTRN",
+   "theme": "telecoms",
+   "statut": "officiel",
+   "texte": "Les abonnés pourront changer d'opérateur en gardant leur numéro et leur portefeuille de mobile money, à condition d'être clients depuis plus de 90 jours ; démarche en personne, transfert gratuit, selon Developing Telecoms.",
+   "source": {
+    "nom": "Developing Telecoms – Rwanda to launch mobile number (and wallet) portability next month (28/12/2026)",
+    "url": "https://www.developingtelecoms.com/telecom-business/telecom-regulation/21339-rwanda-to-launch-mobile-number-and-wallet-portability-next-month.html"
    }
   },
   {
@@ -578,17 +563,6 @@
   {
    "date": "2027-01-01",
    "date_fin": null,
-   "titre": "Nigeria : entrée en vigueur de la localisation des données de paiement",
-   "lieu": "Lagos, Nigeria",
-   "texte": "Les établissements financiers et de paiement doivent traiter et conserver dans le pays les données de paiement nigérianes ; une inspection conjointe CBN-NITDA-NIBSS des centres de données de Lagos a eu lieu le 22 décembre, selon Techpoint Africa.",
-   "source": {
-    "nom": "Techpoint Africa",
-    "url": "https://techpoint.africa/news/cbn-data-localisation-deadline/"
-   }
-  },
-  {
-   "date": "2027-01-01",
-   "date_fin": null,
    "titre": "Botswana : nouvelles règles de partage des infrastructures télécoms",
    "lieu": "Gaborone, Botswana",
    "texte": "Les lignes directrices révisées du régulateur BOCRA, qui remplacent celles de 2011, s'appliquent début janvier à tous les titulaires de licences : tarifs fondés sur les coûts et approuvés, exclusivités interdites sauf autorisation ; les accords existants restent valables jusqu'au 30 juin 2027, selon Developing Telecoms.",
@@ -617,6 +591,17 @@
    "source": {
     "nom": "Opportunity Desk – Africa AiPreneur Prize 2027 (18/12/2026)",
     "url": "https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027/"
+   }
+  },
+  {
+   "date": "2027-01-27",
+   "date_fin": null,
+   "titre": "Rwanda : entrée en vigueur de la portabilité des numéros mobiles",
+   "lieu": "Kigali, Rwanda",
+   "texte": "Les clients de MTN Rwanda, Airtel Rwanda et KTRN pourront changer d'opérateur sans changer de numéro ni de portefeuille de mobile money ; un retour est possible sous sept jours, selon Developing Telecoms.",
+   "source": {
+    "nom": "Developing Telecoms",
+    "url": "https://www.developingtelecoms.com/telecom-business/telecom-regulation/21339-rwanda-to-launch-mobile-number-and-wallet-portability-next-month.html"
    }
   }
  ]

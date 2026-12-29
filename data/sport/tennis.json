@@ -1,7 +1,7 @@
 {
- "maj": "28 décembre 2026, 6h – Intersaison : classements gelés. ATP : le classement du 21 décembre 2026 reste le plus récent affiché sur atptour.com (consulté le 28 décembre, copie du 27 décembre au soir) ; aucun classement daté du 28 décembre n'y était encore visible ; top 20 et points inchangés. WTA : wtatennis.com n'a pas affiché de classement exploitable le 28 décembre (page servant une version d'août) ; top 20 conservé tel que vérifié les 23-24 décembre (classement de décembre, intersaison). Français du top 100 : listes reprises du relevé précédent. Nouveautés : Andreeva remporte The Six à Incheon ; Zverev et Musetti en demi-finales du Six Kings Slam à Riyad (Alcaraz-Zverev et Djokovic-Musetti, finale le 30). United Cup : premier jour le 1er janvier (heure australienne), France-Grande-Bretagne le 2 janvier et France-Australie le 5 janvier (heure de Sydney), selon TSN.",
+ "maj": "29 décembre 2026, 6h – Intersaison. ATP : un classement daté du lundi 28 décembre 2026 est publié sur atptour.com (consulté le 29 décembre) ; top 20, points et Français du top 100 identiques à ceux du 21 décembre. WTA : wtatennis.com toujours inexploitable (page servant un classement d'août) ; top 20 conservé tel que relevé les 23-24 décembre (classement de fin d'année inchangé en intersaison ; les cinq premières places concordent avec le bilan de fin de saison publié par la WTA). Nouveautés : au Six Kings Slam à Riyad, Lorenzo Musetti a battu Carlos Alcaraz 6-4, 7-5 et Novak Djokovic a battu Alexander Zverev 6-3, 6-4 lundi 28 ; finale Djokovic-Musetti mercredi 30 décembre. United Cup (1er-10 janvier) : dotation minimale de 12,4 millions de dollars, selon Tennis Actu.",
  "atp": {
-  "date": "21 décembre 2026 (classement le plus récent publié par l'ATP, atptour.com consulté le 28 décembre ; pas de classement du 28 décembre visible ; intersaison, classement gelé, points du top 20 inchangés depuis le 14 décembre)",
+  "date": "28 décembre 2026 (classement publié par l'ATP, atptour.com consulté le 29 décembre ; intersaison : top 20 et points inchangés depuis le 14 décembre)",
   "top": [
    {
     "rang": 1,
@@ -126,7 +126,7 @@
   ]
  },
  "wta": {
-  "date": "classement de décembre 2026 (jour précis non affiché ; wtatennis.com non exploitable le 28 décembre), top 20 relevé sur wtatennis.com les 23-24 décembre 2026 ; intersaison, top 20 inchangé",
+  "date": "classement de fin de saison 2026 (date précise non affichée ; wtatennis.com inexploitable les 28 et 29 décembre), top 20 relevé sur wtatennis.com les 23-24 décembre 2026 ; intersaison, top 20 inchangé",
   "top": [
    {
     "rang": 1,
@@ -380,7 +380,7 @@
     ]
    }
   ],
-  "groupes_note": "Groupes et têtes d'affiche selon Tennis Uptodate (12 nov. 2026) ; équipe de France (Fils, Parry, Jeanjean, Ferro, Blancaneaux, Guinard) et dates du groupe D selon la LTA (12 nov. 2026). Ordre des rencontres de groupe non vérifié. Dates des rencontres de la France selon TSN (programme sous réserve de modification).",
+  "groupes_note": "Groupes et têtes d'affiche selon Tennis Uptodate (12 nov. 2026) ; équipe de France (Fils, Parry, Jeanjean, Ferro, Blancaneaux, Guinard) et dates du groupe D selon la LTA (12 nov. 2026). Ordre des rencontres de groupe non vérifié. Dates des rencontres de la France selon TSN (programme sous réserve de modification). Horaires de la France selon Tennis Actu (28 déc. 2026) ; l'horaire de France-Australie diffère entre Tennis Actu et TSN.",
   "qualifies": [],
   "remplacants": [],
   "programme": [
@@ -393,7 +393,7 @@
    {
     "date": "2-5 janvier",
     "matchs": [
-     "Groupe D à Sydney : France-Grande-Bretagne le 2 janvier, France-Australie le 5 janvier (vers 10h20 heure de Sydney, 0h20 heure de Paris), selon TSN"
+     "Groupe D à Sydney : France-Grande-Bretagne samedi 2 janvier à 0h30 heure de Paris (selon Tennis Actu), France-Australie mardi 5 janvier (7h30 heure de Paris selon Tennis Actu ; TSN indiquait 10h20 heure de Sydney, soit 0h20 à Paris : horaire à confirmer)"
     ]
    },
    {
@@ -416,7 +416,7 @@
    }
   ],
   "resultats": [],
-  "texte": "La saison officielle 2027 s'ouvrira avec la United Cup, épreuve mixte par équipes disputée du 1er au 10 janvier à Perth et Sydney, selon la LTA et Tennis Uptodate. Emmenée par Arthur Fils (6e mondial) et Diane Parry, l'équipe de France, qui comprend aussi Léolia Jeanjean, Fiona Ferro, Geoffrey Blancaneaux et Manuel Guinard, affrontera dans le groupe D, à Sydney, la Grande-Bretagne d'Emma Raducanu le 2 janvier puis l'Australie le 5 janvier (heure locale), selon le programme publié par TSN. Les demi-finales et la finale auront lieu à Sydney les 9 et 10 janvier. D'ici là, le Six Kings Slam se poursuit à Riyad : Alexander Zverev a battu Casper Ruud 7-6, 6-3 et Lorenzo Musetti a éliminé Daniil Medvedev dimanche ; ils affrontent respectivement Carlos Alcaraz et Novak Djokovic en demi-finales, la finale étant prévue le 30 décembre, selon Tennis Uptodate. À Incheon, Mirra Andreeva a remporté The Six en battant Aryna Sabalenka 6-3, 6-2."
+  "texte": "La saison officielle 2027 s'ouvrira avec la United Cup, épreuve mixte par équipes disputée du 1er au 10 janvier à Perth et Sydney par 18 nations, selon Tennis Actu, qui chiffre la dotation à au moins 12 397 025 dollars, en hausse de 590 335 dollars sur un an, avec jusqu'à 500 points de classement en jeu en simple. Emmenée par Arthur Fils (6e mondial) et Diane Parry, l'équipe de France, qui comprend aussi Léolia Jeanjean, Fiona Ferro, Geoffrey Blancaneaux et Manuel Guinard selon la LTA, affrontera dans le groupe D, à Sydney, la Grande-Bretagne d'Emma Raducanu samedi 2 janvier (0h30 heure de Paris) puis l'Australie le 5 janvier, selon Tennis Actu. Les vainqueurs de groupe et le meilleur deuxième de chaque ville vont en quarts ; demi-finales et finale ont lieu à Sydney les 9 et 10 janvier. D'ici là, la finale du Six Kings Slam opposera Novak Djokovic à Lorenzo Musetti mercredi 30 décembre à Riyad : lundi, Musetti a battu Carlos Alcaraz 6-4, 7-5 et Djokovic a dominé le numéro un mondial Alexander Zverev 6-3, 6-4, selon Tennis Uptodate et Tennis Actu."
  },
  "calendrier": [
   {
@@ -433,7 +433,7 @@
   },
   {
    "dates": "27, 28 et 30 décembre 2026",
-   "nom": "Six Kings Slam (quarts le 27 : Zverev bat Ruud 7-6, 6-3, Musetti bat Medvedev ; demi-finales Alcaraz-Zverev et Djokovic-Musetti ; finale le 30 ; Sinner et Fritz forfait)",
+   "nom": "Six Kings Slam (quarts le 27 : Zverev bat Ruud 7-6, 6-3, Musetti bat Medvedev 7-5, 6-3 ; demi-finales le 28 : Musetti bat Alcaraz 6-4, 7-5, Djokovic bat Zverev 6-3, 6-4 ; finale Djokovic-Musetti et match pour la 3e place Alcaraz-Zverev le 30 ; Sinner et Fritz forfait)",
    "lieu": "Riyad (Arabie saoudite)",
    "type": "Exhibition"
   },
@@ -463,6 +463,30 @@
   }
  ],
  "infos": [
+  {
+   "titre": "Six Kings Slam : Musetti sort Alcaraz, Djokovic bat Zverev",
+   "texte": "Lorenzo Musetti, qui dispute l'épreuve pour la première fois, a battu Carlos Alcaraz 6-4, 7-5 lundi 28 décembre en demi-finale du Six Kings Slam à Riyad, en le breakant au troisième jeu du premier set puis en fin de deuxième set, selon Tennis Uptodate. Novak Djokovic, 39 ans, a ensuite battu le numéro un mondial Alexander Zverev 6-3, 6-4 ; Zverev a semblé gêné au dos dans le deuxième set, selon le même site. La finale Djokovic-Musetti, dotée de 6 millions de dollars pour le vainqueur, est programmée mercredi 30 décembre à 19 h (fuseau non précisé), après un match pour la 3e place entre Alcaraz et Zverev à 17h30, selon Tennis Actu.",
+   "source": {
+    "nom": "Tennis Actu – Six Kings Slam : Alcaraz tombe d'entrée, finale Djokovic-Musetti (28 déc. 2026)",
+    "url": "https://www.tennisactu.net/news-six-kings-slam-carlos-alcaraz-tombe-d-entree-finale-djokovic-musetti-128966.html"
+   }
+  },
+  {
+   "titre": "United Cup : une dotation d'au moins 12,4 millions de dollars",
+   "texte": "La United Cup, disputée du 1er au 10 janvier à Perth et Sydney, offrira une dotation minimale de 12 397 025 dollars, en hausse de 590 335 dollars par rapport à 2026, répartie à parts égales entre ATP et WTA, selon Tennis Actu. Une victoire en simple d'un numéro un d'équipe rapporte 47 250 dollars en phase de groupes et 311 000 en finale. La France d'Arthur Fils et Diane Parry débute samedi 2 janvier à 0h30, heure de Paris, contre la Grande-Bretagne.",
+   "source": {
+    "nom": "Tennis Actu – United Cup : plus de 12 millions de dollars en jeu (28 déc. 2026)",
+    "url": "https://www.tennisactu.net/news-united-cup-plus-de-12-millions-de-dollars-en-jeu-le-prize-money-en-2027-128958.html"
+   }
+  },
+  {
+   "titre": "Classement ATP du 28 décembre : rien ne bouge en tête",
+   "texte": "Le classement ATP daté du lundi 28 décembre, publié sur atptour.com, ne modifie pas le haut de la hiérarchie : Alexander Zverev (10 350 points) devance Jannik Sinner (7 950) et Carlos Alcaraz (7 600), Arthur Fils restant 6e (3 825). Onze Français figurent dans le top 100, de Fils à Benjamin Bonzi (93e).",
+   "source": {
+    "nom": "ATP Tour – classement en simple du 28 décembre 2026 (consulté le 29 déc. 2026)",
+    "url": "https://www.atptour.com/en/rankings/singles"
+   }
+  },
   {
    "titre": "The Six : Andreeva bat Sabalenka en finale à Incheon",
    "texte": "Mirra Andreeva a remporté l'exhibition The Six à Incheon (Corée du Sud) en battant Aryna Sabalenka 6-3, 6-2 en finale dimanche 27 décembre, selon Tennis Uptodate, qui précise que la Russe empoche la prime de 500 000 dollars réservée à la gagnante.",
@@ -850,16 +874,40 @@
  ],
  "sources": [
   {
-   "nom": "ATP Tour – classement en simple (consulté le 28 déc. 2026)",
+   "nom": "ATP Tour – classement en simple du 28 décembre 2026 (consulté le 29 déc. 2026)",
    "url": "https://www.atptour.com/en/rankings/singles"
+  },
+  {
+   "nom": "ATP Tour – classement en simple, rangs 1 à 100 (28 déc. 2026)",
+   "url": "https://www.atptour.com/en/rankings/singles?rankRange=0-100"
+  },
+  {
+   "nom": "Tennis Actu – Six Kings Slam : Alcaraz tombe d'entrée, finale Djokovic-Musetti (28 déc. 2026)",
+   "url": "https://www.tennisactu.net/news-six-kings-slam-carlos-alcaraz-tombe-d-entree-finale-djokovic-musetti-128966.html"
+  },
+  {
+   "nom": "Tennis Uptodate – Musetti surprend Alcaraz au Six Kings Slam (28 déc. 2026)",
+   "url": "https://tennisuptodate.com/atp/live-six-kings-slam-carlos-alcaraz-kicks-off-semi-finals-against-dangerous-debutant-lorenzo-musetti"
+  },
+  {
+   "nom": "Tennis Uptodate – Djokovic bat Zverev au Six Kings Slam (28 déc. 2026)",
+   "url": "https://tennisuptodate.com/atp/the-world-no-1-had-no-answers-novak-djokovic-delivers-another-reality-check-to-zverev-at-the-six-kings-slam"
+  },
+  {
+   "nom": "Tennis Uptodate – Six Kings Slam 2026 : résultats et programme (mis à jour le 28 déc. 2026)",
+   "url": "https://tennisuptodate.com/atp/six-kings-slam-2026-results-schedule-field-prize-money-history-and-format"
+  },
+  {
+   "nom": "Tennis Actu – United Cup : plus de 12 millions de dollars en jeu (28 déc. 2026)",
+   "url": "https://www.tennisactu.net/news-united-cup-plus-de-12-millions-de-dollars-en-jeu-le-prize-money-en-2027-128958.html"
+  },
+  {
+   "nom": "Tennis Actu – Open d'Australie : la liste des forfaits et des grands absents (mise à jour le 28 déc. 2026)",
+   "url": "https://www.tennisactu.net/news-open-d-australie-la-liste-des-forfaits-et-des-grands-absents-de-melbourne-en-2027-128937.html"
   },
   {
    "nom": "Tennis Uptodate – The Six : résultats, programme et format (mis à jour le 27 déc. 2026)",
    "url": "https://tennisuptodate.com/wta/the-six-exhibition-results-schedule-field-prize-money-and-format"
-  },
-  {
-   "nom": "Tennis Uptodate – Six Kings Slam 2026 : résultats et programme (mis à jour le 27 déc. 2026)",
-   "url": "https://tennisuptodate.com/atp/six-kings-slam-2026-results-schedule-field-prize-money-history-and-format"
   },
   {
    "nom": "TSN – 2027 United Cup : programme télévisé",

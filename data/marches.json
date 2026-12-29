@@ -1,5 +1,5 @@
 {
- "maj": "Mise à jour du lundi 28 décembre 2026 au matin (Paris) : aucune nouvelle séance depuis la clôture du jeudi 24 décembre (séance écourtée de la veille de Noël ; marchés fermés le vendredi 25 pour Noël, Bourse de Paris fermée aussi le 26, puis week-end). Dernière séance, jeudi 24 : CAC 40 à 8 382,20 (+0,32 %, sixième séance de hausse consécutive, selon Trading Economics), S&P 500 à 7 430,93 (+0,7 %) et Nasdaq Composite à 25 187,15 (+0,6 %), selon AP (via La Nación) ; EUR/USD : cours de référence BCE du 24 décembre (1,0695, toujours le dernier publié sur le site de la BCE le 28 décembre au matin ; pas de fixing le 25 ni le 26, prochain fixing ce lundi vers 14 h 15). Réouverture de la Bourse de Paris et de Wall Street ce lundi 28 décembre (Bourse de Londres fermée jusqu'au mardi 29). Fenêtre depuis le 26 novembre (21 séances à Paris).",
+ "maj": "Mise à jour du mardi 29 décembre 2026 au matin (Paris) : séance du lundi 28 décembre ajoutée (réouverture de Paris et de Wall Street après Noël ; Bourse de Londres fermée jusqu'à ce mardi 29). CAC 40 à 8 401,16 points (+0,23 %, septième séance de hausse consécutive selon Trading Economics), clôture affichée par Boursorama (dernier échange 18 h 05) ; S&P 500 à 7 418,97 (−0,2 %), Nasdaq Composite à 25 090,63 (−0,4 %) et Dow Jones à 50 481,92 (−0,1 %), selon AP (via La Nación) ; EUR/USD : cours de référence BCE du 28 décembre à 1,0677 (contre 1,0695 le 24). Fenêtre depuis le 30 novembre (20 séances).",
  "frequence": "quotidienne",
  "series": [
   {
@@ -7,14 +7,6 @@
    "nom": "CAC 40",
    "unite": "pts",
    "points": [
-    [
-     "2026-11-26",
-     8108.74
-    ],
-    [
-     "2026-11-27",
-     8156.09
-    ],
     [
      "2026-11-30",
      8150.11
@@ -90,6 +82,10 @@
     [
      "2026-12-24",
      8382.2
+    ],
+    [
+     "2026-12-28",
+     8401.16
     ]
    ]
   },
@@ -98,10 +94,6 @@
    "nom": "S&P 500",
    "unite": "pts",
    "points": [
-    [
-     "2026-11-27",
-     7297.49
-    ],
     [
      "2026-11-30",
      7344.73
@@ -177,6 +169,10 @@
     [
      "2026-12-24",
      7430.93
+    ],
+    [
+     "2026-12-28",
+     7418.97
     ]
    ]
   },
@@ -185,10 +181,6 @@
    "nom": "Nasdaq Composite",
    "unite": "pts",
    "points": [
-    [
-     "2026-11-27",
-     24129.5
-    ],
     [
      "2026-11-30",
      24479.21
@@ -264,6 +256,10 @@
     [
      "2026-12-24",
      25187.15
+    ],
+    [
+     "2026-12-28",
+     25090.63
     ]
    ]
   },
@@ -273,14 +269,6 @@
    "unite": "USD pour 1 EUR",
    "note": "Cours de référence quotidien de la BCE (fixing vers 14h15 CET), et non cours de clôture de marché.",
    "points": [
-    [
-     "2026-11-26",
-     1.0975
-    ],
-    [
-     "2026-11-27",
-     1.0957
-    ],
     [
      "2026-11-30",
      1.0894
@@ -356,12 +344,20 @@
     [
      "2026-12-24",
      1.0695
+    ],
+    [
+     "2026-12-28",
+     1.0677
     ]
    ]
   }
  ],
  "absent": "La valeur EUR/USD du 3/12 (1,0827) et celle du 16/12 (1,0704) sont déduites du cours inverse publié par Euro-rates.info (précision d'environ 0,0001). Brent non fourni en série quotidienne (voir la page Afrique · marchés).",
  "sources": [
+  {
+   "nom": "Boursorama – CAC 40, clôture du 28/12/2026 (8 401,16)",
+   "url": "https://www.boursorama.com/bourse/indices/cours/1rPCAC/"
+  },
   {
    "nom": "Reuters via Boursorama – L'Europe finit en hausse, assimilant les dernières données de l'année (18/12/2026)",
    "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-hausse-assimilant-les-dernieres-donnees-de-l-annee-83656051a25f639b5bcc2216b1728662"
@@ -780,6 +776,18 @@
   },
   {
    "nom": "BCE – cours de référence du 24/12/2026 (USD 1,0695, ZAR 18,9841)",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+  },
+  {
+   "nom": "Trading Economics – CAC 40 (septième séance de hausse consécutive, 28/12/2026)",
+   "url": "https://tradingeconomics.com/france/stock-market"
+  },
+  {
+   "nom": "AP via La Nación – How major US stock indexes fared Monday 12/28/2026",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12282026-nid28122026/"
+  },
+  {
+   "nom": "BCE – cours de référence du 28/12/2026 (USD 1,0677, ZAR 19,0743)",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
   }
  ]

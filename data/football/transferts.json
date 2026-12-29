@@ -1,6 +1,6 @@
 {
- "maj": "28 décembre 2026",
- "fenetre": "Mercato d'hiver : ouvert depuis ce lundi 28 décembre en Italie ; ouverture le 1er janvier 2027 en France et en Angleterre",
+ "maj": "29 décembre 2026",
+ "fenetre": "Mercato d'hiver : ouvert depuis le lundi 28 décembre en Italie ; ouverture le 1er janvier 2027 en France et en Angleterre",
  "dates_fenetre": [
   {
    "pays": "France (Ligue 1)",
@@ -33,18 +33,158 @@
  ],
  "items": [
   {
-   "joueur": "Leonardo Jardim",
+   "joueur": "Gianluigi Donnarumma",
+   "de": "Man City",
+   "vers": "Inter",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le gardien italien de 27 ans aurait donné son accord pour rejoindre l'Inter l'été prochain, selon La Gazzetta dello Sport citée par Maxifoot (28 décembre). Le club milanais doit encore trouver un accord avec Manchester City et attendrait le verdict des sanctions visant le club anglais au printemps, selon la même source ; aucun montant ni durée de contrat n'est avancé.",
+   "source": {
+    "nom": "Maxifoot (d'après La Gazzetta dello Sport)",
+    "url": "https://www.maxifoot.fr/football/article-66996.htm"
+   },
+   "date": "2026-12-28"
+  },
+  {
+   "joueur": "André",
+   "de": "Corinthians",
+   "vers": "Naples",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "avancé",
+   "texte": "Naples et les Corinthians se seraient entendus sur un transfert d'environ 10 millions d'euros, jusqu'à 13 millions avec les bonus, et le milieu brésilien aurait accepté un contrat de cinq ans, selon Sky Sport Italia (28 décembre). Les signatures sont attendues ; restent à régler les indemnités des clubs formateurs et les commissions d'agents, selon la même source.",
+   "source": {
+    "nom": "Sky Sport Italia – calciomercato, 28 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/28/calciomercato-news-trattative-oggi-28-dicembre"
+   },
+   "date": "2026-12-28"
+  },
+  {
+   "joueur": "Federico Cassa",
+   "de": "Bologne",
+   "vers": "Mantoue",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "officiel",
+   "texte": "Le jeune milieu italien (né en 2006) est prêté par Bologne à Mantoue (Serie B) jusqu'au 30 juin 2027, l'une des premières opérations officialisées au premier jour du mercato d'hiver italien, selon Sky Sport Italia (28 décembre). Le montant n'a pas été communiqué.",
+   "source": {
+    "nom": "Sky Sport Italia – calciomercato, 28 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/28/calciomercato-news-trattative-oggi-28-dicembre"
+   },
+   "date": "2026-12-28"
+  },
+  {
+   "joueur": "Attila Malfatti",
    "de": "",
-   "vers": "Algérie",
+   "vers": "Empoli",
    "championnat": "",
    "type": "entraîneur",
-   "statut": "avancé",
-   "texte": "L'entraîneur portugais, ancien coach de Monaco, aurait accepté de devenir sélectionneur de l'Algérie après l'approche de la Fédération algérienne ces derniers jours, selon le journaliste Khaled Mazouzi cité par Maxifoot (27 décembre). Il succéderait à Brahim Hemdani, fragilisé par la défaite 3-0 contre le Togo en novembre, et devrait signer jusqu'à la Coupe du monde 2030 avec le salaire le plus élevé de l'histoire de la sélection, selon la même source ; aucune annonce de la FAF n'a été constatée.",
+   "statut": "officiel",
+   "texte": "Empoli (Serie B) a annoncé par communiqué la nomination d'Attila Malfatti au poste d'entraîneur, avec Lorenzo Tonelli comme adjoint, selon Sky Sport Italia (28 décembre). La durée du contrat n'est pas précisée.",
    "source": {
-    "nom": "Maxifoot (d'après Khaled Mazouzi)",
-    "url": "https://news.maxifoot.fr/algerie/jardim-en-approche-foot-470341.htm"
+    "nom": "Sky Sport Italia – calciomercato, 28 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/28/calciomercato-news-trattative-oggi-28-dicembre"
    },
-   "date": "2026-12-27"
+   "date": "2026-12-28"
+  },
+  {
+   "joueur": "Arthur",
+   "de": "Santos",
+   "vers": "Santos",
+   "championnat": "",
+   "type": "prolongation",
+   "statut": "officiel",
+   "texte": "Le club brésilien de Santos a prolongé le contrat d'Arthur jusqu'en 2028, selon Sky Sport Italia (28 décembre). Aucun détail financier n'a été communiqué.",
+   "source": {
+    "nom": "Sky Sport Italia – calciomercato, 28 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/28/calciomercato-news-trattative-oggi-28-dicembre"
+   },
+   "date": "2026-12-28"
+  },
+  {
+   "joueur": "Kevin De Bruyne",
+   "de": "Naples",
+   "vers": "PSV Eindhoven",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le PSV Eindhoven discute avec le milieu belge, mais les deux parties ne sont pas d'accord sur le salaire : le club néerlandais proposerait 3 millions d'euros plus 2 millions de bonus, le joueur en demanderait 4 millions fixes, selon Sky Sport Italia (28 décembre).",
+   "source": {
+    "nom": "Sky Sport Italia – calciomercato, 28 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/28/calciomercato-news-trattative-oggi-28-dicembre"
+   },
+   "date": "2026-12-28"
+  },
+  {
+   "joueur": "Artem Dovbyk",
+   "de": "Roma",
+   "vers": "Valence",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Valence aurait proposé un prêt gratuit avec option d'achat pour l'attaquant ukrainien, ouvert à un départ mais qui n'a pas encore tranché, selon Sky Sport Italia (28 décembre) ; Parme est aussi intéressé.",
+   "source": {
+    "nom": "Sky Sport Italia – calciomercato, 28 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/28/calciomercato-news-trattative-oggi-28-dicembre"
+   },
+   "date": "2026-12-28"
+  },
+  {
+   "joueur": "Franck Zambo Anguissa",
+   "de": "Naples",
+   "vers": "OM",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le milieu camerounais de 31 ans, en fin de contrat en juin, ne serait prêt à quitter Naples en janvier que pour l'OM, après avoir repoussé d'autres approches, selon Il Mattino cité par Maxifoot (28 décembre). Naples accepterait de le céder pour moins de 10 millions d'euros, selon la même source ; l'OM doit encore convaincre le joueur et le club.",
+   "source": {
+    "nom": "Maxifoot (d'après Il Mattino)",
+    "url": "https://news.maxifoot.fr/naples/l-om-ou-rien-pour-anguissa-foot-470362.htm"
+   },
+   "date": "2026-12-28"
+  },
+  {
+   "joueur": "Alejandro Garnacho",
+   "de": "Chelsea (prêté à Aston Villa)",
+   "vers": "PSG ou Bayern",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Les agents de l'ailier argentin de 22 ans, prêté par Chelsea à Aston Villa où il a disputé quatre matchs de Premier League, l'ont proposé au PSG et au Bayern Munich, qui n'ont pas donné suite, selon le quotidien Sport cité par Maxifoot (28 décembre).",
+   "source": {
+    "nom": "Maxifoot (d'après Sport)",
+    "url": "https://news.maxifoot.fr/psg/garnacho-propose-foot-470357.htm"
+   },
+   "date": "2026-12-28"
+  },
+  {
+   "joueur": "Amine Gouiri",
+   "de": "OM",
+   "vers": "Naples",
+   "championnat": "ligue-1",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Naples apprécie l'attaquant de 26 ans et une offre est jugée possible dans les prochaines semaines, selon Maxifoot (28 décembre), qui cite aussi un intérêt de clubs de Premier League pour le défenseur Nayef Aguerd. Aucun montant n'est avancé.",
+   "source": {
+    "nom": "Maxifoot",
+    "url": "https://www.maxifoot.fr/football/article-66998.htm"
+   },
+   "date": "2026-12-28"
+  },
+  {
+   "joueur": "Emerson",
+   "de": "OM",
+   "vers": "Santos",
+   "championnat": "ligue-1",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le latéral gauche de 32 ans serait tenté par Santos, qui lui propose un contrat de plus de deux ans selon L'Équipe, mais il accepterait de rester à l'OM, selon Foot Mercato cité par Maxifoot (28 décembre). Aucune annonce officielle n'a été constatée.",
+   "source": {
+    "nom": "Maxifoot (d'après Foot Mercato et L'Équipe)",
+    "url": "https://www.maxifoot.fr/football/article-66998.htm"
+   },
+   "date": "2026-12-28"
   },
   {
    "joueur": "Kenan Yildiz",
@@ -67,166 +207,26 @@
    "championnat": "premier-league",
    "type": "transfert",
    "statut": "rumeur",
-   "texte": "La Juventus envisage un prêt du latéral gauche algérien, peu utilisé à Manchester City, mais le club anglais préfère d'abord étudier une vente définitive et les contacts n'ont pas commencé, selon Sky Sport Italia (27 décembre). Une rumeur l'envoyant à l'OM provenait d'une erreur de traduction d'un message évoquant la Juventus, selon Maxifoot.",
+   "texte": "La Juventus étudie un prêt du latéral gauche algérien, peu utilisé à Manchester City, une piste jugée concrète, mais le club anglais veut d'abord évaluer des offres de transfert définitif, selon Sky Sport Italia (27 et 28 décembre). Une rumeur l'envoyant à l'OM provenait d'une erreur de traduction, selon Maxifoot.",
    "source": {
-    "nom": "Sky Sport Italia",
-    "url": "https://sport.sky.it/calciomercato/2026/12/27/calciomercato-news-trattative-oggi-27-dicembre"
+    "nom": "Sky Sport Italia – calciomercato, 28 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/28/calciomercato-news-trattative-oggi-28-dicembre"
    },
-   "date": "2026-12-27"
+   "date": "2026-12-28"
   },
   {
-   "joueur": "Jayden Danns",
-   "de": "Liverpool",
-   "vers": "OM ou Monaco",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "L'OM et Monaco, ainsi que plusieurs clubs de Bundesliga, s'intéressent à l'attaquant anglais de 20 ans, sérieux candidat à un prêt en janvier, selon le Daily Mail cité par Maxifoot (27 décembre). Il n'a pas encore joué avec l'équipe première de Liverpool cette saison.",
-   "source": {
-    "nom": "Maxifoot (d'après le Daily Mail)",
-    "url": "https://www.maxifoot.fr/football/article-66988.htm"
-   },
-   "date": "2026-12-27"
-  },
-  {
-   "joueur": "Mahamadou Nagida",
-   "de": "Rennes",
-   "vers": "Man United",
-   "championnat": "ligue-1",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Manchester United a supervisé à plusieurs reprises le latéral gauche camerounais de Rennes et se renseigne à son sujet, sans approche à ce stade, selon Fabrizio Romano cité par Maxifoot (27 décembre) ; le Milan est aussi cité. Sous contrat jusqu'en juin 2029, il pourrait partir pour plus de 40 millions d'euros, selon Maxifoot.",
-   "source": {
-    "nom": "Maxifoot (d'après Fabrizio Romano)",
-    "url": "https://www.maxifoot.fr/football/article-66986.htm"
-   },
-   "date": "2026-12-27"
-  },
-  {
-   "joueur": "Morten Frendrup",
-   "de": "Genoa",
-   "vers": "Paris FC",
-   "championnat": "serie-a",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le Paris FC, 3e de Ligue 1, veut faire vite pour le milieu défensif danois de 25 ans, évalué à environ 15 millions d'euros, devant Bologne et la Fiorentina, selon Tuttomercatoweb cité par Maxifoot (27 décembre). Le club parisien prévoit une à trois recrues cet hiver et étudie aussi le défenseur Abdoul Koné (Leipzig), selon la même source.",
-   "source": {
-    "nom": "Maxifoot (d'après Tuttomercatoweb)",
-    "url": "https://www.maxifoot.fr/football/article-66989.htm"
-   },
-   "date": "2026-12-27"
-  },
-  {
-   "joueur": "Eliesse Ben Seghir",
-   "de": "Leverkusen",
-   "vers": "prêt (club non désigné)",
-   "championnat": "bundesliga",
-   "type": "transfert",
-   "statut": "avancé",
-   "texte": "Le directeur sportif de Leverkusen, Simon Rolfes, a confirmé au Kölner Stadt-Anzeiger des discussions en vue d'un prêt du milieu offensif marocain de 21 ans, qui n'a joué qu'une dizaine de minutes cette saison après des blessures, selon Foot Mercato (26-27 décembre). Monaco, Rennes, Lens, le Paris FC et Strasbourg sont cités, sans destination confirmée.",
-   "source": {
-    "nom": "Foot Mercato (d'après le Kölner Stadt-Anzeiger)",
-    "url": "https://www.footmercato.net/a3236330495987125159-le-bayer-leverkusen-annonce-queliesse-ben-seghir-va-etre-prete"
-   },
-   "date": "2026-12-27"
-  },
-  {
-   "joueur": "Antonio Calabro",
-   "de": "Padoue",
-   "vers": "Lecce",
-   "championnat": "serie-a",
-   "type": "entraîneur",
-   "statut": "officiel",
-   "texte": "Lecce, 16e de Serie A, a annoncé samedi 26 décembre sur X la nomination de l'entraîneur italien jusqu'en juin 2028, selon Maxifoot. Il succède à Eusebio Di Francesco, limogé après la défaite 5-1 contre l'Inter, et a résilié le même jour son contrat avec Padoue ; la piste Leonardo Bonucci n'a pas abouti, selon la même source.",
-   "source": {
-    "nom": "Maxifoot (d'après Lecce)",
-    "url": "https://news.maxifoot.fr/lecce/calabro-a-ete-nomme-officiel-foot-470287.htm"
-   },
-   "date": "2026-12-26"
-  },
-  {
-   "joueur": "Lorenzo Insigne",
-   "de": "Sampdoria",
-   "vers": "Sampdoria",
-   "championnat": "",
-   "type": "prolongation",
-   "statut": "officiel",
-   "texte": "L'attaquant italien a prolongé son contrat avec la Sampdoria (Serie B) jusqu'au 30 juin 2028, selon Sky Sport Italia (24-25 décembre). Aucun détail financier n'a été communiqué.",
-   "source": {
-    "nom": "Sky Sport Italia",
-    "url": "https://sport.sky.it/calciomercato/2026/12/25/calciomercato-news-trattative-oggi-25-dicembre"
-   },
-   "date": "2026-12-25"
-  },
-  {
-   "joueur": "Walter Mazzarri",
-   "de": "Iraklis",
-   "vers": "",
-   "championnat": "",
-   "type": "entraîneur",
-   "statut": "officiel",
-   "texte": "Le club grec de l'Iraklis a annoncé le limogeage de l'entraîneur italien, selon Sky Sport Italia (26 décembre) ; l'Iraklis est 10e du championnat avec 13 points en 15 journées, selon la même source.",
-   "source": {
-    "nom": "Sky Sport Italia (d'après l'Iraklis)",
-    "url": "https://sport.sky.it/calciomercato/2026/12/26/calciomercato-news-trattative-oggi-26-dicembre"
-   },
-   "date": "2026-12-26"
-  },
-  {
-   "joueur": "Jon Dahl Tomasson",
+   "joueur": "Leonardo Jardim",
    "de": "",
-   "vers": "Norwich",
+   "vers": "Algérie",
    "championnat": "",
    "type": "entraîneur",
-   "statut": "officiel",
-   "texte": "Norwich (Championship) a nommé l'ancien sélectionneur de la Suède entraîneur principal jusqu'au 30 juin 2027, Philippe Clement se retirant pour soigner un cancer du pancréas en Belgique, selon un communiqué du club cité par Foot Mercato. Tomasson, 50 ans, ancien entraîneur de Blackburn, prendra ses fonctions le 29 décembre contre Charlton.",
-   "source": {
-    "nom": "Foot Mercato (d'après Norwich)",
-    "url": "https://www.footmercato.net/a1209238349019054451-atteint-dun-cancer-du-pancreas-philippe-clement-cede-sa-place-sur-le-banc-de-norwich"
-   },
-   "date": "2026-12-25"
-  },
-  {
-   "joueur": "Richarlison",
-   "de": "Tottenham",
-   "vers": "Trabzonspor",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "officiel",
-   "texte": "Tottenham a officialisé jeudi 24 décembre le transfert de l'attaquant brésilien de 29 ans à Trabzonspor, effectif au 1er janvier, selon Maxifoot et Foot Mercato. Le montant atteint 12 millions d'euros bonus compris, avec 20 % sur une éventuelle revente pour Tottenham, selon Maxifoot ; il lui restait environ six mois de contrat.",
-   "source": {
-    "nom": "Maxifoot (d'après Tottenham)",
-    "url": "https://news.maxifoot.fr/tottenham/richarlison-a-trabzonspor-off-foot-470197.htm"
-   },
-   "date": "2026-12-24"
-  },
-  {
-   "joueur": "Emerson",
-   "de": "OM",
-   "vers": "Santos",
-   "championnat": "ligue-1",
-   "type": "transfert",
    "statut": "avancé",
-   "texte": "Les discussions sont avancées entre l'OM et Santos, qui propose au défenseur un contrat de plus de deux ans, selon L'Équipe citée par Maxifoot (26 décembre). Aucune annonce officielle n'a été constatée.",
+   "texte": "L'entraîneur portugais, ancien coach de Monaco, aurait accepté de devenir sélectionneur de l'Algérie après l'approche de la Fédération algérienne ces derniers jours, selon le journaliste Khaled Mazouzi cité par Maxifoot (27 décembre). Il succéderait à Brahim Hemdani, fragilisé par la défaite 3-0 contre le Togo en novembre, et devrait signer jusqu'à la Coupe du monde 2030 avec le salaire le plus élevé de l'histoire de la sélection, selon la même source ; aucune annonce de la FAF n'a été constatée.",
    "source": {
-    "nom": "Maxifoot (d'après L'Équipe)",
-    "url": "https://www.maxifoot.fr/football/article-66977.htm"
+    "nom": "Maxifoot (d'après Khaled Mazouzi)",
+    "url": "https://news.maxifoot.fr/algerie/jardim-en-approche-foot-470341.htm"
    },
-   "date": "2026-12-26"
-  },
-  {
-   "joueur": "Endrick",
-   "de": "Real Madrid",
-   "vers": "Milan",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "L'attaquant brésilien de 20 ans (11 matchs, dont 2 titularisations, toutes compétitions) veut quitter le Real Madrid cet hiver malgré le refus de José Mourinho, selon Maxifoot (26 décembre). Le Milan aurait trouvé un accord avec le joueur pour un contrat de cinq ans et veut négocier un transfert définitif avec le Real, selon le journaliste Nicolò Schira cité par Maxifoot ; aucun montant n'est avancé.",
-   "source": {
-    "nom": "Maxifoot (d'après Nicolò Schira et AS)",
-    "url": "https://www.maxifoot.fr/football/article-66975.htm"
-   },
-   "date": "2026-12-26"
+   "date": "2026-12-27"
   }
  ]
 }
