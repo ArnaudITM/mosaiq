@@ -1,7 +1,7 @@
 {
- "maj": "29 décembre 2026, 6h – Intersaison. ATP : un classement daté du lundi 28 décembre 2026 est publié sur atptour.com (consulté le 29 décembre) ; top 20, points et Français du top 100 identiques à ceux du 21 décembre. WTA : wtatennis.com toujours inexploitable (page servant un classement d'août) ; top 20 conservé tel que relevé les 23-24 décembre (classement de fin d'année inchangé en intersaison ; les cinq premières places concordent avec le bilan de fin de saison publié par la WTA). Nouveautés : au Six Kings Slam à Riyad, Lorenzo Musetti a battu Carlos Alcaraz 6-4, 7-5 et Novak Djokovic a battu Alexander Zverev 6-3, 6-4 lundi 28 ; finale Djokovic-Musetti mercredi 30 décembre. United Cup (1er-10 janvier) : dotation minimale de 12,4 millions de dollars, selon Tennis Actu.",
+ "maj": "30 décembre 2026, 6h – Intersaison. ATP : classement du lundi 28 décembre 2026 (atptour.com consulté le 30 décembre) ; top 20 et points inchangés. WTA : wtatennis.com affiche désormais un classement « décembre 2026 » dont le top 20 et les points sont identiques à ceux relevés les 23-24 décembre ; Français du top 100 WTA au-delà de la 50e place non revérifiés. Aujourd'hui : finale du Six Kings Slam Djokovic-Musetti à Riyad (horaire non confirmé, résultat non connu à 6h). Nouveautés du 29 : Arthur Fils, arrivé à Sydney pour la United Cup, vise un premier quart de finale en Grand Chelem (Tennis Actu) ; nouvelle règle ATP 2027 sur les listes d'attente pour les joueurs inscrits en Challenger (Tennis Actu).",
  "atp": {
-  "date": "28 décembre 2026 (classement publié par l'ATP, atptour.com consulté le 29 décembre ; intersaison : top 20 et points inchangés depuis le 14 décembre)",
+  "date": "28 décembre 2026 (classement publié par l'ATP, atptour.com consulté le 30 décembre ; intersaison : top 20 et points inchangés depuis le 14 décembre)",
   "top": [
    {
     "rang": 1,
@@ -126,7 +126,7 @@
   ]
  },
  "wta": {
-  "date": "classement de fin de saison 2026 (date précise non affichée ; wtatennis.com inexploitable les 28 et 29 décembre), top 20 relevé sur wtatennis.com les 23-24 décembre 2026 ; intersaison, top 20 inchangé",
+  "date": "décembre 2026 (classement de fin de saison ; wtatennis.com consulté le 30 décembre, date précise non affichée) ; top 20 et points identiques au relevé des 23-24 décembre",
   "top": [
    {
     "rang": 1,
@@ -416,7 +416,7 @@
    }
   ],
   "resultats": [],
-  "texte": "La saison officielle 2027 s'ouvrira avec la United Cup, épreuve mixte par équipes disputée du 1er au 10 janvier à Perth et Sydney par 18 nations, selon Tennis Actu, qui chiffre la dotation à au moins 12 397 025 dollars, en hausse de 590 335 dollars sur un an, avec jusqu'à 500 points de classement en jeu en simple. Emmenée par Arthur Fils (6e mondial) et Diane Parry, l'équipe de France, qui comprend aussi Léolia Jeanjean, Fiona Ferro, Geoffrey Blancaneaux et Manuel Guinard selon la LTA, affrontera dans le groupe D, à Sydney, la Grande-Bretagne d'Emma Raducanu samedi 2 janvier (0h30 heure de Paris) puis l'Australie le 5 janvier, selon Tennis Actu. Les vainqueurs de groupe et le meilleur deuxième de chaque ville vont en quarts ; demi-finales et finale ont lieu à Sydney les 9 et 10 janvier. D'ici là, la finale du Six Kings Slam opposera Novak Djokovic à Lorenzo Musetti mercredi 30 décembre à Riyad : lundi, Musetti a battu Carlos Alcaraz 6-4, 7-5 et Djokovic a dominé le numéro un mondial Alexander Zverev 6-3, 6-4, selon Tennis Uptodate et Tennis Actu."
+  "texte": "La saison officielle 2027 s'ouvrira avec la United Cup, épreuve mixte par équipes disputée du 1er au 10 janvier à Perth et Sydney par 18 nations, selon Tennis Actu, qui chiffre la dotation à au moins 12 397 025 dollars, en hausse de 590 335 dollars sur un an, avec jusqu'à 500 points de classement en jeu en simple. Emmenée par Arthur Fils (6e mondial) et Diane Parry, l'équipe de France, qui comprend aussi Léolia Jeanjean, Fiona Ferro, Geoffrey Blancaneaux et Manuel Guinard selon la LTA, affrontera dans le groupe D, à Sydney, la Grande-Bretagne d'Emma Raducanu samedi 2 janvier (0h30 heure de Paris) puis l'Australie le 5 janvier, selon Tennis Actu. Les vainqueurs de groupe et le meilleur deuxième de chaque ville vont en quarts ; demi-finales et finale ont lieu à Sydney les 9 et 10 janvier. Arrivé à Sydney, Arthur Fils, qui débutera face à Arthur Fery samedi 2 janvier à partir de 0h30 (heure de Paris), s'est fixé pour objectif d'atteindre pour la première fois les quarts de finale d'un Grand Chelem, selon Tennis Actu, qui cite des propos rapportés par So Tennis. D'ici là, la finale du Six Kings Slam oppose Novak Djokovic à Lorenzo Musetti ce mercredi 30 décembre à Riyad : lundi, Musetti a battu Carlos Alcaraz 6-4, 7-5 et Djokovic a dominé le numéro un mondial Alexander Zverev 6-3, 6-4, selon Tennis Uptodate et Tennis Actu."
  },
  "calendrier": [
   {
@@ -433,12 +433,12 @@
   },
   {
    "dates": "27, 28 et 30 décembre 2026",
-   "nom": "Six Kings Slam (quarts le 27 : Zverev bat Ruud 7-6, 6-3, Musetti bat Medvedev 7-5, 6-3 ; demi-finales le 28 : Musetti bat Alcaraz 6-4, 7-5, Djokovic bat Zverev 6-3, 6-4 ; finale Djokovic-Musetti et match pour la 3e place Alcaraz-Zverev le 30 ; Sinner et Fritz forfait)",
+   "nom": "Six Kings Slam (quarts le 27 : Zverev bat Ruud 7-6, 6-3, Musetti bat Medvedev 7-5, 6-3 ; demi-finales le 28 : Musetti bat Alcaraz 6-4, 7-5, Djokovic bat Zverev 6-3, 6-4 ; finale Djokovic-Musetti ce mercredi 30 décembre, résultat non connu à la mise à jour ; Sinner et Fritz forfait)",
    "lieu": "Riyad (Arabie saoudite)",
    "type": "Exhibition"
   },
   {
-   "dates": "1er-10 janvier 2027 (France : groupe D, Sydney, 2 et 5 janvier)",
+   "dates": "1er-10 janvier 2027 (France : groupe D, Sydney, 2 et 5 janvier ; Fils-Fery le 2 janvier à partir de 0h30, heure de Paris)",
    "nom": "United Cup",
    "lieu": "Perth et Sydney (Australie)",
    "type": "United Cup"
@@ -463,6 +463,30 @@
   }
  ],
  "infos": [
+  {
+   "titre": "Six Kings Slam : finale Djokovic-Musetti ce mercredi à Riyad",
+   "texte": "Novak Djokovic et Lorenzo Musetti disputent ce mercredi 30 décembre la finale de l'exhibition Six Kings Slam à Riyad, selon Tennis Actu et Tennis Uptodate. Lundi en demi-finales, Musetti avait battu Carlos Alcaraz 6-4, 7-5 et Djokovic avait battu Alexander Zverev 6-3, 6-4. L'horaire de la finale n'était pas confirmé et aucun résultat n'était connu à 6h (heure de Paris).",
+   "source": {
+    "nom": "Tennis Actu – Six Kings Slam : Alcaraz battu, Djokovic affrontera Musetti en finale (29 déc. 2026)",
+    "url": "https://www.tennisactu.net/news-six-kings-slam-carlos-alcaraz-battu-djokovic-affrontera-musetti-en-finale-128966.html"
+   }
+  },
+  {
+   "titre": "Arthur Fils vise un premier quart de finale en Grand Chelem",
+   "texte": "Arrivé à Sydney pour la United Cup, Arthur Fils (22 ans, 6e mondial) s'est fixé pour objectif d'atteindre pour la première fois les quarts de finale d'un tournoi du Grand Chelem, selon Tennis Actu, qui reprend des propos rapportés par So Tennis : « C'est un cap important que je dois franchir. » Sa meilleure performance en Grand Chelem reste un huitième de finale à Wimbledon en 2024 ; en 2026, absent à Melbourne et à Roland-Garros, il n'a gagné qu'un match en tableau principal de Grand Chelem. Il débutera face à Arthur Fery (Grande-Bretagne) samedi 2 janvier à partir de 0h30 (heure de Paris).",
+   "source": {
+    "nom": "Tennis Actu – United Cup : Arthur Fils a fixé son premier objectif pour 2027 (29 déc. 2026)",
+    "url": "https://www.tennisactu.net/news-united-cup-arthur-fils-a-fixe-son-premier-objectif-pour-la-saison-2027-128972.html"
+   }
+  },
+  {
+   "titre": "ATP : une nouvelle règle sur les listes d'attente en 2027",
+   "texte": "L'ATP assouplit en 2027, à titre expérimental, la règle d'un tournoi par semaine (article 7.06), selon Tennis Actu : un joueur admis directement dans le tableau d'un Challenger pourra rester sur la liste d'attente du tableau principal ou des qualifications d'un ATP 500, ou du tableau principal d'un ATP 250. Si une place se libère avant la date limite de retrait, il intègre le tournoi ATP et est retiré du Challenger. Pour la première semaine de 2027 (hors United Cup), la date limite est fixée au jeudi 31 décembre à 16h, heure de France. La règle sera réévaluée en fin d'année.",
+   "source": {
+    "nom": "Tennis Actu – une nouvelle règle facilite l'accès au circuit ATP en 2027 (29 déc. 2026)",
+    "url": "https://www.tennisactu.net/news-atp-reglement-une-nouvelle-regle-va-faciliter-l-acces-au-circuit-atp-en-2027-128976.html"
+   }
+  },
   {
    "titre": "Six Kings Slam : Musetti sort Alcaraz, Djokovic bat Zverev",
    "texte": "Lorenzo Musetti, qui dispute l'épreuve pour la première fois, a battu Carlos Alcaraz 6-4, 7-5 lundi 28 décembre en demi-finale du Six Kings Slam à Riyad, en le breakant au troisième jeu du premier set puis en fin de deuxième set, selon Tennis Uptodate. Novak Djokovic, 39 ans, a ensuite battu le numéro un mondial Alexander Zverev 6-3, 6-4 ; Zverev a semblé gêné au dos dans le deuxième set, selon le même site. La finale Djokovic-Musetti, dotée de 6 millions de dollars pour le vainqueur, est programmée mercredi 30 décembre à 19 h (fuseau non précisé), après un match pour la 3e place entre Alcaraz et Zverev à 17h30, selon Tennis Actu.",
@@ -874,7 +898,23 @@
  ],
  "sources": [
   {
-   "nom": "ATP Tour – classement en simple du 28 décembre 2026 (consulté le 29 déc. 2026)",
+   "nom": "Tennis Actu – Six Kings Slam : Alcaraz battu, Djokovic affrontera Musetti en finale (29 déc. 2026)",
+   "url": "https://www.tennisactu.net/news-six-kings-slam-carlos-alcaraz-battu-djokovic-affrontera-musetti-en-finale-128966.html"
+  },
+  {
+   "nom": "Tennis Actu – United Cup : Arthur Fils a fixé son premier objectif pour 2027 (29 déc. 2026)",
+   "url": "https://www.tennisactu.net/news-united-cup-arthur-fils-a-fixe-son-premier-objectif-pour-la-saison-2027-128972.html"
+  },
+  {
+   "nom": "Tennis Actu – une nouvelle règle facilite l'accès au circuit ATP en 2027 (29 déc. 2026)",
+   "url": "https://www.tennisactu.net/news-atp-reglement-une-nouvelle-regle-va-faciliter-l-acces-au-circuit-atp-en-2027-128976.html"
+  },
+  {
+   "nom": "WTA – classement en simple, décembre 2026 (consulté le 30 déc. 2026)",
+   "url": "https://www.wtatennis.com/rankings/singles"
+  },
+  {
+   "nom": "ATP Tour – classement en simple du 28 décembre 2026 (consulté le 30 déc. 2026)",
    "url": "https://www.atptour.com/en/rankings/singles"
   },
   {

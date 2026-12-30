@@ -1,5 +1,49 @@
 {
  "editions": {
+  "2026-12-30": {
+   "fichier": "2026-12-30.mp3",
+   "duree": "4 min 34",
+   "secondes": 274,
+   "voix": "Romain (ElevenLabs)",
+   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le mercredi 30 décembre. Au sommaire ce matin… Cuba : l'ONU saisie, l'ambassade américaine évacuée, des opposants arrêtés. Ukraine : Kyiv frappée avant la trêve du Nouvel An, 1 400 prisonniers échangés. Et en France, Monoprix victime d'une cyberattaque, des données clients exposées.\n\nAu lendemain des frappes américaines sur le port de La Havane, le Conseil de sécurité de l'ONU s'est réuni mardi, à la demande de la Russie et de la Chine… sans perspective de résolution, en raison du droit de veto. Cuba réclame une session d'urgence de l'Assemblée générale. Washington prépare l'évacuation de son ambassade. Et sur l'île, des opposants ont été arrêtés. Et les lectures divergent. À Washington, Donald Trump affirme que le chantier naval visé servait à fabriquer des drones d'attaque. Au Congrès, Marco Rubio a pourtant confirmé qu'il n'y avait « pas de menace imminente » de la part de Cuba. À La Havane, l'ambassadeur à l'ONU dénonce une « violation flagrante du droit international ». Ailleurs dans le monde… Des missiles balistiques russes ont visé Kyiv dans la nuit, quelques heures avant une trêve du Nouvel An. Donald Trump annonce l'échange de 1 400 prisonniers de guerre, ces 30 et 31 décembre. Et selon le site Axios, Washington envisagerait une reprise de la guerre contre l'Iran.\n\nEn France, Monoprix a informé mardi ses clients d'une cyberattaque. Noms, coordonnées et données de carte de fidélité ont pu être exposés. Les coordonnées bancaires ne seraient pas concernées, selon l'Agence France-Presse. Frappes sur Cuba : Emmanuel Macron juge que l'action militaire américaine a été « menée en violation du droit international ». Une large partie de la classe politique, de La France insoumise à Édouard Philippe, réclame une condamnation plus nette.\n\nAu Soudan du Sud, le président Salva Kiir a lancé sa campagne pour les élections générales du 11 février 2027… les premières depuis l'indépendance de 2011. Au Sénégal, la liquidation de la Banque régionale des marchés pourrait coûter 224,7 milliards de francs CFA à l'État, selon le ministre de l'Économie. En République démocratique du Congo, l'américain Virtus Minerals a obtenu 475 millions de dollars pour relancer le cobaltier Chemaf, au Katanga.\n\nDans les Outre-mer… En Nouvelle-Calédonie, 35 hectares ont brûlé sur le massif des Koguis, et une maison a été détruite à Nouméa. À La Réunion, la Cogédal demande à la Région de porter de 6,5 % à 27,5 % l'octroi de mer sur les farines importées. Boulangers et importateurs redoutent une hausse des prix.\n\nCôté économie, le CAC 40 a cédé 0,06 % mardi, à 8 396,09 points, après 7 séances de hausse. À Wall Street, le Nasdaq a perdu 0,61 %… et Alphabet 1,59 %, après un vol de code d'intelligence artificielle. Le dollar termine l'année au plus haut, l'or est au plus bas depuis un mois. En tech et sciences, la justice néerlandaise interdit la vente des lunettes connectées de Meta aux Pays-Bas, au nom de la vie privée. Meta va faire appel.\n\nAu cinéma, « Les Filles d'Abraham », premier long métrage de Hanaël El Yousfi, sort ce mercredi. Il suit l'amitié de deux Marseillaises, l'une de culture musulmane, l'autre issue d'une famille juive. Et au Nigeria, le carnaval de Calabar s'achève ce mercredi, après une 21e édition, avec la célébration traditionnelle Nyoro Ekpé.\n\nPour finir, le sport. En Premier League, Leeds s'est imposé 5 à 0 à Hull, et Manchester City a été accroché 0 à 0 par Everton. En NBA, Cooper Flagg a réussi un triple-double, avec 39 points, lors de la victoire de Dallas sur Miami, 115 à 99. Et Victor Wembanyama et les Spurs se sont imposés 123 à 104 à Memphis.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
+   "chapitres": [
+    {
+     "id": "monde",
+     "debut": 29.37,
+     "fin": 86.53
+    },
+    {
+     "id": "france",
+     "debut": 86.63,
+     "fin": 116.27
+    },
+    {
+     "id": "afrique",
+     "debut": 116.37,
+     "fin": 149.13
+    },
+    {
+     "id": "outremer",
+     "debut": 149.23,
+     "fin": 173.27
+    },
+    {
+     "id": "eco",
+     "debut": 173.37,
+     "fin": 208.53
+    },
+    {
+     "id": "culture",
+     "debut": 208.63,
+     "fin": 231.63
+    },
+    {
+     "id": "sport",
+     "debut": 231.73,
+     "fin": 258.17
+    }
+   ]
+  },
   "2026-12-29": {
    "fichier": "2026-12-29.mp3",
    "duree": "4 min 38",
@@ -263,51 +307,7 @@
      "fin": 263.05
     }
    ]
-  },
-  "2026-12-23": {
-   "fichier": "2026-12-23.mp3",
-   "duree": "4 min 40",
-   "secondes": 280,
-   "voix": "Romain (ElevenLabs)",
-   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le mercredi 23 décembre. Au sommaire ce matin… Trump reçoit Gadi Eisenkot sans plan immédiat contre l'Iran. Guerre contre l'Iran : le Sénat américain convoque Pete Hegseth, et Téhéran promet vengeance après une frappe en Irak. Et en Inde, les étrangers et les titulaires de la carte de citoyen indien d'outre-mer sont interdits de manifester.\n\nPour leur première rencontre, mardi à Mar-a-Lago, Donald Trump a assuré à Gadi Eisenkot n'avoir « aucun plan immédiat » contre l'Iran. Il s'est dit prêt, en revanche, à soutenir une reprise des combats israéliens si le Hamas ne désarme pas, selon The Times of Israel. Et les lectures divergent. En Israël, The Times of Israel souligne le contraste entre un président qui a répondu longuement et un Premier ministre qui s'est limité à remercier son hôte. Au Qatar, Al Jazeera y voit une opération de réparation plutôt que de décision. À Londres, Middle East Eye rappelle que l'enjeu est l'aide militaire de 3,8 milliards de dollars par an. Ailleurs dans le monde… Le Sénat américain convoque le secrétaire à la Défense, Pete Hegseth, le 12 janvier, pour une audition publique sur la guerre contre l'Iran. Téhéran promet une « vengeance douloureuse » après une frappe de drone en Irak, attribuée aux États-Unis par Axios, qui a tué 3 Iraniens. En Inde, les étrangers et les titulaires de cette carte de la diaspora ne peuvent plus manifester contre le gouvernement.\n\nEn France, les budgets 2027 attendent le Conseil constitutionnel, qui doit trancher au plus tard le 31 décembre, selon LCP. … Après la révélation d'un projet d'envoi de ricine au siège de La France insoumise, le ministre de l'Intérieur juge inutile de renforcer la protection des partis. Le parquet national antiterroriste promet un protocole d'information.\n\nEn Libye, Saddam Haftar remplace son père Khalifa, 83 ans, à la tête de l'armée de l'Est, selon Africanews. En République démocratique du Congo, Kinshasa accuse le Rwanda d'appuyer l'offensive rebelle vers la ville d'Uvira, dans le Sud-Kivu. Au Ghana, Fidelity Bank réussit la plus grosse introduction bancaire à la Bourse d'Accra, avec une offre d'environ 1,65 milliard de cédis. Et au Burundi, l'opposant Agathon Rwasa, exclu de la présidentielle du 3 mai 2027, dépose un ultime recours.\n\nDans les Outre-mer… En Polynésie, la dépression Zita place 4 atolls des Tuamotu en alerte cyclonique : Rangiroa, Tikehau, Mataiva et Makatea. Des rafales de 130 à 150 kilomètres heure sont attendues. À Mayotte, près de 70 conteneurs d'eau sont attendus dès ce mercredi, face à la pollution au manganèse de l'eau du robinet.\n\nCôté économie, le CAC 40 aligne une 4e hausse d'affilée : plus 0,55 % mardi, à 8 267,09 points. À Wall Street, le Nasdaq perd 1,08 %, entraîné par les fabricants de puces. Le pétrole bondit d'environ 3 %, et le taux français à 10 ans monte à 4,65 %. En tech et sciences, le Sénat américain adopte à l'unanimité 3 lois sur les exportations de puces d'intelligence artificielle. Et au Texas, SpaceX a rattrapé pour la première fois un propulseur Super Heavy de 3e génération, lors d'un vol d'essai de Starship.\n\nFally Ipupa, Tiakola, Himra… les stades africains sont en fête. De Libreville à Praia, plusieurs têtes d'affiche des musiques urbaines et de la rumba se produisent entre Noël et le 4 janvier. … Le prix Senghor 2026 récompense Jocelyn Danga pour son premier roman, « Né sur des pissenlits », qui suit un Kinois exilé à Metz.\n\nPour finir, le sport. En football, la Lazio bat l'Inter 2 à 1 et remporte la Supercoupe d'Italie, grâce à un doublé de Gustav Isaksen. En NBA, Detroit gagne 127 à 117 à Oklahoma City, malgré 31 points de Shai Gilgeous-Alexander. Et Washington bat Toronto 109 à 102, avec 12 points d'Alex Sarr et 8 de Bilal Coulibaly.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
-   "chapitres": [
-    {
-     "id": "monde",
-     "debut": 30.41,
-     "fin": 91.97
-    },
-    {
-     "id": "france",
-     "debut": 92.07,
-     "fin": 116.83
-    },
-    {
-     "id": "afrique",
-     "debut": 116.93,
-     "fin": 151.21
-    },
-    {
-     "id": "outremer",
-     "debut": 151.31,
-     "fin": 176.71
-    },
-    {
-     "id": "eco",
-     "debut": 176.81,
-     "fin": 215.25
-    },
-    {
-     "id": "culture",
-     "debut": 215.35,
-     "fin": 238.43
-    },
-    {
-     "id": "sport",
-     "debut": 238.53,
-     "fin": 264.49
-    }
-   ]
   }
  },
- "maj": "2026-12-29"
+ "maj": "2026-12-30"
 }

@@ -1,5 +1,5 @@
 {
- "maj": "29 décembre 2026, vers 5h30 (heure de Paris) – fin de la semaine 16 : Lions-Giants (Monday Night Football, nuit du lundi 28 au mardi 29) 17-10 intégré, après les matchs du dimanche 27 (Steelers-Panthers 6-16, Dolphins-Chargers 20-22, Ravens-Browns 23-20, Falcons-Buccaneers 9-26, Jets-Patriots 34-0, Saints-Cardinals 41-16, Raiders-Titans 16-10, Chiefs-49ers 20-9, Cowboys-Jaguars 24-30). Bilans et ordre des équipes selon le classement Sportradar consulté le 29 décembre vers 5h30 (bilans des Lions et des Giants mis à jour par Mosaiq après le Monday Night Football, le classement Sportradar n'ayant pas encore intégré ce match). Bills (AFC Est), Jaguars (AFC Sud), Panthers (NFC Sud) et 49ers (NFC Ouest) champions de division ; Bears, Lions et Broncos qualifiés pour les play-offs ; Dolphins, Jets, Ravens, Texans, Colts, Titans, Raiders, Chargers, Cowboys, Eagles, Buccaneers, Falcons, Saints et Cardinals éliminés, selon Sportradar. Leaders statistiques selon Pro-Football-Reference (page révisée le 28 décembre, matchs jusqu'au dimanche 27 inclus, Monday Night Football non inclus). Programme de la semaine 17 et probabilités selon Sportradar ; diffuseurs américains selon FBSchedules. Heure de Paris = heure de l'Est + 6 h.",
+ "maj": "30 décembre 2026, vers 5h30 (heure de Paris) – aucun match depuis la précédente mise à jour : la semaine 16 s'est achevée avec Lions-Giants 17-10 (Monday Night Football, nuit du 28 au 29 décembre), et la semaine 17 débute jeudi 31 décembre (heure de l'Est). Bilans et ordre des équipes selon le classement Sportradar consulté le 30 décembre vers 5h30, qui intègre désormais le Monday Night Football. Bills (AFC Est), Jaguars (AFC Sud), Panthers (NFC Sud) et 49ers (NFC Ouest) champions de division ; Bears, Lions et Broncos qualifiés pour les play-offs ; Dolphins, Jets, Ravens, Texans, Colts, Titans, Raiders, Chargers, Cowboys, Eagles, Buccaneers, Falcons, Saints et Cardinals éliminés, selon Sportradar. Leaders statistiques selon Pro-Football-Reference (page révisée le 28 décembre, Monday Night Football non inclus). Programme de la semaine 17 et probabilités selon Sportradar ; diffuseurs américains selon FBSchedules. Heure de Paris = heure de l'Est + 6 h.",
  "divisions": [
   {
    "nom": "AFC Est",
@@ -571,24 +571,24 @@
  },
  "infos": [
   {
-   "titre": "Detroit bat les Giants et rejoint Chicago à 12-3",
-   "texte": "Les Lions ont battu les Giants 17-10 lundi soir (heure de l'Est) en clôture de la semaine 16, selon la feuille de match Sportradar. Detroit a inscrit ses deux touchdowns au deuxième quart-temps, par Jahmyr Gibbs (réception de 4 yards de Jared Goff, puis course de 20 yards) ; Gibbs a couru pour 94 yards et Goff a complété 24 passes sur 32 pour 275 yards. New York est revenu à 14-10 dans le dernier quart-temps (touchdown de 40 yards d'Isaiah Likely sur une passe de J.J. McCarthy) avant un field goal de Jake Bates. Les Lions (12-3) égalent le bilan des Bears, qu'ils affrontent dimanche ; les Giants (8-6-1) restent en tête de la NFC Est.",
+   "titre": "Bengals-Ravens ouvre la semaine 17 jeudi soir",
+   "texte": "La semaine 17 débute avec Bengals-Ravens jeudi 31 décembre (2h15 dans la nuit du 31 décembre au 1er janvier, heure de Paris), Cincinnati (10-5), quatrième de l'AFC, étant favori à 83,2 % face à Baltimore (5-9-1), éliminé, selon Sportradar. Samedi 2 janvier, Jacksonville reçoit Washington (Jaguars favoris à 72,1 %) puis les Chargers reçoivent Kansas City (Chiefs favoris à 77,5 %).",
    "source": {
-    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 29 déc. 2026 vers 5h30)",
+    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 30 déc. 2026 vers 5h30)",
     "url": "https://www.nfl.com/standings/league/2026/reg"
    }
   },
   {
-   "titre": "Kansas City bat San Francisco, Denver qualifié",
-   "texte": "Les Chiefs ont battu les 49ers 20-9, selon la feuille de match Sportradar. Patrick Mahomes a lancé deux passes de touchdown, pour Rashee Rice puis Kenneth Walker III, et la défense de Kansas City a intercepté deux passes de Brock Purdy et réussi trois sacks, dont deux d'Ashton Gillotte. San Francisco (13-2) reste en tête de la NFC ; Kansas City remonte à 10-5, derrière Denver (11-4), désormais assuré de disputer les play-offs selon Sportradar.",
+   "titre": "Bears-Lions pour la première place de la NFC Nord",
+   "texte": "Dimanche 3 janvier (22h25, heure de Paris), Chicago reçoit Detroit : les deux équipes comptent 12 victoires et 3 défaites et sont déjà qualifiées pour les play-offs, selon le classement Sportradar, qui place les Bears deuxièmes et les Lions cinquièmes de la NFC. San Francisco (13-2), en tête de la conférence, reçoit Philadelphie à la même heure ; Buffalo (13-2), premier de l'AFC, se déplace à Miami (Bills favoris à 92,5 %).",
    "source": {
-    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 29 déc. 2026 vers 5h30)",
+    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 30 déc. 2026 vers 5h30)",
     "url": "https://www.nfl.com/standings/league/2026/reg"
    }
   },
   {
-   "titre": "Bengals-Ravens ouvre la semaine 17, Bears-Lions dimanche",
-   "texte": "La semaine 17 débute avec Bengals-Ravens jeudi 31 décembre (2h15 dans la nuit, heure de Paris ; Cincinnati favori à 78,2 % selon Sportradar), puis Jaguars-Commanders et Chargers-Chiefs samedi. Dimanche, Bears-Lions (22h25, heure de Paris) oppose les deux équipes à 12-3 de la NFC Nord ; Patriots-Broncos clôt le dimanche soir et Packers-Texans est programmé lundi, selon Sportradar et FBSchedules.",
+   "titre": "Les Giants défendent la tête de la NFC Est à Dallas",
+   "texte": "Les Giants (8-6-1), en tête de la NFC Est devant Washington (7-7-1), jouent à Dallas dimanche 3 janvier (19h, heure de Paris), les Cowboys, éliminés, étant favoris à 62,7 % selon Sportradar. Dans l'AFC, Denver (11-4) se déplace à New England (8-7) dimanche soir (2h20 dans la nuit, heure de Paris), et la semaine se clôt lundi avec Packers-Texans.",
    "source": {
     "nom": "FBSchedules – NFL Schedule 2026: Week 17 TV slate finalized (consulté le 28 déc. 2026)",
     "url": "https://fbschedules.com/nfl-schedule-2026-week-17-tv-slate-finalized/"
@@ -597,7 +597,7 @@
  ],
  "sources": [
   {
-   "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 29 déc. 2026 vers 5h30)",
+   "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 30 déc. 2026 vers 5h30)",
    "url": "https://www.nfl.com/standings/league/2026/reg"
   },
   {
@@ -610,9 +610,8 @@
   }
  ],
  "a_verifier": [
-  "Numérotation : la semaine jouée du 24 au 28 décembre est la semaine 16 selon Sportradar ; la semaine à venir (31 décembre - 4 janvier) est la semaine 17, la semaine 18 (dernière de la saison régulière) étant prévue autour du 10 janvier.",
-  "Bilans des Lions (12-3) et des Giants (8-6-1) calculés par Mosaiq après le Monday Night Football ; le classement Sportradar consulté vers 5h30 ne l'intégrait pas encore.",
-  "Leaders : Pro-Football-Reference révisé le 28 décembre, sans le Monday Night Football. Avec ses 94 yards contre les Giants, Jahmyr Gibbs totaliserait 1 564 yards à la course (calcul Mosaiq), devant James Cook (1 497).",
-  "Statut des Lions pour le titre de division et la tête de la NFC après le Monday Night Football : non vérifié."
+  "Numérotation : la semaine jouée du 24 au 28 décembre est la semaine 16 selon Sportradar ; la semaine à venir (31 décembre - 4 janvier) est la semaine 17 et la semaine 18, dernière de la saison régulière, est prévue autour du 10 janvier ; son programme détaillé n'a pas été trouvé.",
+  "Leaders statistiques selon Pro-Football-Reference (page révisée le 28 décembre, Monday Night Football non inclus).",
+  "Statut des Lions pour le titre de division et la tête de la NFC : non vérifié."
  ]
 }

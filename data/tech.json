@@ -1,78 +1,74 @@
 {
- "maj": "29 décembre 2026",
+ "maj": "30 décembre 2026",
  "bourse": {
-  "date": "2026-12-28",
-  "note": "Clôtures du lundi 28 décembre, première séance après Noël : repli de la plupart des grandes valeurs technologiques, mené par Meta (-1,06 % à 729,11 dollars) et Alphabet (-0,94 %), devant Microsoft (-0,62 %), Apple (-0,55 %) et Amazon (-0,06 %) ; Nvidia est stable (+0,01 % à 141,85 dollars). Cours de MarketAlleys (flux Finnhub horodaté 28/12 à 21 h UTC) ; variations cohérentes avec les clôtures du 24 décembre. TSMC (ADR) : 348,03 dollars (-0,02 %) à la clôture du 28 décembre, selon la dépêche CNA reprise par Yahoo Taïwan et MoneyDJ.",
+  "date": "2026-12-29",
+  "note": "Clôtures du mardi 29 décembre : nouveau repli des grandes valeurs technologiques, mené par Alphabet (-1,59 %) et Nvidia (-1,23 % à 140,11 dollars), devant Meta (-0,97 %), Microsoft (-0,41 %), Apple (-0,10 %) et Amazon (-0,02 %). Cours de MarketAlleys (horodatés 29/12 à 21 h UTC), cohérents avec les clôtures du 28 décembre. TSMC (ADR) : clôture du 29 décembre non trouvée dans une source fiable au moment de l'édition.",
   "titres": [
    {
     "nom": "Nvidia",
     "ticker": "NVDA",
-    "cours": 141.85,
+    "cours": 140.11,
     "devise": "USD",
-    "var": 0.01,
+    "var": -1.23,
     "capi": null
    },
    {
     "nom": "Apple",
     "ticker": "AAPL",
-    "cours": 343.76,
+    "cours": 343.4,
     "devise": "USD",
-    "var": -0.55,
+    "var": -0.1,
     "capi": null
    },
    {
     "nom": "Microsoft",
     "ticker": "MSFT",
-    "cours": 463.73,
+    "cours": 461.84,
     "devise": "USD",
-    "var": -0.62,
+    "var": -0.41,
     "capi": null
    },
    {
     "nom": "Alphabet",
     "ticker": "GOOGL",
-    "cours": 290.16,
+    "cours": 285.55,
     "devise": "USD",
-    "var": -0.94,
+    "var": -1.59,
     "capi": null
    },
    {
     "nom": "Amazon",
     "ticker": "AMZN",
-    "cours": 274.04,
+    "cours": 273.99,
     "devise": "USD",
-    "var": -0.06,
+    "var": -0.02,
     "capi": null
    },
    {
     "nom": "Meta",
     "ticker": "META",
-    "cours": 729.11,
+    "cours": 722.07,
     "devise": "USD",
-    "var": -1.06,
+    "var": -0.97,
     "capi": null
    },
    {
     "nom": "TSMC",
     "ticker": "TSM",
-    "cours": 348.03,
+    "cours": null,
     "devise": "USD",
-    "var": -0.02,
+    "var": null,
     "capi": null
    }
   ],
   "sources": [
    {
-    "nom": "MarketAlleys – Stocks, cours du 28/12/2026 (21 h UTC)",
+    "nom": "MarketAlleys – Stocks, cours du 29/12/2026 (21 h UTC)",
     "url": "https://www.marketalleys.com/markets/stocks"
    },
    {
-    "nom": "FinancialContent – TSM, cours en séance du 28/12/2026 (non retenu comme clôture)",
-    "url": "https://markets.financialcontent.com/stocks/quote?Symbol=NY%3ATSM"
-   },
-   {
-    "nom": "CNA via Yahoo Taïwan – ADR de TSMC le 28 décembre (348,03 $, -0,02 %)",
-    "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr28%E6%97%A5%E4%B8%8B%E8%B7%8C0-08%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%850-02-%E6%8A%98%E5%8F%B0%E8%82%A12299-16%E5%85%83-214608538.html"
+    "nom": "Yahoo Finance – NVDA, cours en séance du 29/12/2026 à 15 h 19 EST (contrôle de cohérence)",
+    "url": "https://finance.yahoo.com/quote/NVDA/"
    }
   ]
  },
@@ -141,6 +137,17 @@
    "source": {
     "nom": "The Decoder – Anthropic launches Claude Opus 5.6 and Sonnet 5.6 (21/12/2026)",
     "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "titre": "SpaceX : nouvelle tentative de lancement de la mission USSF-494",
+   "lieu": "Vandenberg, Californie, États-Unis",
+   "theme": "espace",
+   "texte": "Après l'annulation pour mauvaise météo de la tentative du 29 décembre, la fusée Falcon 9 doit lancer au plus tôt le 3 janvier, depuis le pas de tir 4E, des satellites de transmission de données pour la Space Force américaine, selon Spaceflight Now.",
+   "source": {
+    "nom": "Spaceflight Now – Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force (29/12/2026)",
+    "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/"
    }
   },
   {
@@ -417,19 +424,6 @@
   },
   {
    "date": "2026-12-28",
-   "nom": "Greenwheels Africa",
-   "pays": "Kenya",
-   "secteur": "mobilité électrique",
-   "montant": "12 M$",
-   "type": "levée",
-   "texte": "La société de mobilité électrique, active au Kenya et au Ghana, obtient une ligne de dette senior garantie de 12 millions de dollars auprès de l'Africa Go Green Fund, géré par Cygnum Capital, selon le suivi des opérations publié le 23 décembre par Launch Base Africa.",
-   "source": {
-    "nom": "Launch Base Africa – African startup deal tracker (28/12/2026)",
-    "url": "https://launchbaseafrica.com/2026/12/28/african-startup-deal-tracker-newest-deals-26/"
-   }
-  },
-  {
-   "date": "2026-12-28",
    "nom": "Wamly",
    "pays": "Afrique du Sud",
    "secteur": "RH / logiciel de recrutement (SaaS)",
@@ -442,16 +436,29 @@
    }
   },
   {
-   "date": "2026-12-17",
-   "nom": "Axis",
-   "pays": "Égypte",
-   "secteur": "fintech / portefeuilles mobiles",
-   "montant": "34,5 M$",
+   "date": "2026-12-23",
+   "nom": "Greenwheels Africa",
+   "pays": "Kenya",
+   "secteur": "mobilité électrique",
+   "montant": "12 M$",
    "type": "levée",
-   "texte": "La fintech fondée en 2021 par Jacques Marco et Ahmed Ragab, agréée par la Banque centrale d'Égypte (portefeuilles, transferts, acquisition), lève 34,5 millions de dollars en série A menée par la BERD, avec Al Mada Ventures, le fonds SANAD, Endeavor Catalyst et Raba, portant son total à 42,5 millions ; elle revendique près d'un million de clients inscrits et prévoit un produit d'encaissement pour commerçants au premier trimestre 2027, selon Disrupt Africa.",
+   "texte": "La société de mobilité électrique, active au Kenya et au Ghana, obtient une ligne de dette senior garantie de 12 millions de dollars auprès de l'Africa Go Green Fund, géré par Cygnum Capital, selon le suivi des opérations publié le 23 décembre par Launch Base Africa.",
    "source": {
-    "nom": "Disrupt Africa",
-    "url": "https://disruptafrica.com/2026/12/17/egyptian-fintech-axis-raises-34-5m-series-a-funding-to-drive-growth/"
+    "nom": "Launch Base Africa – African startup deal tracker (28/12/2026)",
+    "url": "https://launchbaseafrica.com/2026/12/28/african-startup-deal-tracker-newest-deals-26/"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "nom": "Maroc Telecom / Dataprotect",
+   "pays": "Maroc",
+   "secteur": "cybersécurité / services informatiques",
+   "montant": null,
+   "type": "rachat",
+   "texte": "Maroc Telecom a signé l'acquisition de 75 % de Dataprotect, société casablancaise fondée en 2009 par Ali El Azzouzi, opératrice de l'un des principaux centres de supervision de sécurité (SOC) d'Afrique francophone, les 25 % restants devant être rachetés sur cinq ans ; environ 200 salariés, près de 45 % du chiffre d'affaires hors du Maroc ; prix non communiqué, opération soumise au Conseil de la concurrence, selon Launch Base Africa.",
+   "source": {
+    "nom": "Launch Base Africa – Maroc Telecom to Buy Francophone Africa SOC Operator Dataprotect (23/12/2026)",
+    "url": "https://launchbaseafrica.com/2026/12/23/maroc-telecom-to-buy-francophone-africa-soc-operator-dataprotect/"
    }
   }
  ],
@@ -480,6 +487,19 @@
    "source": {
     "nom": "Spaceflight Now – Arianespace launch of Metop-SGB1 delayed to January (20/12/2026)",
     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/"
+   }
+  },
+  {
+   "quand": "18 janvier",
+   "date_tri": "2027-01-18",
+   "titre": "Pays-Bas : début de l'astreinte visant les lunettes connectées de Meta",
+   "acteur": "Meta, tribunal d'Amsterdam",
+   "theme": "regulation",
+   "statut": "officiel",
+   "texte": "Faute de respecter l'interdiction de vente de ses lunettes à caméra prononcée par un tribunal d'Amsterdam, Meta s'exposera à partir du 18 janvier à 100 000 euros d'astreinte par jour, plafonnée à 10 millions ; le groupe annonce faire appel, selon l'Associated Press.",
+   "source": {
+    "nom": "SecurityWeek (AP) – Dutch Court Bans Sales of Meta Glasses in the Netherlands (28/12/2026)",
+    "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/"
    }
   },
   {
@@ -532,19 +552,6 @@
    "source": {
     "nom": "Developing Telecoms – Ghana kicks off one-month 5G test ahead of 2027 commercial launch (22/12/2026)",
     "url": "https://developingtelecoms.com/telecom-technology/wireless-networks/21319-ghana-kicks-off-one-month-5g-test-ahead-of-2027-commercial-launch.html"
-   }
-  },
-  {
-   "quand": "26 mai 2027",
-   "date_tri": "2027-05-26",
-   "titre": "Royaume-Uni : interdiction des réseaux sociaux aux moins de 16 ans",
-   "acteur": "Gouvernement britannique",
-   "theme": "regulation",
-   "statut": "officiel",
-   "texte": "Le Royaume-Uni interdira les réseaux sociaux aux moins de 16 ans à partir du 26 mai 2027 ; environ 200 services pourraient être concernés, la liste n'étant pas publiée, selon la BBC reprise par MyJoyOnline.",
-   "source": {
-    "nom": "MyJoyOnline (reprise de la BBC)",
-    "url": "https://www.myjoyonline.com/more-kids-on-instagram-and-tiktok-than-before-australias-social-media-ban-survey-shows/"
    }
   }
  ],

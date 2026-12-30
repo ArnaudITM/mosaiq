@@ -1,5 +1,5 @@
 {
- "maj": "29 décembre 2026",
+ "maj": "30 décembre 2026",
  "fenetre": "Mercato d'hiver : ouvert depuis le lundi 28 décembre en Italie ; ouverture le 1er janvier 2027 en France et en Angleterre",
  "dates_fenetre": [
   {
@@ -33,74 +33,144 @@
  ],
  "items": [
   {
-   "joueur": "Gianluigi Donnarumma",
-   "de": "Man City",
-   "vers": "Inter",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le gardien italien de 27 ans aurait donné son accord pour rejoindre l'Inter l'été prochain, selon La Gazzetta dello Sport citée par Maxifoot (28 décembre). Le club milanais doit encore trouver un accord avec Manchester City et attendrait le verdict des sanctions visant le club anglais au printemps, selon la même source ; aucun montant ni durée de contrat n'est avancé.",
-   "source": {
-    "nom": "Maxifoot (d'après La Gazzetta dello Sport)",
-    "url": "https://www.maxifoot.fr/football/article-66996.htm"
-   },
-   "date": "2026-12-28"
-  },
-  {
    "joueur": "André",
    "de": "Corinthians",
    "vers": "Naples",
    "championnat": "serie-a",
    "type": "transfert",
    "statut": "avancé",
-   "texte": "Naples et les Corinthians se seraient entendus sur un transfert d'environ 10 millions d'euros, jusqu'à 13 millions avec les bonus, et le milieu brésilien aurait accepté un contrat de cinq ans, selon Sky Sport Italia (28 décembre). Les signatures sont attendues ; restent à régler les indemnités des clubs formateurs et les commissions d'agents, selon la même source.",
+   "texte": "Le milieu brésilien est attendu en Italie pour passer sa visite médicale avec Naples le mercredi 30 décembre, selon Sky Sport Italia (29 décembre). Le transfert, d'environ 10 millions d'euros et jusqu'à 13 millions avec les bonus, avait été conclu entre les clubs la veille, selon la même source ; signature non encore annoncée.",
    "source": {
-    "nom": "Sky Sport Italia – calciomercato, 28 décembre 2026",
-    "url": "https://sport.sky.it/calciomercato/2026/12/28/calciomercato-news-trattative-oggi-28-dicembre"
+    "nom": "Sky Sport Italia – calciomercato, 29 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/29/calciomercato-news-trattative-oggi-29-dicembre"
    },
-   "date": "2026-12-28"
+   "date": "2026-12-29"
   },
   {
-   "joueur": "Federico Cassa",
-   "de": "Bologne",
-   "vers": "Mantoue",
+   "joueur": "Lorenzo Lucca",
+   "de": "Naples",
+   "vers": "Genoa",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "avancé",
+   "texte": "Le Genoa a trouvé un accord avec Naples pour un prêt de l'attaquant italien assorti d'une option de rachat de 30 millions d'euros et d'une clause de « contre-rachat » de 1,5 million au profit de Naples, selon Sky Sport Italia (29 décembre). Visite médicale et signature restent à effectuer.",
+   "source": {
+    "nom": "Sky Sport Italia – calciomercato, 29 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/29/calciomercato-news-trattative-oggi-29-dicembre"
+   },
+   "date": "2026-12-29"
+  },
+  {
+   "joueur": "Paulos Johannes Abraham",
+   "de": "Hammarby",
+   "vers": "Frosinone",
    "championnat": "serie-a",
    "type": "transfert",
    "statut": "officiel",
-   "texte": "Le jeune milieu italien (né en 2006) est prêté par Bologne à Mantoue (Serie B) jusqu'au 30 juin 2027, l'une des premières opérations officialisées au premier jour du mercato d'hiver italien, selon Sky Sport Italia (28 décembre). Le montant n'a pas été communiqué.",
+   "texte": "Frosinone a officialisé l'arrivée à titre définitif de l'attaquant né en 2002, en provenance du club suédois de Hammarby, selon le communiqué repris par Sky Sport Italia (29 décembre). Le montant n'a pas été communiqué.",
    "source": {
-    "nom": "Sky Sport Italia – calciomercato, 28 décembre 2026",
-    "url": "https://sport.sky.it/calciomercato/2026/12/28/calciomercato-news-trattative-oggi-28-dicembre"
+    "nom": "Sky Sport Italia – calciomercato, 29 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/29/calciomercato-news-trattative-oggi-29-dicembre"
    },
-   "date": "2026-12-28"
+   "date": "2026-12-29"
   },
   {
-   "joueur": "Attila Malfatti",
+   "joueur": "Ilias Akhomach",
+   "de": "Villarreal",
+   "vers": "Valence",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "avancé",
+   "texte": "Valence a obtenu le prêt de l'ailier, en provenance de Villarreal, avec obligation d'achat, rapporte Sky Sport Italia (29 décembre). Le montant de l'option n'est pas précisé ; communiqué officiel non consulté.",
+   "source": {
+    "nom": "Sky Sport Italia – calciomercato, 29 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/29/calciomercato-news-trattative-oggi-29-dicembre"
+   },
+   "date": "2026-12-29"
+  },
+  {
+   "joueur": "Thiago Pitarch",
+   "de": "Real Madrid",
+   "vers": "Racing Santander",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "officiel",
+   "texte": "Le Real Madrid a officialisé le prêt du jeune joueur au Racing Santander jusqu'au 30 juin 2027, selon Sky Sport Italia (29 décembre).",
+   "source": {
+    "nom": "Sky Sport Italia – calciomercato, 29 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/29/calciomercato-news-trattative-oggi-29-dicembre"
+   },
+   "date": "2026-12-29"
+  },
+  {
+   "joueur": "Richarlison",
+   "de": "Tottenham",
+   "vers": "Trabzonspor",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "avancé",
+   "texte": "L'attaquant brésilien quitte Tottenham pour rejoindre le club turc de Trabzonspor, selon Sky Sport Italia (29 décembre), qui le range parmi les premières opérations du mercato hors d'Italie. Aucun montant ni communiqué des clubs n'a été constaté.",
+   "source": {
+    "nom": "Sky Sport Italia – calciomercato, 29 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/29/calciomercato-news-trattative-oggi-29-dicembre"
+   },
+   "date": "2026-12-29"
+  },
+  {
+   "joueur": "Piero Ausilio",
    "de": "",
-   "vers": "Empoli",
+   "vers": "Tottenham",
+   "championnat": "premier-league",
+   "type": "dirigeant",
+   "statut": "avancé",
+   "texte": "Tottenham a défini un accord avec le dirigeant italien Piero Ausilio, qui « repart de la Premier League », selon Sky Sport Italia (29 décembre) ; les derniers détails restent à régler. Ses fonctions exactes au club londonien ne sont pas précisées.",
+   "source": {
+    "nom": "Sky Sport Italia – calciomercato, 29 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/29/calciomercato-news-trattative-oggi-29-dicembre"
+   },
+   "date": "2026-12-29"
+  },
+  {
+   "joueur": "Alessandro Antonello",
+   "de": "",
+   "vers": "Fiorentina",
+   "championnat": "serie-a",
+   "type": "dirigeant",
+   "statut": "officiel",
+   "texte": "La Fiorentina a officialisé la nomination d'Alessandro Antonello au poste d'administrateur délégué, selon Sky Sport Italia (29 décembre).",
+   "source": {
+    "nom": "Sky Sport Italia – calciomercato, 29 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/29/calciomercato-news-trattative-oggi-29-dicembre"
+   },
+   "date": "2026-12-29"
+  },
+  {
+   "joueur": "Fabio Liverani",
+   "de": "",
+   "vers": "Vicenza",
    "championnat": "",
    "type": "entraîneur",
    "statut": "officiel",
-   "texte": "Empoli (Serie B) a annoncé par communiqué la nomination d'Attila Malfatti au poste d'entraîneur, avec Lorenzo Tonelli comme adjoint, selon Sky Sport Italia (28 décembre). La durée du contrat n'est pas précisée.",
+   "texte": "Vicenza a officialisé l'arrivée de Fabio Liverani au poste d'entraîneur, selon Sky Sport Italia (29 décembre). La durée du contrat n'est pas précisée.",
    "source": {
-    "nom": "Sky Sport Italia – calciomercato, 28 décembre 2026",
-    "url": "https://sport.sky.it/calciomercato/2026/12/28/calciomercato-news-trattative-oggi-28-dicembre"
+    "nom": "Sky Sport Italia – calciomercato, 29 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/29/calciomercato-news-trattative-oggi-29-dicembre"
    },
-   "date": "2026-12-28"
+   "date": "2026-12-29"
   },
   {
-   "joueur": "Arthur",
-   "de": "Santos",
-   "vers": "Santos",
+   "joueur": "Dejan Stankovic",
+   "de": "",
+   "vers": "Pise",
    "championnat": "",
-   "type": "prolongation",
-   "statut": "officiel",
-   "texte": "Le club brésilien de Santos a prolongé le contrat d'Arthur jusqu'en 2028, selon Sky Sport Italia (28 décembre). Aucun détail financier n'a été communiqué.",
+   "type": "entraîneur",
+   "statut": "rumeur",
+   "texte": "Pise aurait choisi l'entraîneur serbe pour succéder à Bianco sur son banc, selon Sky Sport Italia (29 décembre) ; aucune annonce officielle n'a été constatée.",
    "source": {
-    "nom": "Sky Sport Italia – calciomercato, 28 décembre 2026",
-    "url": "https://sport.sky.it/calciomercato/2026/12/28/calciomercato-news-trattative-oggi-28-dicembre"
+    "nom": "Sky Sport Italia – calciomercato, 29 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/29/calciomercato-news-trattative-oggi-29-dicembre"
    },
-   "date": "2026-12-28"
+   "date": "2026-12-29"
   },
   {
    "joueur": "Kevin De Bruyne",
@@ -109,82 +179,12 @@
    "championnat": "serie-a",
    "type": "transfert",
    "statut": "rumeur",
-   "texte": "Le PSV Eindhoven discute avec le milieu belge, mais les deux parties ne sont pas d'accord sur le salaire : le club néerlandais proposerait 3 millions d'euros plus 2 millions de bonus, le joueur en demanderait 4 millions fixes, selon Sky Sport Italia (28 décembre).",
+   "texte": "Les discussions se poursuivent avec le PSV Eindhoven : le club néerlandais proposerait 3 millions d'euros de salaire plus 2 millions de bonus, contre 4 millions demandés, selon Sky Sport Italia (28 et 29 décembre). Le Paris FC n'aurait pas eu de véritable contact avec le joueur, selon la même source.",
    "source": {
-    "nom": "Sky Sport Italia – calciomercato, 28 décembre 2026",
-    "url": "https://sport.sky.it/calciomercato/2026/12/28/calciomercato-news-trattative-oggi-28-dicembre"
+    "nom": "Sky Sport Italia – calciomercato, 29 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/29/calciomercato-news-trattative-oggi-29-dicembre"
    },
-   "date": "2026-12-28"
-  },
-  {
-   "joueur": "Artem Dovbyk",
-   "de": "Roma",
-   "vers": "Valence",
-   "championnat": "serie-a",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Valence aurait proposé un prêt gratuit avec option d'achat pour l'attaquant ukrainien, ouvert à un départ mais qui n'a pas encore tranché, selon Sky Sport Italia (28 décembre) ; Parme est aussi intéressé.",
-   "source": {
-    "nom": "Sky Sport Italia – calciomercato, 28 décembre 2026",
-    "url": "https://sport.sky.it/calciomercato/2026/12/28/calciomercato-news-trattative-oggi-28-dicembre"
-   },
-   "date": "2026-12-28"
-  },
-  {
-   "joueur": "Franck Zambo Anguissa",
-   "de": "Naples",
-   "vers": "OM",
-   "championnat": "serie-a",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le milieu camerounais de 31 ans, en fin de contrat en juin, ne serait prêt à quitter Naples en janvier que pour l'OM, après avoir repoussé d'autres approches, selon Il Mattino cité par Maxifoot (28 décembre). Naples accepterait de le céder pour moins de 10 millions d'euros, selon la même source ; l'OM doit encore convaincre le joueur et le club.",
-   "source": {
-    "nom": "Maxifoot (d'après Il Mattino)",
-    "url": "https://news.maxifoot.fr/naples/l-om-ou-rien-pour-anguissa-foot-470362.htm"
-   },
-   "date": "2026-12-28"
-  },
-  {
-   "joueur": "Alejandro Garnacho",
-   "de": "Chelsea (prêté à Aston Villa)",
-   "vers": "PSG ou Bayern",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Les agents de l'ailier argentin de 22 ans, prêté par Chelsea à Aston Villa où il a disputé quatre matchs de Premier League, l'ont proposé au PSG et au Bayern Munich, qui n'ont pas donné suite, selon le quotidien Sport cité par Maxifoot (28 décembre).",
-   "source": {
-    "nom": "Maxifoot (d'après Sport)",
-    "url": "https://news.maxifoot.fr/psg/garnacho-propose-foot-470357.htm"
-   },
-   "date": "2026-12-28"
-  },
-  {
-   "joueur": "Amine Gouiri",
-   "de": "OM",
-   "vers": "Naples",
-   "championnat": "ligue-1",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Naples apprécie l'attaquant de 26 ans et une offre est jugée possible dans les prochaines semaines, selon Maxifoot (28 décembre), qui cite aussi un intérêt de clubs de Premier League pour le défenseur Nayef Aguerd. Aucun montant n'est avancé.",
-   "source": {
-    "nom": "Maxifoot",
-    "url": "https://www.maxifoot.fr/football/article-66998.htm"
-   },
-   "date": "2026-12-28"
-  },
-  {
-   "joueur": "Emerson",
-   "de": "OM",
-   "vers": "Santos",
-   "championnat": "ligue-1",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le latéral gauche de 32 ans serait tenté par Santos, qui lui propose un contrat de plus de deux ans selon L'Équipe, mais il accepterait de rester à l'OM, selon Foot Mercato cité par Maxifoot (28 décembre). Aucune annonce officielle n'a été constatée.",
-   "source": {
-    "nom": "Maxifoot (d'après Foot Mercato et L'Équipe)",
-    "url": "https://www.maxifoot.fr/football/article-66998.htm"
-   },
-   "date": "2026-12-28"
+   "date": "2026-12-29"
   },
   {
    "joueur": "Kenan Yildiz",
@@ -193,40 +193,26 @@
    "championnat": "serie-a",
    "type": "transfert",
    "statut": "rumeur",
-   "texte": "Le PSG serait prêt à proposer environ 80 millions d'euros pour l'attaquant turc de 21 ans, après une première approche de son conseiller sportif Luis Campos, selon La Gazzetta dello Sport citée par Maxifoot (27 décembre). La Juventus, ouverte à une vente cet hiver pour des raisons financières, réclamerait au moins 100 millions d'euros, selon la même source ; aucun accord n'est rapporté.",
+   "texte": "La Juventus réclamerait plus de 100 millions d'euros pour l'attaquant turc de 21 ans, et le PSG réfléchit, selon Sky Sport Italia (29 décembre). Le club parisien serait prêt à proposer environ 80 millions d'euros, selon La Gazzetta dello Sport citée par Maxifoot (27 décembre) ; aucun accord n'est rapporté.",
    "source": {
-    "nom": "Maxifoot (d'après La Gazzetta dello Sport)",
-    "url": "https://www.maxifoot.fr/football/article-66983.htm"
+    "nom": "Sky Sport Italia – calciomercato, 29 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/29/calciomercato-news-trattative-oggi-29-dicembre"
    },
-   "date": "2026-12-27"
+   "date": "2026-12-29"
   },
   {
-   "joueur": "Rayan Aït-Nouri",
+   "joueur": "Gianluigi Donnarumma",
    "de": "Man City",
-   "vers": "Juventus",
+   "vers": "Inter",
    "championnat": "premier-league",
    "type": "transfert",
    "statut": "rumeur",
-   "texte": "La Juventus étudie un prêt du latéral gauche algérien, peu utilisé à Manchester City, une piste jugée concrète, mais le club anglais veut d'abord évaluer des offres de transfert définitif, selon Sky Sport Italia (27 et 28 décembre). Une rumeur l'envoyant à l'OM provenait d'une erreur de traduction, selon Maxifoot.",
+   "texte": "Le gardien italien de 27 ans aurait donné son accord pour rejoindre l'Inter l'été prochain, selon La Gazzetta dello Sport citée par Maxifoot (28 décembre). Le salaire reste l'obstacle principal, selon Sky Sport Italia (29 décembre), et l'Inter doit encore trouver un accord avec Manchester City ; aucun montant ni durée de contrat n'est avancé.",
    "source": {
-    "nom": "Sky Sport Italia – calciomercato, 28 décembre 2026",
-    "url": "https://sport.sky.it/calciomercato/2026/12/28/calciomercato-news-trattative-oggi-28-dicembre"
+    "nom": "Maxifoot (d'après La Gazzetta dello Sport)",
+    "url": "https://www.maxifoot.fr/football/article-66996.htm"
    },
    "date": "2026-12-28"
-  },
-  {
-   "joueur": "Leonardo Jardim",
-   "de": "",
-   "vers": "Algérie",
-   "championnat": "",
-   "type": "entraîneur",
-   "statut": "avancé",
-   "texte": "L'entraîneur portugais, ancien coach de Monaco, aurait accepté de devenir sélectionneur de l'Algérie après l'approche de la Fédération algérienne ces derniers jours, selon le journaliste Khaled Mazouzi cité par Maxifoot (27 décembre). Il succéderait à Brahim Hemdani, fragilisé par la défaite 3-0 contre le Togo en novembre, et devrait signer jusqu'à la Coupe du monde 2030 avec le salaire le plus élevé de l'histoire de la sélection, selon la même source ; aucune annonce de la FAF n'a été constatée.",
-   "source": {
-    "nom": "Maxifoot (d'après Khaled Mazouzi)",
-    "url": "https://news.maxifoot.fr/algerie/jardim-en-approche-foot-470341.htm"
-   },
-   "date": "2026-12-27"
   }
  ]
 }

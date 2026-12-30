@@ -1,5 +1,5 @@
 {
- "maj": "29 décembre 2026, 6h – Hors saison. Classements finaux 2026 conservés (définitifs depuis le rejet, le 12 décembre, du droit de révision de McLaren, selon Autosport). Calendrier 2027 (24 GP) inchangé : essais à Bahreïn du 24 au 27 février, ouverture à Bahreïn du 12 au 14 mars, clôture à Abu Dhabi du 10 au 12 décembre. Aucune annonce sportive nouvelle depuis le 25 décembre : Formula1.com (consulté le 29 décembre) publie des bilans de fin d'année (bilans par écurie, moments clés de la saison) ; RaceFans revient le 28 décembre sur la carrière d'Esteban Ocon face à ses coéquipiers.",
+ "maj": "30 décembre 2026, 6h – Hors saison. Classements finaux 2026 conservés (définitifs depuis le rejet, le 12 décembre, du droit de révision de McLaren, selon Autosport). Calendrier 2027 (24 GP) inchangé sur Formula1.com (consulté le 30 décembre) : essais à Bahreïn du 24 au 27 février, ouverture à Bahreïn du 12 au 14 mars, clôture à Abu Dhabi du 10 au 12 décembre. Nouveautés du 29 décembre : Ferrari aurait approché Christian Horner pour remplacer Frédéric Vasseur, selon la BBC citée par RaceFans (aucune réaction de Ferrari ni de Horner) ; Red Bull a prolongé pour plusieurs saisons Pierre Waché et Ben Hodgkinson, selon RaceFans.",
  "pilotes": [
   {
    "pos": 1,
@@ -389,7 +389,7 @@
    "fait": false
   }
  ],
- "titre": "Antonelli et Hamilton, les surprises des duels internes : selon RaceFans (27 décembre), Kimi Antonelli, champion du monde 2026, a devancé son coéquipier George Russell alors que 94 % des lecteurs du site pronostiquaient l'inverse avant la saison, et Lewis Hamilton a terminé 21 points devant Charles Leclerc chez Ferrari, quand quatre lecteurs sur cinq misaient sur le Monégasque. Antonelli avait été élu pilote de l'année par les lecteurs de RaceFans le 25 décembre, devant Max Verstappen.",
+ "titre": "Ferrari aurait sondé Christian Horner : selon la BBC, citée par RaceFans le 29 décembre, la Scuderia a approché l'ancien directeur de Red Bull, 53 ans, pour remplacer Frédéric Vasseur ; il superviserait à la fois le châssis et le moteur. RaceFans cite aussi comme candidats internes le directeur adjoint Jérôme d'Ambrosio et le patron du programme d'endurance Antonello Coletta, ainsi que l'ancien directeur sportif Massimo Rivola. Ni Ferrari ni Christian Horner n'ont réagi, selon le site. Le même jour, Red Bull a annoncé la prolongation pluriannuelle de son directeur technique Pierre Waché et de Ben Hodgkinson, responsable de Red Bull Powertrains, rapporte RaceFans.",
  "francais": "Isack Hadjar (Red Bull) a terminé la saison 2026 au 8e rang du championnat avec 130 points, après avoir signé la première pole position de sa carrière au Grand Prix d'Abu Dhabi le 6 décembre, selon Formula1.com et RaceFans. Pierre Gasly (Alpine) achève la saison 10e avec 54 points ; sous contrat jusqu'en 2028, il pilotera l'A527 aux couleurs de Gucci, dont la livrée sera dévoilée à Milan le 17 février, selon Autosport. Esteban Ocon (Haas) termine 17e avec 7 points ; écarté par Haas pour 2027, il voit sa carrière en F1 s'achever après une dizaine d'années et près de 200 départs, relève RaceFans le 28 décembre, qui estime qu'Oliver Bearman l'a « éclipsé » lors de leur première saison commune.",
  "evolution": {
   "gps": [
@@ -522,6 +522,18 @@
   "note": "Cumul calculé à partir des résultats course et sprint du tableau Wikipedia (barème 25-18-15-12-10-8-6-4-2-1, sprint 8 à 1) jusqu'à Las Vegas, puis des résultats du GP du Qatar (Formula1.com) et du GP d'Abu Dhabi (RaceFans, corrigé de la pénalité de Norris annoncée par Formula1.com) ; les totaux concordent avec le classement officiel avant le Qatar."
  },
  "sources": [
+  {
+   "nom": "RaceFans – Ferrari aurait approché Horner pour le poste de directeur d'écurie (29 déc. 2026)",
+   "url": "https://www.racefans.net/2026/12/29/ferrari-approached-horner-over-team-principal-role-report/"
+  },
+  {
+   "nom": "RaceFans – prolongations de Pierre Waché et Ben Hodgkinson chez Red Bull (29 déc. 2026)",
+   "url": "https://www.racefans.net/2026/12/29/spotlight-new-deals-for-key-red-bull-technical-staff-wache-and-hodgkinson/"
+  },
+  {
+   "nom": "Formula1.com – calendrier 2027 (consulté le 30 déc. 2026)",
+   "url": "https://www.formula1.com/en/racing/2027"
+  },
   {
    "nom": "RaceFans – Ocon face à ses six coéquipiers en F1, 2016-2026 (28 déc. 2026)",
    "url": "https://www.racefans.net/2026/12/28/stats-how-ocon-measured-up-against-his-six-formula-1-team-mates-2016-26/"

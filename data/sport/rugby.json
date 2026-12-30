@@ -1,6 +1,6 @@
 {
  "top14": {
-  "maj": "29 décembre 2026, 6h – classement après la 13e journée (dimanche 27 décembre, saison 2026-2027), dernière journée jouée et fin de la phase aller ; aucun match de Top 14 le 28. Scores confirmés par le site de la LNR : Pau-Clermont 30-26, Perpignan-Lyon 17-15, Vannes-La Rochelle 32-30, Castres-Bordeaux-Bègles 17-45, Montpellier-Bayonne 27-13, Racing 92-Stade Français 37-39, Toulouse-Toulon 31-6. Classement selon le tableau de RugbyPass (13 matchs joués par chaque club). 14e journée le week-end du 2-3 janvier.",
+  "maj": "30 décembre 2026, 6h – classement après la 13e journée (dimanche 27 décembre, saison 2026-2027), dernière journée jouée et fin de la phase aller ; aucun match de Top 14 depuis (site de classement de la LNR inaccessible le 30 décembre). Scores confirmés par le site de la LNR : Pau-Clermont 30-26, Perpignan-Lyon 17-15, Vannes-La Rochelle 32-30, Castres-Bordeaux-Bègles 17-45, Montpellier-Bayonne 27-13, Racing 92-Stade Français 37-39, Toulouse-Toulon 31-6. Classement selon le tableau de RugbyPass (13 matchs joués par chaque club). 14e journée les 2 et 3 janvier : programme selon RugbyPass et Sport-Flash.",
   "classement": [
    {
     "pos": 1,
@@ -102,17 +102,42 @@
    }
   ],
   "prochaine": {
-   "journee": "14e journée de Top 14, week-end du 2-3 janvier 2027 (programme complet non vérifié ; La Rochelle-Pau et Bordeaux-Bègles-Perpignan le samedi 2 janvier selon RugbyPass) ; Coupes d'Europe (3e journée) les 9-10 janvier 2027",
+   "journee": "14e journée de Top 14, samedi 2 et dimanche 3 janvier 2027 (horaires en heure de Paris selon RugbyPass, convertis, et Sport-Flash) ; Coupes d'Europe (3e journée) les 9-10 janvier 2027",
    "matchs": [
     {
-     "date": "samedi 2 janvier, 14h30 (horaire selon RugbyPass, à confirmer)",
+     "date": "samedi 2 janvier, 14h30",
      "dom": "La Rochelle",
      "ext": "Pau"
     },
     {
-     "date": "samedi 2 janvier (horaire non vérifié)",
+     "date": "samedi 2 janvier, 16h35",
+     "dom": "Lyon",
+     "ext": "Racing 92"
+    },
+    {
+     "date": "samedi 2 janvier, 16h35",
+     "dom": "Clermont",
+     "ext": "Vannes"
+    },
+    {
+     "date": "samedi 2 janvier, 16h35",
+     "dom": "Stade Français",
+     "ext": "Castres"
+    },
+    {
+     "date": "samedi 2 janvier, 16h35 (RugbyPass ; Sport-Flash indique Perpignan-Bordeaux-Bègles à 16h30 : lieu à confirmer)",
      "dom": "Bordeaux-Bègles",
      "ext": "Perpignan"
+    },
+    {
+     "date": "samedi 2 janvier, 21h",
+     "dom": "Bayonne",
+     "ext": "Toulouse"
+    },
+    {
+     "date": "dimanche 3 janvier, 21h05",
+     "dom": "Toulon",
+     "ext": "Montpellier"
     },
     {
      "date": "samedi 9 janvier",
@@ -237,6 +262,30 @@
   "texte": "Le XV de France a remporté le premier Championnat des nations en battant l'Afrique du Sud 40-34 dimanche 29 novembre à Twickenham, selon Sky Sports et ABC News : menés après un retour sud-africain en seconde période, les Bleus l'ont emporté sur un essai de Théo Attissogbe dans le temps additionnel. Thomas Ramos a réussi quatre transformations et quatre pénalités, selon Sky Sports. Bilan des Bleus dans la compétition : six victoires et une défaite (34-32 en Nouvelle-Zélande en juillet). Prochaine échéance : le Tournoi des Six Nations 2027, que les Bleus, double tenants du titre, ouvriront le 6 février au Stade de France contre le pays de Galles, avant le Crunch à Twickenham le 14 février et une dernière journée à Dublin le 13 mars, selon le calendrier publié par Planet Rugby (heures de Paris converties depuis l'heure de Londres)."
  },
  "infos": [
+  {
+   "titre": "Vannes, 13e à mi-saison, vise la 12e place",
+   "texte": "Promu, le RC Vannes termine la phase aller à la 13e place, barragiste, avec 20 points et quatre victoires, contre 15 points et trois victoires au même stade de sa première saison, selon RugbyPass. Le club n'a gagné aucun match à l'extérieur et encaisse 29,8 points par match. Son objectif, finir 12e, passe notamment par deux réceptions de Perpignan (23 janvier) et Castres (20 février) : « Ce sont deux finales », estime Simon Augry.",
+   "source": {
+    "nom": "RugbyPass – bilan de la phase aller du RC Vannes (29 déc. 2026)",
+    "url": "https://www.rugbypass.com/fr/news/bilan-phase-aller-rc-vannes-top-14-2026/"
+   }
+  },
+  {
+   "titre": "Top 14 : trois talonneurs parmi les meilleurs marqueurs d'essais",
+   "texte": "À mi-saison, trois talonneurs figurent parmi les sept meilleurs marqueurs d'essais du Top 14, selon RugbyPass : Christopher Tolofua (Montpellier, 9 essais, dont huit sur maul), Julien Marchand (Toulouse, 8, dont un doublé contre Toulon lors de la 13e journée) et Lyam Akrab (Montpellier, 7). Le site attribue cette tendance au maul pénétrant.",
+   "source": {
+    "nom": "RugbyPass – les talonneurs, nouveaux meilleurs marqueurs d'essais du Top 14 (29 déc. 2026)",
+    "url": "https://www.rugbypass.com/fr/news/les-talonneurs-nouveaux-meilleurs-marqueurs-essais-du-top-14/"
+   }
+  },
+  {
+   "titre": "Louis Bielle-Biarrey a déposé la marque « LBB »",
+   "texte": "L'ailier de Bordeaux-Bègles Louis Bielle-Biarrey, 23 ans, a fait enregistrer la marque « LBB » auprès de l'INPI (dépôt le 27 novembre 2025, enregistrement le 24 avril 2026), pour des vêtements, chaussures, maroquinerie et équipements, rapporte RugbyPass. Sa société a aussi déposé deux modèles de casques de rugby en 2026. Il compte parmi ses partenaires Adidas, Tissot, Fulfil et Novo Nordisk, selon le site.",
+   "source": {
+    "nom": "RugbyPass – Bielle-Biarrey, une marque à 23 ans (29 déc. 2026)",
+    "url": "https://www.rugbypass.com/fr/news/bielle-biarrey-marque-lbb/"
+   }
+  },
   {
    "titre": "Racing 92 : 24 points à mi-saison, son plus faible total en Top 14",
    "texte": "Battu 39-37 par le Stade Français dans le derby, sur une pénalité de West dans la dernière minute, le Racing 92 compte 24 points à la mi-saison, son plus faible total à ce stade de l'histoire du Top 14, relève RugbyPass dans son bilan de la 13e journée. Le club francilien ne devance le 13e que de quatre points. Le site note aussi que le talonneur toulousain Julien Marchand, auteur d'un doublé face à Toulon, compte 8 essais, derrière le Montpelliérain Christopher Tolofua (9).",
@@ -567,6 +616,26 @@
   }
  ],
  "sources": [
+  {
+   "nom": "RugbyPass – bilan de la phase aller du RC Vannes (29 déc. 2026)",
+   "url": "https://www.rugbypass.com/fr/news/bilan-phase-aller-rc-vannes-top-14-2026/"
+  },
+  {
+   "nom": "RugbyPass – les talonneurs, nouveaux meilleurs marqueurs d'essais du Top 14 (29 déc. 2026)",
+   "url": "https://www.rugbypass.com/fr/news/les-talonneurs-nouveaux-meilleurs-marqueurs-essais-du-top-14/"
+  },
+  {
+   "nom": "RugbyPass – Bielle-Biarrey, une marque à 23 ans (29 déc. 2026)",
+   "url": "https://www.rugbypass.com/fr/news/bielle-biarrey-marque-lbb/"
+  },
+  {
+   "nom": "RugbyPass – calendrier des matchs du 1er au 3 janvier 2027 (consulté le 30 déc. 2026)",
+   "url": "https://www.rugbypass.com/fr/fixtures/2027-01-01/"
+  },
+  {
+   "nom": "Sport-Flash – Top 14, programme du samedi 2 janvier 2027 (consulté le 30 déc. 2026)",
+   "url": "https://www.sport-flash.com/sports/rugby/fr/calendar/2027-01-02/top-14-2026-2027"
+  },
   {
    "nom": "LNR – calendrier et résultats du Top 14, 13e journée (consulté le 29 déc. 2026)",
    "url": "https://top14.lnr.fr/calendrier-et-resultats"
@@ -940,5 +1009,5 @@
    "url": "https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures"
   }
  ],
- "maj": "29 décembre 2026"
+ "maj": "30 décembre 2026"
 }

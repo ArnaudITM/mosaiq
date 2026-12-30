@@ -1,5 +1,5 @@
 {
- "maj": "29 décembre 2026",
+ "maj": "30 décembre 2026",
  "competitions": [
   {
    "id": "ligue-1",
@@ -89,26 +89,8 @@
   {
    "id": "premier-league",
    "nom": "Premier League",
-   "journee": "18e journée (29-30 décembre 2026)",
+   "journee": "18e journée (fin, mercredi 30 décembre 2026)",
    "matchs": [
-    {
-     "date": "2026-12-29",
-     "heure": "20:30",
-     "dom": "Hull City",
-     "ext": "Leeds"
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "20:30",
-     "dom": "Tottenham",
-     "ext": "Brighton"
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "21:15",
-     "dom": "Everton",
-     "ext": "Man City"
-    },
     {
      "date": "2026-12-30",
      "heure": "20:30",
@@ -152,7 +134,7 @@
      "ext": "Chelsea"
     }
    ],
-   "note": "Aucun match de Premier League lundi 28 décembre, selon Maxifoot (classement mis à jour dimanche 27 décembre à 21 h 53, après Crystal Palace-Arsenal). Arsenal (38 points) compte quatre points d'avance sur Man City (34) et cinq sur Brighton (33) ; Fulham, Crystal Palace et Ipswich (13) occupent la zone de relégation. 18e journée mardi 29 et mercredi 30 décembre (heure de Paris), selon Maxifoot et Foot Mercato ; la 19e journée débute dès le vendredi 1er janvier avec Leeds-Everton (21 h), puis se poursuit le samedi 2 janvier (dont Arsenal-Ipswich et Liverpool-Coventry à 16 h), selon Maxifoot. Coupe de la Ligue : demi-finales Everton-Man City et Liverpool-Crystal Palace, aller le 11 janvier, retour le 1er février, selon Sports Illustrated."
+   "note": "Mardi 29 décembre, selon ESPN : Tottenham 1-1 Brighton, Hull 0-5 Leeds (doublé d'Anton Stach) et Everton 0-0 Man City. Arsenal (38 points, un match de moins) mène devant Man City (35) et Brighton (34) ; Leeds remonte à la 4e place (30). Fin de la 18e journée mercredi 30 décembre (heure de Paris), selon Maxifoot et Foot Mercato ; la 19e journée débute dès le vendredi 1er janvier avec Leeds-Everton (21 h), puis se poursuit le samedi 2 janvier (dont Arsenal-Ipswich et Liverpool-Coventry à 16 h), selon Maxifoot. Coupe de la Ligue : demi-finales Everton-Man City et Liverpool-Crystal Palace, aller le 11 janvier, retour le 1er février, selon Sports Illustrated."
   },
   {
    "id": "liga",
@@ -492,20 +474,28 @@
  ],
  "sources": [
   {
+   "nom": "ESPN – Tottenham 1-1 Brighton (29 déc. 2026)",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879186"
+  },
+  {
+   "nom": "ESPN – Hull City 0-5 Leeds United (29 déc. 2026)",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879190"
+  },
+  {
+   "nom": "ESPN – Everton 0-0 Manchester City (29 déc. 2026)",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879192"
+  },
+  {
+   "nom": "Foot Mercato – programme du mercredi 30 décembre 2026",
+   "url": "https://www.footmercato.net/live/2026-12-30"
+  },
+  {
    "nom": "Maxifoot – Premier League 2026-2027, 17e journée et programme de la 18e (27 déc. 2026, 21 h 53)",
    "url": "https://www.maxifoot.fr/resultat-premier-league-angleterre.htm"
   },
   {
-   "nom": "Foot Mercato – matchs du mardi 29 décembre 2026",
-   "url": "https://www.footmercato.net/live/2026-12-29"
-  },
-  {
    "nom": "Maxifoot – Premier League 2026-2027 : 17e journée et classement (26 déc. 2026, 22 h 58)",
    "url": "https://www.maxifoot.fr/resultat-premier-league-angleterre.htm"
-  },
-  {
-   "nom": "Foot Mercato – résultats du dimanche 27 décembre 2026",
-   "url": "https://www.footmercato.net/live/2026-12-27"
   },
   {
    "nom": "Foot01 – Coupe de France : le tirage au sort des 16es de finale (20 déc. 2026)",

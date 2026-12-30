@@ -3,7 +3,7 @@
  "nom": "Premier League",
  "pays": "Angleterre",
  "saison": "2026-27",
- "maj": "Classement au 28 décembre 2026, après la 17e journée (Boxing Day) complète : sept matchs le samedi 26 décembre selon Maxifoot, puis trois le dimanche 27 selon Foot Mercato (Coventry 1-3 Chelsea, Man United 2-0 Nottingham Forest, Crystal Palace 1-1 Arsenal) ; tous les clubs comptent 17 matchs. Classement recalculé à partir du tableau Maxifoot du 26 décembre et des scores du dimanche, cohérent avec Maxifoot (Arsenal 38 points, Chelsea 8e, Man United sorti de la zone de relégation) ; à points égaux, classement à la différence de buts puis aux buts marqués. Évolution complétée à la 17e journée. Buteurs : relevé Foot Mercato « mis à jour à 4 h 49 », sans date affichée, qui intègre le triplé de João Pedro et le but de Kai Havertz du 27 décembre ; à 5 buts, d'autres joueurs sont ex aequo. Passeurs : relevé Foot Mercato « mis à jour à 4 h 18 », sans date affichée, qui semble intégrer les passes du 27 décembre (Bruno Fernandes 5, Cole Palmer 4) ; Joško Gvardiol y est crédité de 6 passes, contre 7 dans le relevé précédent.",
+ "maj": "Classement au 30 décembre 2026, 18e journée en cours : trois matchs joués le mardi 29 décembre selon les feuilles de match d'ESPN et theScore — Tottenham 1-1 Brighton (Marmoush 4e ; Kostoulas 33e), Hull 0-5 Leeds (Calvert-Lewin 5e sur penalty, Justin 37e, Elvedi 40e, Stach 80e et 87e) et Everton 0-0 Man City. Ces six clubs comptent 18 matchs, les quatorze autres 17 ; les sept derniers matchs de la journée se jouent mercredi 30 décembre (Fulham-Arsenal, Aston Villa-Liverpool, Ipswich-Chelsea…). Classement recalculé à partir du tableau Maxifoot du 27 décembre (21 h 53) et de ces scores ; à points égaux, classement à la différence de buts puis aux buts marqués (Leeds 4e devant Liverpool, qui a un match de moins). Évolution non prolongée : la 18e journée n'est pas complète (série arrêtée à la 17e journée). Buteurs : relevé Foot Mercato antérieur aux matchs du 29 décembre, complété avec les buts de mardi pour les joueurs classés (Calvert-Lewin 11, Kostoulas 6) ; totaux d'Omar Marmoush et d'Anton Stach (doublé) non connus. Passeurs : relevé Foot Mercato antérieur au 29 décembre, non mis à jour (passes de mardi selon theScore : Sean Longstaff 2, Harry Wilson 1, totaux non connus).",
  "classement": [
   {
    "pos": 1,
@@ -20,29 +20,41 @@
   {
    "pos": 2,
    "club": "Man City",
-   "j": 17,
+   "j": 18,
    "g": 10,
-   "n": 4,
+   "n": 5,
    "p": 3,
    "bp": 34,
    "bc": 22,
-   "pts": 34,
-   "forme": "VNNVV"
+   "pts": 35,
+   "forme": "NNVVN"
   },
   {
    "pos": 3,
    "club": "Brighton",
-   "j": 17,
+   "j": 18,
    "g": 10,
-   "n": 3,
+   "n": 4,
    "p": 4,
-   "bp": 36,
-   "bc": 11,
-   "pts": 33,
-   "forme": "NNVVV"
+   "bp": 37,
+   "bc": 12,
+   "pts": 34,
+   "forme": "NVVVN"
   },
   {
    "pos": 4,
+   "club": "Leeds",
+   "j": 18,
+   "g": 8,
+   "n": 6,
+   "p": 4,
+   "bp": 27,
+   "bc": 14,
+   "pts": 30,
+   "forme": "VNVDV"
+  },
+  {
+   "pos": 5,
    "club": "Liverpool",
    "j": 17,
    "g": 8,
@@ -54,7 +66,7 @@
    "forme": "VDNVN"
   },
   {
-   "pos": 5,
+   "pos": 6,
    "club": "Aston Villa",
    "j": 17,
    "g": 7,
@@ -64,18 +76,6 @@
    "bc": 23,
    "pts": 28,
    "forme": "VNVVV"
-  },
-  {
-   "pos": 6,
-   "club": "Leeds",
-   "j": 17,
-   "g": 7,
-   "n": 6,
-   "p": 4,
-   "bp": 22,
-   "bc": 14,
-   "pts": 27,
-   "forme": "DVNVD"
   },
   {
    "pos": 7,
@@ -103,18 +103,6 @@
   },
   {
    "pos": 9,
-   "club": "Hull",
-   "j": 17,
-   "g": 6,
-   "n": 7,
-   "p": 4,
-   "bp": 23,
-   "bc": 17,
-   "pts": 25,
-   "forme": "NVVDN"
-  },
-  {
-   "pos": 10,
    "club": "Newcastle",
    "j": 17,
    "g": 7,
@@ -126,16 +114,28 @@
    "forme": "VDVVD"
   },
   {
+   "pos": 10,
+   "club": "Hull",
+   "j": 18,
+   "g": 6,
+   "n": 7,
+   "p": 5,
+   "bp": 23,
+   "bc": 22,
+   "pts": 25,
+   "forme": "VVDND"
+  },
+  {
    "pos": 11,
    "club": "Tottenham",
-   "j": 17,
+   "j": 18,
    "g": 6,
-   "n": 5,
+   "n": 6,
    "p": 6,
-   "bp": 18,
-   "bc": 17,
-   "pts": 23,
-   "forme": "NNDDV"
+   "bp": 19,
+   "bc": 18,
+   "pts": 24,
+   "forme": "NDDVN"
   },
   {
    "pos": 12,
@@ -151,6 +151,18 @@
   },
   {
    "pos": 13,
+   "club": "Everton",
+   "j": 18,
+   "g": 4,
+   "n": 7,
+   "p": 7,
+   "bp": 18,
+   "bc": 25,
+   "pts": 19,
+   "forme": "NDDDN"
+  },
+  {
+   "pos": 14,
    "club": "Nottingham Forest",
    "j": 17,
    "g": 4,
@@ -160,18 +172,6 @@
    "bc": 23,
    "pts": 18,
    "forme": "NNNVD"
-  },
-  {
-   "pos": 14,
-   "club": "Everton",
-   "j": 17,
-   "g": 4,
-   "n": 6,
-   "p": 7,
-   "bp": 18,
-   "bc": 25,
-   "pts": 18,
-   "forme": "DNDDD"
   },
   {
    "pos": 15,
@@ -253,13 +253,13 @@
    "buts": 16
   },
   {
-   "joueur": "Nicolas Jackson",
-   "club": "Aston Villa",
-   "buts": 10
-  },
-  {
    "joueur": "Dominic Calvert-Lewin",
    "club": "Leeds",
+   "buts": 11
+  },
+  {
+   "joueur": "Nicolas Jackson",
+   "club": "Aston Villa",
    "buts": 10
   },
   {
@@ -323,6 +323,11 @@
    "buts": 6
   },
   {
+   "joueur": "Charalampos Kostoulas",
+   "club": "Brighton",
+   "buts": 6
+  },
+  {
    "joueur": "Jean-Philippe Mateta",
    "club": "Crystal Palace",
    "buts": 5
@@ -340,11 +345,6 @@
   {
    "joueur": "Rayan Cherki",
    "club": "Man City",
-   "buts": 5
-  },
-  {
-   "joueur": "Charalampos Kostoulas",
-   "club": "Brighton",
    "buts": 5
   }
  ],
@@ -451,57 +451,22 @@
   }
  ],
  "derniere_journee": {
-  "label": "17e journée (26 et 27 décembre 2026)",
+  "label": "18e journée, en cours (matchs du mardi 29 décembre 2026 ; sept rencontres le mercredi 30)",
   "matchs": [
    {
-    "dom": "Aston Villa",
-    "ext": "Leeds",
-    "score": "2-0"
-   },
-   {
-    "dom": "Everton",
-    "ext": "Sunderland",
-    "score": "0-2"
-   },
-   {
-    "dom": "Fulham",
-    "ext": "Brighton",
-    "score": "0-4"
-   },
-   {
-    "dom": "Ipswich",
-    "ext": "Brentford",
-    "score": "0-0"
-   },
-   {
     "dom": "Tottenham",
-    "ext": "Bournemouth",
-    "score": "1-0"
+    "ext": "Brighton",
+    "score": "1-1"
    },
    {
     "dom": "Hull",
-    "ext": "Liverpool",
-    "score": "1-1"
+    "ext": "Leeds",
+    "score": "0-5"
    },
    {
-    "dom": "Newcastle",
+    "dom": "Everton",
     "ext": "Man City",
-    "score": "1-2"
-   },
-   {
-    "dom": "Coventry",
-    "ext": "Chelsea",
-    "score": "1-3"
-   },
-   {
-    "dom": "Man United",
-    "ext": "Nottingham Forest",
-    "score": "2-0"
-   },
-   {
-    "dom": "Crystal Palace",
-    "ext": "Arsenal",
-    "score": "1-1"
+    "score": "0-0"
    }
   ]
  },
@@ -638,43 +603,39 @@
  },
  "sources": [
   {
-   "nom": "Maxifoot – Premier League 2026-2027 : 17e journée (samedi) et classement (mis à jour le 26 déc. 2026 à 22 h 58)",
+   "nom": "ESPN – Tottenham 1-1 Brighton, feuille de match (29 déc. 2026)",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879186"
+  },
+  {
+   "nom": "ESPN – Hull City 0-5 Leeds United, feuille de match (29 déc. 2026)",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879190"
+  },
+  {
+   "nom": "theScore – Hull City 0-5 Leeds United (29 déc. 2026)",
+   "url": "https://www.thescore.com/epl/event/98438"
+  },
+  {
+   "nom": "ESPN – Everton 0-0 Manchester City, feuille de match (29 déc. 2026)",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879192"
+  },
+  {
+   "nom": "Maxifoot – Premier League 2026-2027 : classement après la 17e journée et programme de la 18e (mis à jour le 27 déc. 2026 à 21 h 53)",
    "url": "https://www.maxifoot.fr/resultat-premier-league-angleterre.htm"
   },
   {
-   "nom": "Maxifoot – Newcastle 1-2 Man City : Haaland buteur, City met la pression (26 déc. 2026)",
-   "url": "https://news.maxifoot.fr/angleterre/haland-buteur-city-met-la-pression-foot-470281.htm"
+   "nom": "Foot Mercato – classement Premier League 2026/2027",
+   "url": "https://www.footmercato.net/angleterre/premier-league/classement"
   },
   {
-   "nom": "Maxifoot – Hull 1-1 Liverpool (26 déc. 2026)",
-   "url": "https://news.maxifoot.fr/angleterre/liverpool-accroche-par-hull-foot-470280.htm"
+   "nom": "Foot Mercato – programme du mercredi 30 décembre 2026",
+   "url": "https://www.footmercato.net/live/2026-12-30"
   },
   {
-   "nom": "Maxifoot – Fulham 0-4 Brighton, Tottenham 1-0 Bournemouth (26 déc. 2026)",
-   "url": "https://news.maxifoot.fr/angleterre/brighton-deroule-tottenham-se-relance-foot-470277.htm"
-  },
-  {
-   "nom": "theScore – Aston Villa 2-0 Leeds (26 déc. 2026)",
-   "url": "https://www.thescore.com/epl/event/98433"
-  },
-  {
-   "nom": "Foot Mercato – résultats du dimanche 27 décembre 2026 (Coventry-Chelsea, Man United-Nottingham Forest, Crystal Palace-Arsenal)",
-   "url": "https://www.footmercato.net/live/2026-12-27"
-  },
-  {
-   "nom": "Maxifoot – Coventry 1-3 Chelsea : un triplé de João Pedro relance Chelsea (27 déc. 2026)",
-   "url": "https://news.maxifoot.fr/angleterre/un-triple-de-pedro-relance-chelsea-foot-470322.htm"
-  },
-  {
-   "nom": "Maxifoot – Man United 2-0 Nottingham Forest : Rashford buteur, Pochettino veut le garder (27 déc. 2026)",
-   "url": "https://www.maxifoot.fr/football/article-66990.htm"
-  },
-  {
-   "nom": "Foot Mercato – buteurs Premier League 2026/2027 (relevé « mis à jour à 4 h 49 »)",
+   "nom": "Foot Mercato – buteurs Premier League 2026/2027 (relevé du 29 déc. 2026, « mis à jour à 11 h 52 »)",
    "url": "https://www.footmercato.net/angleterre/premier-league/buteur"
   },
   {
-   "nom": "Foot Mercato – passeurs Premier League 2026/2027 (relevé « mis à jour à 4 h 18 »)",
+   "nom": "Foot Mercato – passeurs Premier League 2026/2027",
    "url": "https://www.footmercato.net/angleterre/premier-league/passeur"
   }
  ]
