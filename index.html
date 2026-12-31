@@ -1,7 +1,7 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta property="og:type" content="website"><meta property="og:site_name" content="Mosaiq"><meta property="og:locale" content="fr_FR"><meta property="og:url" content="https://mosaiq.news/"><meta property="og:title" content="Mosaiq, le monde à 7 h. Tous les regards."><meta property="og:description" content="Chaque matin avant 7 h, l'actualité du monde vue par des médias de plusieurs continents : géopolitique, France, Afrique, Outre-mer, économie, culture et sport."><meta property="og:image" content="https://mosaiq.news/partage.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Mosaiq</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Mosaiq — l'essentiel de l'actualité chaque matin, avec des regards croisés sur la géopolitique et un espace football détaillé.">
+<meta name="description" content="Chaque matin avant 7 h, l'actualité du monde vue par des médias de plusieurs continents : géopolitique, France, Afrique, Outre-mer, économie, culture et sport.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
 <style>
@@ -659,6 +659,31 @@ html.mm-open{overflow:hidden}
 .ds.today em{background:#fff;opacity:1!important}
 .tk-ev{padding:4px 0 8px}
 .tk-ev b{display:block;font-size:14px;line-height:1.3;margin-top:1px}
+/* ---------- lettre du matin : inscription ---------- */
+.lt-btn{display:inline-flex;align-items:center;gap:7px;align-self:center;font:700 13.5px var(--body);background:var(--c-fr);color:var(--surface);border-radius:999px;padding:8px 15px;text-decoration:none;white-space:nowrap}
+.lt-btn:hover{background:color-mix(in srgb,var(--c-fr) 86%,var(--ink))}
+.lt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 28px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:18px 0 6px}
+.lt h2{font-family:var(--display);font-weight:800;font-size:clamp(21px,2.6vw,26px);line-height:1.15;letter-spacing:-.01em;margin:0 0 6px;text-wrap:balance}
+.lt p{margin:0;font-size:15px;color:var(--soft)}
+.lt-form label{display:block;font-size:13.5px;font-weight:600;margin-bottom:6px}
+.lt-row{display:flex;gap:8px}
+.lt-form input[type=email]{flex:1;min-width:0;height:46px;font:16px var(--body);color:var(--ink);background:var(--bg);border:1px solid var(--faint);border-radius:10px;padding:0 13px}
+.lt-form button{flex:none;height:46px;font:700 15px var(--body);background:var(--c-fr);color:var(--surface);border:0;border-radius:10px;padding:0 18px;cursor:pointer}
+.lt-form button:hover{background:color-mix(in srgb,var(--c-fr) 86%,var(--ink))}
+.lt-form .lt-err{color:var(--neg);font-size:13.5px;font-weight:600;margin-top:7px}
+.lt-form .lt-err:empty{display:none}
+.lt-form .lt-legal{font-size:12.5px;margin-top:8px}
+.lt-form .lt-ok{display:flex;gap:8px;align-items:flex-start;font-weight:400;font-size:13.5px;color:var(--soft);margin:10px 0 0;cursor:pointer}.lt-ok input{width:18px;height:18px;margin:1px 0 0;flex:none;accent-color:var(--c-fr)}
+.lt-hp{position:absolute;left:-9999px}
+.lt-page{grid-template-columns:minmax(0,1fr);max-width:640px}
+.lt-list{margin:18px 0 0;padding:0;list-style:none;max-width:64ch}
+.lt-list li{padding:10px 0;border-top:1px solid var(--line);font-size:16px}
+.lt-list li:last-child{border-bottom:1px solid var(--line)}
+.lt-view{max-width:640px;margin-top:10px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#ECEEF2}
+.lt-demo{font-size:13px;font-weight:600;color:var(--soft);margin:0 0 10px}
+@media (max-width:760px){.lt{grid-template-columns:minmax(0,1fr);padding:16px}}
+@media (max-width:640px){.lt-btn{position:absolute;right:62px;top:10px;padding:7px 12px;font-size:13px}}
+@media (max-width:420px){.lt-row{flex-direction:column}.lt-form input[type=email]{flex:none;width:100%}}
 </style>
 
 <header class="mast"><div class="in">
@@ -669,10 +694,10 @@ html.mm-open{overflow:hidden}
 <nav class="rub" aria-label="Rubriques"><div class="in" id="nav"></div></nav>
 <main><div class="in" id="app"><p class="loading">Chargement de l'édition du jour…</p></div></main>
 <footer><div class="in">
-  <div><b>Mosaiq</b> · prototype. Les articles sont rédigés avec l'aide d'une IA à partir des sources citées sous chaque texte, puis signalés quand une information reste à confirmer.</div>
+  <div><b>Mosaiq</b>. Les articles sont rédigés avec l'aide d'une IA à partir des sources citées sous chaque texte, puis signalés quand une information reste à confirmer.</div>
   <div>Cartes, graphiques et illustrations réalisés par la rédaction. Aucune photo de presse n'est reproduite.</div>
   <div><b>mosaiq.news</b> · en ligne.</div>
-  <div class="foot-legal"><a href="#mentions">Mentions légales</a> · <a href="#confidentialite">Confidentialité</a> · <a href="#methode">Méthode et charte</a> · <a href="mailto:contact@mosaiq.news">contact@mosaiq.news</a></div>
+  <div class="foot-legal"><span id="foot-lettre"></span><a href="#mentions">Mentions légales</a> · <a href="#confidentialite">Confidentialité</a> · <a href="#methode">Méthode et charte</a> · <a href="mailto:contact@mosaiq.news">contact@mosaiq.news</a></div>
   <div><a href="https://forms.gle/qWJpvkBTS5HJeT7RA" target="_blank" rel="noopener" style="font-weight:700;color:var(--ink)">Donner mon avis sur le site (5 minutes) ↗</a></div>
 </div></footer>
 
@@ -1169,6 +1194,45 @@ if(PWA_HOST&&'serviceWorker' in navigator){window.addEventListener('load',functi
 
 
 function verifCount(){var e=state.current;return (e.articles||[]).filter(function(a){return a.a_verifier;}).length+(e.regions||[]).filter(function(b){return b.a_verifier;}).length;}
+/* ---------- lettre du matin et mesure d'audience : actives seulement si data/diffusion.json est rempli ---------- */
+var SRC=(function(){var s='';try{s=new URLSearchParams(location.search).get('utm_source')||'';}catch(e){}return s.toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,30)||'direct';})();
+function DIF(){return state.sp.dif||{};}
+function lettreCfg(){var l=DIF().lettre||{};var ok=/^https:\/\/[a-z0-9-]+\.sibforms\.com\/serve\/[\w-]+={0,2}$/i.test(l.action||'');return ok||l.demo?{action:ok?l.action:'',demo:!ok,heure:l.heure||'8 h',ouvertures:/^\w+$/.test(l.ouvertures||'')?l.ouvertures:''}:null;}
+function mesureCode(){var c=(DIF().mesure||{}).code||'';return /^[a-z0-9-]+$/.test(c)?c:'';}
+function stat(path,ev){var c=mesureCode();if(!c||navigator.webdriver||location.hostname!=='mosaiq.news')return;try{if(localStorage.getItem('mq-sans-mesure'))return;}catch(e){}
+  var q='?p='+encodeURIComponent(path)+'&t='+encodeURIComponent(document.title)+'&rnd='+Math.random().toString(36).slice(2,7)+(ev?'&e=true':'&r='+encodeURIComponent(stat.vu?'':document.referrer)+(stat.vu?'':'&q='+encodeURIComponent(location.search)));
+  if(!ev)stat.vu=true;var u='https://'+c+'.goatcounter.com/count'+q;if(!navigator.sendBeacon||!navigator.sendBeacon(u))new Image().src=u;}
+function lettreForm(id){var c=lettreCfg();return '<form class="lt-form" method="post" action="'+esc(c.action)+'" data-lieu="'+id+'" novalidate>'
+  +(c.demo?'<p class="lt-demo">Aperçu : ce formulaire n\'enregistre aucune adresse.</p>':'')
+  +'<label for="lt-'+id+'">Votre adresse e-mail</label><div class="lt-row"><input type="email" id="lt-'+id+'" name="EMAIL" autocomplete="email" inputmode="email" placeholder="prenom@exemple.fr" required aria-describedby="lt-e-'+id+' lt-l-'+id+'"><button type="submit">Recevoir la lettre</button></div>'
+  +'<input class="lt-hp" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true"><input type="hidden" name="locale" value="fr"><input type="hidden" name="html_type" value="simple">'
+  +'<p class="lt-err" id="lt-e-'+id+'" role="alert"></p>'+(c.ouvertures?'<label class="lt-ok"><input type="checkbox" name="'+c.ouvertures+'" value="1"> <span>J\'accepte que Mosaiq mesure mes ouvertures et mes clics, pour améliorer la lettre (facultatif)</span></label>':'')+'<p class="lt-legal" id="lt-l-'+id+'">Votre adresse sert uniquement à l\'envoi de la lettre. Vous vous désinscrivez en un clic. <a href="#confidentialite">Confidentialité</a></p></form>';}
+function lettreBloc(id){if(!lettreCfg())return '';return '<section class="lt" aria-label="Lettre du matin"><div><h2>Le monde à 7 h, dans votre boîte</h2><p>Chaque matin, l\'essentiel et un même événement lu depuis plusieurs régions du monde. Gratuit.</p></div>'+lettreForm(id)+'</section>';}
+function lettreInsere(html,h){if(!lettreCfg())return html;
+  if(h==='accueil'||h.indexOf('edition-')===0)return html.replace('</section>','</section>'+lettreBloc('une'));
+  return /^(a-|g-|suivi-|dossier$)/.test(h)?html+lettreBloc('fin'):html;}
+function pageLettre(){var c=lettreCfg();if(!c)return notFound();
+  return titleRow('une','var(--c-fr)','Gratuit · chaque matin','La lettre de Mosaiq')+'<p class="lede">Le monde vu de plusieurs endroits à la fois, à lire en cinq minutes avec le café.</p>'
+  +'<section class="lt lt-page">'+lettreForm('page')+'</section>'
+  +'<ul class="lt-list"><li><b>L\'essentiel</b> de la nuit et de la veille, en trois phrases.</li><li><b>Un sujet, plusieurs regards</b> : ce que disent les médias d\'Europe, d\'Afrique, du monde arabe ou d\'Asie.</li><li><b>L\'Afrique, les Outre-mer et les régions</b> traités comme le reste de l\'actualité.</li><li>Un envoi par jour, vers '+esc(c.heure)+', heure de Paris.</li></ul>'
+  +'<h2 style="margin:28px 0 0;font-family:var(--display)">La lettre d\'aujourd\'hui</h2><div class="lt-view" id="lt-view"><p style="padding:16px;margin:0;color:#5A6070">Chargement de la lettre…</p></div>';}
+function mountLettre(){var v=document.getElementById('lt-view');if(!v)return;
+  fetch('data/lettre.xml').then(function(r){if(!r.ok)throw 0;return r.text();}).then(function(t){var d=new DOMParser().parseFromString(t,'text/xml').querySelector('item > description');if(!d)throw 0;
+    var doc=new DOMParser().parseFromString(d.textContent,'text/html');[].forEach.call(doc.querySelectorAll('script,iframe,object,embed,link,base,form'),function(n){n.remove();});
+    [].forEach.call(doc.querySelectorAll('a[href]'),function(a){var m=/^https:\/\/mosaiq\.news\/[^#]*(#.*)$/.exec(a.getAttribute('href'));if(m)a.setAttribute('href',m[1]);});
+    [].forEach.call(doc.querySelectorAll('img[src^="https://mosaiq.news/"]'),function(i){i.setAttribute('src',i.getAttribute('src').slice(20));});
+    v.textContent='';var b=v.attachShadow?document.createElement('div'):v;if(b!==v){v.appendChild(b);b.attachShadow({mode:'open'}).innerHTML=doc.body.innerHTML;}else b.innerHTML=doc.body.innerHTML;
+  }).catch(function(){v.innerHTML='<p style="padding:16px;margin:0;color:#5A6070">La lettre du jour n\'a pas pu être affichée.</p>';});}
+function pageLettreMot(h){var ok=h==='lettre-confirmee';
+  return titleRow('une','var(--c-fr)','Lettre du matin',ok?'C\'est confirmé, à demain matin':'Vérifiez votre boîte mail')+'<p class="lede">'+(ok?'Votre inscription est active. La prochaine lettre part demain matin.':'Un message vient de vous être envoyé. Cliquez sur le lien qu\'il contient pour confirmer votre inscription. S\'il n\'arrive pas d\'ici quelques minutes, regardez dans les courriers indésirables.')+'</p>'
+  +(ok?'<p style="font-size:16px;max-width:64ch">Pour ne pas la manquer, ajoutez contact@mosaiq.news à vos contacts.</p>':'')+'<p><a href="#accueil" style="font-weight:700;color:var(--c-fr)">Lire l\'édition du jour →</a></p>';}
+document.addEventListener('submit',function(ev){var f=ev.target;if(!f.classList||!f.classList.contains('lt-form'))return;var i=f.elements.EMAIL,e=f.querySelector('.lt-err');i.value=i.value.trim();
+  if(!i.value||!i.checkValidity()){ev.preventDefault();e.textContent=i.value?'Cette adresse semble incomplète. Exemple : prenom@exemple.fr':'Indiquez votre adresse e-mail pour recevoir la lettre.';i.setAttribute('aria-invalid','true');i.focus();return;}
+  stat('inscription/'+f.getAttribute('data-lieu')+'/'+SRC,true);
+  if(lettreCfg().demo){ev.preventDefault();location.hash='#lettre-envoyee';}});
+document.addEventListener('input',function(ev){var f=ev.target.form;if(f&&f.classList.contains('lt-form')){f.querySelector('.lt-err').textContent='';ev.target.removeAttribute('aria-invalid');}});
+function lettreBouton(){var m=document.querySelector('.mast .in');if(!m||!lettreCfg()||m.querySelector('.lt-btn'))return;var a=document.createElement('a');a.className='lt-btn';a.href='#lettre';a.textContent='Recevoir la lettre';m.insertBefore(a,m.querySelector('.mm-btn'));}
+
 /* ---------- pages légales ---------- */
 function LG(){return state.sp.legal||{editeur:{},hebergeur:{},domaine:{},contact:'contact@mosaiq.news'};}
 function mailto(m){return '<a href="mailto:'+esc(m)+'">'+esc(m)+'</a>';}
@@ -1188,10 +1252,12 @@ function pageMentions(){var g=LG(),e=g.editeur||{},hb=g.hebergeur||{},dm=g.domai
   h+=lsec('Liens externes','<p>Mosaiq renvoie vers des sites tiers (médias, institutions, organisateurs). Il n\'exerce aucun contrôle sur leur contenu et n\'en est pas responsable.</p>');
   return legalWrap('mentions','Mentions légales','Qui édite Mosaiq, où il est hébergé et comment nous joindre.',h);}
 function pageConfidentialite(){var g=LG();
-  var h=lsec('En bref','<p><b>Mosaiq ne dépose aucun cookie, n\'utilise aucun outil de mesure d\'audience et n\'affiche aucune publicité.</b> Le site ne demande ni compte ni inscription.</p>');
+  var h=lsec('En bref','<p><b>Mosaiq ne dépose aucun cookie et n\'affiche aucune publicité'+(mesureCode()?'':', et n\'utilise aucun outil de mesure d\'audience')+'.</b> Le site se lit sans compte ni inscription.'+(lettreCfg()?' Seule la lettre du matin, facultative, demande une adresse e-mail.':'')+(mesureCode()?' Les visites sont comptées de façon anonyme, sans vous suivre d\'un site à l\'autre.':'')+'</p>');
   h+=lsec('Ce qui reste sur votre appareil','<p>Vos réglages « Mon Mosaiq » (rubriques, équipes suivies, ordre de la une) et le choix de masquer le bandeau d\'installation sont enregistrés uniquement dans le stockage local de votre navigateur. Ils ne nous sont jamais transmis. L\'application installée garde aussi une copie des pages en cache pour s\'ouvrir plus vite. Vous pouvez tout effacer avec le bouton « Réinitialiser » de Mon Mosaiq ou en vidant les données du site dans votre navigateur.</p>');
   h+=lsec('Ce que voient nos prestataires','<p><b>Hébergement.</b> Comme tout hébergeur, GitHub reçoit l\'adresse IP des visiteurs et les journaux techniques de connexion, qu\'il traite pour la sécurité du service selon sa propre <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">politique de confidentialité</a>. Ces données peuvent être traitées aux États-Unis.</p><p><b>Polices de caractères.</b> Les polices sont chargées depuis Google Fonts : votre navigateur contacte alors les serveurs de Google, qui reçoivent votre adresse IP.</p><p><b>Questionnaire.</b> Le questionnaire d\'avis est un formulaire Google Forms, facultatif et anonyme : seules les réponses que vous choisissez de donner sont recueillies.</p>');
-  h+=lsec('Vos droits','<p>Le responsable du traitement est l\'éditeur de Mosaiq. Conformément au RGPD et à la loi Informatique et libertés, vous pouvez demander l\'accès, la rectification ou l\'effacement des données qui vous concernent en écrivant à '+mailto(g.contact)+'. Vous pouvez aussi adresser une réclamation à la <a href="https://www.cnil.fr/fr/plaintes" target="_blank" rel="noopener">CNIL</a>.</p><p>Si Mosaiq propose un jour une lettre d\'information, l\'inscription sera volontaire, l\'adresse ne servira qu\'à l\'envoi et un lien de désinscription figurera dans chaque message. Cette page sera mise à jour avant tout changement.</p>');
+  if(lettreCfg())h+=lsec('La lettre du matin','<p><b>Ce qui est enregistré.</b> Votre adresse e-mail, la date de votre inscription et celle de votre confirmation. L\'inscription n\'est active qu\'après un clic dans le message de confirmation. La base légale est votre consentement.</p><p><b>À quoi cela sert.</b> À vous envoyer la lettre, et à rien d\'autre. Votre adresse n\'est ni vendue ni transmise à des annonceurs. '+(lettreCfg().ouvertures?'Vos ouvertures et vos clics ne sont mesurés que si vous avez coché la case prévue ; vous pouvez changer d\'avis à tout moment, sans vous désinscrire.':'Vos ouvertures et vos clics ne sont pas mesurés.')+' Les visites qui viennent de la lettre sont comptées de façon anonyme.</p><p><b>Qui la traite.</b> L\'envoi est confié à <a href="https://www.brevo.com/fr/legal/privacypolicy/" target="_blank" rel="noopener">Brevo</a> (Sendinblue SAS, Paris), qui agit pour notre compte.</p><p><b>Combien de temps.</b> Jusqu\'à votre désinscription, possible par le lien présent dans chaque lettre ou en écrivant à '+mailto(g.contact)+'. Nous gardons ensuite la seule preuve de votre inscription et de votre retrait pendant trois ans.</p>');
+  if(mesureCode())h+=lsec('La mesure d\'audience','<p>Mosaiq compte les pages vues avec <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener">GoatCounter</a> : page consultée, site ou réseau d\'où vient la visite, navigateur, langue et pays. Aucun cookie n\'est déposé et ces chiffres ne servent qu\'à nous. Votre adresse IP sert à déduire le pays et à ne pas compter deux fois la même visite ; elle n\'est pas enregistrée. Les serveurs sont en Finlande et en Allemagne.</p><p><button type="button" id="sans-mesure" class="mm-btn"></button></p>');
+  h+=lsec('Vos droits','<p>Le responsable du traitement est l\'éditeur de Mosaiq. Conformément au RGPD et à la loi Informatique et libertés, vous pouvez demander l\'accès, la rectification ou l\'effacement des données qui vous concernent en écrivant à '+mailto(g.contact)+'. Vous pouvez aussi adresser une réclamation à la <a href="https://www.cnil.fr/fr/plaintes" target="_blank" rel="noopener">CNIL</a>.</p>'+(lettreCfg()?'':'<p>Si Mosaiq propose un jour une lettre d\'information, l\'inscription sera volontaire, l\'adresse ne servira qu\'à l\'envoi et un lien de désinscription figurera dans chaque message. Cette page sera mise à jour avant tout changement.</p>')+'');
   return legalWrap('confidentialite','Confidentialité','Ce que Mosaiq sait de vous : presque rien, et c\'est voulu.',h);}
 function pageMethode(){var g=LG();
   var h=lsec('Ce que fait Mosaiq','<p>Chaque matin avant 7 heures, Mosaiq publie une édition qui résume l\'actualité de la veille et du jour : France et régions, Outre-mer, Afrique, géopolitique, économie, tech et sciences, culture et sport. L\'objectif est de donner les faits et de montrer comment différents médias les lisent, sans prendre parti.</p>');
@@ -1726,6 +1792,8 @@ function route(){if(audio.on&&window.speechSynthesis){speechSynthesis.cancel();a
     else if(['france','afrique','tech','eco','culture'].indexOf(h)>=0)html=pageRubrique(h);
     else if(h==='tesselles'){active='culture';html=pageTesselles();}
     else if(h==='agenda-culture'){active='culture';html='<a class="crumb" href="#culture">← Culture</a>'+titleRow('culture','var(--c-cul)',state.current.date_longue,'Agenda culturel')+'<p class="lede">Films, concerts, expositions, festivals et salons des deux prochaines semaines, en France, en Afrique et dans les Outre-mer.</p><div class="panel" style="margin-top:18px;max-width:820px">'+(cultureAgenda()||'<p>Pas de rendez-vous à venir.</p>')+'</div>';}
+    else if(h==='lettre'){active='';html=pageLettre();after=mountLettre;}
+    else if(h==='lettre-envoyee'||h==='lettre-confirmee'){active='';html=pageLettreMot(h);}
     else if(h==='verifier'){active='accueil';html=pageVerifier();}
     else if(h==='mentions'){active='';html=pageMentions();}
     else if(h==='confidentialite'){active='';html=pageConfidentialite();}
@@ -1760,7 +1828,11 @@ function route(){if(audio.on&&window.speechSynthesis){speechSynthesis.cancel();a
       else{active='accueil';html=notFound();}
       if(sp)html=sportNav(sp)+html;
     }
-    nav(active);app.innerHTML=html;if(after)after();mountFocus();mountGmaps();mountNets();mountZRows();applyGlossary(app);mountMarkets();mountAudio();window.scrollTo(0,0);var zt=document.querySelector('.ztabs a[aria-current]');if(zt&&zt.parentNode.scrollWidth>zt.parentNode.clientWidth)zt.parentNode.scrollLeft=zt.offsetLeft-zt.parentNode.clientWidth/2+zt.offsetWidth/2;
+    lettreBouton();var fl=document.getElementById('foot-lettre');if(fl)fl.innerHTML=lettreCfg()?'<a href="#lettre">Lettre du matin</a> · ':'';
+    nav(active);app.innerHTML=lettreInsere(html,h);if(after)after();
+    var h1=app.querySelector('h1');document.title=h==='accueil'||!h1?'Mosaiq, le monde à 7 h':h1.textContent+' · Mosaiq';
+    stat('/'+h);if(h==='lettre-confirmee')stat('inscription-confirmee',true);
+    var sm=document.getElementById('sans-mesure');if(sm){var smT=function(){var off=false;try{off=!!localStorage.getItem('mq-sans-mesure');}catch(e){}sm.textContent=off?'Compter à nouveau mes visites':'Ne pas compter mes visites';return off;};smT();sm.addEventListener('click',function(){try{if(smT())localStorage.removeItem('mq-sans-mesure');else localStorage.setItem('mq-sans-mesure','1');}catch(e){}smT();});}mountFocus();mountGmaps();mountNets();mountZRows();applyGlossary(app);mountMarkets();mountAudio();window.scrollTo(0,0);var zt=document.querySelector('.ztabs a[aria-current]');if(zt&&zt.parentNode.scrollWidth>zt.parentNode.clientWidth)zt.parentNode.scrollLeft=zt.offsetLeft-zt.parentNode.clientWidth/2+zt.offsetWidth/2;
   };
   if(ed){p=loadEdition(ed).then(function(e){state.current=e;});}
   else if(h.indexOf('edition-')===0){p=loadEdition(h.slice(8)).then(function(e){state.current=e;});}
@@ -1776,7 +1848,7 @@ getJSON('data/editions/index.json').then(function(ix){
   LEAGUES.forEach(function(l){jobs.push(opt('data/football/'+l.id+'.json',l.id,state.foot));});
   jobs.push(opt('data/football/calendrier.json','cal',state.sp),opt('data/football/transferts.json','tr',state.sp));
   ['nba','nfl','tennis','f1','rugby'].forEach(function(k){jobs.push(opt('data/sport/'+k+'.json',k,state.sp));});
-  [['dossier','dossier'],['glossaire','glo'],['marches','marches'],['agenda_eco','agenda'],['afrique_marches','afm'],['suivis','suivis'],['tesselles','tess'],['tech','tech'],['legal','legal'],['audio','audio']].forEach(function(k){jobs.push(opt('data/'+k[0]+'.json',k[1],state.sp));});
+  [['dossier','dossier'],['glossaire','glo'],['marches','marches'],['agenda_eco','agenda'],['afrique_marches','afm'],['suivis','suivis'],['tesselles','tess'],['tech','tech'],['legal','legal'],['diffusion','dif'],['audio','audio']].forEach(function(k){jobs.push(opt('data/'+k[0]+'.json',k[1],state.sp));});
   return Promise.all(jobs);
 }).then(function(r){state.current=r[0];route();window.addEventListener('hashchange',route);})
 .catch(function(){document.getElementById('app').innerHTML='<p class="loading">L\'édition du jour n\'a pas pu être chargée. Réessayez dans un instant.</p>';});
