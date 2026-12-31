@@ -1,7 +1,7 @@
 {
- "maj": "30 décembre 2026, 6h – Intersaison. ATP : classement du lundi 28 décembre 2026 (atptour.com consulté le 30 décembre) ; top 20 et points inchangés. WTA : wtatennis.com affiche désormais un classement « décembre 2026 » dont le top 20 et les points sont identiques à ceux relevés les 23-24 décembre ; Français du top 100 WTA au-delà de la 50e place non revérifiés. Aujourd'hui : finale du Six Kings Slam Djokovic-Musetti à Riyad (horaire non confirmé, résultat non connu à 6h). Nouveautés du 29 : Arthur Fils, arrivé à Sydney pour la United Cup, vise un premier quart de finale en Grand Chelem (Tennis Actu) ; nouvelle règle ATP 2027 sur les listes d'attente pour les joueurs inscrits en Challenger (Tennis Actu).",
+ "maj": "31 décembre 2026, 5h30 – Intersaison. ATP : classement du lundi 28 décembre 2026 (atptour.com consulté, date affichée « 2026.12.28 ») ; top 20 et points inchangés. WTA : wtatennis.com affiche toujours un classement « décembre 2026 » sans date précise, top 20 et points identiques ; Français du top 100 au-delà de la 50e place WTA et du top 100 ATP non revérifiés aujourd'hui (nationalités non affichées sur atptour.com). Nouveautés du 30 : Lorenzo Musetti remporte le Six Kings Slam face à Novak Djokovic 6-2, 5-7, 7-6 (4) ; Alcaraz bat Zverev 6-3, 6-1 pour la 3e place et rassure sur son genou droit ; programme de France-Grande-Bretagne à la United Cup (samedi 2 janvier dès 0h30, heure de Paris). La United Cup débute dans la nuit du 31 décembre au 1er janvier (heure de Paris).",
  "atp": {
-  "date": "28 décembre 2026 (classement publié par l'ATP, atptour.com consulté le 30 décembre ; intersaison : top 20 et points inchangés depuis le 14 décembre)",
+  "date": "28 décembre 2026 (dernier classement publié par l'ATP, date affichée sur atptour.com, consulté le 31 décembre ; intersaison : top 20 et points inchangés depuis le 14 décembre)",
   "top": [
    {
     "rang": 1,
@@ -126,7 +126,7 @@
   ]
  },
  "wta": {
-  "date": "décembre 2026 (classement de fin de saison ; wtatennis.com consulté le 30 décembre, date précise non affichée) ; top 20 et points identiques au relevé des 23-24 décembre",
+  "date": "décembre 2026 (classement de fin de saison ; wtatennis.com consulté le 31 décembre, date précise non affichée) ; top 20 et points identiques aux relevés des 23, 24 et 30 décembre",
   "top": [
    {
     "rang": 1,
@@ -380,7 +380,7 @@
     ]
    }
   ],
-  "groupes_note": "Groupes et têtes d'affiche selon Tennis Uptodate (12 nov. 2026) ; équipe de France (Fils, Parry, Jeanjean, Ferro, Blancaneaux, Guinard) et dates du groupe D selon la LTA (12 nov. 2026). Ordre des rencontres de groupe non vérifié. Dates des rencontres de la France selon TSN (programme sous réserve de modification). Horaires de la France selon Tennis Actu (28 déc. 2026) ; l'horaire de France-Australie diffère entre Tennis Actu et TSN.",
+  "groupes_note": "Groupes et têtes d'affiche selon Tennis Uptodate (12 nov. 2026) ; équipe de France (Fils, Parry, Jeanjean, Ferro, Blancaneaux, Guinard) et dates du groupe D selon la LTA (12 nov. 2026). Ordre des rencontres de groupe non vérifié. Dates des rencontres de la France selon TSN (programme sous réserve de modification). Horaires et ordre des matchs de la France selon Tennis Actu (30 déc. 2026) ; TSN indiquait un autre horaire pour France-Australie.",
   "qualifies": [],
   "remplacants": [],
   "programme": [
@@ -393,7 +393,9 @@
    {
     "date": "2-5 janvier",
     "matchs": [
-     "Groupe D à Sydney : France-Grande-Bretagne samedi 2 janvier à 0h30 heure de Paris (selon Tennis Actu), France-Australie mardi 5 janvier (7h30 heure de Paris selon Tennis Actu ; TSN indiquait 10h20 heure de Sydney, soit 0h20 à Paris : horaire à confirmer)"
+     "Groupe D à Sydney : France-Grande-Bretagne samedi 2 janvier à partir de 0h30 heure de Paris (Diane Parry-Emma Raducanu, puis Arthur Fils-Arthur Fery, puis double mixte), selon Tennis Actu",
+     "Australie-Grande-Bretagne dimanche 3 janvier à partir de 7h30 heure de Paris, selon Tennis Actu",
+     "France-Australie mardi 5 janvier à partir de 7h30 heure de Paris (Parry-Talia Gibson, puis Fils-Rinky Hijikata, puis double mixte), selon Tennis Actu"
     ]
    },
    {
@@ -416,7 +418,7 @@
    }
   ],
   "resultats": [],
-  "texte": "La saison officielle 2027 s'ouvrira avec la United Cup, épreuve mixte par équipes disputée du 1er au 10 janvier à Perth et Sydney par 18 nations, selon Tennis Actu, qui chiffre la dotation à au moins 12 397 025 dollars, en hausse de 590 335 dollars sur un an, avec jusqu'à 500 points de classement en jeu en simple. Emmenée par Arthur Fils (6e mondial) et Diane Parry, l'équipe de France, qui comprend aussi Léolia Jeanjean, Fiona Ferro, Geoffrey Blancaneaux et Manuel Guinard selon la LTA, affrontera dans le groupe D, à Sydney, la Grande-Bretagne d'Emma Raducanu samedi 2 janvier (0h30 heure de Paris) puis l'Australie le 5 janvier, selon Tennis Actu. Les vainqueurs de groupe et le meilleur deuxième de chaque ville vont en quarts ; demi-finales et finale ont lieu à Sydney les 9 et 10 janvier. Arrivé à Sydney, Arthur Fils, qui débutera face à Arthur Fery samedi 2 janvier à partir de 0h30 (heure de Paris), s'est fixé pour objectif d'atteindre pour la première fois les quarts de finale d'un Grand Chelem, selon Tennis Actu, qui cite des propos rapportés par So Tennis. D'ici là, la finale du Six Kings Slam oppose Novak Djokovic à Lorenzo Musetti ce mercredi 30 décembre à Riyad : lundi, Musetti a battu Carlos Alcaraz 6-4, 7-5 et Djokovic a dominé le numéro un mondial Alexander Zverev 6-3, 6-4, selon Tennis Uptodate et Tennis Actu."
+  "texte": "La saison officielle 2027 s'ouvre avec la United Cup, épreuve mixte par équipes disputée du 1er au 10 janvier à Perth et Sydney par 18 nations, selon Tennis Actu, qui chiffre la dotation à au moins 12 397 025 dollars, avec jusqu'à 500 points de classement en jeu en simple. Les premiers matchs à Perth ont lieu dans la nuit du 31 décembre au 1er janvier (heure de Paris), selon TSN. L'équipe de France (Arthur Fils, 6e mondial, Diane Parry, Léolia Jeanjean, Fiona Ferro, Geoffrey Blancaneaux, Manuel Guinard) affronte dans le groupe D, à Sydney, la Grande-Bretagne samedi 2 janvier à partir de 0h30 (heure de Paris) : Diane Parry ouvrira face à Emma Raducanu, puis Arthur Fils jouera Arthur Fery avant le double mixte, selon Tennis Actu. Les Bleus retrouveront l'Australie le mardi 5 janvier à partir de 7h30 (Parry-Talia Gibson, Fils-Rinky Hijikata). Les vainqueurs de groupe et le meilleur deuxième de chaque ville vont en quarts ; demi-finales et finale ont lieu à Sydney les 9 et 10 janvier. En parallèle, le WTA 500 de Brisbane débute le 3 janvier, avant l'Open d'Australie (17-31 janvier), que Jannik Sinner, opéré du genou, manquera. Mercredi à Riyad, Lorenzo Musetti a remporté le Six Kings Slam en battant Novak Djokovic 6-2, 5-7, 7-6 (4), selon Tennis Actu."
  },
  "calendrier": [
   {
@@ -433,12 +435,12 @@
   },
   {
    "dates": "27, 28 et 30 décembre 2026",
-   "nom": "Six Kings Slam (quarts le 27 : Zverev bat Ruud 7-6, 6-3, Musetti bat Medvedev 7-5, 6-3 ; demi-finales le 28 : Musetti bat Alcaraz 6-4, 7-5, Djokovic bat Zverev 6-3, 6-4 ; finale Djokovic-Musetti ce mercredi 30 décembre, résultat non connu à la mise à jour ; Sinner et Fritz forfait)",
+   "nom": "Six Kings Slam – victoire de Lorenzo Musetti en finale face à Novak Djokovic, 6-2, 5-7, 7-6 (4), le 30 décembre ; Carlos Alcaraz 3e (6-3, 6-1 contre Alexander Zverev)",
    "lieu": "Riyad (Arabie saoudite)",
    "type": "Exhibition"
   },
   {
-   "dates": "1er-10 janvier 2027 (France : groupe D, Sydney, 2 et 5 janvier ; Fils-Fery le 2 janvier à partir de 0h30, heure de Paris)",
+   "dates": "1er-10 janvier 2027 (France : groupe D, Sydney, 2 janvier dès 0h30 et 5 janvier dès 7h30, heure de Paris)",
    "nom": "United Cup",
    "lieu": "Perth et Sydney (Australie)",
    "type": "United Cup"
@@ -448,6 +450,12 @@
    "nom": "Brisbane International (WTA 500 ; Rybakina, Andreeva, Sabalenka, Swiatek, Pegula annoncées)",
    "lieu": "Brisbane (Australie)",
    "type": "WTA 500"
+  },
+  {
+   "dates": "4-10 janvier 2027",
+   "nom": "Challenger de Canberra (Corentin Moutet, Hugo Gaston, Giovanni Mpetshi Perricard annoncés)",
+   "lieu": "Canberra (Australie)",
+   "type": "Challenger"
   },
   {
    "dates": "11-16 janvier 2027",
@@ -464,11 +472,51 @@
  ],
  "infos": [
   {
-   "titre": "Six Kings Slam : finale Djokovic-Musetti ce mercredi à Riyad",
-   "texte": "Novak Djokovic et Lorenzo Musetti disputent ce mercredi 30 décembre la finale de l'exhibition Six Kings Slam à Riyad, selon Tennis Actu et Tennis Uptodate. Lundi en demi-finales, Musetti avait battu Carlos Alcaraz 6-4, 7-5 et Djokovic avait battu Alexander Zverev 6-3, 6-4. L'horaire de la finale n'était pas confirmé et aucun résultat n'était connu à 6h (heure de Paris).",
+   "titre": "Musetti remporte le Six Kings Slam face à Djokovic",
+   "texte": "Lorenzo Musetti a battu Novak Djokovic 6-2, 5-7, 7-6 (4) en 2h52 mercredi 30 décembre en finale du Six Kings Slam à Riyad, selon Tennis Actu. L'Italien de 24 ans, entré dans l'exhibition en remplacement d'Alex de Minaur, empoche 6 millions de dollars et succède à Jannik Sinner. Il menait 1-10 dans ses confrontations avec le Serbe avant ce match, selon le site. Aucun point ATP n'est attribué.",
    "source": {
-    "nom": "Tennis Actu – Six Kings Slam : Alcaraz battu, Djokovic affrontera Musetti en finale (29 déc. 2026)",
-    "url": "https://www.tennisactu.net/news-six-kings-slam-carlos-alcaraz-battu-djokovic-affrontera-musetti-en-finale-128966.html"
+    "nom": "Tennis Actu – Six Kings Slam : Musetti renverse Djokovic (30 déc. 2026)",
+    "url": "https://www.tennisactu.net/news-six-kings-slam-lorenzo-musetti-renverse-novak-djokovic-et-s-offre-le-jackpot-129003.html"
+   }
+  },
+  {
+   "titre": "Alcaraz finit 2026 par une victoire sur Zverev",
+   "texte": "Carlos Alcaraz a battu Alexander Zverev, numéro un mondial, 6-3, 6-1 mercredi dans le match pour la troisième place du Six Kings Slam, selon Tennis Actu. L'Espagnol jouait avec une genouillère, comme lors du Masters, et a voulu rassurer sur son état physique avant de défendre son titre à l'Open d'Australie.",
+   "source": {
+    "nom": "Tennis Actu – Alcaraz termine 2026 sur une note positive face à Zverev (30 déc. 2026)",
+    "url": "https://www.tennisactu.net/news-six-kings-slam-carlos-alcaraz-termine-2026-sur-une-note-positive-face-a-zverev-129000.html"
+   }
+  },
+  {
+   "titre": "Genou droit d'Alcaraz : son entourage se veut rassurant",
+   "texte": "Carlos Alcaraz souffre du genou droit depuis la fin de saison, selon la radio espagnole Cadena SER, citée par Tennis Actu ; son entourage se veut rassurant et le journaliste Pedro Fullana indique que sa préparation sera adaptée. Son départ pour Melbourne est prévu le 8 ou le 9 janvier et aucun forfait n'a été annoncé. L'Espagnol a dit qu'il n'hésiterait pas à faire l'impasse sur certains tournois en 2027 si son physique l'exigeait.",
+   "source": {
+    "nom": "Tennis Actu – Nouvelles précisions sur le genou de Carlos Alcaraz (30 déc. 2026)",
+    "url": "https://www.tennisactu.net/news-open-d-australie-de-nouvelles-precisions-sur-le-genou-de-carlos-alcaraz-128992.html"
+   }
+  },
+  {
+   "titre": "United Cup : Parry-Raducanu pour lancer France-Grande-Bretagne",
+   "texte": "Diane Parry affrontera Emma Raducanu samedi 2 janvier à 0h30 (heure de Paris) pour ouvrir France-Grande-Bretagne à Sydney, avant Arthur Fils-Arthur Fery puis le double mixte, selon Tennis Actu. Les Bleus joueront ensuite l'Australie le mardi 5 janvier à partir de 7h30 (Parry-Talia Gibson, Fils-Rinky Hijikata) ; Australie-Grande-Bretagne a lieu le 3 janvier.",
+   "source": {
+    "nom": "Tennis Actu – United Cup : la France face à la Grande-Bretagne samedi (30 déc. 2026)",
+    "url": "https://www.tennisactu.net/news-united-cup-la-france-face-a-la-grande-bretagne-samedi-horaires-et-diffusion-tv-128989.html"
+   }
+  },
+  {
+   "titre": "Moutet prépare les qualifications de Melbourne à Canberra",
+   "texte": "Corentin Moutet, 110e mondial après une saison 2026 perturbée par des douleurs au poignet, disputera le Challenger de Canberra (4-10 janvier) pour préparer les qualifications de l'Open d'Australie, ses premières en Grand Chelem depuis l'US Open 2022, selon Tennis Actu. Hugo Gaston et Giovanni Mpetshi Perricard sont aussi inscrits.",
+   "source": {
+    "nom": "Tennis Actu – Corentin Moutet va préparer les qualifs de Melbourne en Challenger (mis à jour le 30 déc. 2026)",
+    "url": "https://www.tennisactu.net/news-canberra-ch-corentin-moutet-va-preparer-les-qualifs-de-melbourne-en-challenger-128781.html"
+   }
+  },
+  {
+   "titre": "Open d'Australie : la liste des forfaits",
+   "texte": "Jannik Sinner (genou), Madison Keys, Matteo Berrettini (coude), Hanne Vandewinkel et Priscilla Hon ont déclaré forfait pour l'Open d'Australie, selon la liste tenue par Tennis Actu, mise à jour le 30 décembre ; Jack Draper et Eliot Spizzirri ont renoncé aux qualifications. João Fonseca, blessé au genou, reste inscrit, comme Taylor Fritz et Alex de Minaur.",
+   "source": {
+    "nom": "Tennis Actu – Open d'Australie : forfaits et grands absents (mis à jour le 30 déc. 2026)",
+    "url": "https://www.tennisactu.net/news-open-d-australie-la-liste-des-forfaits-et-grands-absents-de-melbourne-en-2027-128937.html"
    }
   },
   {
@@ -897,6 +945,30 @@
   }
  ],
  "sources": [
+  {
+   "nom": "Tennis Actu – Six Kings Slam : Musetti renverse Djokovic (30 déc. 2026)",
+   "url": "https://www.tennisactu.net/news-six-kings-slam-lorenzo-musetti-renverse-novak-djokovic-et-s-offre-le-jackpot-129003.html"
+  },
+  {
+   "nom": "Tennis Actu – Alcaraz termine 2026 sur une note positive face à Zverev (30 déc. 2026)",
+   "url": "https://www.tennisactu.net/news-six-kings-slam-carlos-alcaraz-termine-2026-sur-une-note-positive-face-a-zverev-129000.html"
+  },
+  {
+   "nom": "Tennis Actu – Nouvelles précisions sur le genou de Carlos Alcaraz (30 déc. 2026)",
+   "url": "https://www.tennisactu.net/news-open-d-australie-de-nouvelles-precisions-sur-le-genou-de-carlos-alcaraz-128992.html"
+  },
+  {
+   "nom": "Tennis Actu – United Cup : la France face à la Grande-Bretagne samedi (30 déc. 2026)",
+   "url": "https://www.tennisactu.net/news-united-cup-la-france-face-a-la-grande-bretagne-samedi-horaires-et-diffusion-tv-128989.html"
+  },
+  {
+   "nom": "Tennis Actu – Corentin Moutet va préparer les qualifs de Melbourne en Challenger (mis à jour le 30 déc. 2026)",
+   "url": "https://www.tennisactu.net/news-canberra-ch-corentin-moutet-va-preparer-les-qualifs-de-melbourne-en-challenger-128781.html"
+  },
+  {
+   "nom": "Tennis Actu – Open d'Australie : forfaits et grands absents (mis à jour le 30 déc. 2026)",
+   "url": "https://www.tennisactu.net/news-open-d-australie-la-liste-des-forfaits-et-grands-absents-de-melbourne-en-2027-128937.html"
+  },
   {
    "nom": "Tennis Actu – Six Kings Slam : Alcaraz battu, Djokovic affrontera Musetti en finale (29 déc. 2026)",
    "url": "https://www.tennisactu.net/news-six-kings-slam-carlos-alcaraz-battu-djokovic-affrontera-musetti-en-finale-128966.html"

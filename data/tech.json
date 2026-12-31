@@ -1,55 +1,55 @@
 {
- "maj": "30 décembre 2026",
+ "maj": "31 décembre 2026",
  "bourse": {
-  "date": "2026-12-29",
-  "note": "Clôtures du mardi 29 décembre : nouveau repli des grandes valeurs technologiques, mené par Alphabet (-1,59 %) et Nvidia (-1,23 % à 140,11 dollars), devant Meta (-0,97 %), Microsoft (-0,41 %), Apple (-0,10 %) et Amazon (-0,02 %). Cours de MarketAlleys (horodatés 29/12 à 21 h UTC), cohérents avec les clôtures du 28 décembre. TSMC (ADR) : clôture du 29 décembre non trouvée dans une source fiable au moment de l'édition.",
+  "date": "2026-12-30",
+  "note": "Clôtures du mercredi 30 décembre : nouvelle séance de repli pour la plupart des grandes valeurs technologiques, menée par Nvidia (-2,46 % à 136,67 dollars) et Meta (-2,34 %), devant Alphabet (-1,23 %), Apple (-1,00 %) et Amazon (-0,78 %) ; Microsoft termine quasi stable (+0,07 %). Cours de MarketAlleys (données Finnhub horodatées 30/12 à 21 h UTC), cohérents avec les clôtures du 29 décembre. TSMC (ADR) : clôture du 30 décembre non trouvée dans une source fiable au moment de l'édition (pages Yahoo Finance et Google Finance consultées périmées).",
   "titres": [
    {
     "nom": "Nvidia",
     "ticker": "NVDA",
-    "cours": 140.11,
+    "cours": 136.67,
     "devise": "USD",
-    "var": -1.23,
+    "var": -2.46,
     "capi": null
    },
    {
     "nom": "Apple",
     "ticker": "AAPL",
-    "cours": 343.4,
+    "cours": 339.98,
     "devise": "USD",
-    "var": -0.1,
+    "var": -1.0,
     "capi": null
    },
    {
     "nom": "Microsoft",
     "ticker": "MSFT",
-    "cours": 461.84,
+    "cours": 462.17,
     "devise": "USD",
-    "var": -0.41,
+    "var": 0.07,
     "capi": null
    },
    {
     "nom": "Alphabet",
     "ticker": "GOOGL",
-    "cours": 285.55,
+    "cours": 282.05,
     "devise": "USD",
-    "var": -1.59,
+    "var": -1.23,
     "capi": null
    },
    {
     "nom": "Amazon",
     "ticker": "AMZN",
-    "cours": 273.99,
+    "cours": 271.84,
     "devise": "USD",
-    "var": -0.02,
+    "var": -0.78,
     "capi": null
    },
    {
     "nom": "Meta",
     "ticker": "META",
-    "cours": 722.07,
+    "cours": 705.19,
     "devise": "USD",
-    "var": -0.97,
+    "var": -2.34,
     "capi": null
    },
    {
@@ -63,27 +63,12 @@
   ],
   "sources": [
    {
-    "nom": "MarketAlleys – Stocks, cours du 29/12/2026 (21 h UTC)",
+    "nom": "MarketAlleys – Stocks, cours du 30/12/2026 (21 h UTC, données Finnhub)",
     "url": "https://www.marketalleys.com/markets/stocks"
-   },
-   {
-    "nom": "Yahoo Finance – NVDA, cours en séance du 29/12/2026 à 15 h 19 EST (contrôle de cohérence)",
-    "url": "https://finance.yahoo.com/quote/NVDA/"
    }
   ]
  },
  "agenda": [
-  {
-   "date": "2026-12-30",
-   "titre": "Dernier jour du Chaos Communication Congress (40C3)",
-   "lieu": "Hambourg, Allemagne",
-   "theme": "cyber",
-   "texte": "Le 40e congrès du Chaos Computer Club, ouvert le 27 décembre au parc des expositions Hamburg Messe, s'achève le 30 décembre, selon les organisateurs.",
-   "source": {
-    "nom": "Chaos Computer Club – events.ccc.de",
-    "url": "https://events.ccc.de/"
-   }
-  },
   {
    "date": "2026-12-31",
    "titre": "Nigeria : clôture de l'appel develoPPP Ventures",
@@ -119,13 +104,13 @@
   },
   {
    "date": "2027-01-01",
-   "titre": "Nigeria : localisation obligatoire des données de paiement",
-   "lieu": "Lagos, Nigeria",
+   "titre": "La Lituanie prend la présidence du Conseil de l'UE",
+   "lieu": "Vilnius, Lituanie / Bruxelles",
    "theme": "regulation",
-   "texte": "Banques, fintechs, prestataires de paiement et banques de microfinance doivent traiter et conserver au Nigeria les données de paiement générées dans le pays ; la banque centrale exclut un report général mais examine les dossiers au cas par cas, selon Techpoint Africa.",
+   "texte": "Pour six mois, la présidence lituanienne veut notamment faire avancer le Digital Networks Act, le Cloud and AI Development Act, la révision du règlement sur la cybersécurité et les trilogues sur l'omnibus numérique, et préparer la position de l'UE pour la Conférence mondiale des radiocommunications 2027, selon le Real Instituto Elcano.",
    "source": {
-    "nom": "Techpoint Africa – CBN holds firm on January 1 payment data localisation deadline (23/12/2026)",
-    "url": "https://techpoint.africa/news/cbn-data-localisation-deadline/"
+    "nom": "Real Instituto Elcano – Prioridades en la agenda digital y económica de la presidencia lituana del Consejo de la UE (16/12/2026)",
+    "url": "https://www.realinstitutoelcano.org/comentarios/prioridades-en-la-agenda-digital-y-economica-de-la-presidencia-lituana-del-consejo-de-la-ue/"
    }
   },
   {
@@ -248,9 +233,46 @@
     "nom": "FourWeekMBA – CES 2027 runs Jan. 6-9",
     "url": "https://fourweekmba.com/ai-ces-2027-runs-jan-6-9-3-keynotes-on-day-one-with-times/"
    }
+  },
+  {
+   "date": "2027-01-11",
+   "titre": "Ouverture de la conférence santé de J.P. Morgan",
+   "lieu": "San Francisco, Californie, États-Unis",
+   "theme": "sante",
+   "texte": "La 45e J.P. Morgan Healthcare Conference se tient du 11 au 14 janvier à l'hôtel Westin St. Francis (programme principal sur invitation), avec en parallèle le Biotech Showcase du 11 au 13 janvier ; rachats, prix des médicaments et introductions en Bourse de biotechs figurent parmi les sujets attendus, selon Life Science Daily.",
+   "source": {
+    "nom": "Life Science Daily – JPM 2027 Preview (24/12/2026)",
+    "url": "https://lifesciencedaily.news/jpm-2027-preview/"
+   }
   }
  ],
  "modeles": [
+  {
+   "date": "2026-12-30",
+   "nom": "Qwen-Image-3.5",
+   "editeur": "Alibaba",
+   "pays": "Chine",
+   "type": "fermé",
+   "usage": "génération et retouche d'images",
+   "note": "Disponible uniquement par API (QwenCloud, Alibaba Cloud Model Studio), poids non publiés ; Alibaba affirme conserver la précision au pixel près sur plus de 100 retouches successives et une génération plus rapide que son prédécesseur, sans test indépendant ; tarifs internationaux de 0,012 dollar par image 1K et 0,024 dollar par image 2K, jusqu'à 60 % moins cher que Qwen-Image-3.0 selon Alibaba, d'après The Decoder ; nombre de paramètres non communiqué.",
+   "source": {
+    "nom": "The Decoder – Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits (30/12/2026)",
+    "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "nom": "SeedWorld 1.0 Preview",
+   "editeur": "ByteDance",
+   "pays": "Chine",
+   "type": "fermé",
+   "usage": "« modèle de monde » programmable pour créer des mondes interactifs en 4D",
+   "note": "Génère des scènes 3D évolutives avec physique, son et mémoire des objets, à partir d'un texte, d'une image, d'une vidéo, d'un croquis ou d'une forme 3D, pilotables au clavier, à la souris et en langage naturel ; ByteDance revendique la première place sur cinq tests publics et de meilleurs taux de réussite de robots réels entraînés dans SeedWorld ; accès sur invitation pour des entreprises partenaires, liste d'attente ouverte ; paramètres et prix non communiqués, selon The Decoder.",
+   "source": {
+    "nom": "The Decoder – Bytedance launches SeedWorld, a 'programmable world model' (30/12/2026)",
+    "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/"
+   }
+  },
   {
    "date": "2026-12-26",
    "nom": "Ling-3.3-flash",
@@ -327,32 +349,6 @@
    "source": {
     "nom": "The Decoder – Anthropic launches Claude Opus 5.6 and Sonnet 5.6 (21/12/2026)",
     "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "nom": "Gemini Helium",
-   "editeur": "Google DeepMind",
-   "pays": "États-Unis",
-   "type": "fermé",
-   "usage": "modèle à fort volume, agents et sous-agents",
-   "note": "Successeur de Gemini 4 Hydrogen : 1,50 dollar par million de jetons en entrée et 7,50 dollars en sortie, contexte d'un million de jetons, entrées texte, image, son et vidéo ; il égalerait le meilleur score d'Hydrogen avec plus de 40 % de jetons de sortie en moins et obtient 55 contre 50 à l'indice d'Artificial Analysis, selon Google ; déployé dans l'API, l'application Gemini et le mode IA de la recherche (abonnés Pro et Ultra).",
-   "source": {
-    "nom": "Google – Introducing Gemini Helium (18/12/2026)",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "nom": "Mistral 5 Nano et Mistral 5 Flash (préversion)",
-   "editeur": "Mistral AI",
-   "pays": "France",
-   "type": "ouvert",
-   "usage": "Nano pour l'efficacité, Flash pour les usages généraux",
-   "note": "Préversion à poids ouverts, selon le suivi de NoCode MBA ; licence à vérifier, tailles, résultats de tests et prix non communiqués par la source consultée.",
-   "source": {
-    "nom": "NoCode MBA – AI release tracker, décembre 2026",
-    "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
    }
   }
  ],
@@ -464,19 +460,6 @@
  ],
  "attendus": [
   {
-   "quand": "d'ici fin décembre",
-   "date_tri": "2026-12-31",
-   "titre": "Service commercial de robotaxis Zoox à Los Angeles",
-   "acteur": "Zoox (Amazon)",
-   "theme": "robotique",
-   "statut": "officiel",
-   "texte": "Zoox, déjà disponible sur l'application Uber à Las Vegas depuis le 16 novembre, dit prévoir le lancement d'un service commercial à Los Angeles cette année.",
-   "source": {
-    "nom": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/16/zoox-robotaxis-are-now-on-the-uber-app-in-las-vegas/"
-   }
-  },
-  {
    "quand": "début janvier",
    "date_tri": "2027-01-10",
    "titre": "Lancement du satellite météo européen Metop-SGB1",
@@ -529,6 +512,19 @@
    }
   },
   {
+   "quand": "31 janvier",
+   "date_tri": "2027-01-31",
+   "titre": "France : fermeture du réseau cuivre dans 2 097 communes",
+   "acteur": "Orange, Arcep",
+   "theme": "telecoms",
+   "statut": "officiel",
+   "texte": "Orange coupe l'ADSL et la téléphonie fixe classique dans les 2 097 communes du troisième lot et 64 communes du lot précédent, où la commercialisation avait cessé le 31 janvier 2026 ; d'autres lots suivront jusqu'en 2030, selon Selectra, qui cite l'Arcep.",
+   "source": {
+    "nom": "Selectra – Ce qui change en janvier 2027 : box, forfait, télé (26/12/2026)",
+    "url": "https://selectra.info/telecom/actualites/marche/ce-qui-change-janvier-2027-box-forfait-tele"
+   }
+  },
+  {
    "quand": "début 2027",
    "date_tri": "2027-03-31",
    "titre": "Starship : premier lancement depuis la Floride",
@@ -557,17 +553,6 @@
  ],
  "afrique_agenda": [
   {
-   "date": "2026-12-31",
-   "date_fin": null,
-   "titre": "develoPPP Ventures Égypte : clôture des candidatures",
-   "lieu": "Le Caire, Égypte",
-   "texte": "Les jeunes pousses technologiques égyptiennes à impact social ou environnemental, ayant levé au plus 2,15 millions de dollars, peuvent candidater jusqu'au 31 décembre à une subvention non dilutive de 107 000 dollars du programme allemand opéré avec Flat6Labs, selon Disrupt Africa.",
-   "source": {
-    "nom": "Disrupt Africa",
-    "url": "https://disruptafrica.com/2026/12/17/develoPPP-ventures-launches-in-egypt-with-flat6labs-offering-107k-in-non-dilutive-funding/"
-   }
-  },
-  {
    "date": "2027-01-01",
    "date_fin": null,
    "titre": "Botswana : nouvelles règles de partage des infrastructures télécoms",
@@ -576,6 +561,28 @@
    "source": {
     "nom": "Developing Telecoms",
     "url": "https://developingtelecoms.com/telecom-business/telecom-regulation/21331-botswana-updates-telecoms-infrastructure-sharing-guidelines-for-2027.html"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "date_fin": null,
+   "titre": "Nigeria : localisation obligatoire des données de paiement",
+   "lieu": "Lagos, Nigeria",
+   "texte": "Banques, fintechs, prestataires de paiement et banques de microfinance doivent traiter et conserver au Nigeria les données de paiement générées dans le pays ; la banque centrale exclut un report général mais examine les dossiers au cas par cas, selon Techpoint Africa.",
+   "source": {
+    "nom": "Techpoint Africa – CBN holds firm on January 1 payment data localisation deadline (23/12/2026)",
+    "url": "https://techpoint.africa/news/cbn-data-localisation-deadline/"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "date_fin": null,
+   "titre": "Tanzanie : paiement électronique obligatoire dans le tourisme",
+   "lieu": "Dar es Salaam, Tanzanie",
+   "texte": "En application du décret n° 158C, entré en vigueur en juillet avec six mois de mise en conformité, les opérateurs touristiques ne pourront plus accepter que des paiements électroniques (cartes, portefeuilles et paiements mobiles, virements) ; les voyagistes redoutent les faiblesses de la couverture internet sur certains sites, selon We Are Tech Africa.",
+   "source": {
+    "nom": "We Are Tech Africa – Tanzanie : le tourisme amorce sa transition vers le paiement numérique dès janvier 2027 (30/12/2026)",
+    "url": "https://www.wearetech.africa/fr/fils/actualites/gestion-publique/tanzanie-le-tourisme-amorce-sa-transition-vers-le-paiement-numerique-des-janvier-2027"
    }
   },
   {
@@ -598,17 +605,6 @@
    "source": {
     "nom": "Opportunity Desk – Africa AiPreneur Prize 2027 (18/12/2026)",
     "url": "https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027/"
-   }
-  },
-  {
-   "date": "2027-01-27",
-   "date_fin": null,
-   "titre": "Rwanda : entrée en vigueur de la portabilité des numéros mobiles",
-   "lieu": "Kigali, Rwanda",
-   "texte": "Les clients de MTN Rwanda, Airtel Rwanda et KTRN pourront changer d'opérateur sans changer de numéro ni de portefeuille de mobile money ; un retour est possible sous sept jours, selon Developing Telecoms.",
-   "source": {
-    "nom": "Developing Telecoms",
-    "url": "https://www.developingtelecoms.com/telecom-business/telecom-regulation/21339-rwanda-to-launch-mobile-number-and-wallet-portability-next-month.html"
    }
   }
  ]

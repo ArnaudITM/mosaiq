@@ -1,5 +1,5 @@
 {
- "maj": "Mise à jour du mercredi 30 décembre 2026 au matin (Paris) : séance du mardi 29 décembre ajoutée (réouverture de la Bourse de Londres après Noël). CAC 40 à 8 396,09 points (−0,06 %, fin d'une série de sept séances de hausse), niveau affiché par Trading Economics et repris par les bandeaux de cotation d'ABC Bourse et d'Idéal Investisseur relevés après la clôture (une brève de Trading Economics évoque toutefois une clôture à 8 403 points, +0,02 %) ; S&P 500 à 7 393,40 (−0,3 %), Nasdaq Composite à 24 936,33 (−0,6 %) et Dow Jones à 50 455,94 (−0,1 %), selon AP (via La Nación) ; EUR/USD : cours de référence BCE du 29 décembre à 1,0662 (contre 1,0677 le 28). Fenêtre depuis le 1er décembre (20 séances).",
+ "maj": "Mise à jour du jeudi 31 décembre 2026 au matin (Paris) : séance du mercredi 30 décembre ajoutée. CAC 40 à 8 405,01 points (+8,92 points, +0,11 %), selon Trading Economics (cours CFD ; brève : clôture à 8 405 points) ; S&P 500 à 7 331,44 (−0,84 %), Nasdaq Composite à 24 729,82 (−0,83 %) et Dow Jones à 49 962,51 (−0,98 %, −493,43 points), selon CEO Economy, troisième séance de baisse consécutive à Wall Street après la publication du compte rendu de la Fed, qui laisse entrevoir de nouvelles hausses de taux selon Trading Economics ; EUR/USD : cours de référence BCE du 30 décembre à 1,0597 (contre 1,0662 le 29). Fenêtre depuis le 1er décembre (21 séances).",
  "frequence": "quotidienne",
  "series": [
   {
@@ -86,6 +86,10 @@
     [
      "2026-12-29",
      8396.09
+    ],
+    [
+     "2026-12-30",
+     8405.01
     ]
    ]
   },
@@ -173,6 +177,10 @@
     [
      "2026-12-29",
      7393.4
+    ],
+    [
+     "2026-12-30",
+     7331.44
     ]
    ]
   },
@@ -260,6 +268,10 @@
     [
      "2026-12-29",
      24936.33
+    ],
+    [
+     "2026-12-30",
+     24729.82
     ]
    ]
   },
@@ -348,11 +360,15 @@
     [
      "2026-12-29",
      1.0662
+    ],
+    [
+     "2026-12-30",
+     1.0597
     ]
    ]
   }
  ],
- "absent": "La valeur EUR/USD du 3/12 (1,0827) et celle du 16/12 (1,0704) sont déduites du cours inverse publié par Euro-rates.info (précision d'environ 0,0001). Clôture du CAC 40 du 29/12 : 8 396,09 points (−5,07 points) selon le tableau de Trading Economics et les bandeaux d'ABC Bourse (relevé à 18 h 08 UTC) et d'Idéal Investisseur ; la brève de Trading Economics du même jour indique 8 403 points (+0,02 %) ; pages Boursorama (cours et historique) inaccessibles le 30/12. Brent non fourni en série quotidienne (voir la page Afrique · marchés).",
+ "absent": "La valeur EUR/USD du 3/12 (1,0827) et celle du 16/12 (1,0704) sont déduites du cours inverse publié par Euro-rates.info (précision d'environ 0,0001). Clôture du CAC 40 du 29/12 : 8 396,09 points selon Trading Economics, ABC Bourse et Idéal Investisseur (une brève de Trading Economics indiquait 8 403 points) ; celle du 30/12 (8 405,01) provient du seul tableau de Trading Economics (cours CFD, cohérent avec sa brève : 8 405 points, +0,11 %), les pages Boursorama étant de nouveau inaccessibles le 31/12 : à confirmer. Clôtures américaines du 30/12 tirées de CEO Economy (cohérentes avec les variations du tableau de Trading Economics : −61,96 points pour le S&P 500, −493,43 pour le Dow) ; une brève de Trading Economics donne toutefois le Dow à 50 021 points (−435 points, −0,86 %). Brent non fourni en série quotidienne (voir la page Afrique · marchés).",
  "sources": [
   {
    "nom": "Boursorama – CAC 40, clôture du 28/12/2026 (8 401,16)",
@@ -812,6 +828,22 @@
   },
   {
    "nom": "BCE – cours de référence du 29/12/2026 (USD 1,0662, ZAR 19,0686)",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+  },
+  {
+   "nom": "Trading Economics – CAC 40, séance du 30/12/2026 (8 405,01, +0,11 %)",
+   "url": "https://tradingeconomics.com/france/stock-market"
+  },
+  {
+   "nom": "CEO Economy – S&P 500 falls 0.84% to 7,331.44 as major indexes log third straight losing session (30/12/2026)",
+   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-30"
+  },
+  {
+   "nom": "Trading Economics – Wall Street, séance du 30/12/2026 (« US Stocks Fall Further »)",
+   "url": "https://tradingeconomics.com/united-states/stock-market"
+  },
+  {
+   "nom": "BCE – cours de référence du 30/12/2026 (USD 1,0597, ZAR 19,0109)",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
   }
  ]

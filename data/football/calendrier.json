@@ -1,5 +1,5 @@
 {
- "maj": "30 décembre 2026",
+ "maj": "31 décembre 2026",
  "competitions": [
   {
    "id": "ligue-1",
@@ -89,52 +89,70 @@
   {
    "id": "premier-league",
    "nom": "Premier League",
-   "journee": "18e journée (fin, mercredi 30 décembre 2026)",
+   "journee": "19e journée (1er-3 janvier 2027)",
    "matchs": [
     {
-     "date": "2026-12-30",
-     "heure": "20:30",
-     "dom": "Coventry",
-     "ext": "Brentford"
+     "date": "2027-01-01",
+     "heure": "21:00",
+     "dom": "Leeds",
+     "ext": "Everton"
     },
     {
-     "date": "2026-12-30",
-     "heure": "20:30",
-     "dom": "Crystal Palace",
-     "ext": "Bournemouth"
+     "date": "2027-01-02",
+     "heure": "13:30",
+     "dom": "Brighton",
+     "ext": "Man United"
     },
     {
-     "date": "2026-12-30",
-     "heure": "20:30",
-     "dom": "Fulham",
-     "ext": "Arsenal"
+     "date": "2027-01-02",
+     "heure": "16:00",
+     "dom": "Arsenal",
+     "ext": "Ipswich"
     },
     {
-     "date": "2026-12-30",
-     "heure": "20:30",
-     "dom": "Man United",
-     "ext": "Sunderland"
+     "date": "2027-01-02",
+     "heure": "16:00",
+     "dom": "Brentford",
+     "ext": "Crystal Palace"
     },
     {
-     "date": "2026-12-30",
-     "heure": "20:30",
-     "dom": "Newcastle",
-     "ext": "Nottingham Forest"
+     "date": "2027-01-02",
+     "heure": "16:00",
+     "dom": "Liverpool",
+     "ext": "Coventry"
     },
     {
-     "date": "2026-12-30",
-     "heure": "21:15",
-     "dom": "Aston Villa",
-     "ext": "Liverpool"
+     "date": "2027-01-02",
+     "heure": "16:00",
+     "dom": "Nottingham Forest",
+     "ext": "Fulham"
     },
     {
-     "date": "2026-12-30",
-     "heure": "21:15",
-     "dom": "Ipswich",
-     "ext": "Chelsea"
+     "date": "2027-01-02",
+     "heure": "16:00",
+     "dom": "Sunderland",
+     "ext": "Hull"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "18:30",
+     "dom": "Bournemouth",
+     "ext": "Aston Villa"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "15:00",
+     "dom": "Chelsea",
+     "ext": "Newcastle"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "17:30",
+     "dom": "Man City",
+     "ext": "Tottenham"
     }
    ],
-   "note": "Mardi 29 décembre, selon ESPN : Tottenham 1-1 Brighton, Hull 0-5 Leeds (doublé d'Anton Stach) et Everton 0-0 Man City. Arsenal (38 points, un match de moins) mène devant Man City (35) et Brighton (34) ; Leeds remonte à la 4e place (30). Fin de la 18e journée mercredi 30 décembre (heure de Paris), selon Maxifoot et Foot Mercato ; la 19e journée débute dès le vendredi 1er janvier avec Leeds-Everton (21 h), puis se poursuit le samedi 2 janvier (dont Arsenal-Ipswich et Liverpool-Coventry à 16 h), selon Maxifoot. Coupe de la Ligue : demi-finales Everton-Man City et Liverpool-Crystal Palace, aller le 11 janvier, retour le 1er février, selon Sports Illustrated."
+   "note": "18e journée terminée mercredi 30 décembre, selon Foot Mercato : Arsenal s'est imposé 2-1 à Fulham (Bassey ; Hincapié, Tzolis) et compte 41 points, six de plus que Man City (35) ; Liverpool a gagné 5-2 à Aston Villa et remonte à la 4e place (33 points), derrière Brighton (34) ; Chelsea a battu Ipswich 4-0 (doublé de Moisés Caicedo). Programme de la 19e journée selon Maxifoot (vendredi et samedi) et les fiches de match d'ESPN (dimanche 3 janvier : Chelsea-Newcastle et Man City-Tottenham), horaires convertis à l'heure de Paris. Coupe de la Ligue : demi-finales Everton-Man City et Liverpool-Crystal Palace, aller le 11 janvier, retour le 1er février, selon Sports Illustrated."
   },
   {
    "id": "liga",
@@ -474,28 +492,20 @@
  ],
  "sources": [
   {
-   "nom": "ESPN – Tottenham 1-1 Brighton (29 déc. 2026)",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401879186"
-  },
-  {
-   "nom": "ESPN – Hull City 0-5 Leeds United (29 déc. 2026)",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401879190"
-  },
-  {
-   "nom": "ESPN – Everton 0-0 Manchester City (29 déc. 2026)",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401879192"
-  },
-  {
-   "nom": "Foot Mercato – programme du mercredi 30 décembre 2026",
+   "nom": "Foot Mercato – résultats du mercredi 30 décembre 2026",
    "url": "https://www.footmercato.net/live/2026-12-30"
   },
   {
-   "nom": "Maxifoot – Premier League 2026-2027, 17e journée et programme de la 18e (27 déc. 2026, 21 h 53)",
+   "nom": "Maxifoot – Premier League 2026-2027 : classement et programme de la 19e journée (29 déc. 2026, 23 h 08)",
    "url": "https://www.maxifoot.fr/resultat-premier-league-angleterre.htm"
   },
   {
-   "nom": "Maxifoot – Premier League 2026-2027 : 17e journée et classement (26 déc. 2026, 22 h 58)",
-   "url": "https://www.maxifoot.fr/resultat-premier-league-angleterre.htm"
+   "nom": "ESPN – Chelsea-Newcastle, 3 janv. 2027 (fiche de match)",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879183"
+  },
+  {
+   "nom": "ESPN – Manchester City-Tottenham, 3 janv. 2027 (fiche de match)",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879180"
   },
   {
    "nom": "Foot01 – Coupe de France : le tirage au sort des 16es de finale (20 déc. 2026)",

@@ -1,6 +1,6 @@
 {
  "top14": {
-  "maj": "30 décembre 2026, 6h – classement après la 13e journée (dimanche 27 décembre, saison 2026-2027), dernière journée jouée et fin de la phase aller ; aucun match de Top 14 depuis (site de classement de la LNR inaccessible le 30 décembre). Scores confirmés par le site de la LNR : Pau-Clermont 30-26, Perpignan-Lyon 17-15, Vannes-La Rochelle 32-30, Castres-Bordeaux-Bègles 17-45, Montpellier-Bayonne 27-13, Racing 92-Stade Français 37-39, Toulouse-Toulon 31-6. Classement selon le tableau de RugbyPass (13 matchs joués par chaque club). 14e journée les 2 et 3 janvier : programme selon RugbyPass et Sport-Flash.",
+  "maj": "31 décembre 2026, 5h30 – classement après la 13e journée (dimanche 27 décembre, saison 2026-2027), dernière journée jouée et fin de la phase aller ; aucun match de Top 14 depuis (site de classement de la LNR inaccessible le 31 décembre). Classement selon le tableau de RugbyPass (13 matchs joués par chaque club). 14e journée les 2 et 3 janvier : programme selon RugbyPass et Sport-Flash ; horaire de Bayonne-Toulouse à confirmer (la page du match sur RugbyPass affiche des fuseaux contradictoires).",
   "classement": [
    {
     "pos": 1,
@@ -130,7 +130,7 @@
      "ext": "Perpignan"
     },
     {
-     "date": "samedi 2 janvier, 21h",
+     "date": "samedi 2 janvier, 21h (RugbyPass, 20h heure de Londres ; la page du match affiche aussi « 14h » sans fuseau clair : à confirmer)",
      "dom": "Bayonne",
      "ext": "Toulouse"
     },
@@ -262,6 +262,22 @@
   "texte": "Le XV de France a remporté le premier Championnat des nations en battant l'Afrique du Sud 40-34 dimanche 29 novembre à Twickenham, selon Sky Sports et ABC News : menés après un retour sud-africain en seconde période, les Bleus l'ont emporté sur un essai de Théo Attissogbe dans le temps additionnel. Thomas Ramos a réussi quatre transformations et quatre pénalités, selon Sky Sports. Bilan des Bleus dans la compétition : six victoires et une défaite (34-32 en Nouvelle-Zélande en juillet). Prochaine échéance : le Tournoi des Six Nations 2027, que les Bleus, double tenants du titre, ouvriront le 6 février au Stade de France contre le pays de Galles, avant le Crunch à Twickenham le 14 février et une dernière journée à Dublin le 13 mars, selon le calendrier publié par Planet Rugby (heures de Paris converties depuis l'heure de Londres)."
  },
  "infos": [
+  {
+   "titre": "Bayonne compte sur Capilla, futur Toulousain, face au champion",
+   "texte": "Bayonne espère aligner le troisième ligne Esteban Capilla, qui rejoindra Toulouse en fin de saison, samedi contre le Stade Toulousain, selon RugbyPass : il n'a plus joué depuis la victoire du XV de France sur l'Argentine le 21 novembre. Alexandre Fischer revient d'une commotion, mais l'Aviron reste privé notamment de son capitaine Arthur Iturria (genou, au moins jusqu'à fin janvier) et de Mateo Carreras (épaule, trois à cinq mois).",
+   "source": {
+    "nom": "RugbyPass – Bayonne compte sur Esteban Capilla face à Toulouse (30 déc. 2026)",
+    "url": "https://www.rugbypass.com/fr/news/bayonne-compte-bien-sur-son-futur-toulousain-esteban-capilla-pour-se-payer-le-champion/"
+   }
+  },
+  {
+   "titre": "UBB : retour possible de Page-Relo contre Perpignan",
+   "texte": "Le demi de mêlée international italien Martin Page-Relo, absent depuis mi-octobre (épaule), pourrait faire son retour samedi lors de la réception de Perpignan, selon RugbyPass. Cameron Woki et Ben Tameifuna, ménagés mercredi, « seront là lors de la prochaine séance », a indiqué Yannick Bru ; Jefferson Poirot est forfait et Louis Bielle-Biarrey (péroné) reste indisponible.",
+   "source": {
+    "nom": "RugbyPass – UBB : un revenant attendu pour la réception de Perpignan (30 déc. 2026)",
+    "url": "https://www.rugbypass.com/fr/news/ubb-un-revenant-attendu-pour-la-reception-de-perpignan/"
+   }
+  },
   {
    "titre": "Vannes, 13e à mi-saison, vise la 12e place",
    "texte": "Promu, le RC Vannes termine la phase aller à la 13e place, barragiste, avec 20 points et quatre victoires, contre 15 points et trois victoires au même stade de sa première saison, selon RugbyPass. Le club n'a gagné aucun match à l'extérieur et encaisse 29,8 points par match. Son objectif, finir 12e, passe notamment par deux réceptions de Perpignan (23 janvier) et Castres (20 février) : « Ce sont deux finales », estime Simon Augry.",
@@ -616,6 +632,14 @@
   }
  ],
  "sources": [
+  {
+   "nom": "RugbyPass – Bayonne compte sur Esteban Capilla face à Toulouse (30 déc. 2026)",
+   "url": "https://www.rugbypass.com/fr/news/bayonne-compte-bien-sur-son-futur-toulousain-esteban-capilla-pour-se-payer-le-champion/"
+  },
+  {
+   "nom": "RugbyPass – UBB : un revenant attendu pour la réception de Perpignan (30 déc. 2026)",
+   "url": "https://www.rugbypass.com/fr/news/ubb-un-revenant-attendu-pour-la-reception-de-perpignan/"
+  },
   {
    "nom": "RugbyPass – bilan de la phase aller du RC Vannes (29 déc. 2026)",
    "url": "https://www.rugbypass.com/fr/news/bilan-phase-aller-rc-vannes-top-14-2026/"
@@ -1009,5 +1033,5 @@
    "url": "https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures"
   }
  ],
- "maj": "30 décembre 2026"
+ "maj": "31 décembre 2026"
 }
