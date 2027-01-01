@@ -1,7 +1,7 @@
 {
- "maj": "31 décembre 2026, 5h30 – Intersaison. ATP : classement du lundi 28 décembre 2026 (atptour.com consulté, date affichée « 2026.12.28 ») ; top 20 et points inchangés. WTA : wtatennis.com affiche toujours un classement « décembre 2026 » sans date précise, top 20 et points identiques ; Français du top 100 au-delà de la 50e place WTA et du top 100 ATP non revérifiés aujourd'hui (nationalités non affichées sur atptour.com). Nouveautés du 30 : Lorenzo Musetti remporte le Six Kings Slam face à Novak Djokovic 6-2, 5-7, 7-6 (4) ; Alcaraz bat Zverev 6-3, 6-1 pour la 3e place et rassure sur son genou droit ; programme de France-Grande-Bretagne à la United Cup (samedi 2 janvier dès 0h30, heure de Paris). La United Cup débute dans la nuit du 31 décembre au 1er janvier (heure de Paris).",
+ "maj": "1er janvier 2027, 5h40 – Début de saison. ATP : classement du lundi 28 décembre 2026 toujours affiché sur atptour.com (date « 2026.12.28 », consultée le 1er janvier) ; top 20 et points inchangés. WTA : wtatennis.com ne renvoie aujourd'hui qu'une copie incomplète (sans noms, date « August 2026 » manifestement périmée) ; top 20 et points conservés du relevé de décembre 2026. Français du top 100 non revérifiés. United Cup : la première rencontre, Croatie-Kazakhstan, a débuté à Perth à 3h (heure de Paris) selon Tennis Actu ; aucun résultat publié par l'ATP ni par le site du tournoi au moment de la mise à jour. Nouveautés : Lucas Pouille vise un retour au Challenger de Saint-Brieuc (21-28 février).",
  "atp": {
-  "date": "28 décembre 2026 (dernier classement publié par l'ATP, date affichée sur atptour.com, consulté le 31 décembre ; intersaison : top 20 et points inchangés depuis le 14 décembre)",
+  "date": "28 décembre 2026 (dernier classement publié par l'ATP, date affichée sur atptour.com, consulté le 1er janvier 2027 ; intersaison : top 20 et points inchangés depuis le 14 décembre ; prochain classement après la première semaine de compétition)",
   "top": [
    {
     "rang": 1,
@@ -126,7 +126,7 @@
   ]
  },
  "wta": {
-  "date": "décembre 2026 (classement de fin de saison ; wtatennis.com consulté le 31 décembre, date précise non affichée) ; top 20 et points identiques aux relevés des 23, 24 et 30 décembre",
+  "date": "décembre 2026 (classement de fin de saison ; wtatennis.com inexploitable le 1er janvier 2027, top 20 et points conservés des relevés des 23, 24, 30 et 31 décembre)",
   "top": [
    {
     "rang": 1,
@@ -387,7 +387,8 @@
    {
     "date": "1er janvier",
     "matchs": [
-     "Début de la phase de groupes à Perth (nuit du 31 décembre au 1er janvier, heure de Paris), selon TSN"
+     "Croatie-Kazakhstan (groupe A, RAC Arena de Perth) à partir de 3h heure de Paris : Dino Prizmic-Aleksandr Shevchenko, Donna Vekic-Yulia Putintseva, puis double mixte Vekic/Mate Pavic contre Zhibek Kulambayeva/Dmitry Popko (compositions sous réserve), selon Tennis Actu",
+     "Pologne-Suisse (groupe E, Perth) également au programme ce vendredi, selon Tennis Actu (horaire non vérifié)"
     ]
    },
    {
@@ -418,7 +419,7 @@
    }
   ],
   "resultats": [],
-  "texte": "La saison officielle 2027 s'ouvre avec la United Cup, épreuve mixte par équipes disputée du 1er au 10 janvier à Perth et Sydney par 18 nations, selon Tennis Actu, qui chiffre la dotation à au moins 12 397 025 dollars, avec jusqu'à 500 points de classement en jeu en simple. Les premiers matchs à Perth ont lieu dans la nuit du 31 décembre au 1er janvier (heure de Paris), selon TSN. L'équipe de France (Arthur Fils, 6e mondial, Diane Parry, Léolia Jeanjean, Fiona Ferro, Geoffrey Blancaneaux, Manuel Guinard) affronte dans le groupe D, à Sydney, la Grande-Bretagne samedi 2 janvier à partir de 0h30 (heure de Paris) : Diane Parry ouvrira face à Emma Raducanu, puis Arthur Fils jouera Arthur Fery avant le double mixte, selon Tennis Actu. Les Bleus retrouveront l'Australie le mardi 5 janvier à partir de 7h30 (Parry-Talia Gibson, Fils-Rinky Hijikata). Les vainqueurs de groupe et le meilleur deuxième de chaque ville vont en quarts ; demi-finales et finale ont lieu à Sydney les 9 et 10 janvier. En parallèle, le WTA 500 de Brisbane débute le 3 janvier, avant l'Open d'Australie (17-31 janvier), que Jannik Sinner, opéré du genou, manquera. Mercredi à Riyad, Lorenzo Musetti a remporté le Six Kings Slam en battant Novak Djokovic 6-2, 5-7, 7-6 (4), selon Tennis Actu."
+  "texte": "La saison officielle 2027 s'est ouverte vendredi 1er janvier à Perth avec la United Cup, épreuve mixte par équipes disputée jusqu'au 10 janvier à Perth et Sydney par 18 nations. La première rencontre, Croatie-Kazakhstan (groupe A), débutait à 3h heure de Paris à la RAC Arena avec Dino Prizmic-Aleksandr Shevchenko puis Donna Vekic-Yulia Putintseva et un double mixte, selon Tennis Actu ; Pologne-Suisse était aussi programmée ce vendredi. Aucun résultat n'était publié au moment de la mise à jour. Chaque rencontre comprend un simple messieurs, un simple dames et un double mixte ; les six vainqueurs de groupe et le meilleur deuxième de chaque ville vont en quarts, demi-finales et finale ont lieu à Sydney, selon le site du tournoi, qui annonce au moins 12 397 025 dollars de dotation. L'équipe de France (Arthur Fils, 6e mondial, Diane Parry, Léolia Jeanjean, Fiona Ferro, Geoffrey Blancaneaux, Manuel Guinard) entre en lice à Sydney contre la Grande-Bretagne samedi 2 janvier à partir de 0h30 (heure de Paris) : Parry-Emma Raducanu, puis Fils-Arthur Fery et le double mixte, selon Tennis Actu. Les Bleus affronteront l'Australie le mardi 5 janvier à partir de 7h30. En parallèle, le WTA 500 de Brisbane débute le 3 janvier, avant l'Open d'Australie (17-31 janvier), que Jannik Sinner, opéré du genou, manquera."
  },
  "calendrier": [
   {
@@ -471,6 +472,22 @@
   }
  ],
  "infos": [
+  {
+   "titre": "United Cup : Croatie-Kazakhstan ouvre la saison 2027 à Perth",
+   "texte": "La première rencontre de la saison 2027, Croatie-Kazakhstan (groupe A de la United Cup), débutait vendredi 1er janvier à 3h heure de Paris à la RAC Arena de Perth, selon Tennis Actu : Dino Prizmic (88e) devait affronter Aleksandr Shevchenko (102e), puis Donna Vekic (39e) Yulia Putintseva (61e), avant un double mixte Vekic/Mate Pavic contre Zhibek Kulambayeva/Dmitry Popko. Le résultat n'était pas publié au moment de la mise à jour.",
+   "source": {
+    "nom": "Tennis Actu – United Cup : Croatie-Kazakhstan pour lancer 2027, horaires et diffusion (31 déc. 2026)",
+    "url": "https://www.tennisactu.net/news-united-cup-croatie-kazakhstan-pour-lancer-2027-horaires-et-diffusion-tv-ici-129008.html"
+   }
+  },
+  {
+   "titre": "Pouille vise un retour au Challenger de Saint-Brieuc",
+   "texte": "Lucas Pouille espère reprendre la compétition en février 2027, « sûr au Challenger de Saint-Brieuc » (21-28 février), tournoi proche de son domicile près de Rennes, selon un entretien publié le 28 décembre et repris par Tennis Actu. Roland-Garros est son principal objectif du printemps. Son inscription ne figure pas encore sur une liste d'engagés.",
+   "source": {
+    "nom": "Tennis Actu – Lucas Pouille a une date de retour en tête (31 déc. 2026)",
+    "url": "https://www.tennisactu.net/news-atp-retour-lucas-pouille-a-une-date-en-tete-c-est-presque-chez-moi-129017.html"
+   }
+  },
   {
    "titre": "Musetti remporte le Six Kings Slam face à Djokovic",
    "texte": "Lorenzo Musetti a battu Novak Djokovic 6-2, 5-7, 7-6 (4) en 2h52 mercredi 30 décembre en finale du Six Kings Slam à Riyad, selon Tennis Actu. L'Italien de 24 ans, entré dans l'exhibition en remplacement d'Alex de Minaur, empoche 6 millions de dollars et succède à Jannik Sinner. Il menait 1-10 dans ses confrontations avec le Serbe avant ce match, selon le site. Aucun point ATP n'est attribué.",
@@ -945,6 +962,18 @@
   }
  ],
  "sources": [
+  {
+   "nom": "Tennis Actu – United Cup : Croatie-Kazakhstan pour lancer 2027, horaires et diffusion (31 déc. 2026)",
+   "url": "https://www.tennisactu.net/news-united-cup-croatie-kazakhstan-pour-lancer-2027-horaires-et-diffusion-tv-ici-129008.html"
+  },
+  {
+   "nom": "Tennis Actu – Lucas Pouille a une date de retour en tête (31 déc. 2026)",
+   "url": "https://www.tennisactu.net/news-atp-retour-lucas-pouille-a-une-date-en-tete-c-est-presque-chez-moi-129017.html"
+  },
+  {
+   "nom": "United Cup – United Cup 2027 : groupes, dates, format (28 déc. 2026)",
+   "url": "https://www.unitedcup.com/en/media/news/united-cup-2027-history-draw-schedule"
+  },
   {
    "nom": "Tennis Actu – Six Kings Slam : Musetti renverse Djokovic (30 déc. 2026)",
    "url": "https://www.tennisactu.net/news-six-kings-slam-lorenzo-musetti-renverse-novak-djokovic-et-s-offre-le-jackpot-129003.html"

@@ -1,44 +1,8 @@
 {
- "maj": "31 décembre 2026",
- "semaine": "31 décembre 2026 – 13 janvier 2027",
+ "maj": "1 janvier 2027",
+ "semaine": "1er janvier 2027 – 14 janvier 2027",
  "fuseau": "Heures de Paris (UTC+1). null = heure non confirmée par les sources consultées.",
  "evenements": [
-  {
-   "date": "2026-12-31",
-   "heure": "02:30",
-   "pays": "Chine",
-   "type": "indicateur",
-   "titre": "Indices PMI officiels chinois de décembre (manufacturier et non manufacturier)",
-   "enjeu": "Premier baromètre de l'activité chinoise en fin d'année, après un PMI manufacturier à 49,4 en novembre (sous le seuil de 50) et un indice non manufacturier à 49,7, selon le Bureau national des statistiques. Publication à 9 h 30, heure de Pékin, selon le calendrier 2026 du Bureau national des statistiques (dates indiquées comme provisoires).",
-   "source": {
-    "nom": "Bureau national des statistiques de Chine – calendrier des publications 2026",
-    "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "heure": "14:05",
-   "pays": "Zone euro",
-   "type": "marchés",
-   "titre": "Saint-Sylvestre : séances écourtées à Paris et à Londres",
-   "enjeu": "Euronext (Paris, Amsterdam, Bruxelles, Lisbonne) ferme à 14 h 05, heure de Paris, au lieu de 17 h 30, selon FinanceCalendar ; à Londres, la clôture débute à 12 h 30, heure locale (13 h 30 à Paris), selon le London Stock Exchange. Wall Street garde ses horaires habituels.",
-   "source": {
-    "nom": "FinanceCalendar – Euronext, demi-séance du 31 décembre 2026",
-    "url": "https://www.financecalendar.com/event/euronext-new-year-s-eve-half-trading-day-2026-early-close/"
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "heure": "14:30",
-   "pays": "États-Unis",
-   "type": "indicateur",
-   "titre": "Inscriptions hebdomadaires au chômage (semaine au 26 décembre)",
-   "enjeu": "Dernier indicateur américain de l'année ; marché du travail suivi par la Fed après sa hausse de taux du 9 décembre. Heure convertie depuis 8 h 30 (heure de New York).",
-   "source": {
-    "nom": "Finviz – calendrier économique (semaine du 28 décembre 2026)",
-    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-28"
-   }
-  },
   {
    "date": "2027-01-01",
    "heure": null,
@@ -237,7 +201,7 @@
    "pays": "États-Unis",
    "type": "indicateur",
    "titre": "Perspectives énergétiques de court terme de l'EIA",
-   "enjeu": "Prévisions mensuelles de l'Agence américaine d'information sur l'énergie sur l'offre, la demande et les prix du pétrole, alors que le Brent cotait 87,38 dollars le baril le 31/12 au matin, selon Trading Economics (cours CFD). Heure convertie depuis midi (heure de New York), selon Finviz.",
+   "enjeu": "Prévisions mensuelles de l'Agence américaine d'information sur l'énergie sur l'offre, la demande et les prix du pétrole, alors que le Brent a bondi de près de 7 %, vers 90 dollars le baril, le 31/12, selon Trading Economics. Heure convertie depuis midi (heure de New York), selon Finviz.",
    "source": {
     "nom": "Finviz – calendrier économique (semaine du 11 janvier 2027)",
     "url": "https://finviz.com/calendar/economic?dateFrom=2027-01-11"
@@ -249,7 +213,7 @@
    "pays": "États-Unis",
    "type": "indicateur",
    "titre": "Indice des prix à la consommation américain (décembre)",
-   "enjeu": "Inflation américaine de fin d'année, suivie de près par la Fed après sa hausse de taux du 9 décembre. Publication à 8 h 30 (heure de New York) selon le calendrier du BLS, avec les salaires réels ; prix à la production le 14/1.",
+   "enjeu": "Inflation américaine de fin d'année, suivie de près par la Fed après sa hausse de taux du 9 décembre ; 3,7 % sur un an au relevé précédent, selon Finviz. Publication à 8 h 30 (heure de New York) selon le calendrier du BLS, avec les salaires réels ; prix à la production le 14/1.",
    "source": {
     "nom": "BLS – calendrier des publications de janvier 2027",
     "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
@@ -266,17 +230,33 @@
     "nom": "Finviz – calendrier économique (semaine du 11 janvier 2027)",
     "url": "https://finviz.com/calendar/economic?dateFrom=2027-01-11"
    }
-  }
- ],
- "hors_fenetre": [
+  },
   {
    "date": "2027-01-14",
-   "titre": "Ouverture de la saison des résultats bancaires américains : JPMorgan Chase publie ses comptes du 4e trimestre 2026 vers 7 h (heure de New York), soit 13 h à Paris, juste après la fenêtre ; prix à la production américains le même jour (BLS)",
+   "heure": "13:00",
+   "pays": "États-Unis",
+   "type": "entreprises",
+   "titre": "JPMorgan Chase ouvre la saison des résultats bancaires (4e trimestre 2026)",
+   "enjeu": "Premier grand groupe bancaire américain à publier ses comptes trimestriels et annuels, vers 7 h (heure de New York), selon l'annonce de la conférence de résultats de JPMorganChase ; heure convertie.",
    "source": {
     "nom": "JPMorganChase – annonce de la conférence sur les résultats du 4e trimestre 2026",
     "url": "https://www.jpmorganchase.com/ir/news/2026/jpmc-to-host-fourth-quarter-and-full-year-2026-earnings-call"
    }
   },
+  {
+   "date": "2027-01-14",
+   "heure": "14:30",
+   "pays": "États-Unis",
+   "type": "indicateur",
+   "titre": "Prix à la production américains (décembre) et inscriptions hebdomadaires au chômage",
+   "enjeu": "Inflation en amont de la chaîne de production, après une hausse de 5,7 % sur un an (−0,1 % sur un mois) au relevé précédent, selon Finviz ; publication à 8 h 30 (heure de New York) selon le calendrier du BLS.",
+   "source": {
+    "nom": "BLS – calendrier des publications de janvier 2027",
+    "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+   }
+  }
+ ],
+ "hors_fenetre": [
   {
    "date": "2027-01-28",
    "titre": "Prochaine décision de la Banque de réserve sud-africaine (SARB), après le maintien du taux à 7,25 % le 19 novembre",
@@ -294,5 +274,5 @@
    }
   }
  ],
- "non_trouve": "Aucun rendez-vous économique notable sourcé pour le week-end des 2 et 3 janvier 2027. L'Insee n'annonçait aucune publication du 21 décembre au 1er janvier (prochaines publications du 5 au 8 janvier 2027, selon son calendrier). Date des PMI officiels chinois (31/12) confirmée par le calendrier 2026 du Bureau national des statistiques ; date des prix chinois de décembre (9/1) seulement estimée par FinanceCalendar. L'ISM manufacturier américain est placé au 4/1 par Finviz et au 5/1 par FinanceCalendar ; l'ISM des services au 6/1 par Finviz et au 7/1 par FinanceCalendar. Non trouvés ou non vérifiés : inflation flash espagnole de décembre, éventuelle réunion de l'OPEP+, PMI manufacturier américain de S&P Global du 4/1, heure de l'inflation allemande provisoire du 5/1, PMI des services de la zone euro du 6/1, production industrielle allemande. Aucune réunion de politique monétaire de la Fed ni de la BCE dans la fenêtre (minutes de la Fed le 30/12). Afrique : aucun rendez-vous sourcé dans la fenêtre (prochaine décision de la SARB le 28/01/2027). Les heures Finviz, données sans fuseau, sont supposées à l'heure de New York (+6 h à Paris). Rendez-vous écartés pour respecter la limite de trois par jour ou jugés secondaires : production industrielle indienne de novembre (28/12) et déficit budgétaire indien d'avril à novembre (31/12), selon Matasec ; adjudication de titres du Trésor américain à 7 ans (29/12) ; indice LMI (5/1), prix à la consommation australiens et stocks pétroliers EIA (6/1), suppressions d'emplois Challenger (7/1), crédit à la consommation américain (8/1), prix à l'importation allemands et confiance des consommateurs italiens (30/12). Le calendrier d'ICE Futures Europe indique une fermeture complète le 1er janvier 2027 et des horaires réduits le 31/12. Aucun rendez-vous sourcé le dimanche 10 janvier 2027 ; le lundi 11 janvier, seules des adjudications de bons du Trésor américain (3 et 6 mois, titres à 3 ans) figurent chez Finviz. Mise à jour du 29/12 : rendez-vous des 28 et 29 décembre retirés (passés ou du jour même) ; ajouts des 11 et 12 janvier ; écartés le 12/1 pour la limite de trois par jour : adjudication de titres à 10 ans, stocks trimestriels de céréales de l'USDA, stocks pétroliers API. Le calendrier des PMI de S&P Global (Afrique du Sud, Nigeria, Égypte, Kenya, Ghana) consulté le 27/12 ne couvrait pas la fenêtre. Pas de compte rendu de la BCE dans la fenêtre (aucune date trouvée). Les pages Trading Economics et Investing.com consultées le 28/12 n'affichaient pas d'événements exploitables (copies anciennes ou tableau non chargé). L'estimation rapide de l'inflation de la zone euro reste placée au 6/1 (Forex Fundamentals, calendrier BCE). Mise à jour du 30/12 : aucun rendez-vous passé dans la fenêtre (les rendez-vous du 30/12 ont lieu dans l'après-midi ou la soirée) ; date du 30/12 à 14 h (heure de New York) pour les minutes de la Fed toujours affichée par le calendrier de la Réserve fédérale ; rapport sur l'emploi américain du 8/1 (8 h 30 à New York) et JOLTS du 5/1 confirmés par le calendrier du BLS ; estimation rapide de l'inflation de la zone euro confirmée au 6/1 (et non au 7/1) à 11 h, heure de Luxembourg, selon FinanceCalendar. Aucun nouveau rendez-vous trouvé pour les 2, 3 et 10 janvier. Mise à jour du 31/12 : rendez-vous du 30/12 retirés (passés) ; ajouts du 13/1 : indice des prix à la consommation américain (BLS, 8 h 30 à New York) et solde budgétaire fédéral (Finviz). Le calendrier de janvier 2027 de la Réserve fédérale ne mentionne ni Livre beige ni réunion du FOMC avant le 14/1. Résultats de JPMorgan Chase confirmés le 14/1 (hors fenêtre) ; aucune autre publication de résultats d'entreprise vérifiée dans la fenêtre. Toujours rien de sourcé pour les 2, 3 et 10 janvier ; Insee, PMI des services zone euro et inflation flash espagnole non revérifiés le 31/12."
+ "non_trouve": "Aucun rendez-vous économique notable sourcé pour le week-end des 2 et 3 janvier 2027. L'Insee n'annonçait aucune publication du 21 décembre au 1er janvier (prochaines publications du 5 au 8 janvier 2027, selon son calendrier). Date des PMI officiels chinois (31/12) confirmée par le calendrier 2026 du Bureau national des statistiques ; date des prix chinois de décembre (9/1) seulement estimée par FinanceCalendar. L'ISM manufacturier américain est placé au 4/1 par Finviz et au 5/1 par FinanceCalendar ; l'ISM des services au 6/1 par Finviz et au 7/1 par FinanceCalendar. Non trouvés ou non vérifiés : inflation flash espagnole de décembre, éventuelle réunion de l'OPEP+, PMI manufacturier américain de S&P Global du 4/1, heure de l'inflation allemande provisoire du 5/1, PMI des services de la zone euro du 6/1, production industrielle allemande. Aucune réunion de politique monétaire de la Fed ni de la BCE dans la fenêtre (minutes de la Fed le 30/12). Afrique : aucun rendez-vous sourcé dans la fenêtre (prochaine décision de la SARB le 28/01/2027). Les heures Finviz, données sans fuseau, sont supposées à l'heure de New York (+6 h à Paris). Rendez-vous écartés pour respecter la limite de trois par jour ou jugés secondaires : production industrielle indienne de novembre (28/12) et déficit budgétaire indien d'avril à novembre (31/12), selon Matasec ; adjudication de titres du Trésor américain à 7 ans (29/12) ; indice LMI (5/1), prix à la consommation australiens et stocks pétroliers EIA (6/1), suppressions d'emplois Challenger (7/1), crédit à la consommation américain (8/1), prix à l'importation allemands et confiance des consommateurs italiens (30/12). Le calendrier d'ICE Futures Europe indique une fermeture complète le 1er janvier 2027 et des horaires réduits le 31/12. Aucun rendez-vous sourcé le dimanche 10 janvier 2027 ; le lundi 11 janvier, seules des adjudications de bons du Trésor américain (3 et 6 mois, titres à 3 ans) figurent chez Finviz. Mise à jour du 29/12 : rendez-vous des 28 et 29 décembre retirés (passés ou du jour même) ; ajouts des 11 et 12 janvier ; écartés le 12/1 pour la limite de trois par jour : adjudication de titres à 10 ans, stocks trimestriels de céréales de l'USDA, stocks pétroliers API. Le calendrier des PMI de S&P Global (Afrique du Sud, Nigeria, Égypte, Kenya, Ghana) consulté le 27/12 ne couvrait pas la fenêtre. Pas de compte rendu de la BCE dans la fenêtre (aucune date trouvée). Les pages Trading Economics et Investing.com consultées le 28/12 n'affichaient pas d'événements exploitables (copies anciennes ou tableau non chargé). L'estimation rapide de l'inflation de la zone euro reste placée au 6/1 (Forex Fundamentals, calendrier BCE). Mise à jour du 30/12 : aucun rendez-vous passé dans la fenêtre (les rendez-vous du 30/12 ont lieu dans l'après-midi ou la soirée) ; date du 30/12 à 14 h (heure de New York) pour les minutes de la Fed toujours affichée par le calendrier de la Réserve fédérale ; rapport sur l'emploi américain du 8/1 (8 h 30 à New York) et JOLTS du 5/1 confirmés par le calendrier du BLS ; estimation rapide de l'inflation de la zone euro confirmée au 6/1 (et non au 7/1) à 11 h, heure de Luxembourg, selon FinanceCalendar. Aucun nouveau rendez-vous trouvé pour les 2, 3 et 10 janvier. Mise à jour du 31/12 : rendez-vous du 30/12 retirés (passés) ; ajouts du 13/1 : indice des prix à la consommation américain (BLS, 8 h 30 à New York) et solde budgétaire fédéral (Finviz). Le calendrier de janvier 2027 de la Réserve fédérale ne mentionne ni Livre beige ni réunion du FOMC avant le 14/1. Résultats de JPMorgan Chase confirmés le 14/1 (hors fenêtre) ; aucune autre publication de résultats d'entreprise vérifiée dans la fenêtre. Toujours rien de sourcé pour les 2, 3 et 10 janvier ; Insee, PMI des services zone euro et inflation flash espagnole non revérifiés le 31/12. Mise à jour du 1/1 : rendez-vous du 31/12 retirés (passés) ; ajouts du 14/1 : résultats de JPMorgan Chase (passés de « hors fenêtre » à la frise) et prix à la production américains (BLS, 8 h 30 à New York ; également au calendrier de Finviz). FinanceCalendar place un Livre beige de la Fed au mercredi 13/1 (sans heure ni confirmation), alors que le calendrier de janvier de la Réserve fédérale consulté le 31/12 n'en mentionnait pas : non retenu. Aucune décision de banque centrale trouvée du 1er au 14 janvier (FinanceCalendar ne liste que le taux préférentiel de la PBoC, le 19/1, hors fenêtre). Toujours rien de sourcé pour les 2, 3 et 10 janvier ; PMI Caixin chinois, PMI des services de la zone euro et inflation flash espagnole non vérifiés le 1/1."
 }

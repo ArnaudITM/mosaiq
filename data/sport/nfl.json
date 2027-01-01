@@ -1,5 +1,5 @@
 {
- "maj": "31 décembre 2026, vers 5h30 (heure de Paris) – aucun match depuis la précédente mise à jour : la semaine 16 s'est achevée avec Lions-Giants 17-10 (nuit du 28 au 29 décembre) et la semaine 17 débute avec Bengals-Ravens jeudi 31 décembre (2h15 dans la nuit du 31 décembre au 1er janvier, heure de Paris). Bilans et ordre des équipes selon le classement Sportradar consulté le 31 décembre vers 5h30 (inchangés). Bills (AFC Est), Jaguars (AFC Sud), Panthers (NFC Sud) et 49ers (NFC Ouest) champions de division ; Bears, Lions et Broncos qualifiés pour les play-offs ; Dolphins, Jets, Ravens, Texans, Colts, Titans, Raiders, Chargers, Cowboys, Eagles, Buccaneers, Falcons, Saints et Cardinals éliminés, selon Sportradar. Leaders statistiques selon Pro-Football-Reference (page révisée le 30 décembre, Monday Night Football inclus). Programme de la semaine 17 et probabilités selon Sportradar ; diffuseurs américains selon FBSchedules ; scénarios de qualification selon Sports Illustrated. Heure de Paris = heure de l'Est + 6 h.",
+ "maj": "1er janvier 2027, vers 5h30 (heure de Paris) – la semaine 17 a débuté avec Bengals-Ravens (nuit du 31 décembre au 1er janvier, heure de Paris) : 30-30 en prolongation au dernier relevé Sportradar (10 minutes affichées à l'horloge), match non intégré aux résultats ni aux bilans. Bilans et ordre des équipes selon le classement Sportradar consulté le 1er janvier vers 5h30 (inchangés). Bills (AFC Est), Jaguars (AFC Sud), Panthers (NFC Sud) et 49ers (NFC Ouest) champions de division ; Bears, Lions et Broncos qualifiés pour les play-offs ; Dolphins, Jets, Ravens, Texans, Colts, Titans, Raiders, Chargers, Cowboys, Eagles, Buccaneers, Falcons, Saints et Cardinals éliminés, selon Sportradar. Leaders statistiques selon Pro-Football-Reference (page révisée le 31 décembre, valeurs inchangées). Programme de la semaine 17 et probabilités selon Sportradar ; diffuseurs américains selon FBSchedules ; scénarios de qualification selon Sports Illustrated. Heure de Paris = heure de l'Est + 6 h.",
  "divisions": [
   {
    "nom": "AFC Est",
@@ -455,13 +455,6 @@
   "semaine": "Semaine 17 (jeudi 31 décembre au lundi 4 janvier, heure de l'Est) – dates et heures de Paris",
   "matchs": [
    {
-    "date": "2027-01-01",
-    "heure_paris": "02:15",
-    "dom": "Bengals",
-    "ext": "Ravens",
-    "tv_us": "Prime Video (TNF)"
-   },
-   {
     "date": "2027-01-02",
     "heure_paris": "22:30",
     "dom": "Jaguars",
@@ -571,16 +564,16 @@
  },
  "infos": [
   {
-   "titre": "Bengals-Ravens ouvre la semaine 17 cette nuit",
-   "texte": "La semaine 17 débute avec Bengals-Ravens jeudi 31 décembre (2h15 dans la nuit du 31 décembre au 1er janvier, heure de Paris) : Cincinnati (10-5), quatrième de l'AFC, est favori à 84,6 % face à Baltimore (5-9-1), éliminé, selon Sportradar. Les Bengals peuvent s'assurer le titre de la AFC Nord ou une place en play-offs selon plusieurs combinaisons de résultats, rapporte Sports Illustrated. Samedi 2 janvier, Jacksonville reçoit Washington (Jaguars favoris à 72,1 %) puis les Chargers reçoivent Kansas City (Chiefs favoris à 77,2 %).",
+   "titre": "Bengals-Ravens en prolongation en ouverture de la semaine 17",
+   "texte": "Cincinnati (10-5) et Baltimore (5-9-1), éliminé, étaient à égalité 30-30 en prolongation au dernier relevé Sportradar, vers 5h30 (heure de Paris) ; le résultat n'est pas intégré. Ja'Marr Chase a inscrit trois touchdowns (9 réceptions, 139 yards), dont celui de l'égalisation à 3 minutes de la fin du temps réglementaire, et Joe Burrow a lancé pour 349 yards ; Derrick Henry a marqué deux touchdowns à la course (105 yards) pour Baltimore, selon la feuille de match Sportradar. Les Bengals, quatrièmes de l'AFC, peuvent s'assurer le titre de la AFC Nord ou une place en play-offs selon plusieurs combinaisons de résultats, rapporte Sports Illustrated. Samedi 2 janvier, Jacksonville reçoit Washington (Jaguars favoris à 72,4 %) puis les Chargers reçoivent Kansas City (Chiefs favoris à 76,6 %), selon Sportradar.",
    "source": {
-    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 31 déc. 2026 vers 5h30)",
+    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 1er janv. 2027 vers 5h30)",
     "url": "https://www.nfl.com/standings/league/2026/reg"
    }
   },
   {
    "titre": "Bears-Lions décidera du titre de la NFC Nord",
-   "texte": "Selon Sports Illustrated, le vainqueur de Bears-Lions, dimanche 3 janvier (22h25, heure de Paris), remportera la NFC Nord ; les deux équipes comptent 12 victoires et 3 défaites et sont déjà qualifiées, selon Sportradar. San Francisco (13-2) s'assure la première place de la NFC en battant Philadelphie si Bears-Lions se termine par un nul. Dans l'AFC, Buffalo (13-2) obtient la première place avec une victoire ou un nul à Miami (Bills favoris à 92,2 % selon Sportradar), ou une défaite ou un nul de Jacksonville.",
+   "texte": "Selon Sports Illustrated, le vainqueur de Bears-Lions, dimanche 3 janvier (22h25, heure de Paris), remportera la NFC Nord ; les deux équipes comptent 12 victoires et 3 défaites et sont déjà qualifiées, selon Sportradar. San Francisco (13-2) s'assure la première place de la NFC en battant Philadelphie si Bears-Lions se termine par un nul. Dans l'AFC, Buffalo (13-2) obtient la première place avec une victoire ou un nul à Miami (Bills favoris à 92,3 % selon Sportradar), ou une défaite ou un nul de Jacksonville.",
    "source": {
     "nom": "Sports Illustrated – NFL Week 17 playoff clinching scenarios 2026 (mis à jour le 29 déc. 2026)",
     "url": "https://www.si.com/nfl/nfl-week-17-playoff-clinching-scenarios-2026"
@@ -588,7 +581,7 @@
   },
   {
    "titre": "Les Giants peuvent s'offrir la NFC Est à Dallas",
-   "texte": "Les Giants (8-6-1) remportent la NFC Est s'ils battent Dallas dimanche 3 janvier (19h, heure de Paris) et que Washington perd ou fait match nul à Jacksonville, selon Sports Illustrated ; les Cowboys, éliminés, sont favoris à 58,6 % selon Sportradar. Minnesota et Seattle (10-5) peuvent valider leur qualification, de même que Kansas City, Pittsburgh et New England selon divers scénarios. Denver (11-4) remporte l'AFC Ouest si les Chiefs perdent contre les Chargers.",
+   "texte": "Les Giants (8-6-1) remportent la NFC Est s'ils battent Dallas dimanche 3 janvier (19h, heure de Paris) et que Washington perd ou fait match nul à Jacksonville, selon Sports Illustrated ; les Cowboys, éliminés, sont favoris à 59,5 % selon Sportradar. Minnesota et Seattle (10-5) peuvent valider leur qualification, de même que Kansas City, Pittsburgh et New England selon divers scénarios. Denver (11-4) remporte l'AFC Ouest si les Chiefs perdent contre les Chargers.",
    "source": {
     "nom": "Sports Illustrated – NFL Week 17 playoff clinching scenarios 2026 (mis à jour le 29 déc. 2026)",
     "url": "https://www.si.com/nfl/nfl-week-17-playoff-clinching-scenarios-2026"
@@ -597,11 +590,11 @@
  ],
  "sources": [
   {
-   "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 31 déc. 2026 vers 5h30)",
+   "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 1er janv. 2027 vers 5h30)",
    "url": "https://www.nfl.com/standings/league/2026/reg"
   },
   {
-   "nom": "Pro-Football-Reference – leaders 2026, yards et sacks (page révisée le 30 déc. 2026)",
+   "nom": "Pro-Football-Reference – leaders 2026, yards (page révisée le 31 déc. 2026)",
    "url": "https://www.pro-football-reference.com/years/2026/leaders.htm"
   },
   {
@@ -614,7 +607,9 @@
   }
  ],
  "a_verifier": [
-  "Numérotation : la semaine jouée du 24 au 28 décembre est la semaine 16 selon Sportradar ; la semaine 17 se joue du 31 décembre au 4 janvier et la semaine 18, dernière de la saison régulière, est prévue autour du 10 janvier ; son programme détaillé n'a pas été trouvé.",
+  "Bengals-Ravens : match en prolongation (30-30) au dernier relevé Sportradar, horloge inchangée entre deux relevés ; résultat final non confirmé, non intégré.",
+  "Numérotation : la semaine 17 se joue du 31 décembre au 4 janvier ; la semaine 18, dernière de la saison régulière, est programmée le dimanche 10 janvier selon Sportradar (horaires en attente de « flex »).",
+  "Sacks : valeurs de la page Pro-Football-Reference révisée le 30 décembre, non revérifiées.",
   "Scénarios de qualification selon Sports Illustrated (article mis à jour le 29 décembre), résumés ; non recoupés.",
   "Diffuseurs américains selon FBSchedules (consulté le 28 décembre), non revérifiés."
  ]

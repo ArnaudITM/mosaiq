@@ -1,6 +1,6 @@
 {
- "maj": "31 décembre 2026",
- "fenetre": "Mercato d'hiver : ouvert depuis le lundi 28 décembre en Italie ; ouverture le 1er janvier 2027 en France et en Angleterre, le 2 janvier en Espagne",
+ "maj": "1 janvier 2027",
+ "fenetre": "Mercato d'hiver : ouvert depuis le lundi 28 décembre en Italie, depuis le vendredi 1er janvier 2027 en France et en Angleterre ; ouverture le 2 janvier en Espagne",
  "dates_fenetre": [
   {
    "pays": "France (Ligue 1)",
@@ -42,46 +42,18 @@
  ],
  "items": [
   {
-   "joueur": "Ilyes Hamache",
-   "de": "Cambuur",
-   "vers": "Villarreal",
-   "championnat": "liga",
-   "type": "transfert",
-   "statut": "officiel",
-   "texte": "Villarreal a officialisé l'arrivée d'Ilyes Hamache en provenance du club néerlandais de Cambuur, avec un contrat jusqu'en 2032, selon Sky Sport Italia (30 décembre). Le montant n'a pas été communiqué.",
-   "source": {
-    "nom": "Sky Sport Italia – calciomercato, 30 décembre 2026",
-    "url": "https://sport.sky.it/calciomercato/2026/12/30/calciomercato-news-trattative-oggi-30-dicembre"
-   },
-   "date": "2026-12-30"
-  },
-  {
-   "joueur": "Richarlison",
-   "de": "Tottenham",
-   "vers": "Trabzonspor",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "avancé",
-   "texte": "L'attaquant brésilien rejoint le club turc de Trabzonspor à titre définitif pour environ 8 millions d'euros, selon Sky Sport Italia (30 décembre). Aucun communiqué des clubs n'a été constaté.",
-   "source": {
-    "nom": "Sky Sport Italia – calciomercato, 30 décembre 2026",
-    "url": "https://sport.sky.it/calciomercato/2026/12/30/calciomercato-news-trattative-oggi-30-dicembre"
-   },
-   "date": "2026-12-30"
-  },
-  {
    "joueur": "André",
    "de": "Corinthians",
    "vers": "Naples",
    "championnat": "serie-a",
    "type": "transfert",
-   "statut": "avancé",
-   "texte": "Le milieu brésilien a passé mercredi 30 décembre sa visite médicale avec Naples à la clinique Villa Stuart, à Rome, selon Sky Sport Italia. Le transfert, d'environ 10 millions d'euros et jusqu'à 13 millions avec les bonus selon la même source (29 décembre), n'est pas encore officialisé.",
+   "statut": "officiel",
+   "texte": "Naples a officialisé jeudi 31 décembre l'arrivée du milieu brésilien, sous contrat jusqu'en juin 2031, pour 13 millions d'euros bonus compris, selon Foot Mercato, qui cite le compte X du club.",
    "source": {
-    "nom": "Sky Sport Italia – calciomercato, 30 décembre 2026",
-    "url": "https://sport.sky.it/calciomercato/2026/12/30/calciomercato-news-trattative-oggi-30-dicembre"
+    "nom": "Foot Mercato – Naples recrute le jeune milieu brésilien André (31 déc. 2026)",
+    "url": "https://www.footmercato.net/a5723282785188106515-naples-recrute-le-jeune-milieu-bresilien-andre"
    },
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   {
    "joueur": "Lorenzo Lucca",
@@ -89,27 +61,13 @@
    "vers": "Genoa",
    "championnat": "serie-a",
    "type": "transfert",
-   "statut": "avancé",
-   "texte": "Naples et le Genoa ont trouvé un accord pour un prêt de l'attaquant italien assorti d'une obligation d'achat de 30 millions d'euros et d'une clause de « contre-rachat » de 1,5 million au profit de Naples, selon Sky Sport Italia (30 décembre). Signature non encore annoncée.",
+   "statut": "officiel",
+   "texte": "Le transfert de l'attaquant italien au Genoa a été officialisé jeudi 31 décembre au soir, selon Sky Sport Italia : un prêt assorti d'une option d'achat de 30 millions d'euros et d'une option de rachat de 31,5 millions au profit de Naples. L'opération figure parmi les affaires officielles recensées par Calciomercato.com.",
    "source": {
-    "nom": "Sky Sport Italia – calciomercato, 30 décembre 2026",
-    "url": "https://sport.sky.it/calciomercato/2026/12/30/calciomercato-news-trattative-oggi-30-dicembre"
+    "nom": "Sky Sport Italia – calciomercato, 31 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/31/calciomercato-news-trattative-oggi-31-dicembre"
    },
-   "date": "2026-12-30"
-  },
-  {
-   "joueur": "Mario Hermoso",
-   "de": "",
-   "vers": "Roma",
-   "championnat": "serie-a",
-   "type": "prolongation",
-   "statut": "avancé",
-   "texte": "Le défenseur espagnol doit prolonger son contrat avec la Roma jusqu'en 2029, une signature attendue mercredi 30 décembre selon Sky Sport Italia. Annonce officielle non constatée.",
-   "source": {
-    "nom": "Sky Sport Italia – calciomercato, 30 décembre 2026",
-    "url": "https://sport.sky.it/calciomercato/2026/12/30/calciomercato-news-trattative-oggi-30-dicembre"
-   },
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   {
    "joueur": "Paulos Johannes Abraham",
@@ -118,12 +76,96 @@
    "championnat": "serie-a",
    "type": "transfert",
    "statut": "officiel",
-   "texte": "Frosinone a officialisé l'arrivée de l'attaquant, en provenance du club suédois de Hammarby, avec un contrat de cinq ans, selon Sky Sport Italia (29 et 30 décembre). Le montant n'a pas été communiqué.",
+   "texte": "Frosinone a recruté l'attaquant à titre définitif avec un contrat de cinq ans, en payant sa clause libératoire de 4 millions d'euros, selon Sky Sport Italia (31 décembre).",
    "source": {
-    "nom": "Sky Sport Italia – calciomercato, 30 décembre 2026",
-    "url": "https://sport.sky.it/calciomercato/2026/12/30/calciomercato-news-trattative-oggi-30-dicembre"
+    "nom": "Sky Sport Italia – calciomercato, 31 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/31/calciomercato-news-trattative-oggi-31-dicembre"
    },
-   "date": "2026-12-30"
+   "date": "2026-12-31"
+  },
+  {
+   "joueur": "Daniel Farke",
+   "de": "",
+   "vers": "Leeds",
+   "championnat": "premier-league",
+   "type": "prolongation",
+   "statut": "officiel",
+   "texte": "L'entraîneur allemand a prolongé son contrat avec Leeds jusqu'en 2029, annonce officialisée jeudi 31 décembre selon Foot Mercato, qui cite le compte X du club. Leeds reçoit Everton vendredi 1er janvier (21 h) en ouverture de la 19e journée.",
+   "source": {
+    "nom": "Foot Mercato – Daniel Farke prolonge à Leeds (31 déc. 2026)",
+    "url": "https://www.footmercato.net/a6259488127777349974-daniel-farke-prolonge-a-leeds"
+   },
+   "date": "2026-12-31"
+  },
+  {
+   "joueur": "Lorenzo Cassano",
+   "de": "",
+   "vers": "Côme",
+   "championnat": "serie-a",
+   "type": "prolongation",
+   "statut": "officiel",
+   "texte": "Côme a officialisé la prolongation du contrat de Lorenzo Cassano jusqu'en 2029, selon Sky Sport Italia (31 décembre).",
+   "source": {
+    "nom": "Sky Sport Italia – calciomercato, 31 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/31/calciomercato-news-trattative-oggi-31-dicembre"
+   },
+   "date": "2026-12-31"
+  },
+  {
+   "joueur": "Vitinha",
+   "de": "Genoa",
+   "vers": "Cagliari",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "avancé",
+   "texte": "L'attaquant portugais, ancien joueur de l'OM, doit rejoindre Cagliari sous forme de prêt avec option d'achat d'environ 5,5 millions d'euros, selon Fabrizio Romano cité par Foot Mercato ; Sky Sport Italia évoque un prêt avec obligation d'achat, attendu « dans les prochaines heures » (31 décembre).",
+   "source": {
+    "nom": "Foot Mercato – L'ex-Marseillais Vitinha change de club (31 déc. 2026)",
+    "url": "https://www.footmercato.net/a6590721015042253835-lex-marseillais-vitinha-change-de-club"
+   },
+   "date": "2026-12-31"
+  },
+  {
+   "joueur": "Artem Dovbyk",
+   "de": "Roma",
+   "vers": "Valence",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "avancé",
+   "texte": "La Roma et Valence sont proches d'un accord pour un prêt payant de l'attaquant ukrainien, assorti d'une option d'achat de 17 à 18 millions d'euros, selon Sky Sport Italia (31 décembre).",
+   "source": {
+    "nom": "Sky Sport Italia – calciomercato, 31 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/31/calciomercato-news-trattative-oggi-31-dicembre"
+   },
+   "date": "2026-12-31"
+  },
+  {
+   "joueur": "Dejan Stanković",
+   "de": "",
+   "vers": "Pise",
+   "championnat": "serie-a",
+   "type": "entraîneur",
+   "statut": "avancé",
+   "texte": "Le technicien serbe doit devenir l'entraîneur de Pise, les derniers détails étant en cours de finalisation, selon Sky Sport Italia (31 décembre) ; son contrat serait prolongé automatiquement en cas de qualification pour les barrages.",
+   "source": {
+    "nom": "Sky Sport Italia – calciomercato, 31 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/31/calciomercato-news-trattative-oggi-31-dicembre"
+   },
+   "date": "2026-12-31"
+  },
+  {
+   "joueur": "Martin Vitík",
+   "de": "Bologne",
+   "vers": "Mönchengladbach",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "avancé",
+   "texte": "Le défenseur tchèque est proche d'un prêt au Borussia Mönchengladbach, selon Sky Sport Italia (31 décembre).",
+   "source": {
+    "nom": "Sky Sport Italia – calciomercato, 31 décembre 2026",
+    "url": "https://sport.sky.it/calciomercato/2026/12/31/calciomercato-news-trattative-oggi-31-dicembre"
+   },
+   "date": "2026-12-31"
   },
   {
    "joueur": "Djylian N'Guessan",
@@ -132,40 +174,40 @@
    "championnat": "ligue-1",
    "type": "transfert",
    "statut": "avancé",
-   "texte": "L'attaquant de 18 ans, international français des moins de 20 ans, doit rejoindre Liverpool à titre définitif pour environ 5 millions d'euros et arriver au club le 5 janvier, selon The Athletic cité par Foot Mercato (29-30 décembre). Il n'a disputé que cinq bouts de match avec Brest cette saison, selon la même source.",
+   "texte": "Le site FootballTransfers recense l'arrivée de l'attaquant de 18 ans à Liverpool pour 5 millions d'euros, suivie d'un prêt à Brest, parmi les transferts conclus (mise à jour du 31 décembre) ; The Athletic, cité par Foot Mercato, annonçait son arrivée au club le 5 janvier. Aucun communiqué des clubs n'a été constaté.",
    "source": {
-    "nom": "Foot Mercato – Brest : Djylian N'Guessan va rejoindre Liverpool début janvier (29 déc. 2026)",
-    "url": "https://www.footmercato.net/a8153192179979579611-brest-djylian-nguessan-va-rejoindre-liverpool-debut-janvier"
+    "nom": "FootballTransfers – Premier League January transfers 2027: all the done deals (31 déc. 2026)",
+    "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/premier-league-2027-january-transfers-done-deals-all-completed-confirmed-signings-official"
    },
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   {
-   "joueur": "Vítor Pereira",
-   "de": "",
-   "vers": "Fulham",
+   "joueur": "Richarlison",
+   "de": "Tottenham",
+   "vers": "Trabzonspor",
    "championnat": "premier-league",
-   "type": "entraîneur",
-   "statut": "rumeur",
-   "texte": "Fulham a ciblé le technicien portugais, libre depuis son départ de Nottingham Forest, comme premier choix pour succéder éventuellement à Álvaro Arbeloa, selon The Telegraph cité par Foot Mercato (29-30 décembre). Arbeloa est menacé après une série de dix matchs sans victoire, selon AS cité par Goal ; aucune décision n'a été annoncée. Fulham, 18e, a encore perdu 1-2 contre Arsenal mercredi, selon Foot Mercato.",
+   "type": "transfert",
+   "statut": "avancé",
+   "texte": "Le transfert de l'attaquant brésilien au club turc, pour environ 8 millions d'euros, figure parmi les opérations conclues recensées par FootballTransfers (31 décembre) ; aucun communiqué des clubs n'a été constaté.",
    "source": {
-    "nom": "Foot Mercato – Fulham a identifié un successeur à Álvaro Arbeloa (29 déc. 2026)",
-    "url": "https://www.footmercato.net/a5817610925091189928-fulham-a-identifie-un-successeur-a-alvaro-arbeloa"
+    "nom": "FootballTransfers – Premier League January transfers 2027: all the done deals (31 déc. 2026)",
+    "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/premier-league-2027-january-transfers-done-deals-all-completed-confirmed-signings-official"
    },
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   {
-   "joueur": "Montassar Talbi",
-   "de": "Lorient",
-   "vers": "Toulouse",
-   "championnat": "ligue-1",
+   "joueur": "Serhou Guirassy",
+   "de": "Dortmund",
+   "vers": "Fenerbahçe",
+   "championnat": "bundesliga",
    "type": "transfert",
    "statut": "rumeur",
-   "texte": "Toulouse a adressé une première offre ferme à Lorient pour son capitaine, défenseur central tunisien de 28 ans dont le contrat expire dans six mois, selon Foot Mercato (29 décembre). Le montant et la réponse de Lorient ne sont pas connus.",
+   "texte": "Fenerbahçe discute avec l'attaquant guinéen d'un transfert d'environ 30 millions d'euros, avec un salaire supérieur à 10 millions par an, selon des médias turcs cités par Foot Mercato (31 décembre). Aucun accord n'est annoncé.",
    "source": {
-    "nom": "Foot Mercato – Toulouse lâche une première offre ferme pour Montassar Talbi (29 déc. 2026)",
-    "url": "https://www.footmercato.net/a904288633158214328-toulouse-lache-une-premiere-offre-ferme-pour-montassar-talbi"
+    "nom": "Foot Mercato – transferts en direct (31 déc. 2026)",
+    "url": "https://www.footmercato.net/transferts-en-direct"
    },
-   "date": "2026-12-29"
+   "date": "2026-12-31"
   },
   {
    "joueur": "Kenan Yildiz",
@@ -174,68 +216,26 @@
    "championnat": "serie-a",
    "type": "transfert",
    "statut": "rumeur",
-   "texte": "L'attaquant turc serait ouvert à un départ au PSG sans vouloir forcer la main de la Juventus, et aucune offre n'a encore été transmise, selon Foot Mercato (29-30 décembre). La Juventus réclame 100 millions d'euros, selon le Corriere dello Sport cité par Foot Mercato ; Arsenal serait aussi sur le dossier.",
+   "texte": "Le PSG, privé de Désiré Doué et Khvicha Kvaratskhelia blessés, pourrait utiliser comme levier la somme d'environ 28,5 millions d'euros que lui doit encore la Juventus pour Randal Kolo Muani, selon La Gazzetta dello Sport citée par Maxifoot (31 décembre). La Juventus réclamerait plus de 100 millions ; aucune offre officielle n'est rapportée.",
    "source": {
-    "nom": "Foot Mercato – Juventus : Kenan Yildiz est d'accord pour rejoindre le PSG (29 déc. 2026)",
-    "url": "https://www.footmercato.net/a1346969725594659416-juventus-kenan-yildiz-est-daccord-pour-rejoindre-le-psg"
+    "nom": "Maxifoot – PSG : Yildiz et la piste Kolo Muani (31 déc. 2026)",
+    "url": "https://www.maxifoot.fr/football/article-67020.htm"
    },
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   {
-   "joueur": "Kevin De Bruyne",
-   "de": "Naples",
-   "vers": "PSV Eindhoven",
-   "championnat": "serie-a",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le milieu belge privilégierait le PSV Eindhoven et n'aurait pas eu de véritable contact avec le Paris FC, selon Sky Sport Italia (30 décembre). Foot Mercato affirmait au contraire le 29 décembre que le dossier était « très chaud » entre le Paris FC et le joueur. Aucun accord n'est annoncé.",
-   "source": {
-    "nom": "Sky Sport Italia – calciomercato, 30 décembre 2026",
-    "url": "https://sport.sky.it/calciomercato/2026/12/30/calciomercato-news-trattative-oggi-30-dicembre"
-   },
-   "date": "2026-12-30"
-  },
-  {
-   "joueur": "Lloyd Kelly",
-   "de": "Juventus",
-   "vers": "",
-   "championnat": "serie-a",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Manchester United, Crystal Palace et Sunderland suivent le défenseur anglais, dont la clause libératoire avoisine 40 millions d'euros, la Juventus pouvant étudier des offres inférieures, selon Sky Sport Italia (30 décembre).",
-   "source": {
-    "nom": "Sky Sport Italia – calciomercato, 30 décembre 2026",
-    "url": "https://sport.sky.it/calciomercato/2026/12/30/calciomercato-news-trattative-oggi-30-dicembre"
-   },
-   "date": "2026-12-30"
-  },
-  {
-   "joueur": "Gianluigi Donnarumma",
-   "de": "Man City",
-   "vers": "Inter",
-   "championnat": "premier-league",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "L'Inter surveille le gardien italien en vue de juin, selon Sky Sport Italia (30 décembre), qui note qu'il était remplaçant contre Everton. Il aurait donné son accord pour rejoindre l'Inter l'été prochain, selon La Gazzetta dello Sport citée par Maxifoot (28 décembre) ; aucun accord entre clubs n'est rapporté.",
-   "source": {
-    "nom": "Sky Sport Italia – calciomercato, 30 décembre 2026",
-    "url": "https://sport.sky.it/calciomercato/2026/12/30/calciomercato-news-trattative-oggi-30-dicembre"
-   },
-   "date": "2026-12-30"
-  },
-  {
-   "joueur": "Fabio Liverani",
+   "joueur": "Álvaro Arbeloa",
    "de": "",
-   "vers": "Vicenza",
-   "championnat": "",
+   "vers": "Fulham",
+   "championnat": "premier-league",
    "type": "entraîneur",
-   "statut": "officiel",
-   "texte": "Vicenza a officialisé le 29 décembre l'arrivée de Fabio Liverani au poste d'entraîneur, avec une option de prolongation, et l'a présenté le 30 décembre au stade Romeo Menti, selon Sky Sport Italia.",
+   "statut": "rumeur",
+   "texte": "La situation de l'entraîneur espagnol est en cours d'examen à Fulham, selon Sky Sports cité par Foot Mercato (31 décembre). Le club, 18e de Premier League, aurait identifié Vítor Pereira comme successeur possible, selon The Telegraph (29 décembre). Aucune décision n'est annoncée.",
    "source": {
-    "nom": "Sky Sport Italia – calciomercato, 30 décembre 2026",
-    "url": "https://sport.sky.it/calciomercato/2026/12/30/calciomercato-news-trattative-oggi-30-dicembre"
+    "nom": "Foot Mercato – transferts en direct (31 déc. 2026)",
+    "url": "https://www.footmercato.net/transferts-en-direct"
    },
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   }
  ]
 }

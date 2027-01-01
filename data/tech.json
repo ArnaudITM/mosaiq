@@ -1,55 +1,55 @@
 {
- "maj": "31 décembre 2026",
+ "maj": "1 janvier 2027",
  "bourse": {
-  "date": "2026-12-30",
-  "note": "Clôtures du mercredi 30 décembre : nouvelle séance de repli pour la plupart des grandes valeurs technologiques, menée par Nvidia (-2,46 % à 136,67 dollars) et Meta (-2,34 %), devant Alphabet (-1,23 %), Apple (-1,00 %) et Amazon (-0,78 %) ; Microsoft termine quasi stable (+0,07 %). Cours de MarketAlleys (données Finnhub horodatées 30/12 à 21 h UTC), cohérents avec les clôtures du 29 décembre. TSMC (ADR) : clôture du 30 décembre non trouvée dans une source fiable au moment de l'édition (pages Yahoo Finance et Google Finance consultées périmées).",
+  "date": "2026-12-31",
+  "note": "Clôtures du jeudi 31 décembre, dernière séance de 2026 : les six grandes valeurs technologiques américaines suivies terminent toutes en repli, menées par Nvidia (-1,33 % à 134,85 dollars) et Microsoft (-1,05 %), devant Apple (-0,78 %) et Amazon (-0,67 %) ; Meta (-0,29 %) et Alphabet (-0,28 %) reculent plus modérément. Cours de MarketAlleys (données Finnhub horodatées 31/12 à 21 h UTC), cohérents avec les clôtures du 30 décembre. TSMC (ADR) : clôture du 31 décembre non trouvée dans une source fiable au moment de l'édition (pages Yahoo Finance, Google Finance et Investing.com consultées périmées). Marchés fermés le 1er janvier.",
   "titres": [
    {
     "nom": "Nvidia",
     "ticker": "NVDA",
-    "cours": 136.67,
+    "cours": 134.85,
     "devise": "USD",
-    "var": -2.46,
+    "var": -1.33,
     "capi": null
    },
    {
     "nom": "Apple",
     "ticker": "AAPL",
-    "cours": 339.98,
-    "devise": "USD",
-    "var": -1.0,
-    "capi": null
-   },
-   {
-    "nom": "Microsoft",
-    "ticker": "MSFT",
-    "cours": 462.17,
-    "devise": "USD",
-    "var": 0.07,
-    "capi": null
-   },
-   {
-    "nom": "Alphabet",
-    "ticker": "GOOGL",
-    "cours": 282.05,
-    "devise": "USD",
-    "var": -1.23,
-    "capi": null
-   },
-   {
-    "nom": "Amazon",
-    "ticker": "AMZN",
-    "cours": 271.84,
+    "cours": 337.33,
     "devise": "USD",
     "var": -0.78,
     "capi": null
    },
    {
+    "nom": "Microsoft",
+    "ticker": "MSFT",
+    "cours": 457.31,
+    "devise": "USD",
+    "var": -1.05,
+    "capi": null
+   },
+   {
+    "nom": "Alphabet",
+    "ticker": "GOOGL",
+    "cours": 281.25,
+    "devise": "USD",
+    "var": -0.28,
+    "capi": null
+   },
+   {
+    "nom": "Amazon",
+    "ticker": "AMZN",
+    "cours": 270.02,
+    "devise": "USD",
+    "var": -0.67,
+    "capi": null
+   },
+   {
     "nom": "Meta",
     "ticker": "META",
-    "cours": 705.19,
+    "cours": 703.13,
     "devise": "USD",
-    "var": -2.34,
+    "var": -0.29,
     "capi": null
    },
    {
@@ -63,23 +63,12 @@
   ],
   "sources": [
    {
-    "nom": "MarketAlleys – Stocks, cours du 30/12/2026 (21 h UTC, données Finnhub)",
+    "nom": "MarketAlleys – Stocks, cours du 31/12/2026 (21 h UTC, données Finnhub)",
     "url": "https://www.marketalleys.com/markets/stocks"
    }
   ]
  },
  "agenda": [
-  {
-   "date": "2026-12-31",
-   "titre": "Nigeria : clôture de l'appel develoPPP Ventures",
-   "lieu": "Lagos, Nigeria",
-   "theme": "startups",
-   "texte": "Les jeunes pousses nigérianes générant du chiffre d'affaires et ayant levé au plus 2 millions d'euros peuvent candidater jusqu'au 31 décembre à 100 000 euros non dilutifs du programme allemand (BMZ, GIZ), à condition d'apporter au moins autant de fonds extérieurs, selon un contenu partenaire publié par Techpoint Africa.",
-   "source": {
-    "nom": "Techpoint Africa (contenu partenaire) – develoPPP Ventures opens €100,000 funding window (16/12/2026)",
-    "url": "https://techpoint.africa/brandpress/developpp-ventures-opens-e100000-funding-window/"
-   }
-  },
   {
    "date": "2027-01-01",
    "titre": "Bornes rapides : paiement par carte bancaire obligatoire",
@@ -244,9 +233,33 @@
     "nom": "Life Science Daily – JPM 2027 Preview (24/12/2026)",
     "url": "https://lifesciencedaily.news/jpm-2027-preview/"
    }
+  },
+  {
+   "date": "2027-01-14",
+   "titre": "Chèque énergie 2027 : début des envois",
+   "lieu": "France",
+   "theme": "energie",
+   "texte": "Les bénéficiaires du chèque énergie 2027 le recevront à partir du 14 janvier, selon la page « Ce qui change en janvier 2027 » du gouvernement, qui signale aussi, au 1er janvier, l'abaissement à 1,7 du facteur de conversion de l'électricité dans le DPE.",
+   "source": {
+    "nom": "info.gouv.fr – Ce qui change en janvier 2027 (28/12/2026)",
+    "url": "https://www.info.gouv.fr/actualite/ce-qui-change-en-janvier-2027"
+   }
   }
  ],
  "modeles": [
+  {
+   "date": "2026-12-30",
+   "nom": "HyperCLOVA X OMNI",
+   "editeur": "NAVER",
+   "pays": "Corée du Sud",
+   "type": "fermé",
+   "usage": "modèle multimodal (texte, image, vidéo, audio) orchestrant outils et autres modèles pour des tâches en plusieurs étapes",
+   "note": "Annoncé avec des variantes réduites Edge et Edge Decisions destinées à un usage sur appareil ; modalités d'accès, licence, nombre de paramètres et prix non encore précisés, selon le suivi de NoCode MBA (type « fermé » par défaut, poids non annoncés comme ouverts).",
+   "source": {
+    "nom": "NoCode MBA – AI release tracker, décembre 2026",
+    "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
+   }
+  },
   {
    "date": "2026-12-30",
    "nom": "Qwen-Image-3.5",
@@ -271,6 +284,19 @@
    "source": {
     "nom": "The Decoder – Bytedance launches SeedWorld, a 'programmable world model' (30/12/2026)",
     "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "nom": "MiniCPM-o 5.5",
+   "editeur": "OpenBMB",
+   "pays": "Chine",
+   "type": "ouvert",
+   "usage": "modèle audio-vidéo en temps réel (duplex intégral)",
+   "note": "Traite l'audio et la vidéo entrants tout en parlant, en raisonnant et en appelant des outils ; poids et guides de déploiement publiés, selon le suivi de NoCode MBA ; licence, nombre de paramètres et résultats de tests non communiqués par la source consultée.",
+   "source": {
+    "nom": "NoCode MBA – AI release tracker, décembre 2026",
+    "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
    }
   },
   {
@@ -324,35 +350,22 @@
     "nom": "Kimi – Kimi K3.2 Flash (22/12/2026)",
     "url": "https://kimi.ai/blog/kimi-k3-2-flash"
    }
-  },
-  {
-   "date": "2026-12-21",
-   "nom": "GPT-6.2 Cyber",
-   "editeur": "OpenAI",
-   "pays": "États-Unis",
-   "type": "fermé",
-   "usage": "cybersécurité : recherche, exploitation et correction de failles sans code source",
-   "note": "Modèle spécialisé analysant logiciels compilés et micrologiciels ; 83 % de réussite sur ExploitBench Plus contre 64 % pour Gemini Titanium et 37 % pour Claude Mythos 5.2, configurations de test différentes, selon SecurityWeek (82,7 % selon The Decoder) ; capacités classées « critiques » par OpenAI, accès réservé à des membres sélectionnés du programme Daybreak Red via Codex, l'API et Amazon Bedrock (approbation du gouvernement américain requise sur Bedrock) ; prix non communiqué.",
-   "source": {
-    "nom": "SecurityWeek – OpenAI's New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code (22/12/2026)",
-    "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/"
-   }
-  },
-  {
-   "date": "2026-12-21",
-   "nom": "Claude Opus 5.6 et Claude Sonnet 5.6",
-   "editeur": "Anthropic",
-   "pays": "États-Unis",
-   "type": "fermé",
-   "usage": "modèles de langage généralistes, agents et utilisation d'ordinateur",
-   "note": "Prix inchangés (Opus : 4 dollars par million de jetons en entrée, 20 en sortie ; Sonnet : 2 et 10), Sonnet 5.6 devient le modèle par défaut de l'offre gratuite ; Opus 5.6 obtient 65 à l'indice indépendant d'Artificial Analysis (première place, devant Fable 5.2 à 62 et GPT-6.3 Astra à 61) et Sonnet 5.6 59 contre 52 pour son prédécesseur ; filtres de sécurité renforcés (cybersécurité, biologie, cryptanalyse, pré-entraînement de modèles), selon The Decoder ; les autres scores sont ceux d'Anthropic.",
-   "source": {
-    "nom": "The Decoder – Anthropic launches Claude Opus 5.6 and Sonnet 5.6 (21/12/2026)",
-    "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
-   }
   }
  ],
  "afrique": [
+  {
+   "date": "2026-12-29",
+   "nom": "Makeba Money",
+   "pays": "Cap-Vert",
+   "secteur": "fintech / paiements mobiles",
+   "montant": null,
+   "type": "levée",
+   "texte": "La plateforme de paiements mobiles (transferts entre particuliers, factures, recharges, dépôts et retraits via des points partenaires), partenaire de l'État pour le versement de pensions et de bourses, reçoit le soutien de Launch Africa Ventures pour un montant non dévoilé ; société immatriculée aux États-Unis, selon Dealroom.",
+   "source": {
+    "nom": "Dealroom – Launch Africa backs Cabo Verde payments startup Makeba (29/12/2026)",
+    "url": "https://dealroom.co/news/185216-launch-africa-backs-cabo-verde-payments-startup-makeba/"
+   }
+  },
   {
    "date": "2026-12-28",
    "nom": "KCB Group / Pesapal",
@@ -443,19 +456,6 @@
     "nom": "Launch Base Africa – African startup deal tracker (28/12/2026)",
     "url": "https://launchbaseafrica.com/2026/12/28/african-startup-deal-tracker-newest-deals-26/"
    }
-  },
-  {
-   "date": "2026-12-22",
-   "nom": "Maroc Telecom / Dataprotect",
-   "pays": "Maroc",
-   "secteur": "cybersécurité / services informatiques",
-   "montant": null,
-   "type": "rachat",
-   "texte": "Maroc Telecom a signé l'acquisition de 75 % de Dataprotect, société casablancaise fondée en 2009 par Ali El Azzouzi, opératrice de l'un des principaux centres de supervision de sécurité (SOC) d'Afrique francophone, les 25 % restants devant être rachetés sur cinq ans ; environ 200 salariés, près de 45 % du chiffre d'affaires hors du Maroc ; prix non communiqué, opération soumise au Conseil de la concurrence, selon Launch Base Africa.",
-   "source": {
-    "nom": "Launch Base Africa – Maroc Telecom to Buy Francophone Africa SOC Operator Dataprotect (23/12/2026)",
-    "url": "https://launchbaseafrica.com/2026/12/23/maroc-telecom-to-buy-francophone-africa-soc-operator-dataprotect/"
-   }
   }
  ],
  "attendus": [
@@ -483,6 +483,19 @@
    "source": {
     "nom": "SecurityWeek (AP) – Dutch Court Bans Sales of Meta Glasses in the Netherlands (28/12/2026)",
     "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/"
+   }
+  },
+  {
+   "quand": "20 janvier",
+   "date_tri": "2027-01-20",
+   "titre": "UE : le nouveau règlement Machines s'applique",
+   "acteur": "Commission européenne, fabricants et importateurs",
+   "theme": "regulation",
+   "statut": "officiel",
+   "texte": "Le règlement (UE) 2023/1230 remplace la directive Machines de 2006, sans période de grâce pour les machines mises sur le marché à partir de cette date, avec de nouvelles exigences de cybersécurité et de logiciel, selon EUVerify.",
+   "source": {
+    "nom": "EUVerify – EU and UK Compliance Deadlines 2027 (mis à jour le 29/12/2026)",
+    "url": "https://euverify.com/resource/eu-uk-compliance-deadlines-2027/"
    }
   },
   {
@@ -536,33 +549,9 @@
     "nom": "Spaceflight Now",
     "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/"
    }
-  },
-  {
-   "quand": "2027 (70 % de la population d'ici mars)",
-   "date_tri": "2027-03-31",
-   "titre": "Ghana : lancement commercial de la 5G",
-   "acteur": "MTN Ghana, Telecel, NCA",
-   "theme": "telecoms",
-   "statut": "officiel",
-   "texte": "Un test 5G d'un mois a débuté mi-décembre avant le lancement commercial prévu en 2027 ; les titulaires de licences doivent couvrir 70 % de la population d'ici mars 2027, selon Developing Telecoms.",
-   "source": {
-    "nom": "Developing Telecoms – Ghana kicks off one-month 5G test ahead of 2027 commercial launch (22/12/2026)",
-    "url": "https://developingtelecoms.com/telecom-technology/wireless-networks/21319-ghana-kicks-off-one-month-5g-test-ahead-of-2027-commercial-launch.html"
-   }
   }
  ],
  "afrique_agenda": [
-  {
-   "date": "2027-01-01",
-   "date_fin": null,
-   "titre": "Botswana : nouvelles règles de partage des infrastructures télécoms",
-   "lieu": "Gaborone, Botswana",
-   "texte": "Les lignes directrices révisées du régulateur BOCRA, qui remplacent celles de 2011, s'appliquent début janvier à tous les titulaires de licences : tarifs fondés sur les coûts et approuvés, exclusivités interdites sauf autorisation ; les accords existants restent valables jusqu'au 30 juin 2027, selon Developing Telecoms.",
-   "source": {
-    "nom": "Developing Telecoms",
-    "url": "https://developingtelecoms.com/telecom-business/telecom-regulation/21331-botswana-updates-telecoms-infrastructure-sharing-guidelines-for-2027.html"
-   }
-  },
   {
    "date": "2027-01-01",
    "date_fin": null,

@@ -1,5 +1,5 @@
 {
- "maj": "31 décembre 2026, 5h30 – Hors saison. Classements finaux 2026 conservés (définitifs depuis le rejet, le 12 décembre, du droit de révision de McLaren, selon Autosport). Calendrier 2027 (24 GP) inchangé sur Formula1.com (consulté le 31 décembre) : essais à Bahreïn du 24 au 27 février, ouverture à Bahreïn du 12 au 14 mars, clôture à Abu Dhabi du 10 au 12 décembre. Nouveautés : Mohammed Ben Sulayem dit avoir menacé les pilotes de leur super-licence s'ils boycottaient les GP du Qatar et d'Abu Dhabi (The National, cité par RaceFans le 30) ; classement des dix meilleurs pilotes 2026 par les directeurs d'écurie publié par Formula1.com le 29 (Hadjar 9e, Gasly 10e). Rien de neuf depuis la piste Ferrari-Horner rapportée le 29.",
+ "maj": "1er janvier 2027, 5h40 – Hors saison. Classements finaux 2026 conservés (définitifs depuis le rejet, le 12 décembre, du droit de révision de McLaren, selon Autosport). Calendrier 2027 (24 GP) inchangé : essais à Bahreïn du 24 au 27 février, ouverture à Bahreïn du 12 au 14 mars, clôture à Abu Dhabi du 10 au 12 décembre. Nouveauté : Lando Norris nommé MBE dans la liste des distinctions du Nouvel An du roi Charles III (Formula1.com, 31 décembre). Le reste de l'actualité de Formula1.com est constitué de bilans de fin d'année.",
  "pilotes": [
   {
    "pos": 1,
@@ -389,7 +389,7 @@
    "fait": false
   }
  ],
- "titre": "Ben Sulayem assume la pression sur les pilotes : dans un entretien au quotidien émirien The National, publié le 28 décembre et cité par RaceFans le 30, le président de la FIA dit avoir envoyé 22 lettres aux pilotes et les avoir prévenus qu'il attribuerait leur super-licence à des pilotes de réserve ou de F2 s'ils ne venaient pas aux deux dernières manches, au Qatar et à Abu Dhabi, après l'annulation de deux courses au Moyen-Orient en raison de la guerre en Iran. Il affirme que la relation avec les pilotes est désormais meilleure. Par ailleurs, Ferrari aurait approché Christian Horner pour remplacer Frédéric Vasseur, selon la BBC citée par RaceFans le 29 décembre ; ni la Scuderia ni l'intéressé n'ont réagi.",
+ "titre": "Norris nommé MBE : Lando Norris, champion du monde 2025, a été nommé membre de l'ordre de l'Empire britannique (MBE) dans la liste des distinctions du Nouvel An 2027 du roi Charles III, pour services rendus au sport automobile et à des œuvres caritatives, selon Formula1.com (31 décembre). Le pilote McLaren s'est dit « incroyablement fier et honoré ». Le site rappelle son engagement public sur la santé mentale et la création récente de sa propre équipe de monoplace junior. Par ailleurs, ben Sulayem assume la pression sur les pilotes : dans un entretien au quotidien émirien The National, publié le 28 décembre et cité par RaceFans le 30, le président de la FIA dit avoir envoyé 22 lettres aux pilotes et les avoir prévenus qu'il attribuerait leur super-licence à des pilotes de réserve ou de F2 s'ils ne venaient pas aux deux dernières manches, au Qatar et à Abu Dhabi, après l'annulation de deux courses au Moyen-Orient en raison de la guerre en Iran. Il affirme que la relation avec les pilotes est désormais meilleure. Par ailleurs, Ferrari aurait approché Christian Horner pour remplacer Frédéric Vasseur, selon la BBC citée par RaceFans le 29 décembre ; ni la Scuderia ni l'intéressé n'ont réagi.",
  "francais": "Isack Hadjar (Red Bull) a terminé la saison 2026 au 8e rang du championnat avec 130 points, après avoir signé la première pole position de sa carrière au Grand Prix d'Abu Dhabi le 6 décembre, selon Formula1.com et RaceFans. Pierre Gasly (Alpine) achève la saison 10e avec 54 points ; sous contrat jusqu'en 2028, il pilotera l'A527 aux couleurs de Gucci, dont la livrée sera dévoilée à Milan le 17 février, selon Autosport. Esteban Ocon (Haas) termine 17e avec 7 points ; écarté par Haas pour 2027, il voit sa carrière en F1 s'achever après une dizaine d'années et près de 200 départs, relève RaceFans le 28 décembre, qui estime qu'Oliver Bearman l'a « éclipsé » lors de leur première saison commune. Dans le classement annuel des directeurs d'écurie publié par Formula1.com le 29 décembre, Isack Hadjar est 9e (comme en 2025) et Pierre Gasly fait son entrée au 10e rang ; Max Verstappen est en tête devant Kimi Antonelli et Lando Norris.",
  "evolution": {
   "gps": [
@@ -522,6 +522,10 @@
   "note": "Cumul calculé à partir des résultats course et sprint du tableau Wikipedia (barème 25-18-15-12-10-8-6-4-2-1, sprint 8 à 1) jusqu'à Las Vegas, puis des résultats du GP du Qatar (Formula1.com) et du GP d'Abu Dhabi (RaceFans, corrigé de la pénalité de Norris annoncée par Formula1.com) ; les totaux concordent avec le classement officiel avant le Qatar."
  },
  "sources": [
+  {
+   "nom": "Formula1.com – Norris nommé MBE dans les New Year Honours (31 déc. 2026)",
+   "url": "https://www.formula1.com/en/latest/article/norris-appointed-mbe-in-new-year-honours-list-for-services-to-motorsport-and-charity.4lzjOMk8xluoZzaVeAKWFe"
+  },
   {
    "nom": "RaceFans – Ben Sulayem a averti les pilotes qu'ils pourraient « perdre leur place » (30 déc. 2026)",
    "url": "https://www.racefans.net/2026/12/30/ben-sulayem-warned-drivers-they-could-lose-their-position-if-they-missed-middle-east-races/"

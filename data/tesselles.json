@@ -1,87 +1,87 @@
 {
  "titre": "Les Tesselles du week-end",
- "periode": "25-27 décembre 2026",
- "publie": "2026-12-25",
- "intro": "Marion Cotillard dans la Rome de Bertrand Mandico, les bronzes de Sanxingdui au musée Guimet, le « Lac des cygnes » d'Angelin Preljocaj, l'écologie selon Reiser et le festival WeLovEya à Cotonou : cinq sorties pour le week-end de Noël, du 25 au 27 décembre.",
+ "periode": "1er-3 janvier 2027",
+ "publie": "2027-01-01",
+ "intro": "Elizabeth Holmes filmée par Nathan Fielder, Tintoret au musée Jacquemart-André, Victor Hugo en projections à Saint-Paul-Saint-Louis, l'intégrale de « Mattéo » de Gibrat et l'ouverture des Vodun Days à Ouidah : cinq sorties pour le premier week-end de 2027, du 1er au 3 janvier.",
  "items": [
   {
    "n": 1,
    "discipline": "cinéma",
-   "titre": "Roma Elastica",
-   "qui": "Bertrand Mandico, avec Marion Cotillard, Noémie Merlant, Isabella Ferrari et Maurizio Lombardi",
-   "quoi": "En 1982, Eddie Mars, actrice américaine en fin de carrière, part tourner à Rome un film de science-fiction qui pourrait être son dernier, accompagnée de sa maquilleuse Valentina. Présenté en Séance de minuit au Festival de Cannes, le film dure 107 minutes.",
+   "titre": "You Can See Everything",
+   "qui": "Nathan Fielder et Lance Oppenheim, avec Elizabeth Holmes, Billy Evans et Amanda Seyfried",
+   "quoi": "Elizabeth Holmes, ancienne dirigeante de Theranos condamnée pour fraude, ouvre sa maison à Nathan Fielder 34 jours avant son incarcération, avec son compagnon Billy Evans. Le film de 2 h 54 mêle documentaire et fiction.",
    "ou": "en salles",
-   "quand": "Sorti le mercredi 23 décembre 2026 (séances du 25 décembre variables selon les cinémas)",
+   "quand": "Sorti le mercredi 30 décembre 2026 (séances du 1er janvier variables selon les cinémas)",
    "prix": null,
-   "pourquoi": "Pour Eudoxie Trofimenko, d'Unidivers, le film assume le « risque délicieux de l'excès », même si sa profusion frôle parfois la saturation.",
+   "pourquoi": "Sortir à Paris le juge captivant et très drôle, tout en prévenant que ceux qui veulent comprendre la fraude de Theranos risquent de rester sur leur faim.",
    "pays": "France",
    "source": {
-    "nom": "Unidivers",
-    "url": "https://unidivers.fr/roma-elastica-bertrand-mandico-cinema/"
+    "nom": "Sortir à Paris",
+    "url": "https://www.sortiraparis.com/loisirs/cinema/articles/355957-you-can-see-everything-notre-critique-du-captivant-docu-fiction"
    }
   },
   {
    "n": 2,
    "discipline": "arts",
-   "titre": "Trésors de Sanxingdui et Jinsha",
-   "qui": "Commissariat : Huei Chung Tsao (musée Guimet) et Guo Juntao (musée du Sichuan)",
-   "quoi": "L'exposition réunit bronzes monumentaux, masques, jades et objets rituels de sites du Sichuan datés entre 1600 et 800 avant notre ère, dont certains sont montrés hors de Chine pour la première fois. Elle présente notamment les découvertes faites entre 2020 et 2022 dans six nouvelles fosses.",
-   "ou": "Musée Guimet, 6 place d'Iéna, Paris 16e",
-   "quand": "Ouverte depuis le 23 décembre ; fermée le vendredi 25 décembre, ouverte samedi 26 et dimanche 27 de 10 h à 18 h (jusqu'au 1er mars 2027)",
-   "prix": "15 € (réduit 12 €), gratuit pour les moins de 26 ans",
-   "pourquoi": "Sortir à Paris y voit une occasion rare de découvrir des trésors « rarely shown in France », présentés quelques mois seulement.",
+   "titre": "Éternel Tintoret",
+   "qui": "Musée Jacquemart-André",
+   "quoi": "Rétrospective thématique d'une quarantaine de peintures et d'œuvres graphiques couvrant toute la carrière du peintre vénitien. L'exposition retrace aussi son influence sur Ingres, Delacroix, Cézanne et Manet.",
+   "ou": "Musée Jacquemart-André, 158 boulevard Haussmann, Paris 8e",
+   "quand": "Ouverte le 1er janvier selon Sortir à Paris, ainsi que les 2 et 3 janvier (horaires à confirmer auprès du musée) ; jusqu'au 24 janvier 2027",
+   "prix": "19 € (réduit 16 €, jeunes 10 €)",
+   "pourquoi": "Sortir à Paris salue un parcours sur toute la carrière du peintre mais regrette que l'exposition « ne présente pas plus d'œuvres ».",
    "pays": "France",
    "source": {
-    "nom": "Musée Guimet",
-    "url": "https://www.guimet.fr/fr/expositions/exposition-tresors-de-sanxingdui-et-jinsha"
+    "nom": "Sortir à Paris",
+    "url": "https://www.sortiraparis.com/arts-culture/exposition/articles/345528-eternel-tintoret-le-peintre-italien-a-l-honneur-dans-une-exposition-du-musee-jacquemart-andre"
    }
   },
   {
    "n": 3,
    "discipline": "scène",
-   "titre": "Le Lac des cygnes",
-   "qui": "Ballet Preljocaj, chorégraphie d'Angelin Preljocaj, sur la musique de Tchaïkovski",
-   "quoi": "Angelin Preljocaj transpose le ballet classique en fable écologique, dans une version créée en 2020 pour 26 danseurs, selon Time Out. Le spectacle dure 1 h 50.",
-   "ou": "La Seine Musicale (Grande Seine), île Seguin, Boulogne-Billancourt",
-   "quand": "Samedi 26 décembre à 20 h 30 et dimanche 27 décembre à 15 h (dernières représentations)",
-   "prix": "De 25 à 125 € selon les sources (Time Out, Offi)",
-   "pourquoi": "Time Out le présente comme une « histoire très contemporaine à découvrir durant les fêtes ».",
+   "titre": "Luminiscence",
+   "qui": "Production Lotchi, avec la voix d'André Dussollier ; orchestre dirigé par Pierre-Alexis Touzeau et chœur Aura Vocis les soirs d'orchestre",
+   "quoi": "Victor Hugo, narré par André Dussollier, raconte quatorze siècles d'histoire de l'église en trois actes, portés par des projections à 360°, de la musique et la narration. Le spectacle dure environ une heure.",
+   "ou": "Église Saint-Paul-Saint-Louis, 99 rue Saint-Antoine, Paris 4e",
+   "quand": "Séances en soirée pendant les fêtes ; représentation avec orchestre live le samedi 2 janvier",
+   "prix": "À partir de 15 €",
+   "pourquoi": "Pour Sortir à Paris, « l'église change franchement de visage quand les lumières s'éteignent ».",
    "pays": "France",
    "source": {
-    "nom": "Offi",
-    "url": "https://www.offi.fr/theatre/grande-seine-6496/angelin-preljocaj-le-lac-des-cygnes-80711.html"
+    "nom": "Sortir à Paris",
+    "url": "https://www.sortiraparis.com/scenes/spectacle/articles/357091-luminiscence-a-paris-on-a-vu-le-spectacle-victor-hugo-a-saint-paul-saint-louis"
    }
   },
   {
    "n": 4,
    "discipline": "BD",
-   "titre": "Reiser, l'homme qui parlait au soleil : une histoire de l'écologie",
-   "qui": "Jean-Marc Reiser, textes de Jean-Marc Parisis (Glénat)",
-   "quoi": "L'ouvrage de 216 pages rassemble les idées écologiques du dessinateur sur l'énergie solaire, le recyclage ou l'habitat. Il mêle planches connues et inédits.",
+   "titre": "Mattéo. Intégrale des six tomes",
+   "qui": "Jean-Pierre Gibrat (Futuropolis)",
+   "quoi": "La saga de Mattéo, de la guerre de 14 à la Seconde Guerre mondiale, est rééditée en un seul volume de 448 pages. L'édition comprend plus de 40 pages inédites.",
    "ou": "en librairie",
-   "quand": "Paru le mercredi 9 décembre 2026",
-   "prix": "À partir de 23 €",
-   "pourquoi": "L'Éclaireur Fnac salue un esprit « libre, mordant et terriblement actuel ».",
+   "quand": "Parue le 25 novembre 2026 (librairies généralement fermées le 1er janvier, ouvertes les 2 et 3 selon les enseignes)",
+   "prix": "55 €",
+   "pourquoi": "Eric Rubert, d'Unidivers, qualifie de « magnifique » cette réédition en un volume intégral.",
    "pays": "France",
    "source": {
-    "nom": "L'Éclaireur Fnac",
-    "url": "https://leclaireur.fnac.com/selection/cp57668-le-top-des-nouveautes-de-decembre-bd-bd-jeunesse/"
+    "nom": "Unidivers",
+    "url": "https://unidivers.fr/bd-de-noel-dix-albums-a-glisser-au-pied-du-sapin/"
    }
   },
   {
    "n": 5,
-   "discipline": "musique",
-   "titre": "WeLovEya 2026, 5e édition",
-   "qui": "Rick Ross, Offset, Aya Nakamura, Tiakola, Niska, Tayc, Singuila, Olamide, Angélique Kidjo, entre autres",
-   "quoi": "Le festival réunit à Cotonou des artistes béninois, africains, français et américains sur deux soirs. La répartition des artistes par soirée n'avait pas été publiée début décembre, selon la plateforme Iambeezy.",
-   "ou": "Place de l'Amazone, Cotonou (Bénin)",
-   "quand": "Samedi 26 et dimanche 27 décembre 2026 (horaires à vérifier auprès des organisateurs)",
-   "prix": "Pass à partir de 10 000 FCFA (Premium 50 000 FCFA, VIP 150 000 FCFA)",
-   "pourquoi": "Selon La Nouvelle Tribune, Angélique Kidjo s'est dite heureuse de revenir dans son pays pour cette édition.",
+   "discipline": "patrimoine",
+   "titre": "Vodun Days, 4e édition",
+   "qui": "Ministères béninois du Tourisme et de la Culture",
+   "quoi": "Le rendez-vous consacré au patrimoine vodun s'étend pour la première fois sur huit jours, avec des spectacles dans l'Arène, des animations sur les places historiques et un village des festivités. L'Arène accueille des rendez-vous les 2 et 3 janvier, dont le « Vodun Sunset ».",
+   "ou": "Ouidah (Bénin)",
+   "quand": "Du samedi 2 au samedi 9 janvier 2027",
+   "prix": null,
+   "pourquoi": "Le ministre du Tourisme, Olushegun Adjadi Bakari, explique que le passage « de 3 jours à 8 jours » doit laisser aux visiteurs « le temps réellement de découvrir ».",
    "pays": "Benin",
    "source": {
-    "nom": "La Nouvelle Tribune",
-    "url": "https://lanouvelletribune.info/2026/12/weloveya-2026-angelique-kidjo-de-retour-a-cotonou-pour-le-festival-des-26-et-27-decembre/"
+    "nom": "Gouvernement du Bénin",
+    "url": "https://www.gouv.bj/article/3788/vodun-days-2027-semaine-celebration-transmission-rayonnement-patrimoine-vodun-ouidah/"
    }
   }
  ]

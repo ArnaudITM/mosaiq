@@ -1,5 +1,49 @@
 {
  "editions": {
+  "2027-01-01": {
+   "fichier": "2027-01-01.mp3",
+   "duree": "4 min 41",
+   "secondes": 281,
+   "voix": "Romain (ElevenLabs)",
+   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le vendredi 1er janvier. Au sommaire ce matin… Iran : Washington envisage de reprendre les frappes, Téhéran promet une riposte. Union européenne : la Lituanie prend la présidence, le gaz naturel liquéfié russe sous contrat long interdit. Et en France, la ministre Sabrina Roubache quitte le gouvernement Lecornu.\n\nDonald Trump a réuni son équipe de sécurité le 30 décembre pour examiner de nouvelles frappes contre l'Iran, selon la chaîne américaine CNN. Les attaques contre les navires se poursuivent autour du détroit d'Ormuz… et Téhéran promet une réponse « immédiate et illimitée ». Et les lectures divergent. À Washington, Donald Trump affirme que « l'Iran est désespéré de conclure un accord ». À Téhéran, l'armée juge qu'une guerre limitée serait une « erreur de calcul ». Et dans le Golfe, le quotidien Gulf News note que les Gardiens de la révolution n'ont fourni aucune preuve de la cause des explosions. Ailleurs dans le monde… La Lituanie assure depuis le 1er janvier la présidence tournante du Conseil de l'Union européenne. Le même jour entre en vigueur l'interdiction du gaz naturel liquéfié russe sous contrats de long terme. Et au Bangladesh, après le retour avorté de Sheikh Hasina, des violences ont fait au moins 17 morts.\n\nEn France, la ministre déléguée à l'Enseignement professionnel et à l'Apprentissage, Sabrina Roubache, quitte le gouvernement Lecornu. Sa démission a pris effet jeudi 31 décembre, selon le Journal officiel cité par la chaîne parlementaire LCP. Un remaniement est évoqué pour fin février. Par ailleurs, l'ancien préfet de police de Paris Didier Lallement siège à partir du 1er janvier dans la commission chargée de qualifier les émeutes, pour le nouveau régime d'assurance. Son mandat est de 3 ans, renouvelable une fois.\n\nEn République démocratique du Congo, des habitants d'Uvira, au Sud-Kivu, ont entendu des tirs dans la nuit du 30 au 31 décembre… avant un retour au calme jeudi matin. En Ouganda, le président Yoweri Museveni annonce les premières exportations de pétrole pour le 22 janvier. En Afrique du Sud et au Rwanda, l'accès en franchise de droits au marché américain prend fin ce 1er janvier. Au Bénin, le parquet spécialisé annonce 16 nouvelles arrestations liées à la tentative de coup d'État du 7 décembre 2025.\n\nDans les Outre-mer… En Nouvelle-Calédonie, le voilier BCI Origami remporte la course Sydney-Hobart en temps compensé. Une première pour le territoire, en 81 éditions. En Guadeloupe, Marie-Luce Penchard, présidente par intérim, est candidate à la présidence de la Région. L'élection aura lieu le 5 janvier.\n\nCôté économie, le CAC 40 a cédé 0,32 % jeudi, à 8 377,92 points. Il termine 2026 sur un gain de 2,80 %, distancé en Europe. Le baril de Brent finit l'année en hausse de 48,45 %, à 90,33 dollars… tandis que l'or perd 17 %. En tech et sciences, le coefficient de l'électricité dans le diagnostic de performance énergétique passe de 1,9 à 1,7 au 1er janvier. Environ 300 000 logements doivent sortir du statut de passoire, selon MoneyVox.\n\nEn littérature, les œuvres de Paul Léautaud, Bertolt Brecht et Robert Walser entrent dans le domaine public ce 1er janvier 2027. Au cinéma, « Call Me Queen », le film d'Emily Atef porté par l'actrice rwandaise Eliane Umuhire, retrace la lutte pour l'accès aux traitements contre le sida à Nairobi. Il sort en France le 13 janvier.\n\nPour finir, le sport. En NBA, San Antonio a battu Charlotte 115 à 93, avec 31 points et 13 rebonds de Victor Wembanyama. Les Spurs enchaînent une 7e victoire. Les Lakers ont gagné 116 à 111 à La Nouvelle-Orléans, avec 36 points de Luka Doncic. Et en rugby, Pau, leader du Top 14, a prolongé de 2 ans son troisième ligne argentin Facundo Isa, avant d'ouvrir la phase retour samedi à La Rochelle.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
+   "chapitres": [
+    {
+     "id": "monde",
+     "debut": 29.61,
+     "fin": 84.21
+    },
+    {
+     "id": "france",
+     "debut": 84.31,
+     "fin": 116.83
+    },
+    {
+     "id": "afrique",
+     "debut": 116.93,
+     "fin": 150.33
+    },
+    {
+     "id": "outremer",
+     "debut": 150.43,
+     "fin": 172.95
+    },
+    {
+     "id": "eco",
+     "debut": 173.05,
+     "fin": 211.49
+    },
+    {
+     "id": "culture",
+     "debut": 211.59,
+     "fin": 234.83
+    },
+    {
+     "id": "sport",
+     "debut": 234.93,
+     "fin": 265.13
+    }
+   ]
+  },
   "2026-12-31": {
    "fichier": "2026-12-31.mp3",
    "duree": "4 min 30",
@@ -263,51 +307,7 @@
      "fin": 239.53
     }
    ]
-  },
-  "2026-12-25": {
-   "fichier": "2026-12-25.mp3",
-   "duree": "4 min 45",
-   "secondes": 285,
-   "voix": "Romain (ElevenLabs)",
-   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le vendredi 25 décembre 2026. Au sommaire ce matin… Ukraine : la trêve de Noël tient globalement, sur fond d'accusations croisées. Turquie : Ankara engage le transfert de ses S-400 pour obtenir des F-35. Et budget 2027 : Bercy gèle 10,9 milliards d'euros avant la présidentielle.\n\nEn Ukraine, la trêve de Noël négociée par Washington tient globalement, sur fond d'accusations croisées. Au premier jour, Volodymyr Zelensky a décrit une situation « calme dans la plupart des secteurs » du front, tout en signalant des violations russes meurtrières. Moscou affirme avoir enregistré 346 violations ukrainiennes. Et les lectures divergent. À Kyiv, on demande à Washington d'assurer « un cessez-le-feu complet sur tout le territoire de l'Ukraine ». À Moscou, Dmitri Peskov écarte l'idée d'une « longue trêve », et dit ne rien savoir du mécanisme de surveillance américain. En Europe, cinq dirigeants appellent à un cessez-le-feu « complet et continu » pendant toute la période des fêtes… Ailleurs dans le monde… La Turquie a commencé à se défaire de ses systèmes antiaériens russes S-400, pour retrouver le programme américain F-35. Et à Washington, les plans de frappes contre Cuba s'accélèrent. Donald Trump n'a pris aucune décision. Miguel Díaz-Canel promet « l'enfer sur terre » à tout agresseur.\n\nEn France, Bercy gèle 10,9 milliards d'euros avant la présidentielle. Une circulaire de la direction du budget porte à 6,5 % le taux de mise en réserve des crédits des ministères en 2027, contre 5,5 % en 2026. Eric Coquerel, de La France insoumise, dénonce une annonce « en catimini ». Autre sujet… La « garantie émeutes » entrera en vigueur le 1er janvier. Son décret d'application, attendu depuis les pillages du 17 octobre, a été publié au Journal officiel le 23 décembre.\n\nAu Nigeria, la cour d'appel a confirmé l'invalidation de la candidature d'Atiku Abubakar à la présidentielle du 16 janvier. Au Kenya, la fin de l'épidémie d'Ebola a été déclarée, après 42 jours sans nouveau cas. En Algérie, Abdelmadjid Tebboune a signé la loi de finances 2027. Elle prévoit une croissance de 4,2 %. En Centrafrique, le président Touadéra annonce un retour à l'excédent commercial, porté par l'or… qui représenterait 92 % des recettes d'exportation.\n\nDans les Outre-mer… En Polynésie, 4 atolls des Tuamotu sont en vigilance rouge face à la dépression Zita, qui s'attarde sur l'archipel. Une partie des habitants a refusé d'évacuer. En Nouvelle-Calédonie, les droits de douane passeront à 1 % sur la plupart des aliments importés de 6 pays et territoires voisins, à partir de février 2027.\n\nCôté économie, le CAC 40 signe 6 hausses d'affilée, et 2,8 % de hausse sur la semaine. Jeudi, il a terminé à 8 382,20 points. Wall Street termine en hausse avant Noël, le Dow Jones à 50 539 points. Sur l'année, le Brent reste en voie de gagner près de 40 %. En tech et sciences, un raccord bloqué retarde la réparation du refroidissement de la Station spatiale internationale. Nouvelle tentative samedi 26 décembre. Et Palo Alto Networks rachète l'israélienne Terra Security, pour environ 500 millions de dollars selon la presse israélienne.\n\nEn culture, « Avengers : Doomsday » dépasse le milliard de dollars de recettes mondiales, 6 jours après sa sortie, malgré un accueil critique défavorable. En Égypte, le chanteur et acteur Mohamed Mounir, voix de la Nubie, mort le 21 décembre à 72 ans, a été inhumé près du Caire.\n\nPour finir, le sport. En football américain, Houston a battu Philadelphie 17 à 13 jeudi soir, sur une passe de touchdown à 55 secondes de la fin. En basket, Denver a battu les Lakers 132 à 110 mercredi, avec 39 points de Jamal Murray. Au tennis, le Britannique Jack Draper renonce à l'Open d'Australie, son cinquième Grand Chelem manqué d'affilée.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
-   "chapitres": [
-    {
-     "id": "monde",
-     "debut": 30.09,
-     "fin": 90.85
-    },
-    {
-     "id": "france",
-     "debut": 90.95,
-     "fin": 126.03
-    },
-    {
-     "id": "afrique",
-     "debut": 126.13,
-     "fin": 160.41
-    },
-    {
-     "id": "outremer",
-     "debut": 160.51,
-     "fin": 184.95
-    },
-    {
-     "id": "eco",
-     "debut": 185.05,
-     "fin": 223.57
-    },
-    {
-     "id": "culture",
-     "debut": 223.67,
-     "fin": 243.47
-    },
-    {
-     "id": "sport",
-     "debut": 243.57,
-     "fin": 269.45
-    }
-   ]
   }
  },
- "maj": "2026-12-31"
+ "maj": "2027-01-01"
 }

@@ -1,6 +1,6 @@
 {
  "top14": {
-  "maj": "31 décembre 2026, 5h30 – classement après la 13e journée (dimanche 27 décembre, saison 2026-2027), dernière journée jouée et fin de la phase aller ; aucun match de Top 14 depuis (site de classement de la LNR inaccessible le 31 décembre). Classement selon le tableau de RugbyPass (13 matchs joués par chaque club). 14e journée les 2 et 3 janvier : programme selon RugbyPass et Sport-Flash ; horaire de Bayonne-Toulouse à confirmer (la page du match sur RugbyPass affiche des fuseaux contradictoires).",
+  "maj": "1er janvier 2027, 5h40 – classement après la 13e journée (dimanche 27 décembre, saison 2026-2027), dernière journée jouée et fin de la phase aller ; aucun match de Top 14 depuis (site de classement de la LNR inaccessible le 1er janvier). Classement selon le tableau de RugbyPass (13 matchs joués par chaque club). 14e journée les 2 et 3 janvier : programme selon RugbyPass et Sport-Flash ; horaire de Bayonne-Toulouse et lieu de Bordeaux-Bègles-Perpignan à confirmer ; compositions non encore publiées pour la saison 2026-2027 au moment de la mise à jour (les pages « 14e journée » trouvées concernent la saison 2025-2026).",
   "classement": [
    {
     "pos": 1,
@@ -262,6 +262,14 @@
   "texte": "Le XV de France a remporté le premier Championnat des nations en battant l'Afrique du Sud 40-34 dimanche 29 novembre à Twickenham, selon Sky Sports et ABC News : menés après un retour sud-africain en seconde période, les Bleus l'ont emporté sur un essai de Théo Attissogbe dans le temps additionnel. Thomas Ramos a réussi quatre transformations et quatre pénalités, selon Sky Sports. Bilan des Bleus dans la compétition : six victoires et une défaite (34-32 en Nouvelle-Zélande en juillet). Prochaine échéance : le Tournoi des Six Nations 2027, que les Bleus, double tenants du titre, ouvriront le 6 février au Stade de France contre le pays de Galles, avant le Crunch à Twickenham le 14 février et une dernière journée à Dublin le 13 mars, selon le calendrier publié par Planet Rugby (heures de Paris converties depuis l'heure de Londres)."
  },
  "infos": [
+  {
+   "titre": "Pau prolonge Facundo Isa jusqu'en 2029",
+   "texte": "Le leader du Top 14 a annoncé jeudi 31 décembre la prolongation de deux ans du troisième ligne argentin Facundo Isa (33 ans), désormais lié à Pau jusqu'en 2029, selon RugbyPass. Passé par Toulon (158 matchs) et Lyon, il compte 37 matchs et neuf essais avec la Section et 53 sélections avec l'Argentine. « Facu est devenu un joueur majeur de notre effectif », a déclaré le manager Sébastien Piqueronies.",
+   "source": {
+    "nom": "RugbyPass – Facundo Isa prolonge à Pau jusqu'en 2029 (31 déc. 2026)",
+    "url": "https://www.rugbypass.com/fr/news/facundo-isa-prolongation-pau-2029/"
+   }
+  },
   {
    "titre": "Bayonne compte sur Capilla, futur Toulousain, face au champion",
    "texte": "Bayonne espère aligner le troisième ligne Esteban Capilla, qui rejoindra Toulouse en fin de saison, samedi contre le Stade Toulousain, selon RugbyPass : il n'a plus joué depuis la victoire du XV de France sur l'Argentine le 21 novembre. Alexandre Fischer revient d'une commotion, mais l'Aviron reste privé notamment de son capitaine Arthur Iturria (genou, au moins jusqu'à fin janvier) et de Mateo Carreras (épaule, trois à cinq mois).",
@@ -632,6 +640,10 @@
   }
  ],
  "sources": [
+  {
+   "nom": "RugbyPass – Facundo Isa prolonge à Pau jusqu'en 2029 (31 déc. 2026)",
+   "url": "https://www.rugbypass.com/fr/news/facundo-isa-prolongation-pau-2029/"
+  },
   {
    "nom": "RugbyPass – Bayonne compte sur Esteban Capilla face à Toulouse (30 déc. 2026)",
    "url": "https://www.rugbypass.com/fr/news/bayonne-compte-bien-sur-son-futur-toulousain-esteban-capilla-pour-se-payer-le-champion/"
@@ -1033,5 +1045,5 @@
    "url": "https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures"
   }
  ],
- "maj": "31 décembre 2026"
+ "maj": "1er janvier 2027"
 }

@@ -1,5 +1,5 @@
 {
- "maj": "Mise à jour du jeudi 31 décembre 2026 au matin (Paris) : séance du mercredi 30 décembre ajoutée. CAC 40 à 8 405,01 points (+8,92 points, +0,11 %), selon Trading Economics (cours CFD ; brève : clôture à 8 405 points) ; S&P 500 à 7 331,44 (−0,84 %), Nasdaq Composite à 24 729,82 (−0,83 %) et Dow Jones à 49 962,51 (−0,98 %, −493,43 points), selon CEO Economy, troisième séance de baisse consécutive à Wall Street après la publication du compte rendu de la Fed, qui laisse entrevoir de nouvelles hausses de taux selon Trading Economics ; EUR/USD : cours de référence BCE du 30 décembre à 1,0597 (contre 1,0662 le 29). Fenêtre depuis le 1er décembre (21 séances).",
+ "maj": "Mise à jour du vendredi 1er janvier 2027 au matin (Paris), jour férié, marchés fermés : séance du jeudi 31 décembre ajoutée (dernière de 2026, écourtée à Paris). CAC 40 à 8 377,92 points (−27,09 points, −0,32 %), selon Trading Economics et Boursorama, en baisse sur des craintes de regain de tensions entre les États-Unis et l'Iran qui ont fait monter le pétrole, mais en hausse de 2,8 % sur l'année selon Trading Economics ; S&P 500 à 7 265,61 (−65,83 points, −0,90 %), selon Trading Economics ; Nasdaq Composite à 24 493,17 (−0,96 %) et Dow Jones à 49 520,78 (−0,88 %, −441,73 points), selon Boursorama et Trading Economics, quatrième séance de baisse consécutive à Wall Street ; EUR/USD : cours de référence BCE du 31 décembre à 1,0585 (contre 1,0597 le 30). Fenêtre depuis le 1er décembre (22 séances).",
  "frequence": "quotidienne",
  "series": [
   {
@@ -90,6 +90,10 @@
     [
      "2026-12-30",
      8405.01
+    ],
+    [
+     "2026-12-31",
+     8377.92
     ]
    ]
   },
@@ -181,6 +185,10 @@
     [
      "2026-12-30",
      7331.44
+    ],
+    [
+     "2026-12-31",
+     7265.61
     ]
    ]
   },
@@ -272,6 +280,10 @@
     [
      "2026-12-30",
      24729.82
+    ],
+    [
+     "2026-12-31",
+     24493.17
     ]
    ]
   },
@@ -364,11 +376,15 @@
     [
      "2026-12-30",
      1.0597
+    ],
+    [
+     "2026-12-31",
+     1.0585
     ]
    ]
   }
  ],
- "absent": "La valeur EUR/USD du 3/12 (1,0827) et celle du 16/12 (1,0704) sont déduites du cours inverse publié par Euro-rates.info (précision d'environ 0,0001). Clôture du CAC 40 du 29/12 : 8 396,09 points selon Trading Economics, ABC Bourse et Idéal Investisseur (une brève de Trading Economics indiquait 8 403 points) ; celle du 30/12 (8 405,01) provient du seul tableau de Trading Economics (cours CFD, cohérent avec sa brève : 8 405 points, +0,11 %), les pages Boursorama étant de nouveau inaccessibles le 31/12 : à confirmer. Clôtures américaines du 30/12 tirées de CEO Economy (cohérentes avec les variations du tableau de Trading Economics : −61,96 points pour le S&P 500, −493,43 pour le Dow) ; une brève de Trading Economics donne toutefois le Dow à 50 021 points (−435 points, −0,86 %). Brent non fourni en série quotidienne (voir la page Afrique · marchés).",
+ "absent": "La valeur EUR/USD du 3/12 (1,0827) et celle du 16/12 (1,0704) sont déduites du cours inverse publié par Euro-rates.info (précision d'environ 0,0001). Clôture du CAC 40 du 30/12 (8 405,01) tirée du seul tableau de Trading Economics ; celle du 31/12 (8 377,92, −0,32 %) est concordante entre Trading Economics et la page des indices de Boursorama (sans horodatage). S&P 500 du 31/12 (7 265,61) tiré du seul tableau de Trading Economics (« US Top 500 Index », cours CFD ; −65,83 points cohérents avec la clôture du 30/12) : à confirmer. Nasdaq Composite du 31/12 (24 493,17, −0,96 %) tiré du seul tableau de Boursorama, non horodaté mais cohérent avec la clôture du 30/12 (recul d'environ 236,65 points, calcul Mosaiq) : à confirmer, aucune dépêche AP sur la séance n'ayant été trouvée. Dow Jones du 31/12 : 49 520,78 selon Boursorama, cohérent avec la variation du tableau de Trading Economics (−441,73 points), mais une brève de Trading Economics donne 49 475 points (−488 points, −0,98 %). Brent non fourni en série quotidienne (voir la page Afrique · marchés).",
  "sources": [
   {
    "nom": "Boursorama – CAC 40, clôture du 28/12/2026 (8 401,16)",
@@ -844,6 +860,22 @@
   },
   {
    "nom": "BCE – cours de référence du 30/12/2026 (USD 1,0597, ZAR 19,0109)",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+  },
+  {
+   "nom": "Trading Economics – CAC 40, séance du 31/12/2026 (8 377,92, −0,32 %)",
+   "url": "https://tradingeconomics.com/france/stock-market"
+  },
+  {
+   "nom": "Boursorama – indices, relevé du 1/1/2027 (CAC 40 8 377,92 ; Nasdaq Composite 24 493,17 ; Dow Jones 49 520,78)",
+   "url": "https://www.boursorama.com/bourse/indices/"
+  },
+  {
+   "nom": "Trading Economics – Wall Street, séance du 31/12/2026 (S&P 500 7 265,61, −0,90 %)",
+   "url": "https://tradingeconomics.com/united-states/stock-market"
+  },
+  {
+   "nom": "BCE – cours de référence du 31/12/2026 (USD 1,0585, ZAR 19,1336)",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
   }
  ]
