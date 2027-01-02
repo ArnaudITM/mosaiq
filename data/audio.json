@@ -1,5 +1,49 @@
 {
  "editions": {
+  "2027-01-02": {
+   "fichier": "2027-01-02.mp3",
+   "duree": "4 min 36",
+   "secondes": 276,
+   "voix": "Romain (ElevenLabs)",
+   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le samedi 2 janvier 2027. Au sommaire ce matin… Iran : nouvelles frappes américano-israéliennes, Téhéran riposte par des missiles. Ukraine : fin de la trêve du Nouvel An, les alertes reprennent. Et en France : derniers vœux d'Emmanuel Macron, bilan, unité et appel au vote.\n\nLes États-Unis et Israël ont lancé le 1er janvier une opération conjointe baptisée « True Alliance » contre l'Iran. Des explosions ont été signalées dans 11 villes iraniennes, selon Al Jazeera. Téhéran a répliqué par des tirs de missiles vers Israël. Tôt ce matin, de nouvelles explosions ont été rapportées à Téhéran et à Machhad. Aucun bilan n'est disponible à cette heure… Et les lectures divergent. À Washington et en Israël, l'opération est présentée comme décisive : le Premier ministre israélien Gadi Eisenkot veut « modifier stratégiquement et positivement le Moyen-Orient ». À Téhéran, les forces armées revendiquent « une riposte écrasante et décisive ». Aux États-Unis, le sénateur démocrate Chris Murphy juge une reprise des frappes « illégale, insensée et totalement contre-productive »… Ailleurs dans le monde… En Ukraine, la trêve du Nouvel An a pris fin hier soir, suivie en quelques minutes d'alertes aux missiles. Kyiv et Moscou s'accusent de milliers de violations.\n\nPour ses derniers vœux de chef de l'État, Emmanuel Macron a défendu son bilan et reconnu des échecs. « Nous n'avons pas tout réussi. J'en prends ma part », a-t-il déclaré. Il a appelé à voter à la présidentielle d'avril : « N'oublions jamais que le vote est un acte de résistance ». Seule annonce : le Parlement débattra dès janvier d'une majorité numérique à 15 ans… Cyberattaques : selon le parquet de Paris, un même acteur est à l'origine des attaques contre les sites de l'Assemblée nationale, du cadastre, des permis de conduire et de Parcoursup. Le site France Titres est fermé 3 jours pour vérifications.\n\nAu Sénégal, le président Bassirou Diomaye Faye a annoncé le lancement, le 1er février, de la phase d'urgence d'un Plan jeunesse pour l'emploi… En République démocratique du Congo, Kinshasa et la coalition rebelle du Front pour la refondation de la nation ont convenu d'une pause humanitaire d'un mois. Dès le 1er janvier, les rebelles ont accusé l'armée de violations… En Éthiopie, la ville de Metema, à la frontière soudanaise, s'est largement vidée après plusieurs jours de bombardements… En Égypte, la croissance a atteint 4,9 % au premier trimestre de l'exercice 2026-2027.\n\nDans les Outre-mer… En Guyane, les centres hospitaliers de Cayenne, de Kourou et de l'Ouest guyanais forment depuis le 1er janvier un seul centre hospitalier universitaire. À Mayotte, le Smic horaire passe à 10,03 euros bruts, soit une hausse de 3,3 %.\n\nCôté économie, les frappes sur l'Iran surviennent pendant la fermeture des marchés, qui ne rouvriront que lundi 4 janvier. Le baril de Brent avait terminé 2026 à 90,33 dollars… En tech et sciences, les start-up africaines ont levé plus de 2,74 milliards de dollars en 2026, environ 11 % de moins qu'en 2025, selon Launch Base Africa.\n\nÀ Ouidah, au Bénin, les Vodun Days passent à 8 jours. La quatrième édition s'ouvre ce samedi et se poursuit jusqu'au 9 janvier, contre 3 jours auparavant… À Vienne, le chef Tugan Sokhiev dirigeait pour la première fois le concert du Nouvel An du Philharmonique. Le programme célébrait le bicentenaire de Josef Strauss et faisait entrer une œuvre de Cécile Chaminade.\n\nPour finir, le sport. En Premier League, Leeds a battu Everton 3 à 1 et passe provisoirement au 4e rang. En NBA, San Antonio s'est imposé à Washington, 120 à 101, avec 24 points de Victor Wembanyama. En NFL, Cincinnati a battu Baltimore 37 à 30 après prolongation. Et la Ligue 1 reprend ce samedi, avec Brest-OM à 17 heures.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
+   "chapitres": [
+    {
+     "id": "monde",
+     "debut": 28.01,
+     "fin": 86.93
+    },
+    {
+     "id": "france",
+     "debut": 87.03,
+     "fin": 125.55
+    },
+    {
+     "id": "afrique",
+     "debut": 125.65,
+     "fin": 164.01
+    },
+    {
+     "id": "outremer",
+     "debut": 164.11,
+     "fin": 183.91
+    },
+    {
+     "id": "eco",
+     "debut": 184.01,
+     "fin": 210.29
+    },
+    {
+     "id": "culture",
+     "debut": 210.39,
+     "fin": 234.19
+    },
+    {
+     "id": "sport",
+     "debut": 234.29,
+     "fin": 260.57
+    }
+   ]
+  },
   "2027-01-01": {
    "fichier": "2027-01-01.mp3",
    "duree": "4 min 41",
@@ -263,51 +307,7 @@
      "fin": 260.33
     }
    ]
-  },
-  "2026-12-26": {
-   "fichier": "2026-12-26.mp3",
-   "duree": "4 min 16",
-   "secondes": 256,
-   "voix": "Romain (ElevenLabs)",
-   "script": "Bonjour, et bienvenue dans le journal de Mosaiq. Le monde à 7 heures, tous les regards. Nous sommes le samedi 26 décembre 2026. Au sommaire ce matin… Ormuz : deux nouveaux pétroliers en feu, frappe sur le port yéménite de Ras Isa. Finlande : l'objet abattu était « très probablement » un missile russe Kh-101. Et puces : Trump va signer la loi sur les exportations, Pékin promet des représailles.\n\nPrès du détroit d'Ormuz, selon la marine iranienne, deux nouveaux pétroliers sont en feu après avoir heurté des mines. Aucune confirmation indépendante n'est citée. Le même jour, une frappe aérienne a touché un navire dans le port yéménite de Ras Isa, tenu par les Houthis. Et les lectures divergent. À Téhéran, les médias officiels parlent de pétroliers « contrevenants ». À Washington, le Commandement central américain affirme qu'« aucun navire n'a jamais heurté de mine » dans les couloirs reconnus. Et pour des experts navals interrogés par Middle East Eye, les dégâts orientent plutôt vers des drones et des missiles… Ailleurs dans le monde… En Finlande, l'objet abattu le 23 décembre était « très probablement » un missile russe Kh-101, selon le président Alexander Stubb. Ce serait une première dans la région nordique et balte depuis 2022. Et Donald Trump va signer la loi sur les exportations de puces. Pékin promet des « contre-mesures résolues ».\n\nEn France, le Conseil constitutionnel doit trancher sur le budget 2027 avant le 31 décembre. Les Sages sont saisis de 6 recours contre le budget de l'État, et de 2 contre celui de la Sécurité sociale. Autre sujet… le déficit. Les candidats à la présidentielle avancent leurs chiffres. De Marine Le Pen à Jean-Luc Mélenchon, ils annoncent des économies de 80 à 280 milliards d'euros.\n\nEn République démocratique du Congo, au moins 115 morts après 4 jours d'inondations à Kinshasa. 12 personnes sont toujours portées disparues. En Libye, l'aéroport international de Tripoli rouvre après 12 ans. En Ouganda, l'opposant et ex-chef de l'armée Mugisha Muntu a été libéré. Au Nigeria, la raffinerie Dangote doit élargir son flottant en Bourse : 9,89 %, sous le nouveau seuil de 10 %.\n\nDans les Outre-mer… À La Réunion, 13 citernes ont été installées au Tampon face à la pénurie d'eau. Dans le Pacifique, l'Institut d'émission d'outre-mer relève encore ses taux directeurs, de 25 points de base. Sa troisième hausse de l'année.\n\nCôté économie, Plesio, ex-Casino, se prépare à quitter la Bourse, dans le cadre de sa restructuration financière. Et les diamants de synthèse chinois, vendus jusqu'à 95 % moins cher que les naturels, bousculent le marché mondial. En tech et sciences, la justice néerlandaise interdit la vente des lunettes connectées de Meta aux Pays-Bas. Meta annonce faire appel. Et Cloudflare signale un bond de 3 000 % des appels à son équipe d'urgence depuis le 1er décembre.\n\nEn culture, les carnets intimes de Naguib Mahfouz sont révélés en Égypte. La fille aînée du prix Nobel les dévoile dans un documentaire en 5 épisodes. Et à Combourg, en Ille-et-Vilaine, des babas au rhum pour le château de Chateaubriand. Une collecte des commerçants a rapporté 1 243 euros pour restaurer la tour où l'écrivain a passé son enfance.\n\nPour finir, le sport. En basket, San Antonio s'est imposé à New York à Noël, 93 à 91, avec 41 points de Victor Wembanyama. En football américain, Buffalo a gagné à Denver 24 à 20. Au tennis, en exhibition à Incheon, Aryna Sabalenka a battu Naomi Osaka 6-3, 6-1.\n\nC'était le journal de Mosaiq. Tous les articles, les cartes et les regards croisés vous attendent sur mosaiq.news. Bonne journée !",
-   "chapitres": [
-    {
-     "id": "monde",
-     "debut": 30.33,
-     "fin": 86.93
-    },
-    {
-     "id": "france",
-     "debut": 87.03,
-     "fin": 115.39
-    },
-    {
-     "id": "afrique",
-     "debut": 115.49,
-     "fin": 144.97
-    },
-    {
-     "id": "outremer",
-     "debut": 145.07,
-     "fin": 162.79
-    },
-    {
-     "id": "eco",
-     "debut": 162.89,
-     "fin": 192.85
-    },
-    {
-     "id": "culture",
-     "debut": 192.95,
-     "fin": 215.55
-    },
-    {
-     "id": "sport",
-     "debut": 215.65,
-     "fin": 239.53
-    }
-   ]
   }
  },
- "maj": "2027-01-01"
+ "maj": "2027-01-02"
 }

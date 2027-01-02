@@ -1,6 +1,6 @@
 {
- "maj": "1 janvier 2027",
- "fenetre": "Mercato d'hiver : ouvert depuis le lundi 28 décembre en Italie, depuis le vendredi 1er janvier 2027 en France et en Angleterre ; ouverture le 2 janvier en Espagne",
+ "maj": "2 janvier 2027",
+ "fenetre": "Mercato d'hiver : ouvert depuis le lundi 28 décembre en Italie, depuis le vendredi 1er janvier 2027 en France et en Angleterre, et depuis le samedi 2 janvier en Espagne",
  "dates_fenetre": [
   {
    "pays": "France (Ligue 1)",
@@ -70,16 +70,16 @@
    "date": "2026-12-31"
   },
   {
-   "joueur": "Paulos Johannes Abraham",
-   "de": "Hammarby",
-   "vers": "Frosinone",
-   "championnat": "serie-a",
+   "joueur": "JJ Gabriel",
+   "de": "Manchester United (formation)",
+   "vers": "Real Madrid",
+   "championnat": "liga",
    "type": "transfert",
    "statut": "officiel",
-   "texte": "Frosinone a recruté l'attaquant à titre définitif avec un contrat de cinq ans, en payant sa clause libératoire de 4 millions d'euros, selon Sky Sport Italia (31 décembre).",
+   "texte": "Le Real Madrid a annoncé jeudi 31 décembre l'arrivée du jeune joueur de 16 ans formé à Manchester United, selon Foot Mercato, qui cite le communiqué du club madrilène. Le montant n'est pas communiqué.",
    "source": {
-    "nom": "Sky Sport Italia – calciomercato, 31 décembre 2026",
-    "url": "https://sport.sky.it/calciomercato/2026/12/31/calciomercato-news-trattative-oggi-31-dicembre"
+    "nom": "Foot Mercato – Le Real Madrid annonce l'arrivée de la pépite JJ Gabriel (31 déc. 2026)",
+    "url": "https://www.footmercato.net/a6414913679390816623-le-real-madrid-annonce-larrivee-de-la-pepite-jj-gabriel"
    },
    "date": "2026-12-31"
   },
@@ -98,27 +98,13 @@
    "date": "2026-12-31"
   },
   {
-   "joueur": "Lorenzo Cassano",
-   "de": "",
-   "vers": "Côme",
-   "championnat": "serie-a",
-   "type": "prolongation",
-   "statut": "officiel",
-   "texte": "Côme a officialisé la prolongation du contrat de Lorenzo Cassano jusqu'en 2029, selon Sky Sport Italia (31 décembre).",
-   "source": {
-    "nom": "Sky Sport Italia – calciomercato, 31 décembre 2026",
-    "url": "https://sport.sky.it/calciomercato/2026/12/31/calciomercato-news-trattative-oggi-31-dicembre"
-   },
-   "date": "2026-12-31"
-  },
-  {
    "joueur": "Vitinha",
    "de": "Genoa",
    "vers": "Cagliari",
    "championnat": "serie-a",
    "type": "transfert",
    "statut": "avancé",
-   "texte": "L'attaquant portugais, ancien joueur de l'OM, doit rejoindre Cagliari sous forme de prêt avec option d'achat d'environ 5,5 millions d'euros, selon Fabrizio Romano cité par Foot Mercato ; Sky Sport Italia évoque un prêt avec obligation d'achat, attendu « dans les prochaines heures » (31 décembre).",
+   "texte": "L'attaquant portugais, ancien joueur de l'OM, doit rejoindre Cagliari sous forme de prêt avec option d'achat d'environ 5,5 millions d'euros ; l'affaire est « bouclée » selon Fabrizio Romano cité par Foot Mercato (31 décembre), sans annonce officielle constatée des clubs.",
    "source": {
     "nom": "Foot Mercato – L'ex-Marseillais Vitinha change de club (31 déc. 2026)",
     "url": "https://www.footmercato.net/a6590721015042253835-lex-marseillais-vitinha-change-de-club"
@@ -154,32 +140,18 @@
    "date": "2026-12-31"
   },
   {
-   "joueur": "Martin Vitík",
-   "de": "Bologne",
-   "vers": "Mönchengladbach",
-   "championnat": "serie-a",
-   "type": "transfert",
-   "statut": "avancé",
-   "texte": "Le défenseur tchèque est proche d'un prêt au Borussia Mönchengladbach, selon Sky Sport Italia (31 décembre).",
-   "source": {
-    "nom": "Sky Sport Italia – calciomercato, 31 décembre 2026",
-    "url": "https://sport.sky.it/calciomercato/2026/12/31/calciomercato-news-trattative-oggi-31-dicembre"
-   },
-   "date": "2026-12-31"
-  },
-  {
    "joueur": "Djylian N'Guessan",
    "de": "Saint-Étienne (prêté à Brest)",
    "vers": "Liverpool",
    "championnat": "ligue-1",
    "type": "transfert",
    "statut": "avancé",
-   "texte": "Le site FootballTransfers recense l'arrivée de l'attaquant de 18 ans à Liverpool pour 5 millions d'euros, suivie d'un prêt à Brest, parmi les transferts conclus (mise à jour du 31 décembre) ; The Athletic, cité par Foot Mercato, annonçait son arrivée au club le 5 janvier. Aucun communiqué des clubs n'a été constaté.",
+   "texte": "FootballTransfers présente l'arrivée de l'attaquant de 18 ans à Liverpool pour 5 millions d'euros, suivie d'un prêt à Brest, comme la première opération conclue du mercato d'hiver en Premier League (mise à jour du 1er janvier, 16 h 43 GMT) ; The Athletic, cité par Foot Mercato, annonçait son arrivée au club le 5 janvier. Aucun communiqué des clubs n'a été constaté.",
    "source": {
-    "nom": "FootballTransfers – Premier League January transfers 2027: all the done deals (31 déc. 2026)",
+    "nom": "FootballTransfers – Premier League January transfers 2027: all the done deals (1er janv. 2027)",
     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/premier-league-2027-january-transfers-done-deals-all-completed-confirmed-signings-official"
    },
-   "date": "2026-12-31"
+   "date": "2027-01-01"
   },
   {
    "joueur": "Richarlison",
@@ -188,10 +160,66 @@
    "championnat": "premier-league",
    "type": "transfert",
    "statut": "avancé",
-   "texte": "Le transfert de l'attaquant brésilien au club turc, pour environ 8 millions d'euros, figure parmi les opérations conclues recensées par FootballTransfers (31 décembre) ; aucun communiqué des clubs n'a été constaté.",
+   "texte": "Le transfert de l'attaquant brésilien au club turc, pour environ 8 millions d'euros, figure parmi les opérations conclues recensées par FootballTransfers (mise à jour du 1er janvier) ; aucun communiqué des clubs n'a été constaté.",
    "source": {
-    "nom": "FootballTransfers – Premier League January transfers 2027: all the done deals (31 déc. 2026)",
+    "nom": "FootballTransfers – Premier League January transfers 2027: all the done deals (1er janv. 2027)",
     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/premier-league-2027-january-transfers-done-deals-all-completed-confirmed-signings-official"
+   },
+   "date": "2027-01-01"
+  },
+  {
+   "joueur": "Kenan Yildiz",
+   "de": "Juventus",
+   "vers": "PSG",
+   "championnat": "serie-a",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le PSG préparerait pour l'attaquant turc une offre salariale de 10 millions d'euros par an, en partie liée à des objectifs, et une prime à la signature de 10 millions, selon La Gazzetta dello Sport citée par Maxifoot (1er janvier). L'indemnité de transfert dépasserait 100 millions d'euros ; le PSG pourrait renoncer aux 28,5 millions que lui doit la Juventus pour Randal Kolo Muani. Aucune offre officielle n'est rapportée.",
+   "source": {
+    "nom": "Maxifoot – Mercato : ce que le PSG propose à Yildiz (1er janv. 2027)",
+    "url": "https://www.maxifoot.fr/football/article-67028.htm"
+   },
+   "date": "2027-01-01"
+  },
+  {
+   "joueur": "Robinio Vaz",
+   "de": "Hull (prêté par la Roma)",
+   "vers": "Parme",
+   "championnat": "premier-league",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "L'attaquant français, absent des entraînements de Hull depuis le 19 décembre selon son entraîneur Sergej Jakirovic (BBC Radio Humberside), devrait quitter le club ; Parme serait disposé à l'accueillir, selon Sport Mediaset cité par Maxifoot (1er janvier). Hull avait payé 2 millions d'euros pour son prêt, assorti d'une option d'achat de 30 millions.",
+   "source": {
+    "nom": "Maxifoot – Hull : l'incorrigible Vaz (1er janv. 2027)",
+    "url": "https://www.maxifoot.fr/football/article-67030.htm"
+   },
+   "date": "2027-01-01"
+  },
+  {
+   "joueur": "Franco Mastantuono",
+   "de": "Fiorentina (prêté par le Real Madrid)",
+   "vers": "Real Madrid",
+   "championnat": "liga",
+   "type": "transfert",
+   "statut": "rumeur",
+   "texte": "Le Real Madrid, privé d'Endrick (blessé au pied gauche) jusqu'à la fin de la saison, cherche un attaquant et pourrait rappeler l'Argentin prêté à la Fiorentina, selon le journaliste Nicolò Schira cité par Maxifoot (1er janvier). Aucune décision n'est annoncée.",
+   "source": {
+    "nom": "Maxifoot – Mercato : le Real s'active pour remplacer Endrick (1er janv. 2027)",
+    "url": "https://www.maxifoot.fr/football/article-67029.htm"
+   },
+   "date": "2027-01-01"
+  },
+  {
+   "joueur": "Álvaro Arbeloa",
+   "de": "",
+   "vers": "Fulham",
+   "championnat": "premier-league",
+   "type": "entraîneur",
+   "statut": "rumeur",
+   "texte": "La situation de l'entraîneur espagnol est en cours d'examen à Fulham, selon Sky Sports cité par Foot Mercato (31 décembre). Michael Carrick, limogé par Manchester United en novembre, est pressenti pour lui succéder, selon Foot Mercato ; The Telegraph citait Vítor Pereira (29 décembre). Aucune décision n'est annoncée.",
+   "source": {
+    "nom": "Foot Mercato – Michael Carrick déjà pressenti sur un nouveau banc de Premier League (31 déc. 2026)",
+    "url": "https://www.footmercato.net/a8738102844138462370-michael-carrick-deja-pressenti-sur-un-nouveau-banc-de-premier-league"
    },
    "date": "2026-12-31"
   },
@@ -203,34 +231,6 @@
    "type": "transfert",
    "statut": "rumeur",
    "texte": "Fenerbahçe discute avec l'attaquant guinéen d'un transfert d'environ 30 millions d'euros, avec un salaire supérieur à 10 millions par an, selon des médias turcs cités par Foot Mercato (31 décembre). Aucun accord n'est annoncé.",
-   "source": {
-    "nom": "Foot Mercato – transferts en direct (31 déc. 2026)",
-    "url": "https://www.footmercato.net/transferts-en-direct"
-   },
-   "date": "2026-12-31"
-  },
-  {
-   "joueur": "Kenan Yildiz",
-   "de": "Juventus",
-   "vers": "PSG",
-   "championnat": "serie-a",
-   "type": "transfert",
-   "statut": "rumeur",
-   "texte": "Le PSG, privé de Désiré Doué et Khvicha Kvaratskhelia blessés, pourrait utiliser comme levier la somme d'environ 28,5 millions d'euros que lui doit encore la Juventus pour Randal Kolo Muani, selon La Gazzetta dello Sport citée par Maxifoot (31 décembre). La Juventus réclamerait plus de 100 millions ; aucune offre officielle n'est rapportée.",
-   "source": {
-    "nom": "Maxifoot – PSG : Yildiz et la piste Kolo Muani (31 déc. 2026)",
-    "url": "https://www.maxifoot.fr/football/article-67020.htm"
-   },
-   "date": "2026-12-31"
-  },
-  {
-   "joueur": "Álvaro Arbeloa",
-   "de": "",
-   "vers": "Fulham",
-   "championnat": "premier-league",
-   "type": "entraîneur",
-   "statut": "rumeur",
-   "texte": "La situation de l'entraîneur espagnol est en cours d'examen à Fulham, selon Sky Sports cité par Foot Mercato (31 décembre). Le club, 18e de Premier League, aurait identifié Vítor Pereira comme successeur possible, selon The Telegraph (29 décembre). Aucune décision n'est annoncée.",
    "source": {
     "nom": "Foot Mercato – transferts en direct (31 déc. 2026)",
     "url": "https://www.footmercato.net/transferts-en-direct"

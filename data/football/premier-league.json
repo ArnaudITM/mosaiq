@@ -3,7 +3,7 @@
  "nom": "Premier League",
  "pays": "Angleterre",
  "saison": "2026-27",
- "maj": "18e journée terminée : aux trois matchs du mardi 29 décembre s'ajoutent les sept du mercredi 30 décembre, selon le direct de Foot Mercato — Man United 2-0 Sunderland, Coventry 1-3 Brentford, Fulham 1-2 Arsenal (score et buteurs recoupés avec la feuille de match d'ESPN), Newcastle 2-2 Nottingham Forest, Crystal Palace 0-2 Bournemouth, Aston Villa 2-5 Liverpool et Ipswich 0-4 Chelsea ; les 20 clubs comptent 18 matchs. Classement recalculé à partir du tableau Maxifoot du 29 décembre (23 h 08) et de ces scores ; à points égaux, classement à la différence de buts puis aux buts marqués (Brentford devant Chelsea à 29 points, Newcastle devant Bournemouth à 26, Nottingham Forest devant Everton à 19, Man United devant Sunderland à 17 ; Fulham, Crystal Palace et Ipswich à 13 points). Évolution prolongée à la 18e journée pour les six clubs suivis (Arsenal, Brighton, Man City, Liverpool, Chelsea, Everton) ; Leeds et Brentford, présents dans le top 6, n'ont pas de série (historique non sourcé). Buteurs et passeurs : relevés Foot Mercato du 31 décembre au matin (« mis à jour à 04 h 58 » et « 04 h 44 »), après les matchs du mercredi.",
+ "maj": "19e journée en cours : seul Leeds-Everton (3-1) s'est joué, vendredi 1er janvier 2027, selon le direct de Foot Mercato (buteurs : Okafor 9e, Longstaff 24e, Calvert-Lewin 45e ; Alcaraz 80e pour Everton), score et buteurs recoupés avec la feuille de match d'ESPN. Leeds (19 matchs, 33 points) passe 4e devant Liverpool (33 points, 18 matchs) à la différence de buts ; Everton (19 matchs) reste à 19 points et glisse au 14e rang derrière Nottingham Forest. Les 18 autres clubs comptent 18 matchs ; la journée se poursuit les 2 et 3 janvier. Classement précédent (après la 18e journée, 30 décembre) inchangé pour ces 18 clubs ; à points égaux, différence de buts puis buts marqués. Évolution non prolongée : la 19e journée n'est pas terminée (séries arrêtées à la 18e journée). Buteurs : relevé Foot Mercato du 1er janvier au matin (avant Leeds-Everton), auquel s'ajoute le but de Dominic Calvert-Lewin (12 buts). Passeurs : relevé Foot Mercato du 1er janvier au matin, non mis à jour des passes décisives de Leeds-Everton (non indiquées par les sources consultées).",
  "classement": [
   {
    "pos": 1,
@@ -43,6 +43,18 @@
   },
   {
    "pos": 4,
+   "club": "Leeds",
+   "j": 19,
+   "g": 9,
+   "n": 6,
+   "p": 4,
+   "bp": 30,
+   "bc": 15,
+   "pts": 33,
+   "forme": "NVDVV"
+  },
+  {
+   "pos": 5,
    "club": "Liverpool",
    "j": 18,
    "g": 9,
@@ -52,18 +64,6 @@
    "bc": 19,
    "pts": 33,
    "forme": "DNVNV"
-  },
-  {
-   "pos": 5,
-   "club": "Leeds",
-   "j": 18,
-   "g": 8,
-   "n": 6,
-   "p": 4,
-   "bp": 27,
-   "bc": 14,
-   "pts": 30,
-   "forme": "VNVDV"
   },
   {
    "pos": 6,
@@ -164,14 +164,14 @@
   {
    "pos": 14,
    "club": "Everton",
-   "j": 18,
+   "j": 19,
    "g": 4,
    "n": 7,
-   "p": 7,
-   "bp": 18,
-   "bc": 25,
+   "p": 8,
+   "bp": 19,
+   "bc": 28,
    "pts": 19,
-   "forme": "NDDDN"
+   "forme": "DDDND"
   },
   {
    "pos": 15,
@@ -255,7 +255,7 @@
   {
    "joueur": "Dominic Calvert-Lewin",
    "club": "Leeds",
-   "buts": 11
+   "buts": 12
   },
   {
    "joueur": "Nicolas Jackson",
@@ -451,57 +451,12 @@
   }
  ],
  "derniere_journee": {
-  "label": "18e journée (mardi 29 et mercredi 30 décembre 2026)",
+  "label": "19e journée (en cours : vendredi 1er janvier 2027 ; suite les 2 et 3 janvier)",
   "matchs": [
    {
-    "dom": "Tottenham",
-    "ext": "Brighton",
-    "score": "1-1"
-   },
-   {
-    "dom": "Hull",
-    "ext": "Leeds",
-    "score": "0-5"
-   },
-   {
-    "dom": "Everton",
-    "ext": "Man City",
-    "score": "0-0"
-   },
-   {
-    "dom": "Man United",
-    "ext": "Sunderland",
-    "score": "2-0"
-   },
-   {
-    "dom": "Coventry",
-    "ext": "Brentford",
-    "score": "1-3"
-   },
-   {
-    "dom": "Fulham",
-    "ext": "Arsenal",
-    "score": "1-2"
-   },
-   {
-    "dom": "Newcastle",
-    "ext": "Nottingham Forest",
-    "score": "2-2"
-   },
-   {
-    "dom": "Crystal Palace",
-    "ext": "Bournemouth",
-    "score": "0-2"
-   },
-   {
-    "dom": "Aston Villa",
-    "ext": "Liverpool",
-    "score": "2-5"
-   },
-   {
-    "dom": "Ipswich",
-    "ext": "Chelsea",
-    "score": "0-4"
+    "dom": "Leeds",
+    "ext": "Everton",
+    "score": "3-1"
    }
   ]
  },
@@ -645,6 +600,14 @@
  },
  "sources": [
   {
+   "nom": "Foot Mercato – résultats du vendredi 1er janvier 2027 (Leeds 3-1 Everton, buteurs)",
+   "url": "https://www.footmercato.net/live/2027-01-01"
+  },
+  {
+   "nom": "ESPN – Leeds United 3-1 Everton, feuille de match (1er janv. 2027)",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879182"
+  },
+  {
    "nom": "Foot Mercato – résultats du mercredi 30 décembre 2026",
    "url": "https://www.footmercato.net/live/2026-12-30"
   },
@@ -669,11 +632,11 @@
    "url": "https://www.maxifoot.fr/resultat-premier-league-angleterre.htm"
   },
   {
-   "nom": "Foot Mercato – buteurs Premier League 2026/2027 (relevé du 31 déc. 2026, « mis à jour à 04 h 58 »)",
+   "nom": "Foot Mercato – buteurs Premier League 2026/2027 (relevé du 1er janv. 2027 au matin, « mis à jour à 06:09 »)",
    "url": "https://www.footmercato.net/angleterre/premier-league/buteur"
   },
   {
-   "nom": "Foot Mercato – passeurs Premier League 2026/2027 (relevé du 31 déc. 2026, « mis à jour à 04 h 44 »)",
+   "nom": "Foot Mercato – passeurs Premier League 2026/2027 (relevé du 1er janv. 2027 au matin, « mis à jour à 06:22 »)",
    "url": "https://www.footmercato.net/angleterre/premier-league/passeur"
   }
  ]

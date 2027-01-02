@@ -1,8 +1,8 @@
 {
- "maj": "1 janvier 2027",
+ "maj": "2 janvier 2027",
  "bourse": {
   "date": "2026-12-31",
-  "note": "Clôtures du jeudi 31 décembre, dernière séance de 2026 : les six grandes valeurs technologiques américaines suivies terminent toutes en repli, menées par Nvidia (-1,33 % à 134,85 dollars) et Microsoft (-1,05 %), devant Apple (-0,78 %) et Amazon (-0,67 %) ; Meta (-0,29 %) et Alphabet (-0,28 %) reculent plus modérément. Cours de MarketAlleys (données Finnhub horodatées 31/12 à 21 h UTC), cohérents avec les clôtures du 30 décembre. TSMC (ADR) : clôture du 31 décembre non trouvée dans une source fiable au moment de l'édition (pages Yahoo Finance, Google Finance et Investing.com consultées périmées). Marchés fermés le 1er janvier.",
+  "note": "Clôtures du jeudi 31 décembre 2026, dernière séance avant le 1er janvier férié (Bourse de New York fermée ; pas de séance le week-end) : les sept valeurs suivies terminent en repli, menées par Nvidia (-1,33 % à 134,85 dollars) et Microsoft (-1,05 %), devant Apple (-0,78 %), Amazon et l'ADR de TSMC (-0,67 % chacun) ; Meta (-0,29 %) et Alphabet (-0,28 %) reculent plus modérément. Cours de MarketAlleys (données Finnhub horodatées 31/12 à 21 h UTC), clôture de Nvidia confirmée par Yahoo Finance ; TSMC (ADR, 339,09 dollars) selon StockAnalysis.",
   "titres": [
    {
     "nom": "Nvidia",
@@ -55,9 +55,9 @@
    {
     "nom": "TSMC",
     "ticker": "TSM",
-    "cours": null,
+    "cours": 339.09,
     "devise": "USD",
-    "var": null,
+    "var": -0.67,
     "capi": null
    }
   ],
@@ -65,43 +65,18 @@
    {
     "nom": "MarketAlleys – Stocks, cours du 31/12/2026 (21 h UTC, données Finnhub)",
     "url": "https://www.marketalleys.com/markets/stocks"
+   },
+   {
+    "nom": "Yahoo Finance – NVIDIA (NVDA), clôture du 31/12/2026",
+    "url": "https://finance.yahoo.com/quote/NVDA/"
+   },
+   {
+    "nom": "StockAnalysis – Taiwan Semiconductor (TSM), clôture du 31/12/2026",
+    "url": "https://stockanalysis.com/stocks/tsm/"
    }
   ]
  },
  "agenda": [
-  {
-   "date": "2027-01-01",
-   "titre": "Bornes rapides : paiement par carte bancaire obligatoire",
-   "lieu": "Union européenne (dont France)",
-   "theme": "auto",
-   "texte": "En application du règlement européen AFIR, les bornes publiques d'au moins 50 kW situées sur le réseau routier transeuropéen ou sur des aires de stationnement sécurisées doivent accepter le paiement par carte, y compris celles installées avant avril 2024 ; les bornes de 22 kW ou moins ne sont pas concernées, selon Le Tribunal du Net.",
-   "source": {
-    "nom": "Le Tribunal du Net – Bornes de recharge : la carte bancaire obligatoire au 1er janvier 2027 (11/12/2026)",
-    "url": "https://www.letribunaldunet.fr/automobile/bornes-recharge-carte-bancaire-obligatoire-1er-janvier-2027-afir.html"
-   }
-  },
-  {
-   "date": "2027-01-01",
-   "titre": "Électricité et gaz : nouvelles mentions obligatoires sur les factures",
-   "lieu": "France",
-   "theme": "energie",
-   "texte": "En application d'un arrêté publié au Journal officiel le 18 août 2026, les factures devront afficher les prix du kWh et de l'abonnement toutes taxes comprises, l'outil de comparaison du médiateur de l'énergie, la consommation annuelle utilisée pour les estimations et l'existence d'éventuels frais de résiliation, selon MoneyVox.",
-   "source": {
-    "nom": "MoneyVox – Électricité et gaz : de nouvelles informations sur vos factures en 2027 (19/08/2026)",
-    "url": "https://www.moneyvox.fr/energie/actualites/110058/electricite-et-gaz-de-nouvelles-informations-sur-vos-factures-en-2027"
-   }
-  },
-  {
-   "date": "2027-01-01",
-   "titre": "La Lituanie prend la présidence du Conseil de l'UE",
-   "lieu": "Vilnius, Lituanie / Bruxelles",
-   "theme": "regulation",
-   "texte": "Pour six mois, la présidence lituanienne veut notamment faire avancer le Digital Networks Act, le Cloud and AI Development Act, la révision du règlement sur la cybersécurité et les trilogues sur l'omnibus numérique, et préparer la position de l'UE pour la Conférence mondiale des radiocommunications 2027, selon le Real Instituto Elcano.",
-   "source": {
-    "nom": "Real Instituto Elcano – Prioridades en la agenda digital y económica de la presidencia lituana del Consejo de la UE (16/12/2026)",
-    "url": "https://www.realinstitutoelcano.org/comentarios/prioridades-en-la-agenda-digital-y-economica-de-la-presidencia-lituana-del-consejo-de-la-ue/"
-   }
-  },
   {
    "date": "2027-01-03",
    "titre": "Claude : fin de la promotion doublant les limites d'usage",
@@ -244,9 +219,46 @@
     "nom": "info.gouv.fr – Ce qui change en janvier 2027 (28/12/2026)",
     "url": "https://www.info.gouv.fr/actualite/ce-qui-change-en-janvier-2027"
    }
+  },
+  {
+   "date": "2027-01-14",
+   "titre": "Ouverture de la conférence DLD Munich",
+   "lieu": "Munich, Allemagne",
+   "theme": "startups",
+   "texte": "La conférence sur l'innovation numérique se tient du 14 au 16 janvier à la House of Communication, sur le thème « What's In for Humanity? », en amont du Forum de Davos, avec notamment Daphne Koller (insitro), Richard Socher (You.com) et Francesca Bria (UCL), selon The Recursive.",
+   "source": {
+    "nom": "The Recursive – DLD Munich 27 (21/12/2026)",
+    "url": "https://www.therecursive.com/dld-munich-27/"
+   }
   }
  ],
  "modeles": [
+  {
+   "date": "2027-01-01",
+   "nom": "Grok 5 (bêta)",
+   "editeur": "SpaceXSI",
+   "pays": "États-Unis",
+   "type": "fermé",
+   "usage": "modèle phare pour la programmation, l'ingénierie et le travail intellectuel",
+   "note": "Lancé en bêta sur candidature (accès à moitié prix pendant la bêta) ; API à 2 dollars par million de jetons en entrée et 6 dollars en sortie ; 60 à l'Intelligence Index d'Artificial Analysis (+25 points sur Grok 4.7), derrière GPT-6.3 Astra (61) et Claude Opus 5.6 (65) ; 68 % sur Terminal-Bench 4.1 ; contexte de 500 000 jetons, 1 million prévu après la bêta, selon The Decoder ; poids non annoncés comme ouverts (type « fermé » par défaut), paramètres non communiqués.",
+   "source": {
+    "nom": "The Decoder – SpaceXSI launches Grok 5 in beta (01/01/2027)",
+    "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "nom": "River-1-Base",
+   "editeur": "River AI",
+   "pays": "États-Unis",
+   "type": "ouvert",
+   "usage": "modèle de langage de base (non post-entraîné), contexte d'un million de jetons",
+   "note": "Poids publiés sur Hugging Face ; 2 660 milliards de paramètres au total, dont 52,8 milliards actifs ; entraîné de zéro par quatre personnes sur 2 304 puces Nvidia GB300 (matériel de moins de 8 millions de dollars selon le PDG Igor Babuschkin, cofondateur de xAI) ; River AI affirme devancer les autres modèles ouverts testés, dont DeepSeek DSv4 Pro Base, résultats non vérifiés de façon indépendante, selon The Decoder.",
+   "source": {
+    "nom": "The Decoder – River-1 marks River AI's first push for more efficient AI training (01/01/2027)",
+    "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/"
+   }
+  },
   {
    "date": "2026-12-30",
    "nom": "HyperCLOVA X OMNI",
@@ -323,32 +335,6 @@
    "source": {
     "nom": "NoCode MBA – AI release tracker, décembre 2026",
     "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
-   }
-  },
-  {
-   "date": "2026-12-23",
-   "nom": "GLM-5.4 (poids ouverts)",
-   "editeur": "Z.ai",
-   "pays": "Chine",
-   "type": "ouvert",
-   "usage": "modèle de langage généraliste",
-   "note": "Modèle annoncé en novembre dont les poids ont été publiés le 23 décembre, selon le suivi des sorties de ThursdAI ; licence, nombre de paramètres, résultats de tests et prix non communiqués par la source consultée.",
-   "source": {
-    "nom": "ThursdAI – Everything AI released in December 2026",
-    "url": "https://thursdai.news/releases/2026-12"
-   }
-  },
-  {
-   "date": "2026-12-22",
-   "nom": "Kimi K3.2 Flash",
-   "editeur": "Moonshot AI",
-   "pays": "Chine",
-   "type": "fermé",
-   "usage": "modèle rapide et économique, entrées texte, image et vidéo",
-   "note": "Premier modèle « Flash » de Kimi : contexte d'un million de jetons, optimisé pour les puces Huawei Ascend 950DT et T-Head Zhenwu M890 ; 0,30 dollar par million de jetons en entrée et 1,20 dollar en sortie sur l'API, annoncée « dans les semaines à venir » ; disponible dans Kimi Work, Kimi Code, Kimi.ai et l'application ; Moonshot reconnaît un écart avec d'autres modèles de pointe et promet d'ouvrir les poids prochainement ; nombre de paramètres non communiqué.",
-   "source": {
-    "nom": "Kimi – Kimi K3.2 Flash (22/12/2026)",
-    "url": "https://kimi.ai/blog/kimi-k3-2-flash"
    }
   }
  ],
@@ -553,28 +539,6 @@
  ],
  "afrique_agenda": [
   {
-   "date": "2027-01-01",
-   "date_fin": null,
-   "titre": "Nigeria : localisation obligatoire des données de paiement",
-   "lieu": "Lagos, Nigeria",
-   "texte": "Banques, fintechs, prestataires de paiement et banques de microfinance doivent traiter et conserver au Nigeria les données de paiement générées dans le pays ; la banque centrale exclut un report général mais examine les dossiers au cas par cas, selon Techpoint Africa.",
-   "source": {
-    "nom": "Techpoint Africa – CBN holds firm on January 1 payment data localisation deadline (23/12/2026)",
-    "url": "https://techpoint.africa/news/cbn-data-localisation-deadline/"
-   }
-  },
-  {
-   "date": "2027-01-01",
-   "date_fin": null,
-   "titre": "Tanzanie : paiement électronique obligatoire dans le tourisme",
-   "lieu": "Dar es Salaam, Tanzanie",
-   "texte": "En application du décret n° 158C, entré en vigueur en juillet avec six mois de mise en conformité, les opérateurs touristiques ne pourront plus accepter que des paiements électroniques (cartes, portefeuilles et paiements mobiles, virements) ; les voyagistes redoutent les faiblesses de la couverture internet sur certains sites, selon We Are Tech Africa.",
-   "source": {
-    "nom": "We Are Tech Africa – Tanzanie : le tourisme amorce sa transition vers le paiement numérique dès janvier 2027 (30/12/2026)",
-    "url": "https://www.wearetech.africa/fr/fils/actualites/gestion-publique/tanzanie-le-tourisme-amorce-sa-transition-vers-le-paiement-numerique-des-janvier-2027"
-   }
-  },
-  {
    "date": "2027-01-06",
    "date_fin": "2027-01-08",
    "titre": "Digital Now : congrès « Humain × IA × Business » à Casablanca",
@@ -594,6 +558,17 @@
    "source": {
     "nom": "Opportunity Desk – Africa AiPreneur Prize 2027 (18/12/2026)",
     "url": "https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027/"
+   }
+  },
+  {
+   "date": "2027-02-10",
+   "date_fin": "2027-02-11",
+   "titre": "Africa Tech Summit Nairobi",
+   "lieu": "Nairobi, Kenya",
+   "texte": "La 9e édition se tient au Sarit Expo Centre autour de quatre volets (monnaie et finance décentralisée, IA et numérique, climat, start-up) et d'une vitrine d'investissement ; les organisateurs attendent plus de 2 000 participants de plus de 1 000 entreprises, selon TechTrends Kenya.",
+   "source": {
+    "nom": "TechTrends Kenya – Africa Tech Summit Nairobi returns in February (03/12/2026)",
+    "url": "https://techtrendske.co.ke/2026/12/03/africa-tech-summit-nairobi-2027/"
    }
   }
  ]

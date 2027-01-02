@@ -1,5 +1,5 @@
 {
- "maj": "1 janvier 2027",
+ "maj": "2 janvier 2027",
  "competitions": [
   {
    "id": "ligue-1",
@@ -92,12 +92,6 @@
    "journee": "19e journée (1er-3 janvier 2027)",
    "matchs": [
     {
-     "date": "2027-01-01",
-     "heure": "21:00",
-     "dom": "Leeds",
-     "ext": "Everton"
-    },
-    {
      "date": "2027-01-02",
      "heure": "13:30",
      "dom": "Brighton",
@@ -152,7 +146,7 @@
      "ext": "Tottenham"
     }
    ],
-   "note": "18e journée terminée mercredi 30 décembre, aucun match de Premier League le 31 décembre, selon Foot Mercato : Arsenal s'est imposé 2-1 à Fulham (Bassey ; Hincapié, Tzolis) et compte 41 points, six de plus que Man City (35) ; Liverpool a gagné 5-2 à Aston Villa et remonte à la 4e place (33 points), derrière Brighton (34) ; Chelsea a battu Ipswich 4-0 (doublé de Moisés Caicedo). Programme de la 19e journée selon Maxifoot (vendredi et samedi) et les fiches de match d'ESPN (dimanche 3 janvier : Chelsea-Newcastle et Man City-Tottenham), horaires convertis à l'heure de Paris. Coupe de la Ligue : demi-finales Everton-Man City et Liverpool-Crystal Palace, aller le 11 janvier, retour le 1er février, selon Sports Illustrated. La 19e journée s'ouvre vendredi 1er janvier à 21 h avec Leeds-Everton, selon le programme du jour de Foot Mercato."
+   "note": "La 19e journée s'est ouverte vendredi 1er janvier : Leeds a battu Everton 3-1 (Okafor, Longstaff, Calvert-Lewin ; Alcaraz), selon Foot Mercato et la feuille de match d'ESPN, et passe 4e avec 33 points, à égalité avec Liverpool. Arsenal (41 points) reçoit Ipswich samedi à 16 h. Programme du samedi selon le direct de Foot Mercato, du dimanche 3 janvier selon les fiches de match d'ESPN (Chelsea-Newcastle, Man City-Tottenham), horaires à l'heure de Paris. Coupe de la Ligue : demi-finales Everton-Man City et Liverpool-Crystal Palace, aller le 11 janvier, retour le 1er février, selon Sports Illustrated."
   },
   {
    "id": "liga",
@@ -492,8 +486,16 @@
  ],
  "sources": [
   {
-   "nom": "Foot Mercato – programme du vendredi 1er janvier 2027",
+   "nom": "Foot Mercato – programme du samedi 2 janvier 2027",
+   "url": "https://www.footmercato.net/live/2027-01-02"
+  },
+  {
+   "nom": "Foot Mercato – résultats du vendredi 1er janvier 2027 (Leeds 3-1 Everton)",
    "url": "https://www.footmercato.net/live/2027-01-01"
+  },
+  {
+   "nom": "ESPN – Leeds United 3-1 Everton, feuille de match (1er janv. 2027)",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879182"
   },
   {
    "nom": "Foot Mercato – résultats du jeudi 31 décembre 2026 (aucun match des cinq grands championnats)",

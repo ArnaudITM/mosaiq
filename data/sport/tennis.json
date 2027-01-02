@@ -1,7 +1,7 @@
 {
- "maj": "1er janvier 2027, 5h40 – Début de saison. ATP : classement du lundi 28 décembre 2026 toujours affiché sur atptour.com (date « 2026.12.28 », consultée le 1er janvier) ; top 20 et points inchangés. WTA : wtatennis.com ne renvoie aujourd'hui qu'une copie incomplète (sans noms, date « August 2026 » manifestement périmée) ; top 20 et points conservés du relevé de décembre 2026. Français du top 100 non revérifiés. United Cup : la première rencontre, Croatie-Kazakhstan, a débuté à Perth à 3h (heure de Paris) selon Tennis Actu ; aucun résultat publié par l'ATP ni par le site du tournoi au moment de la mise à jour. Nouveautés : Lucas Pouille vise un retour au Challenger de Saint-Brieuc (21-28 février).",
+ "maj": "2 janvier 2027, 5h45 – ATP : classement du lundi 28 décembre 2026 toujours affiché sur atptour.com (top 20 et points inchangés). WTA : wtatennis.com affiche le classement « December 2026 » (top 20 revérifié, identique ; Diane Parry 34e, seule Française du top 50 visible). Français ATP du top 100 non revérifiés (pas de nationalités sur la page). United Cup : Suisse-Pologne 2-1 et victoire de la Croatie sur le Kazakhstan le 1er janvier ; résultat de France-Grande-Bretagne (samedi dès 0h30) non publié au moment de la mise à jour. Tableaux de Brisbane (ATP 250 et WTA 500, 3-10 janvier) tirés.",
  "atp": {
-  "date": "28 décembre 2026 (dernier classement publié par l'ATP, date affichée sur atptour.com, consulté le 1er janvier 2027 ; intersaison : top 20 et points inchangés depuis le 14 décembre ; prochain classement après la première semaine de compétition)",
+  "date": "28 décembre 2026 (dernier classement publié par l'ATP, date affichée sur atptour.com, consulté le 2 janvier 2027 ; intersaison : top 20 et points inchangés ; prochain classement après la première semaine de compétition)",
   "top": [
    {
     "rang": 1,
@@ -126,7 +126,7 @@
   ]
  },
  "wta": {
-  "date": "décembre 2026 (classement de fin de saison ; wtatennis.com inexploitable le 1er janvier 2027, top 20 et points conservés des relevés des 23, 24, 30 et 31 décembre)",
+  "date": "décembre 2026 (classement de fin de saison affiché sur wtatennis.com, filtre « December 2026 », consulté le 2 janvier 2027 ; top 20 et points revérifiés)",
   "top": [
    {
     "rang": 1,
@@ -380,23 +380,33 @@
     ]
    }
   ],
-  "groupes_note": "Groupes et têtes d'affiche selon Tennis Uptodate (12 nov. 2026) ; équipe de France (Fils, Parry, Jeanjean, Ferro, Blancaneaux, Guinard) et dates du groupe D selon la LTA (12 nov. 2026). Ordre des rencontres de groupe non vérifié. Dates des rencontres de la France selon TSN (programme sous réserve de modification). Horaires et ordre des matchs de la France selon Tennis Actu (30 déc. 2026) ; TSN indiquait un autre horaire pour France-Australie.",
+  "groupes_note": "Groupes et têtes d'affiche selon Tennis Uptodate (12 nov. 2026) ; équipe de France (Fils, Parry, Jeanjean, Ferro, Blancaneaux, Guinard) et dates du groupe D selon la LTA (12 nov. 2026). Ordre des rencontres de groupe non vérifié. Dates des rencontres de la France selon TSN (programme sous réserve de modification). Horaires et ordre des matchs de la France selon Tennis Actu (30 déc. 2026) ; TSN indiquait un autre horaire pour France-Australie. Programme des 3-6 janvier selon Tennis Tour Calendar (provisoire).",
   "qualifies": [],
   "remplacants": [],
   "programme": [
    {
     "date": "1er janvier",
     "matchs": [
-     "Croatie-Kazakhstan (groupe A, RAC Arena de Perth) à partir de 3h heure de Paris : Dino Prizmic-Aleksandr Shevchenko, Donna Vekic-Yulia Putintseva, puis double mixte Vekic/Mate Pavic contre Zhibek Kulambayeva/Dmitry Popko (compositions sous réserve), selon Tennis Actu",
-     "Pologne-Suisse (groupe E, Perth) également au programme ce vendredi, selon Tennis Actu (horaire non vérifié)"
+     "Croatie-Kazakhstan (groupe A, Perth) : victoire de la Croatie ; Dino Prizmic bat Aleksandr Shevchenko 4-6, 6-3, 6-4 (site du tournoi), Vekic/Pavic apportent le point de la victoire selon Tennis Actu (scores des deux autres matchs non publiés)",
+     "Suisse-Pologne (groupe E, Perth) : 2-1 pour la Suisse ; Maja Chwalinska bat Belinda Bencic 7-5, 6-1, Jérôme Kym bat Hubert Hurkacz 7-6 (5), 1-6, 6-4, Bencic/Paul battent Kubka/Zielinski 4-6, 6-3, 10-5, selon Tennis Actu"
     ]
    },
    {
-    "date": "2-5 janvier",
+    "date": "2 janvier",
     "matchs": [
-     "Groupe D à Sydney : France-Grande-Bretagne samedi 2 janvier à partir de 0h30 heure de Paris (Diane Parry-Emma Raducanu, puis Arthur Fils-Arthur Fery, puis double mixte), selon Tennis Actu",
-     "Australie-Grande-Bretagne dimanche 3 janvier à partir de 7h30 heure de Paris, selon Tennis Actu",
-     "France-Australie mardi 5 janvier à partir de 7h30 heure de Paris (Parry-Talia Gibson, puis Fils-Rinky Hijikata, puis double mixte), selon Tennis Actu"
+     "France-Grande-Bretagne (groupe D, Sydney) dès 0h30 heure de Paris : Diane Parry-Emma Raducanu, Arthur Fils-Arthur Fery, double mixte Léolia Jeanjean/Manuel Guinard-Olivia Nicholls/Neal Skupski (résultat non publié au moment de la mise à jour)",
+     "Italie-Danemark (groupe C, Perth) pas avant 3h : Cocciaretto-Tauson, Cobolli-Rune",
+     "Tchéquie-Grèce (groupe B, Sydney) pas avant 7h30 : Samson-Sakkari, Lehecka-Tsitsipas",
+     "États-Unis-Kazakhstan (groupe A, Perth) pas avant 10h : Gauff-Putintseva, Shelton-Shevchenko (programme selon Tennis Actu, heures de Paris)"
+    ]
+   },
+   {
+    "date": "3-6 janvier",
+    "matchs": [
+     "3 janvier : Allemagne-Suisse et Canada-Italie (Perth), Belgique-Argentine et Australie-Grande-Bretagne (Sydney, dès 7h30 heure de Paris selon Tennis Actu)",
+     "4 janvier : Pologne-Allemagne, États-Unis-Croatie (Perth), Tchéquie-Hongrie, Espagne-Argentine (Sydney)",
+     "5 janvier : Canada-Danemark (Perth), Grèce-Hongrie et France-Australie (Sydney, dès 7h30 heure de Paris)",
+     "6 janvier : Belgique-Espagne (Sydney) et deux premiers quarts de finale à Perth (programme provisoire selon Tennis Tour Calendar)"
     ]
    },
    {
@@ -418,28 +428,13 @@
     ]
    }
   ],
-  "resultats": [],
-  "texte": "La saison officielle 2027 s'est ouverte vendredi 1er janvier à Perth avec la United Cup, épreuve mixte par équipes disputée jusqu'au 10 janvier à Perth et Sydney par 18 nations. La première rencontre, Croatie-Kazakhstan (groupe A), débutait à 3h heure de Paris à la RAC Arena avec Dino Prizmic-Aleksandr Shevchenko puis Donna Vekic-Yulia Putintseva et un double mixte, selon Tennis Actu ; Pologne-Suisse était aussi programmée ce vendredi. Aucun résultat n'était publié au moment de la mise à jour. Chaque rencontre comprend un simple messieurs, un simple dames et un double mixte ; les six vainqueurs de groupe et le meilleur deuxième de chaque ville vont en quarts, demi-finales et finale ont lieu à Sydney, selon le site du tournoi, qui annonce au moins 12 397 025 dollars de dotation. L'équipe de France (Arthur Fils, 6e mondial, Diane Parry, Léolia Jeanjean, Fiona Ferro, Geoffrey Blancaneaux, Manuel Guinard) entre en lice à Sydney contre la Grande-Bretagne samedi 2 janvier à partir de 0h30 (heure de Paris) : Parry-Emma Raducanu, puis Fils-Arthur Fery et le double mixte, selon Tennis Actu. Les Bleus affronteront l'Australie le mardi 5 janvier à partir de 7h30. En parallèle, le WTA 500 de Brisbane débute le 3 janvier, avant l'Open d'Australie (17-31 janvier), que Jannik Sinner, opéré du genou, manquera."
+  "resultats": [
+   "Croatie bat Kazakhstan (groupe A, 1er janvier) – Prizmic bat Shevchenko 4-6, 6-3, 6-4",
+   "Suisse bat Pologne 2-1 (groupe E, 1er janvier)"
+  ],
+  "texte": "La United Cup, épreuve mixte par équipes disputée par 18 nations à Perth et Sydney jusqu'au 10 janvier, a livré ses premiers résultats vendredi 1er janvier. À Perth, la Croatie a battu le Kazakhstan : Dino Prizmic est revenu de la perte du premier set pour battre Aleksandr Shevchenko 4-6, 6-3, 6-4, selon le site du tournoi, et le double mixte Donna Vekic/Mate Pavic a apporté la victoire, selon Tennis Actu. La Suisse, finaliste malheureuse de 2026, a pris sa revanche sur la Pologne, tenante du titre, 2-1 : après la défaite de Belinda Bencic face à Maja Chwalinska (7-5, 6-1), Jérôme Kym a battu Hubert Hurkacz 7-6 (5), 1-6, 6-4, puis Bencic et Paul ont remporté le double mixte au super tie-break, selon Tennis Actu. L'équipe de France (Arthur Fils, 6e mondial, Diane Parry) affrontait la Grande-Bretagne d'Emma Raducanu à Sydney samedi à partir de 0h30 (heure de Paris) ; le résultat n'était pas publié au moment de la mise à jour. Les Bleus retrouveront l'Australie mardi 5 janvier dès 7h30. Les six vainqueurs de groupe et le meilleur deuxième de chaque ville vont en quarts, selon le site du tournoi. Dimanche 3 janvier débutent aussi les tournois de Brisbane (ATP 250 et WTA 500), avant l'Open d'Australie (17-31 janvier)."
  },
  "calendrier": [
-  {
-   "dates": "25-27 décembre 2026",
-   "nom": "The Six (Sabalenka, Swiatek, Rybakina, Osaka, Andreeva, Paolini) – victoire de Mirra Andreeva en finale face à Aryna Sabalenka, 6-3, 6-2, le 27 décembre",
-   "lieu": "Incheon (Corée du Sud)",
-   "type": "Exhibition"
-  },
-  {
-   "dates": "25-27 décembre 2026",
-   "nom": "World Tennis Continental Cup (Chine contre reste du monde ; Rublev, Bublik, Zhang Zhizhen) – reste du monde 6-4 après deux jours ; résultat final non vérifié",
-   "lieu": "Shenzhen (Chine)",
-   "type": "Exhibition"
-  },
-  {
-   "dates": "27, 28 et 30 décembre 2026",
-   "nom": "Six Kings Slam – victoire de Lorenzo Musetti en finale face à Novak Djokovic, 6-2, 5-7, 7-6 (4), le 30 décembre ; Carlos Alcaraz 3e (6-3, 6-1 contre Alexander Zverev)",
-   "lieu": "Riyad (Arabie saoudite)",
-   "type": "Exhibition"
-  },
   {
    "dates": "1er-10 janvier 2027 (France : groupe D, Sydney, 2 janvier dès 0h30 et 5 janvier dès 7h30, heure de Paris)",
    "nom": "United Cup",
@@ -448,7 +443,13 @@
   },
   {
    "dates": "3-10 janvier 2027",
-   "nom": "Brisbane International (WTA 500 ; Rybakina, Andreeva, Sabalenka, Swiatek, Pegula annoncées)",
+   "nom": "Brisbane International (ATP 250 ; têtes de série Zverev, Medvedev, Fritz, de Minaur ; 1er tour Halys-Rinderknech, Humbert-Buse, Mannarino-Diaz Acosta)",
+   "lieu": "Brisbane (Australie)",
+   "type": "ATP 250"
+  },
+  {
+   "dates": "3-10 janvier 2027",
+   "nom": "Brisbane International (WTA 500 ; Sabalenka et Rybakina dans la même moitié de tableau selon Tennis Actu)",
    "lieu": "Brisbane (Australie)",
    "type": "WTA 500"
   },
@@ -472,6 +473,54 @@
   }
  ],
  "infos": [
+  {
+   "titre": "United Cup : la Suisse prend sa revanche sur la Pologne",
+   "texte": "La Suisse a battu la Pologne, tenante du titre, 2-1 vendredi 1er janvier à Perth (groupe E), selon Tennis Actu. Maja Chwalinska avait donné l'avantage aux Polonais en battant Belinda Bencic 7-5, 6-1, avant que Jérôme Kym ne batte Hubert Hurkacz 7-6 (5), 1-6, 6-4. Bencic et Paul ont remporté le double mixte décisif contre Kubka et Zielinski, 4-6, 6-3, 10-5.",
+   "source": {
+    "nom": "Tennis Actu – United Cup : la Suisse renverse la Pologne (1er janv. 2027)",
+    "url": "https://www.tennisactu.net/news-united-cup-la-suisse-renverse-la-pologne-et-lance-parfaitement-sa-united-cup-129027.html"
+   }
+  },
+  {
+   "titre": "United Cup : la Croatie remporte le match d'ouverture",
+   "texte": "La Croatie a battu le Kazakhstan vendredi à Perth lors de la première rencontre de la saison 2027, selon le site officiel du tournoi : Dino Prizmic a battu Aleksandr Shevchenko 4-6, 6-3, 6-4 en sauvant une situation compromise. Donna Vekic et Mate Pavic ont apporté la victoire en double mixte, selon Tennis Actu, qui ne détaille pas les scores.",
+   "source": {
+    "nom": "United Cup – Prizmic's stunning comeback helps Croatia win Perth opener (1er janv. 2027)",
+    "url": "https://www.unitedcup.com/en/media/news/croatia-kazakhstan-united-cup-2027-friday"
+   }
+  },
+  {
+   "titre": "Brisbane : derby Halys-Rinderknech au premier tour",
+   "texte": "Le tableau de l'ATP 250 de Brisbane (3-10 janvier), tiré le 1er janvier, oppose Quentin Halys à Arthur Rinderknech au premier tour, selon Tennis Actu. Ugo Humbert affronte Ignacio Buse (tête de série n° 7) et Adrian Mannarino Facundo Diaz Acosta. Alexander Zverev, tête de série n° 1, débute contre Adolfo Daniel Vallejo ; Daniil Medvedev affronte Denis Shapovalov. Benjamin Bonzi et Titouan Droguet sont attendus en qualifications.",
+   "source": {
+    "nom": "Tennis Actu – ATP Brisbane : Halys et Rinderknech opposés d'entrée (1er janv. 2027)",
+    "url": "https://www.tennisactu.net/news-atp-brisbane-halys-et-rinderknech-opposes-d-entree-zverev-fixe-le-tableau-129019.html"
+   }
+  },
+  {
+   "titre": "WTA Brisbane : Sabalenka et Rybakina dans la même moitié",
+   "texte": "Aryna Sabalenka et Elena Rybakina, numéro un mondiale, figurent dans la même moitié du tableau du WTA 500 de Brisbane, qui débute dimanche 3 janvier, selon Tennis Actu.",
+   "source": {
+    "nom": "Tennis Actu – WTA Brisbane : Sabalenka et Rybakina dans la même moitié (1er janv. 2027)",
+    "url": "https://www.tennisactu.net/news-wta-brisbane-aryna-sabalenka-et-elena-rybakina-dans-la-meme-moitie-le-tableau-129020.html"
+   }
+  },
+  {
+   "titre": "Holger Rune quitte Nike pour Fila",
+   "texte": "Le Danois Holger Rune, engagé à la United Cup avec le Danemark, devient le nouveau visage de l'équipementier Fila après avoir quitté Nike, rapporte Tennis Actu le 1er janvier.",
+   "source": {
+    "nom": "Tennis Actu – Holger Rune quitte Nike pour Fila (1er janv. 2027)",
+    "url": "https://www.tennisactu.net/news-business-holger-rune-quitte-nike-et-devient-le-nouveau-visage-de-fila-129029.html"
+   }
+  },
+  {
+   "titre": "Alcaraz distingué par l'Espagne",
+   "texte": "L'Espagne a décerné à Carlos Alcaraz sa plus haute récompense sportive, rapporte Tennis Actu le 1er janvier. L'Espagnol défendra son titre à l'Open d'Australie à partir du 17 janvier.",
+   "source": {
+    "nom": "Tennis Actu – l'Espagne décerne à Alcaraz sa plus haute récompense sportive (1er janv. 2027)",
+    "url": "https://www.tennisactu.net/news-atp-recompenses-l-espagne-decerne-a-alcaraz-sa-plus-haute-recompense-sportive-129028.html"
+   }
+  },
   {
    "titre": "United Cup : Croatie-Kazakhstan ouvre la saison 2027 à Perth",
    "texte": "La première rencontre de la saison 2027, Croatie-Kazakhstan (groupe A de la United Cup), débutait vendredi 1er janvier à 3h heure de Paris à la RAC Arena de Perth, selon Tennis Actu : Dino Prizmic (88e) devait affronter Aleksandr Shevchenko (102e), puis Donna Vekic (39e) Yulia Putintseva (61e), avant un double mixte Vekic/Mate Pavic contre Zhibek Kulambayeva/Dmitry Popko. Le résultat n'était pas publié au moment de la mise à jour.",
@@ -962,6 +1011,46 @@
   }
  ],
  "sources": [
+  {
+   "nom": "Tennis Actu – United Cup : la Suisse renverse la Pologne (1er janv. 2027)",
+   "url": "https://www.tennisactu.net/news-united-cup-la-suisse-renverse-la-pologne-et-lance-parfaitement-sa-united-cup-129027.html"
+  },
+  {
+   "nom": "United Cup – Prizmic's stunning comeback helps Croatia win Perth opener (1er janv. 2027)",
+   "url": "https://www.unitedcup.com/en/media/news/croatia-kazakhstan-united-cup-2027-friday"
+  },
+  {
+   "nom": "United Cup – actualités officielles (consultées le 2 janv. 2027)",
+   "url": "https://www.unitedcup.com/en/media/news"
+  },
+  {
+   "nom": "Tennis Actu – United Cup : programme du samedi 2 janvier (1er janv. 2027)",
+   "url": "https://www.tennisactu.net/news-united-cup-le-programme-de-la-journee-du-samedi-2-janvier-horaires-et-diffusion-129030.html"
+  },
+  {
+   "nom": "Tennis Actu – ATP Brisbane : Halys et Rinderknech opposés d'entrée (1er janv. 2027)",
+   "url": "https://www.tennisactu.net/news-atp-brisbane-halys-et-rinderknech-opposes-d-entree-zverev-fixe-le-tableau-129019.html"
+  },
+  {
+   "nom": "Tennis Actu – ATP Brisbane (Q) : Bonzi, Droguet et Müller attendus (1er janv. 2027)",
+   "url": "https://www.tennisactu.net/news-atp-brisbane-q-bonzi-droguet-et-muller-attendus-dimitrov-aussi-en-piste-129026.html"
+  },
+  {
+   "nom": "Tennis Actu – WTA Brisbane : Sabalenka et Rybakina dans la même moitié (1er janv. 2027)",
+   "url": "https://www.tennisactu.net/news-wta-brisbane-aryna-sabalenka-et-elena-rybakina-dans-la-meme-moitie-le-tableau-129020.html"
+  },
+  {
+   "nom": "Tennis Actu – Holger Rune quitte Nike pour Fila (1er janv. 2027)",
+   "url": "https://www.tennisactu.net/news-business-holger-rune-quitte-nike-et-devient-le-nouveau-visage-de-fila-129029.html"
+  },
+  {
+   "nom": "Tennis Actu – l'Espagne décerne à Alcaraz sa plus haute récompense sportive (1er janv. 2027)",
+   "url": "https://www.tennisactu.net/news-atp-recompenses-l-espagne-decerne-a-alcaraz-sa-plus-haute-recompense-sportive-129028.html"
+  },
+  {
+   "nom": "Tennis Tour Calendar – United Cup 2027, programme quotidien",
+   "url": "https://tennistourcalendar.com/2027-united-cup-daily-schedule-order-of-play-and-results/"
+  },
   {
    "nom": "Tennis Actu – United Cup : Croatie-Kazakhstan pour lancer 2027, horaires et diffusion (31 déc. 2026)",
    "url": "https://www.tennisactu.net/news-united-cup-croatie-kazakhstan-pour-lancer-2027-horaires-et-diffusion-tv-ici-129008.html"

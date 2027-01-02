@@ -1,616 +1,616 @@
 {
- "maj": "1er janvier 2027, vers 5h30 (heure de Paris) – la semaine 17 a débuté avec Bengals-Ravens (nuit du 31 décembre au 1er janvier, heure de Paris) : 30-30 en prolongation au dernier relevé Sportradar (10 minutes affichées à l'horloge), match non intégré aux résultats ni aux bilans. Bilans et ordre des équipes selon le classement Sportradar consulté le 1er janvier vers 5h30 (inchangés). Bills (AFC Est), Jaguars (AFC Sud), Panthers (NFC Sud) et 49ers (NFC Ouest) champions de division ; Bears, Lions et Broncos qualifiés pour les play-offs ; Dolphins, Jets, Ravens, Texans, Colts, Titans, Raiders, Chargers, Cowboys, Eagles, Buccaneers, Falcons, Saints et Cardinals éliminés, selon Sportradar. Leaders statistiques selon Pro-Football-Reference (page révisée le 31 décembre, valeurs inchangées). Programme de la semaine 17 et probabilités selon Sportradar ; diffuseurs américains selon FBSchedules ; scénarios de qualification selon Sports Illustrated. Heure de Paris = heure de l'Est + 6 h.",
- "divisions": [
-  {
-   "nom": "AFC Est",
-   "equipes": [
+  "maj": "2 janvier 2027, vers 5h30 (heure de Paris) – la semaine 17 a débuté avec la victoire des Bengals sur les Ravens 37-30 en prolongation (nuit du 31 décembre au 1er janvier, heure de Paris), intégrée aux résultats et aux bilans ; aucun autre match depuis. Bilans et ordre des équipes selon le classement Sportradar consulté le 2 janvier vers 5h30. Bills (AFC Est), Bengals (AFC Nord), Jaguars (AFC Sud), Panthers (NFC Sud) et 49ers (NFC Ouest) champions de division ; Bears, Lions et Broncos qualifiés pour les play-offs ; Dolphins, Jets, Ravens, Texans, Colts, Titans, Raiders, Chargers, Cowboys, Eagles, Buccaneers, Falcons, Saints et Cardinals éliminés, selon Sportradar. Leaders statistiques selon Pro-Football-Reference (page révisée le 1er janvier) ; sacks : page révisée le 30 décembre complétée par Mosaiq avec la feuille de match Sportradar de Bengals-Ravens. Programme de la semaine 17 et probabilités selon Sportradar ; diffuseurs américains selon FBSchedules ; scénarios de qualification selon Sports Illustrated. Heure de Paris = heure de l'Est + 6 h.",
+  "divisions": [
     {
-     "equipe": "Bills",
-     "v": 13,
-     "d": 2,
-     "n": 0
+      "nom": "AFC Est",
+      "equipes": [
+        {
+          "equipe": "Bills",
+          "v": 13,
+          "d": 2,
+          "n": 0
+        },
+        {
+          "equipe": "Patriots",
+          "v": 8,
+          "d": 7,
+          "n": 0
+        },
+        {
+          "equipe": "Jets",
+          "v": 6,
+          "d": 9,
+          "n": 0
+        },
+        {
+          "equipe": "Dolphins",
+          "v": 1,
+          "d": 14,
+          "n": 0
+        }
+      ]
     },
     {
-     "equipe": "Patriots",
-     "v": 8,
-     "d": 7,
-     "n": 0
+      "nom": "AFC Nord",
+      "equipes": [
+        {
+          "equipe": "Bengals",
+          "v": 11,
+          "d": 5,
+          "n": 0
+        },
+        {
+          "equipe": "Steelers",
+          "v": 8,
+          "d": 6,
+          "n": 1
+        },
+        {
+          "equipe": "Browns",
+          "v": 8,
+          "d": 7,
+          "n": 0
+        },
+        {
+          "equipe": "Ravens",
+          "v": 5,
+          "d": 10,
+          "n": 1
+        }
+      ]
     },
     {
-     "equipe": "Jets",
-     "v": 6,
-     "d": 9,
-     "n": 0
+      "nom": "AFC Sud",
+      "equipes": [
+        {
+          "equipe": "Jaguars",
+          "v": 11,
+          "d": 4,
+          "n": 0
+        },
+        {
+          "equipe": "Texans",
+          "v": 6,
+          "d": 9,
+          "n": 0
+        },
+        {
+          "equipe": "Colts",
+          "v": 4,
+          "d": 11,
+          "n": 0
+        },
+        {
+          "equipe": "Titans",
+          "v": 3,
+          "d": 12,
+          "n": 0
+        }
+      ]
     },
     {
-     "equipe": "Dolphins",
-     "v": 1,
-     "d": 14,
-     "n": 0
+      "nom": "AFC Ouest",
+      "equipes": [
+        {
+          "equipe": "Broncos",
+          "v": 11,
+          "d": 4,
+          "n": 0
+        },
+        {
+          "equipe": "Chiefs",
+          "v": 10,
+          "d": 5,
+          "n": 0
+        },
+        {
+          "equipe": "Raiders",
+          "v": 6,
+          "d": 9,
+          "n": 0
+        },
+        {
+          "equipe": "Chargers",
+          "v": 3,
+          "d": 12,
+          "n": 0
+        }
+      ]
+    },
+    {
+      "nom": "NFC Est",
+      "equipes": [
+        {
+          "equipe": "Giants",
+          "v": 8,
+          "d": 6,
+          "n": 1
+        },
+        {
+          "equipe": "Commanders",
+          "v": 7,
+          "d": 7,
+          "n": 1
+        },
+        {
+          "equipe": "Cowboys",
+          "v": 5,
+          "d": 10,
+          "n": 0
+        },
+        {
+          "equipe": "Eagles",
+          "v": 4,
+          "d": 11,
+          "n": 0
+        }
+      ]
+    },
+    {
+      "nom": "NFC Nord",
+      "equipes": [
+        {
+          "equipe": "Bears",
+          "v": 12,
+          "d": 3,
+          "n": 0
+        },
+        {
+          "equipe": "Lions",
+          "v": 12,
+          "d": 3,
+          "n": 0
+        },
+        {
+          "equipe": "Vikings",
+          "v": 10,
+          "d": 5,
+          "n": 0
+        },
+        {
+          "equipe": "Packers",
+          "v": 8,
+          "d": 7,
+          "n": 0
+        }
+      ]
+    },
+    {
+      "nom": "NFC Sud",
+      "equipes": [
+        {
+          "equipe": "Panthers",
+          "v": 9,
+          "d": 6,
+          "n": 0
+        },
+        {
+          "equipe": "Buccaneers",
+          "v": 6,
+          "d": 9,
+          "n": 0
+        },
+        {
+          "equipe": "Saints",
+          "v": 5,
+          "d": 10,
+          "n": 0
+        },
+        {
+          "equipe": "Falcons",
+          "v": 4,
+          "d": 11,
+          "n": 0
+        }
+      ]
+    },
+    {
+      "nom": "NFC Ouest",
+      "equipes": [
+        {
+          "equipe": "49ers",
+          "v": 13,
+          "d": 2,
+          "n": 0
+        },
+        {
+          "equipe": "Seahawks",
+          "v": 10,
+          "d": 5,
+          "n": 0
+        },
+        {
+          "equipe": "Rams",
+          "v": 8,
+          "d": 7,
+          "n": 0
+        },
+        {
+          "equipe": "Cardinals",
+          "v": 4,
+          "d": 11,
+          "n": 0
+        }
+      ]
     }
-   ]
-  },
-  {
-   "nom": "AFC Nord",
-   "equipes": [
-    {
-     "equipe": "Bengals",
-     "v": 10,
-     "d": 5,
-     "n": 0
-    },
-    {
-     "equipe": "Steelers",
-     "v": 8,
-     "d": 6,
-     "n": 1
-    },
-    {
-     "equipe": "Browns",
-     "v": 8,
-     "d": 7,
-     "n": 0
-    },
-    {
-     "equipe": "Ravens",
-     "v": 5,
-     "d": 9,
-     "n": 1
-    }
-   ]
-  },
-  {
-   "nom": "AFC Sud",
-   "equipes": [
-    {
-     "equipe": "Jaguars",
-     "v": 11,
-     "d": 4,
-     "n": 0
-    },
-    {
-     "equipe": "Texans",
-     "v": 6,
-     "d": 9,
-     "n": 0
-    },
-    {
-     "equipe": "Colts",
-     "v": 4,
-     "d": 11,
-     "n": 0
-    },
-    {
-     "equipe": "Titans",
-     "v": 3,
-     "d": 12,
-     "n": 0
-    }
-   ]
-  },
-  {
-   "nom": "AFC Ouest",
-   "equipes": [
-    {
-     "equipe": "Broncos",
-     "v": 11,
-     "d": 4,
-     "n": 0
-    },
-    {
-     "equipe": "Chiefs",
-     "v": 10,
-     "d": 5,
-     "n": 0
-    },
-    {
-     "equipe": "Raiders",
-     "v": 6,
-     "d": 9,
-     "n": 0
-    },
-    {
-     "equipe": "Chargers",
-     "v": 3,
-     "d": 12,
-     "n": 0
-    }
-   ]
-  },
-  {
-   "nom": "NFC Est",
-   "equipes": [
-    {
-     "equipe": "Giants",
-     "v": 8,
-     "d": 6,
-     "n": 1
-    },
-    {
-     "equipe": "Commanders",
-     "v": 7,
-     "d": 7,
-     "n": 1
-    },
-    {
-     "equipe": "Cowboys",
-     "v": 5,
-     "d": 10,
-     "n": 0
-    },
-    {
-     "equipe": "Eagles",
-     "v": 4,
-     "d": 11,
-     "n": 0
-    }
-   ]
-  },
-  {
-   "nom": "NFC Nord",
-   "equipes": [
-    {
-     "equipe": "Bears",
-     "v": 12,
-     "d": 3,
-     "n": 0
-    },
-    {
-     "equipe": "Lions",
-     "v": 12,
-     "d": 3,
-     "n": 0
-    },
-    {
-     "equipe": "Vikings",
-     "v": 10,
-     "d": 5,
-     "n": 0
-    },
-    {
-     "equipe": "Packers",
-     "v": 8,
-     "d": 7,
-     "n": 0
-    }
-   ]
-  },
-  {
-   "nom": "NFC Sud",
-   "equipes": [
-    {
-     "equipe": "Panthers",
-     "v": 9,
-     "d": 6,
-     "n": 0
-    },
-    {
-     "equipe": "Buccaneers",
-     "v": 6,
-     "d": 9,
-     "n": 0
-    },
-    {
-     "equipe": "Saints",
-     "v": 5,
-     "d": 10,
-     "n": 0
-    },
-    {
-     "equipe": "Falcons",
-     "v": 4,
-     "d": 11,
-     "n": 0
-    }
-   ]
-  },
-  {
-   "nom": "NFC Ouest",
-   "equipes": [
-    {
-     "equipe": "49ers",
-     "v": 13,
-     "d": 2,
-     "n": 0
-    },
-    {
-     "equipe": "Seahawks",
-     "v": 10,
-     "d": 5,
-     "n": 0
-    },
-    {
-     "equipe": "Rams",
-     "v": 8,
-     "d": 7,
-     "n": 0
-    },
-    {
-     "equipe": "Cardinals",
-     "v": 4,
-     "d": 11,
-     "n": 0
-    }
-   ]
-  }
- ],
- "leaders": {
-  "passes_yards": [
-   {
-    "joueur": "Jordan Love",
-    "equipe": "Packers",
-    "valeur": 4147
-   },
-   {
-    "joueur": "Joe Burrow",
-    "equipe": "Bengals",
-    "valeur": 4133
-   },
-   {
-    "joueur": "Kirk Cousins",
-    "equipe": "Raiders / Vikings",
-    "valeur": 4109
-   },
-   {
-    "joueur": "Bryce Young",
-    "equipe": "Panthers",
-    "valeur": 4034
-   },
-   {
-    "joueur": "Jared Goff",
-    "equipe": "Lions",
-    "valeur": 4015
-   }
   ],
-  "course_yards": [
-   {
-    "joueur": "Jahmyr Gibbs",
-    "equipe": "Lions",
-    "valeur": 1564
-   },
-   {
-    "joueur": "James Cook",
-    "equipe": "Bills",
-    "valeur": 1497
-   },
-   {
-    "joueur": "Chuba Hubbard",
-    "equipe": "Panthers",
-    "valeur": 1478
-   },
-   {
-    "joueur": "Bijan Robinson",
-    "equipe": "Falcons",
-    "valeur": 1219
-   },
-   {
-    "joueur": "Tony Pollard",
-    "equipe": "Titans",
-    "valeur": 1174
-   }
+  "leaders": {
+    "passes_yards": [
+      {
+        "joueur": "Joe Burrow",
+        "equipe": "Bengals",
+        "valeur": 4543
+      },
+      {
+        "joueur": "Jordan Love",
+        "equipe": "Packers",
+        "valeur": 4147
+      },
+      {
+        "joueur": "Kirk Cousins",
+        "equipe": "Raiders / Vikings",
+        "valeur": 4109
+      },
+      {
+        "joueur": "Bryce Young",
+        "equipe": "Panthers",
+        "valeur": 4034
+      },
+      {
+        "joueur": "Jared Goff",
+        "equipe": "Lions",
+        "valeur": 4015
+      }
+    ],
+    "course_yards": [
+      {
+        "joueur": "Jahmyr Gibbs",
+        "equipe": "Lions",
+        "valeur": 1564
+      },
+      {
+        "joueur": "James Cook",
+        "equipe": "Bills",
+        "valeur": 1497
+      },
+      {
+        "joueur": "Chuba Hubbard",
+        "equipe": "Panthers",
+        "valeur": 1478
+      },
+      {
+        "joueur": "Bijan Robinson",
+        "equipe": "Falcons",
+        "valeur": 1219
+      },
+      {
+        "joueur": "Tony Pollard",
+        "equipe": "Titans",
+        "valeur": 1174
+      }
+    ],
+    "reception_yards": [
+      {
+        "joueur": "Jaxon Smith-Njigba",
+        "equipe": "Seahawks",
+        "valeur": 1734
+      },
+      {
+        "joueur": "Ja'Marr Chase",
+        "equipe": "Bengals",
+        "valeur": 1512
+      },
+      {
+        "joueur": "CeeDee Lamb",
+        "equipe": "Cowboys",
+        "valeur": 1434
+      },
+      {
+        "joueur": "Chris Olave",
+        "equipe": "Saints",
+        "valeur": 1333
+      },
+      {
+        "joueur": "Tetairoa McMillan",
+        "equipe": "Panthers",
+        "valeur": 1261
+      }
+    ],
+    "sacks": [
+      {
+        "joueur": "Boye Mafe",
+        "equipe": "Bengals",
+        "valeur": 14.5
+      },
+      {
+        "joueur": "T.J. Watt",
+        "equipe": "Steelers",
+        "valeur": 13.5
+      },
+      {
+        "joueur": "David Bailey",
+        "equipe": "Jets",
+        "valeur": 13.0
+      },
+      {
+        "joueur": "Will Anderson Jr.",
+        "equipe": "Texans",
+        "valeur": 12.5
+      },
+      {
+        "joueur": "Greg Rousseau",
+        "equipe": "Bills",
+        "valeur": 12.0
+      }
+    ]
+  },
+  "derniers": [
+    {
+      "date": "2026-12-31",
+      "dom": "Bengals",
+      "ext": "Ravens",
+      "score_dom": 37,
+      "score_ext": 30
+    },
+    {
+      "date": "2026-12-28",
+      "dom": "Lions",
+      "ext": "Giants",
+      "score_dom": 17,
+      "score_ext": 10
+    },
+    {
+      "date": "2026-12-27",
+      "dom": "Cowboys",
+      "ext": "Jaguars",
+      "score_dom": 24,
+      "score_ext": 30
+    },
+    {
+      "date": "2026-12-27",
+      "dom": "Chiefs",
+      "ext": "49ers",
+      "score_dom": 20,
+      "score_ext": 9
+    },
+    {
+      "date": "2026-12-27",
+      "dom": "Raiders",
+      "ext": "Titans",
+      "score_dom": 16,
+      "score_ext": 10
+    },
+    {
+      "date": "2026-12-27",
+      "dom": "Steelers",
+      "ext": "Panthers",
+      "score_dom": 6,
+      "score_ext": 16
+    },
+    {
+      "date": "2026-12-27",
+      "dom": "Dolphins",
+      "ext": "Chargers",
+      "score_dom": 20,
+      "score_ext": 22
+    },
+    {
+      "date": "2026-12-27",
+      "dom": "Ravens",
+      "ext": "Browns",
+      "score_dom": 23,
+      "score_ext": 20
+    },
+    {
+      "date": "2026-12-27",
+      "dom": "Falcons",
+      "ext": "Buccaneers",
+      "score_dom": 9,
+      "score_ext": 26
+    },
+    {
+      "date": "2026-12-27",
+      "dom": "Jets",
+      "ext": "Patriots",
+      "score_dom": 34,
+      "score_ext": 0
+    },
+    {
+      "date": "2026-12-27",
+      "dom": "Saints",
+      "ext": "Cardinals",
+      "score_dom": 41,
+      "score_ext": 16
+    },
+    {
+      "date": "2026-12-26",
+      "dom": "Vikings",
+      "ext": "Commanders",
+      "score_dom": 10,
+      "score_ext": 17
+    },
+    {
+      "date": "2026-12-26",
+      "dom": "Colts",
+      "ext": "Bengals",
+      "score_dom": 23,
+      "score_ext": 41
+    },
+    {
+      "date": "2026-12-25",
+      "dom": "Seahawks",
+      "ext": "Rams",
+      "score_dom": 20,
+      "score_ext": 13
+    },
+    {
+      "date": "2026-12-25",
+      "dom": "Broncos",
+      "ext": "Bills",
+      "score_dom": 20,
+      "score_ext": 24
+    }
   ],
-  "reception_yards": [
-   {
-    "joueur": "Jaxon Smith-Njigba",
-    "equipe": "Seahawks",
-    "valeur": 1734
-   },
-   {
-    "joueur": "CeeDee Lamb",
-    "equipe": "Cowboys",
-    "valeur": 1434
-   },
-   {
-    "joueur": "Chris Olave",
-    "equipe": "Saints",
-    "valeur": 1333
-   },
-   {
-    "joueur": "Ja'Marr Chase",
-    "equipe": "Bengals",
-    "valeur": 1327
-   },
-   {
-    "joueur": "Tetairoa McMillan",
-    "equipe": "Panthers",
-    "valeur": 1261
-   }
+  "a_venir": {
+    "semaine": "Semaine 17 (jeudi 31 décembre au lundi 4 janvier, heure de l'Est) – dates et heures de Paris",
+    "matchs": [
+      {
+        "date": "2027-01-02",
+        "heure_paris": "22:30",
+        "dom": "Jaguars",
+        "ext": "Commanders",
+        "tv_us": "NBC/Peacock"
+      },
+      {
+        "date": "2027-01-03",
+        "heure_paris": "02:00",
+        "dom": "Chargers",
+        "ext": "Chiefs",
+        "tv_us": "Peacock"
+      },
+      {
+        "date": "2027-01-03",
+        "heure_paris": "19:00",
+        "dom": "Falcons",
+        "ext": "Saints",
+        "tv_us": "Fox"
+      },
+      {
+        "date": "2027-01-03",
+        "heure_paris": "19:00",
+        "dom": "Panthers",
+        "ext": "Seahawks",
+        "tv_us": "CBS"
+      },
+      {
+        "date": "2027-01-03",
+        "heure_paris": "19:00",
+        "dom": "Browns",
+        "ext": "Colts",
+        "tv_us": "Fox"
+      },
+      {
+        "date": "2027-01-03",
+        "heure_paris": "19:00",
+        "dom": "Cowboys",
+        "ext": "Giants",
+        "tv_us": "Fox"
+      },
+      {
+        "date": "2027-01-03",
+        "heure_paris": "19:00",
+        "dom": "Dolphins",
+        "ext": "Bills",
+        "tv_us": "CBS"
+      },
+      {
+        "date": "2027-01-03",
+        "heure_paris": "19:00",
+        "dom": "Jets",
+        "ext": "Vikings",
+        "tv_us": "CBS"
+      },
+      {
+        "date": "2027-01-03",
+        "heure_paris": "19:00",
+        "dom": "Buccaneers",
+        "ext": "Rams",
+        "tv_us": "Fox"
+      },
+      {
+        "date": "2027-01-03",
+        "heure_paris": "19:00",
+        "dom": "Titans",
+        "ext": "Steelers",
+        "tv_us": "CBS"
+      },
+      {
+        "date": "2027-01-03",
+        "heure_paris": "22:05",
+        "dom": "Cardinals",
+        "ext": "Raiders",
+        "tv_us": "CBS"
+      },
+      {
+        "date": "2027-01-03",
+        "heure_paris": "22:25",
+        "dom": "Bears",
+        "ext": "Lions",
+        "tv_us": "Fox"
+      },
+      {
+        "date": "2027-01-03",
+        "heure_paris": "22:25",
+        "dom": "49ers",
+        "ext": "Eagles",
+        "tv_us": "Fox"
+      },
+      {
+        "date": "2027-01-04",
+        "heure_paris": "02:20",
+        "dom": "Patriots",
+        "ext": "Broncos",
+        "tv_us": "NBC/Peacock (SNF)"
+      },
+      {
+        "date": "2027-01-05",
+        "heure_paris": "02:15",
+        "dom": "Packers",
+        "ext": "Texans",
+        "tv_us": "ESPN (MNF)"
+      }
+    ],
+    "exempts": []
+  },
+  "infos": [
+    {
+      "titre": "Cincinnati bat Baltimore en prolongation et s'adjuge l'AFC Nord",
+      "texte": "Les Bengals ont battu les Ravens 37-30 après prolongation le 31 décembre (heure de l'Est), selon la feuille de match Sportradar. Joe Burrow a réussi 36 passes sur 59 pour 410 yards et 4 touchdowns ; Ja'Marr Chase a capté 12 ballons pour 185 yards et 3 touchdowns, et Andrei Iosivas a marqué celui de la victoire en prolongation. Pour Baltimore, éliminé, Derrick Henry a couru 109 yards avec 2 touchdowns et Jacoby Brissett a lancé pour 328 yards. Cincinnati (11-5) figure comme champion de la AFC Nord dans le classement Sportradar ; Burrow passe en tête de la NFL aux yards à la passe (4 543) selon Pro-Football-Reference.",
+      "source": {
+        "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 2 janv. 2027 vers 5h30)",
+        "url": "https://www.nfl.com/standings/league/2026/reg"
+      }
+    },
+    {
+      "titre": "Bears-Lions décidera du titre de la NFC Nord",
+      "texte": "Selon Sports Illustrated, le vainqueur de Bears-Lions, dimanche 3 janvier (22h25, heure de Paris), remportera la NFC Nord ; les deux équipes comptent 12 victoires et 3 défaites et sont déjà qualifiées, selon Sportradar. San Francisco (13-2) s'assure la première place de la NFC en battant Philadelphie si Bears-Lions se termine par un nul. Dans l'AFC, Buffalo (13-2) obtient la première place avec une victoire ou un nul à Miami (Bills favoris à 91,6 % selon Sportradar), ou une défaite ou un nul de Jacksonville.",
+      "source": {
+        "nom": "Sports Illustrated – NFL Week 17 playoff clinching scenarios 2026 (mis à jour le 29 déc. 2026)",
+        "url": "https://www.si.com/nfl/nfl-week-17-playoff-clinching-scenarios-2026"
+      }
+    },
+    {
+      "titre": "Jaguars-Commanders et Chargers-Chiefs ouvrent le samedi",
+      "texte": "Samedi 2 janvier, Jacksonville (11-4) reçoit Washington (7-7-1) à 22h30 (heure de Paris), Jaguars favoris à 71,9 %, puis les Chargers (3-12) reçoivent Kansas City (10-5) à 2h, Chiefs favoris à 75,9 %, selon Sportradar. Les Giants (8-6-1) remportent la NFC Est s'ils battent Dallas dimanche et que Washington perd ou fait match nul à Jacksonville, selon Sports Illustrated ; les Cowboys sont favoris à 58,4 % selon Sportradar. Denver (11-4) remporte l'AFC Ouest si les Chiefs perdent contre les Chargers, selon Sports Illustrated.",
+      "source": {
+        "nom": "Sports Illustrated – NFL Week 17 playoff clinching scenarios 2026 (mis à jour le 29 déc. 2026)",
+        "url": "https://www.si.com/nfl/nfl-week-17-playoff-clinching-scenarios-2026"
+      }
+    }
   ],
-  "sacks": [
-   {
-    "joueur": "Boye Mafe",
-    "equipe": "Bengals",
-    "valeur": 13.5
-   },
-   {
-    "joueur": "T.J. Watt",
-    "equipe": "Steelers",
-    "valeur": 13.5
-   },
-   {
-    "joueur": "David Bailey",
-    "equipe": "Jets",
-    "valeur": 13.0
-   },
-   {
-    "joueur": "Will Anderson Jr.",
-    "equipe": "Texans",
-    "valeur": 12.5
-   },
-   {
-    "joueur": "Greg Rousseau",
-    "equipe": "Bills",
-    "valeur": 12.0
-   }
+  "sources": [
+    {
+      "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 2 janv. 2027 vers 5h30)",
+      "url": "https://www.nfl.com/standings/league/2026/reg"
+    },
+    {
+      "nom": "Pro-Football-Reference – leaders 2026, yards (page révisée le 1er janv. 2027)",
+      "url": "https://www.pro-football-reference.com/years/2026/leaders.htm"
+    },
+    {
+      "nom": "FBSchedules – NFL Schedule 2026: Week 17 TV slate finalized (consulté le 28 déc. 2026)",
+      "url": "https://fbschedules.com/nfl-schedule-2026-week-17-tv-slate-finalized/"
+    },
+    {
+      "nom": "Sports Illustrated – NFL Week 17 playoff clinching scenarios 2026 (mis à jour le 29 déc. 2026)",
+      "url": "https://www.si.com/nfl/nfl-week-17-playoff-clinching-scenarios-2026"
+    }
+  ],
+  "a_verifier": [
+    "Numérotation : ce week-end se joue la semaine 17 (31 décembre au 4 janvier) ; la semaine 18, dernière de la saison régulière, est programmée le dimanche 10 janvier selon Sportradar (horaires en attente de « flex »).",
+    "Sacks : Boye Mafe porté à 14,5 par Mosaiq (13,5 sur la page Pro-Football-Reference révisée le 30 décembre + 1 sack selon la feuille de match Sportradar de Bengals-Ravens) ; autres valeurs non revérifiées.",
+    "Champion AFC Nord : Bengals marqués « division » dans le classement Sportradar ; non recoupé par une autre source.",
+    "Scénarios de qualification selon Sports Illustrated (article mis à jour le 29 décembre, avant Bengals-Ravens), résumés ; non recoupés.",
+    "Diffuseurs américains selon FBSchedules (consulté le 28 décembre), non revérifiés."
   ]
- },
- "derniers": [
-  {
-   "date": "2026-12-28",
-   "dom": "Lions",
-   "ext": "Giants",
-   "score_dom": 17,
-   "score_ext": 10
-  },
-  {
-   "date": "2026-12-27",
-   "dom": "Cowboys",
-   "ext": "Jaguars",
-   "score_dom": 24,
-   "score_ext": 30
-  },
-  {
-   "date": "2026-12-27",
-   "dom": "Chiefs",
-   "ext": "49ers",
-   "score_dom": 20,
-   "score_ext": 9
-  },
-  {
-   "date": "2026-12-27",
-   "dom": "Raiders",
-   "ext": "Titans",
-   "score_dom": 16,
-   "score_ext": 10
-  },
-  {
-   "date": "2026-12-27",
-   "dom": "Steelers",
-   "ext": "Panthers",
-   "score_dom": 6,
-   "score_ext": 16
-  },
-  {
-   "date": "2026-12-27",
-   "dom": "Dolphins",
-   "ext": "Chargers",
-   "score_dom": 20,
-   "score_ext": 22
-  },
-  {
-   "date": "2026-12-27",
-   "dom": "Ravens",
-   "ext": "Browns",
-   "score_dom": 23,
-   "score_ext": 20
-  },
-  {
-   "date": "2026-12-27",
-   "dom": "Falcons",
-   "ext": "Buccaneers",
-   "score_dom": 9,
-   "score_ext": 26
-  },
-  {
-   "date": "2026-12-27",
-   "dom": "Jets",
-   "ext": "Patriots",
-   "score_dom": 34,
-   "score_ext": 0
-  },
-  {
-   "date": "2026-12-27",
-   "dom": "Saints",
-   "ext": "Cardinals",
-   "score_dom": 41,
-   "score_ext": 16
-  },
-  {
-   "date": "2026-12-26",
-   "dom": "Vikings",
-   "ext": "Commanders",
-   "score_dom": 10,
-   "score_ext": 17
-  },
-  {
-   "date": "2026-12-26",
-   "dom": "Colts",
-   "ext": "Bengals",
-   "score_dom": 23,
-   "score_ext": 41
-  },
-  {
-   "date": "2026-12-25",
-   "dom": "Seahawks",
-   "ext": "Rams",
-   "score_dom": 20,
-   "score_ext": 13
-  },
-  {
-   "date": "2026-12-25",
-   "dom": "Broncos",
-   "ext": "Bills",
-   "score_dom": 20,
-   "score_ext": 24
-  },
-  {
-   "date": "2026-12-25",
-   "dom": "Bears",
-   "ext": "Packers",
-   "score_dom": 21,
-   "score_ext": 19
-  }
- ],
- "a_venir": {
-  "semaine": "Semaine 17 (jeudi 31 décembre au lundi 4 janvier, heure de l'Est) – dates et heures de Paris",
-  "matchs": [
-   {
-    "date": "2027-01-02",
-    "heure_paris": "22:30",
-    "dom": "Jaguars",
-    "ext": "Commanders",
-    "tv_us": "NBC/Peacock"
-   },
-   {
-    "date": "2027-01-03",
-    "heure_paris": "02:00",
-    "dom": "Chargers",
-    "ext": "Chiefs",
-    "tv_us": "Peacock"
-   },
-   {
-    "date": "2027-01-03",
-    "heure_paris": "19:00",
-    "dom": "Falcons",
-    "ext": "Saints",
-    "tv_us": "Fox"
-   },
-   {
-    "date": "2027-01-03",
-    "heure_paris": "19:00",
-    "dom": "Panthers",
-    "ext": "Seahawks",
-    "tv_us": "CBS"
-   },
-   {
-    "date": "2027-01-03",
-    "heure_paris": "19:00",
-    "dom": "Browns",
-    "ext": "Colts",
-    "tv_us": "Fox"
-   },
-   {
-    "date": "2027-01-03",
-    "heure_paris": "19:00",
-    "dom": "Cowboys",
-    "ext": "Giants",
-    "tv_us": "Fox"
-   },
-   {
-    "date": "2027-01-03",
-    "heure_paris": "19:00",
-    "dom": "Dolphins",
-    "ext": "Bills",
-    "tv_us": "CBS"
-   },
-   {
-    "date": "2027-01-03",
-    "heure_paris": "19:00",
-    "dom": "Jets",
-    "ext": "Vikings",
-    "tv_us": "CBS"
-   },
-   {
-    "date": "2027-01-03",
-    "heure_paris": "19:00",
-    "dom": "Buccaneers",
-    "ext": "Rams",
-    "tv_us": "Fox"
-   },
-   {
-    "date": "2027-01-03",
-    "heure_paris": "19:00",
-    "dom": "Titans",
-    "ext": "Steelers",
-    "tv_us": "CBS"
-   },
-   {
-    "date": "2027-01-03",
-    "heure_paris": "22:05",
-    "dom": "Cardinals",
-    "ext": "Raiders",
-    "tv_us": "CBS"
-   },
-   {
-    "date": "2027-01-03",
-    "heure_paris": "22:25",
-    "dom": "Bears",
-    "ext": "Lions",
-    "tv_us": "Fox"
-   },
-   {
-    "date": "2027-01-03",
-    "heure_paris": "22:25",
-    "dom": "49ers",
-    "ext": "Eagles",
-    "tv_us": "Fox"
-   },
-   {
-    "date": "2027-01-04",
-    "heure_paris": "02:20",
-    "dom": "Patriots",
-    "ext": "Broncos",
-    "tv_us": "NBC/Peacock (SNF)"
-   },
-   {
-    "date": "2027-01-05",
-    "heure_paris": "02:15",
-    "dom": "Packers",
-    "ext": "Texans",
-    "tv_us": "ESPN (MNF)"
-   }
-  ],
-  "exempts": []
- },
- "infos": [
-  {
-   "titre": "Bengals-Ravens en prolongation en ouverture de la semaine 17",
-   "texte": "Cincinnati (10-5) et Baltimore (5-9-1), éliminé, étaient à égalité 30-30 en prolongation au dernier relevé Sportradar, vers 5h30 (heure de Paris) ; le résultat n'est pas intégré. Ja'Marr Chase a inscrit trois touchdowns (9 réceptions, 139 yards), dont celui de l'égalisation à 3 minutes de la fin du temps réglementaire, et Joe Burrow a lancé pour 349 yards ; Derrick Henry a marqué deux touchdowns à la course (105 yards) pour Baltimore, selon la feuille de match Sportradar. Les Bengals, quatrièmes de l'AFC, peuvent s'assurer le titre de la AFC Nord ou une place en play-offs selon plusieurs combinaisons de résultats, rapporte Sports Illustrated. Samedi 2 janvier, Jacksonville reçoit Washington (Jaguars favoris à 72,4 %) puis les Chargers reçoivent Kansas City (Chiefs favoris à 76,6 %), selon Sportradar.",
-   "source": {
-    "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 1er janv. 2027 vers 5h30)",
-    "url": "https://www.nfl.com/standings/league/2026/reg"
-   }
-  },
-  {
-   "titre": "Bears-Lions décidera du titre de la NFC Nord",
-   "texte": "Selon Sports Illustrated, le vainqueur de Bears-Lions, dimanche 3 janvier (22h25, heure de Paris), remportera la NFC Nord ; les deux équipes comptent 12 victoires et 3 défaites et sont déjà qualifiées, selon Sportradar. San Francisco (13-2) s'assure la première place de la NFC en battant Philadelphie si Bears-Lions se termine par un nul. Dans l'AFC, Buffalo (13-2) obtient la première place avec une victoire ou un nul à Miami (Bills favoris à 92,3 % selon Sportradar), ou une défaite ou un nul de Jacksonville.",
-   "source": {
-    "nom": "Sports Illustrated – NFL Week 17 playoff clinching scenarios 2026 (mis à jour le 29 déc. 2026)",
-    "url": "https://www.si.com/nfl/nfl-week-17-playoff-clinching-scenarios-2026"
-   }
-  },
-  {
-   "titre": "Les Giants peuvent s'offrir la NFC Est à Dallas",
-   "texte": "Les Giants (8-6-1) remportent la NFC Est s'ils battent Dallas dimanche 3 janvier (19h, heure de Paris) et que Washington perd ou fait match nul à Jacksonville, selon Sports Illustrated ; les Cowboys, éliminés, sont favoris à 59,5 % selon Sportradar. Minnesota et Seattle (10-5) peuvent valider leur qualification, de même que Kansas City, Pittsburgh et New England selon divers scénarios. Denver (11-4) remporte l'AFC Ouest si les Chiefs perdent contre les Chargers.",
-   "source": {
-    "nom": "Sports Illustrated – NFL Week 17 playoff clinching scenarios 2026 (mis à jour le 29 déc. 2026)",
-    "url": "https://www.si.com/nfl/nfl-week-17-playoff-clinching-scenarios-2026"
-   }
-  }
- ],
- "sources": [
-  {
-   "nom": "Sportradar – fil de données NFL (classements, scores, feuilles de match et programme avec probabilités, consultés le 1er janv. 2027 vers 5h30)",
-   "url": "https://www.nfl.com/standings/league/2026/reg"
-  },
-  {
-   "nom": "Pro-Football-Reference – leaders 2026, yards (page révisée le 31 déc. 2026)",
-   "url": "https://www.pro-football-reference.com/years/2026/leaders.htm"
-  },
-  {
-   "nom": "FBSchedules – NFL Schedule 2026: Week 17 TV slate finalized (consulté le 28 déc. 2026)",
-   "url": "https://fbschedules.com/nfl-schedule-2026-week-17-tv-slate-finalized/"
-  },
-  {
-   "nom": "Sports Illustrated – NFL Week 17 playoff clinching scenarios 2026 (mis à jour le 29 déc. 2026)",
-   "url": "https://www.si.com/nfl/nfl-week-17-playoff-clinching-scenarios-2026"
-  }
- ],
- "a_verifier": [
-  "Bengals-Ravens : match en prolongation (30-30) au dernier relevé Sportradar, horloge inchangée entre deux relevés ; résultat final non confirmé, non intégré.",
-  "Numérotation : la semaine 17 se joue du 31 décembre au 4 janvier ; la semaine 18, dernière de la saison régulière, est programmée le dimanche 10 janvier selon Sportradar (horaires en attente de « flex »).",
-  "Sacks : valeurs de la page Pro-Football-Reference révisée le 30 décembre, non revérifiées.",
-  "Scénarios de qualification selon Sports Illustrated (article mis à jour le 29 décembre), résumés ; non recoupés.",
-  "Diffuseurs américains selon FBSchedules (consulté le 28 décembre), non revérifiés."
- ]
 }

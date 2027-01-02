@@ -1,6 +1,6 @@
 {
  "top14": {
-  "maj": "1er janvier 2027, 5h40 – classement après la 13e journée (dimanche 27 décembre, saison 2026-2027), dernière journée jouée et fin de la phase aller ; aucun match de Top 14 depuis (site de classement de la LNR inaccessible le 1er janvier). Classement selon le tableau de RugbyPass (13 matchs joués par chaque club). 14e journée les 2 et 3 janvier : programme selon RugbyPass et Sport-Flash ; horaire de Bayonne-Toulouse et lieu de Bordeaux-Bègles-Perpignan à confirmer ; compositions non encore publiées pour la saison 2026-2027 au moment de la mise à jour (les pages « 14e journée » trouvées concernent la saison 2025-2026).",
+  "maj": "2 janvier 2027, 5h45 – classement après la 13e journée (dimanche 27 décembre, saison 2026-2027), dernière journée jouée et fin de la phase aller ; aucun match de Top 14 depuis (site de classement de la LNR inaccessible le 2 janvier). Classement selon le tableau de RugbyPass (13 matchs joués par chaque club). 14e journée les 2 et 3 janvier : La Rochelle-Pau à 14h30 et Bayonne-Toulouse à 21h confirmés par RugbyPass ; lieu de Bordeaux-Bègles-Perpignan à confirmer ; compositions non publiées au moment de la mise à jour.",
   "classement": [
    {
     "pos": 1,
@@ -130,7 +130,7 @@
      "ext": "Perpignan"
     },
     {
-     "date": "samedi 2 janvier, 21h (RugbyPass, 20h heure de Londres ; la page du match affiche aussi « 14h » sans fuseau clair : à confirmer)",
+     "date": "samedi 2 janvier, 21h (selon RugbyPass, 1er janvier)",
      "dom": "Bayonne",
      "ext": "Toulouse"
     },
@@ -259,9 +259,33 @@
     "lieu": "Dublin"
    }
   ],
-  "texte": "Le XV de France a remporté le premier Championnat des nations en battant l'Afrique du Sud 40-34 dimanche 29 novembre à Twickenham, selon Sky Sports et ABC News : menés après un retour sud-africain en seconde période, les Bleus l'ont emporté sur un essai de Théo Attissogbe dans le temps additionnel. Thomas Ramos a réussi quatre transformations et quatre pénalités, selon Sky Sports. Bilan des Bleus dans la compétition : six victoires et une défaite (34-32 en Nouvelle-Zélande en juillet). Prochaine échéance : le Tournoi des Six Nations 2027, que les Bleus, double tenants du titre, ouvriront le 6 février au Stade de France contre le pays de Galles, avant le Crunch à Twickenham le 14 février et une dernière journée à Dublin le 13 mars, selon le calendrier publié par Planet Rugby (heures de Paris converties depuis l'heure de Londres)."
+  "texte": "Le XV de France a remporté le premier Championnat des nations en battant l'Afrique du Sud 40-34 dimanche 29 novembre à Twickenham, selon Sky Sports et ABC News : menés après un retour sud-africain en seconde période, les Bleus l'ont emporté sur un essai de Théo Attissogbe dans le temps additionnel. Thomas Ramos a réussi quatre transformations et quatre pénalités, selon Sky Sports. Bilan des Bleus dans la compétition : six victoires et une défaite (34-32 en Nouvelle-Zélande en juillet). Prochaine échéance : le Tournoi des Six Nations 2027, que les Bleus, double tenants du titre, ouvriront le 6 février au Stade de France contre le pays de Galles, avant le Crunch à Twickenham le 14 février et une dernière journée à Dublin le 13 mars, selon le calendrier publié par Planet Rugby (heures de Paris converties depuis l'heure de Londres). Le 1er janvier, l'Angleterre a annoncé trois matchs de préparation à la Coupe du monde 2027 en Australie, tous à Twickenham : contre l'Irlande le 28 août, la France le samedi 11 septembre (16h40 heure locale) et l'Italie le 18 septembre, selon RugbyPass ; la Fédération française n'avait pas réagi dans l'article."
  },
  "infos": [
+  {
+   "titre": "Toulouse sans Dupont ni Ramos à Bayonne",
+   "texte": "Le Stade Toulousain se rend à Bayonne samedi 2 janvier (21h, 14e journée) sans Antoine Dupont, Thomas Ramos, Joshua Brennan ni Anthony Jelonch, laissés au repos, selon RugbyPass ; Teddy Thomas, Paul Graou et Mathias Remue devraient jouer. Toulouse n'a plus gagné à Jean-Dauger depuis 2020 et Bayonne y a remporté cinq de ses six matchs cette saison, selon le site. Esteban Capilla, qui rejoindra Toulouse en fin de saison, doit être titulaire côté basque.",
+   "source": {
+    "nom": "RugbyPass – Bayonne-Toulouse : Toulouse n'a plus gagné à Bayonne depuis 2020 (1er janv. 2027)",
+    "url": "https://www.rugbypass.com/fr/news/bayonne-toulouse-top-14-2027/"
+   }
+  },
+  {
+   "titre": "La Rochelle, 10e, reçoit le leader palois",
+   "texte": "Le Stade Rochelais, 10e à mi-saison après trois défaites de suite en championnat, dont une à Castres (25-12) et une à Vannes, reçoit Pau, leader, samedi à 14h30 à Marcel-Deflandre, selon RugbyPass. Les Maritimes avaient auparavant battu les Saracens (29-26) en Champions Cup et Bordeaux-Bègles (30-7).",
+   "source": {
+    "nom": "RugbyPass – La Rochelle-Pau : à La Rochelle, la constance a pris le large (1er janv. 2027)",
+    "url": "https://www.rugbypass.com/fr/news/stade-rochelais-pau-top-14-2027/"
+   }
+  },
+  {
+   "titre": "L'Angleterre invite la France à Twickenham avant le Mondial",
+   "texte": "L'Angleterre affrontera la France le samedi 11 septembre 2027 à Twickenham (16h40 heure locale), entre des matchs contre l'Irlande (28 août) et l'Italie (18 septembre), dans le cadre de sa préparation à la Coupe du monde en Australie, selon RugbyPass. Le sélectionneur Steve Borthwick y voit « un élément important » de la préparation.",
+   "source": {
+    "nom": "RugbyPass – L'Angleterre propose à la France un dernier Crunch avant l'Australie (1er janv. 2027)",
+    "url": "https://www.rugbypass.com/fr/news/angleterre-france-twickenham-match-preparation-rwc-2007-australie/"
+   }
+  },
   {
    "titre": "Pau prolonge Facundo Isa jusqu'en 2029",
    "texte": "Le leader du Top 14 a annoncé jeudi 31 décembre la prolongation de deux ans du troisième ligne argentin Facundo Isa (33 ans), désormais lié à Pau jusqu'en 2029, selon RugbyPass. Passé par Toulon (158 matchs) et Lyon, il compte 37 matchs et neuf essais avec la Section et 53 sélections avec l'Argentine. « Facu est devenu un joueur majeur de notre effectif », a déclaré le manager Sébastien Piqueronies.",
@@ -640,6 +664,18 @@
   }
  ],
  "sources": [
+  {
+   "nom": "RugbyPass – Bayonne-Toulouse : Toulouse n'a plus gagné à Bayonne depuis 2020 (1er janv. 2027)",
+   "url": "https://www.rugbypass.com/fr/news/bayonne-toulouse-top-14-2027/"
+  },
+  {
+   "nom": "RugbyPass – La Rochelle-Pau : à La Rochelle, la constance a pris le large (1er janv. 2027)",
+   "url": "https://www.rugbypass.com/fr/news/stade-rochelais-pau-top-14-2027/"
+  },
+  {
+   "nom": "RugbyPass – L'Angleterre propose à la France un dernier Crunch avant l'Australie (1er janv. 2027)",
+   "url": "https://www.rugbypass.com/fr/news/angleterre-france-twickenham-match-preparation-rwc-2007-australie/"
+  },
   {
    "nom": "RugbyPass – Facundo Isa prolonge à Pau jusqu'en 2029 (31 déc. 2026)",
    "url": "https://www.rugbypass.com/fr/news/facundo-isa-prolongation-pau-2029/"
@@ -1045,5 +1081,5 @@
    "url": "https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures"
   }
  ],
- "maj": "1er janvier 2027"
+ "maj": "2 janvier 2027"
 }
